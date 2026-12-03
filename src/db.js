@@ -46,6 +46,8 @@ CREATE TABLE IF NOT EXISTS glider_progress (
   lapses INT NOT NULL DEFAULT 0,
   last_result TEXT,
   last_studied_at TIMESTAMPTZ,
+  missed_count INT NOT NULL DEFAULT 0,
+  correct_count INT NOT NULL DEFAULT 0,
   PRIMARY KEY (user_key, card_id)
 );
 
@@ -102,6 +104,12 @@ SET
   answers_correct = CASE WHEN last_result IN ('hard', 'good', 'easy') THEN 1 ELSE 0 END
 WHERE last_result IS NOT NULL
   AND answers_total = 0;
+`;
+
+const PROGRESS_STUDY_COUNTS_SQL = `
+ALTER TABLE glider_progress
+  ADD COLUMN IF NOT EXISTS missed_count INT NOT NULL DEFAULT 0,
+  ADD COLUMN IF NOT EXISTS correct_count INT NOT NULL DEFAULT 0;
 `;
 
 const CARD_DETAILS_SQL = `
@@ -288,6 +296,7 @@ export async function ensureGliderSchema(db) {
   if (!db) return false;
   await db.query(SCHEMA_SQL);
   await db.query(PROGRESS_ACCURACY_SQL);
+  await db.query(PROGRESS_STUDY_COUNTS_SQL);
   await db.query(CARD_DETAILS_SQL);
   await db.query(CARD_FIGURE_SQL);
   await db.query(CARD_HIDDEN_SQL);

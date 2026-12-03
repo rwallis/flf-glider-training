@@ -3,7 +3,9 @@ import { getSessionUser } from './auth/session.js';
 import {
   nextProgress,
   parseImportPayload,
+  progressLooksDifficult,
   progressLooksMissed,
+  progressLooksWeak,
   resolveStudyCorrect,
   xpForCorrectness
 } from './store.js';
@@ -149,7 +151,7 @@ export function registerGliderApi(app, { store, config }) {
     if (!uk) return;
     const trackId = req.query.track || undefined;
     const topicId = req.query.topic || undefined;
-    const mode = req.query.mode || 'due'; // due | new | all | weak | missed
+    const mode = req.query.mode || 'due'; // due | new | all | weak | difficult | missed
     const sortRaw = String(req.query.sort || 'schedule').toLowerCase();
     const sort = sortRaw === 'number' ? 'number' : 'schedule';
     if (sort === 'number' && !resolveIsAdmin(req, config)) {
@@ -182,7 +184,9 @@ export function registerGliderApi(app, { store, config }) {
     } else if (mode === 'new') {
       deck = deck.filter((c) => !c.progress);
     } else if (mode === 'weak') {
-      deck = deck.filter((c) => c.progress && (c.progress.lapses > 0 || c.progress.ease < 2.2));
+      deck = deck.filter((c) => progressLooksWeak(c.progress));
+    } else if (mode === 'difficult') {
+      deck = deck.filter((c) => progressLooksDifficult(c.progress));
     } else if (mode === 'missed') {
       deck = deck.filter((c) => progressLooksMissed(c.progress));
     }
