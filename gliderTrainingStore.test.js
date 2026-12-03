@@ -10,6 +10,8 @@ import {
   displayNameFromProfile,
   resolveStudyCorrect,
   progressLooksMissed,
+  progressLooksWeak,
+  progressLooksDifficult,
   easyProgressDuePatch,
   isEasyLastProgress,
   xpForCorrectness,
@@ -321,6 +323,80 @@ test('progressLooksMissed uses last_correct then legacy Again', () => {
   assert.equal(progressLooksMissed({ last_correct: true, last_result: 'again' }), false);
   assert.equal(progressLooksMissed({ last_result: 'again' }), true);
   assert.equal(progressLooksMissed({ last_result: 'good' }), false);
+});
+
+test('progressLooksWeak is missed_count > correct_count', () => {
+  assert.equal(progressLooksWeak(null), false);
+  assert.equal(progressLooksWeak({}), false);
+  assert.equal(progressLooksWeak({ missed_count: 0, correct_count: 0 }), false);
+  assert.equal(progressLooksWeak({ missed_count: 1, correct_count: 0 }), true);
+  assert.equal(progressLooksWeak({ missed_count: 2, correct_count: 2 }), false);
+  assert.equal(progressLooksWeak({ missed_count: 3, correct_count: 1 }), true);
+  assert.equal(progressLooksWeak({ lapses: 5, ease: 1.5 }), false);
+});
+
+test('progressLooksDifficult is missed_count > 2', () => {
+  assert.equal(progressLooksDifficult(null), false);
+  assert.equal(progressLooksDifficult({ missed_count: 2 }), false);
+  assert.equal(progressLooksDifficult({ missed_count: 3 }), true);
+  assert.equal(progressLooksDifficult({ missed_count: 0, correct_count: 10 }), false);
+});
+
+test('upsertProgress increments missed_count and correct_count from resolveStudyCorrect path', async () => {
+  const store = createMemoryStore({
+    tracks: [{ id: 'foi', title: 'FOI' }],
+    topics: [{ id: 'foi_1', track_id: 'foi', title: 'Learning' }],
+    cards: [
+      { id: 'c1', track_id: 'foi', topic_id: 'foi_1', question: 'Q1', answer: 'A', choices: ['A', 'B'] }
+    ]
+  });
+  const wrong = await store.upsertProgress('u1', 'c1', nextProgress(null, 'again'), { correct: false });
+  assert.equal(wrong.missed_count, 1);
+  assert.equal(wrong.correct_count, 0);
+  const right = await store.upsertProgress('u1', 'c1', nextProgress(wrong, 'good'), { correct: true });
+  assert.equal(right.missed_count, 1);
+  assert.equal(right.correct_count, 1);
+  const wrongAgain = await store.upsertProgress('u1', 'c1', nextProgress(right, 'again'), { correct: false });
+  assert.equal(wrongAgain.missed_count, 2);
+  assert.equal(wrongAgain.correct_count, 1);
+  assert.equal(progressLooksWeak(wrongAgain), true);
+  assert.equal(progressLooksDifficult(wrongAgain), false);
+  const thirdMiss = await store.upsertProgress('u1', 'c1', nextProgress(wrongAgain, 'again'), { correct: false });
+  assert.equal(thirdMiss.missed_count, 3);
+  assert.equal(progressLooksDifficult(thirdMiss), true);
+});
+
+test('memory store Weak and Difficult decks use study counts', async () => {
+  const store = createMemoryStore({
+    tracks: [{ id: 'foi', title: 'FOI' }],
+    topics: [{ id: 'foi_1', track_id: 'foi', title: 'Learning' }],
+    cards: [
+      { id: 'c1', track_id: 'foi', topic_id: 'foi_1', question: 'Q1', answer: 'A', choices: ['A', 'B'] },
+      { id: 'c2', track_id: 'foi', topic_id: 'foi_1', question: 'Q2', answer: 'A', choices: ['A', 'B'] },
+      { id: 'c3', track_id: 'foi', topic_id: 'foi_1', question: 'Q3', answer: 'A', choices: ['A', 'B'] },
+      { id: 'c4', track_id: 'foi', topic_id: 'foi_1', question: 'Q4', answer: 'A', choices: ['A', 'B'] }
+    ]
+  });
+  // c1: more misses than corrects → weak (not yet difficult)
+  await store.upsertProgress('u1', 'c1', nextProgress(null, 'again'), { correct: false });
+  await store.upsertProgress('u1', 'c1', nextProgress(null, 'again'), { correct: false });
+  await store.upsertProgress('u1', 'c1', nextProgress(null, 'good'), { correct: true });
+  // c2: three misses → weak + difficult
+  await store.upsertProgress('u1', 'c2', nextProgress(null, 'again'), { correct: false });
+  await store.upsertProgress('u1', 'c2', nextProgress(null, 'again'), { correct: false });
+  await store.upsertProgress('u1', 'c2', nextProgress(null, 'again'), { correct: false });
+  // c3: equal misses/corrects → neither; old weak rule (lapses) must not apply
+  let p3 = await store.upsertProgress('u1', 'c3', nextProgress(null, 'again'), { correct: false });
+  p3 = await store.upsertProgress('u1', 'c3', nextProgress(p3, 'good'), { correct: true });
+  assert.ok(p3.lapses >= 1);
+  // c4: unanswered
+  const progress = await store.getProgress('u1');
+  const byCard = new Map(progress.map((p) => [p.card_id, p]));
+  const cards = await store.listCards({ trackId: 'foi' });
+  const weak = cards.filter((c) => progressLooksWeak(byCard.get(c.id))).map((c) => c.id);
+  const difficult = cards.filter((c) => progressLooksDifficult(byCard.get(c.id))).map((c) => c.id);
+  assert.deepEqual(weak, ['c1', 'c2']);
+  assert.deepEqual(difficult, ['c2']);
 });
 
 test('resetEasyLastCardsToDue makes Easy-last cards Due for all users', async () => {

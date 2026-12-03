@@ -3698,6 +3698,7 @@
           <button type="button" class="chip ${state.study.mode === 'new' ? 'active' : ''}" data-set-mode="new">New</button>
           <button type="button" class="chip ${state.study.mode === 'all' ? 'active' : ''}" data-set-mode="all">All cards</button>
           <button type="button" class="chip ${state.study.mode === 'weak' ? 'active' : ''}" data-set-mode="weak">Weak cards</button>
+          <button type="button" class="chip ${state.study.mode === 'difficult' ? 'active' : ''}" data-set-mode="difficult">Difficult cards</button>
           <button type="button" class="chip ${state.study.mode === 'missed' ? 'active' : ''}" data-set-mode="missed">Missed</button>
         </div>
         ${isAdminUser() ? `
@@ -3725,10 +3726,12 @@
             : state.study.mode === 'new'
               ? 'New: cards you have never graded yet.'
               : state.study.mode === 'weak'
-                ? 'Weak cards: ones you marked Again often or that have a low ease score.'
-                : state.study.mode === 'missed'
-                  ? 'Missed: cards where your last selected answer was wrong.'
-                  : 'All cards: every card in this category, ignoring review schedule.'
+                ? 'Weak cards: ones you have missed more times than you have gotten right.'
+                : state.study.mode === 'difficult'
+                  ? 'Difficult cards: ones you have missed more than twice.'
+                  : state.study.mode === 'missed'
+                    ? 'Missed: cards where your last selected answer was wrong.'
+                    : 'All cards: every card in this category, ignoring review schedule.'
         }${
           isAdminUser() && state.study.sort === 'number'
             ? ' Order: by question number (admin QA vs printed bank). Pair with All cards and a large session size.'

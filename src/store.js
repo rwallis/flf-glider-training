@@ -320,6 +320,18 @@ export function progressLooksMissed(p) {
   return String(p.last_result || '').toLowerCase() === 'again';
 }
 
+/** Weak: missed more often than correct (requires progress row). */
+export function progressLooksWeak(p) {
+  if (!p) return false;
+  return (Number(p.missed_count) || 0) > (Number(p.correct_count) || 0);
+}
+
+/** Difficult: missed more than twice. */
+export function progressLooksDifficult(p) {
+  if (!p) return false;
+  return (Number(p.missed_count) || 0) > 2;
+}
+
 function topicAccuracyRows(topics, cards, progressByCard) {
   return topics.map((topic) => {
     const topicCards = cards.filter((c) => c.topic_id === topic.id);
@@ -788,7 +800,11 @@ export function createMemoryStore(seed) {
         last_correct: answered ? correct : prev.last_correct ?? null,
         answers_correct:
           (Number(prev.answers_correct) || 0) + (answered && correct ? 1 : 0),
-        answers_total: (Number(prev.answers_total) || 0) + (answered ? 1 : 0)
+        answers_total: (Number(prev.answers_total) || 0) + (answered ? 1 : 0),
+        missed_count:
+          (Number(prev.missed_count) || 0) + (answered && !correct ? 1 : 0),
+        correct_count:
+          (Number(prev.correct_count) || 0) + (answered && correct ? 1 : 0)
       };
       state.progress.set(key, row);
       return row;
@@ -1571,11 +1587,13 @@ export function createPgStore(db) {
       const answered = typeof correct === 'boolean';
       const correctInc = answered && correct ? 1 : 0;
       const totalInc = answered ? 1 : 0;
+      const missedInc = answered && !correct ? 1 : 0;
+      const correctCountInc = answered && correct ? 1 : 0;
       const { rows } = await db.query(
         `INSERT INTO glider_progress
           (user_key, card_id, ease, interval_days, due_at, reps, lapses, last_result, last_studied_at,
-           last_correct, answers_correct, answers_total)
-         VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12)
+           last_correct, answers_correct, answers_total, missed_count, correct_count)
+         VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14)
          ON CONFLICT (user_key, card_id) DO UPDATE SET
            ease = EXCLUDED.ease,
            interval_days = EXCLUDED.interval_days,
@@ -1586,7 +1604,9 @@ export function createPgStore(db) {
            last_studied_at = EXCLUDED.last_studied_at,
            last_correct = COALESCE(EXCLUDED.last_correct, glider_progress.last_correct),
            answers_correct = glider_progress.answers_correct + EXCLUDED.answers_correct,
-           answers_total = glider_progress.answers_total + EXCLUDED.answers_total
+           answers_total = glider_progress.answers_total + EXCLUDED.answers_total,
+           missed_count = glider_progress.missed_count + EXCLUDED.missed_count,
+           correct_count = glider_progress.correct_count + EXCLUDED.correct_count
          RETURNING *`,
         [
           userKey,
@@ -1600,7 +1620,9 @@ export function createPgStore(db) {
           patch.last_studied_at,
           answered ? correct : null,
           correctInc,
-          totalInc
+          totalInc,
+          missedInc,
+          correctCountInc
         ]
       );
       return rows[0];
