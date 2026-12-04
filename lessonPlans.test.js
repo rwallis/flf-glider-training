@@ -13,7 +13,9 @@ test('lesson plan index lists 32 Area VII–XII lessons', async () => {
   assert.equal(index.lessons.length, 32);
   assert.equal(index.areas.length, 6);
   assert.ok(index.verification_notes.length >= 8);
-  assert.match(index.area_iv_note || '', /Area IV/i);
+  assert.match(index.description || '', /teaching/i);
+  assert.equal(index.area_iv_note, undefined);
+  assert.doesNotMatch(JSON.stringify(index.verification_notes), /DPE|checkride|Area IV Task/i);
 });
 
 test('listLessonPlanSummaries groups by area and exposes task codes', async () => {

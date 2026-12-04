@@ -1,12 +1,11 @@
 # CFI-G Lesson Plans — Area IX: Performance Airspeeds
 
-**How to use (CFI-G Area IV).** FAA-S-8081-8C Area IV Task A requires the DPE to select at least one maneuver from Areas VII–XII and have you teach it on the ground as to a student. Prepared lesson plans are allowed; no template is required. Teach from these pages.
 
-**Student standard default.** Completion standards below use **Private Pilot Glider PTS FAA-S-8081-22A** tolerances (primary student). Where Commercial Glider PTS FAA-S-8081-23B is tighter, that difference is noted. The CFI-G PTS itself is instructional (teach/demonstrate/analyze); numeric flying tolerances live in the private/commercial PTS referenced by Area IV.
+**How to use.** These are maneuver lesson plans for teaching a student. Use each lesson’s objective, sequence, and completion standards on the ground and in the air.
+
+**Student standards.** Completion standards use **Private Pilot Glider (FAA-S-8081-22A)** tolerances for a primary student. Where **Commercial Glider (FAA-S-8081-23B)** is tighter, that difference is noted.
 
 **FLF / Schweizer 2-33.** Speeds in mph are from the FLF 2-33 supplement / K&L flight manual (nose static, zero instrument error assumed). Knots are conversions for PTS wording. Fly the mph figure on an mph ASI. Dual column = 1,040 lb unless this ship is placarded 1,080 lb.
-
-**Area IX note:** Evaluator selects at least one task.
 
 ## Lessons in this file
 - [Performance Airspeeds — Minimum Sink](#performance-airspeeds-minimum-sink)

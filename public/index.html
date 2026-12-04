@@ -3141,13 +3141,14 @@
         .join('');
 
       return `
-        <h2 style="margin:0 0 6px;font-size:1.1rem">CFI-G Lesson Plans</h2>
-        <p class="hint">${escapeHtml(index.area_iv_note || 'Prepared maneuver lesson plans for Areas VII–XII.')}</p>
-        <p class="hint" style="margin-top:4px">Source: ${escapeHtml(index.source_pts || 'FAA-S-8081-8C')} · ${escapeHtml(index.source_pts_date || '')} · ${index.count || matched.length} lessons</p>
+        <h2 style="margin:0 0 6px;font-size:1.1rem">${escapeHtml(index.title || 'Lesson Plans')}</h2>
+        <p class="hint">${escapeHtml(index.description || 'Maneuver lesson plans for teaching a student — Areas VII–XII.')}</p>
+        <p class="hint" style="margin-top:4px">${index.count || matched.length} lessons</p>
+        ${caveats ? `
         <details class="lesson-caveats warn">
-          <summary>Items that could not be fully verified</summary>
+          <summary>Local teaching notes (verify against GFM / field SOP)</summary>
           <ul>${caveats}</ul>
-        </details>
+        </details>` : ''}
         <input type="search" class="lesson-search" id="lessonFilter" placeholder="Search by title, area, or task (e.g. slack, VII.D)" value="${escapeHtml(filter)}" />
         ${groups || '<div class="empty">No lessons match that search.</div>'}
       `;
@@ -5945,7 +5946,7 @@
         if (state.lessons.detail?.title) {
           sub.textContent = `Lesson · ${state.lessons.detail.title}`;
         } else {
-          sub.textContent = 'CFI-G · Areas VII–XII lesson plans';
+          sub.textContent = 'Lesson plans · Areas VII–XII';
         }
       }
       if (state.view === 'classes') {

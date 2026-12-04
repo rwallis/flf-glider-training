@@ -8,7 +8,7 @@
   "title": "Self-Launch — Before Takeoff Check",
   "instructor_affirmation": "I treat the powered before-takeoff check as a go/no-go gate—engine numbers and the failure plan both have to be honest.",
   "student_objective": "Position safely, run the checklist, verify engine instruments for takeoff, and review performance and emergencies.",
-  "objective_and_completion_standard": "**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. Teach these tasks for CFI-G completeness when the applicant’s qualifications/aircraft include self-launch, and for oral competence. Do not invent 2-33 engine procedures.\n\n**Completion:** Checklist complete; engine within limits; takeoff/emergency review done; area clear. (CFI-G VII.M.)",
+  "objective_and_completion_standard": "**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. When teaching these tasks, use the specific motorglider GFM for the aircraft flown. Do not invent 2-33 engine procedures.\n\n**Completion:** Checklist complete; engine within limits; takeoff/emergency review done; area clear. (CFI-G VII.M.)",
   "setup_and_safety": "Do not accept marginal engine indications. Intervene/stop launch.",
   "teaching_sequence": "Student runs checklist aloud; instructor injects a marginal oil-temp or mag issue—student must scrub.",
   "common_errors": [

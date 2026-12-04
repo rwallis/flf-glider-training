@@ -1,12 +1,13 @@
 # CFI-G Lesson Plans — Area VII: Launches and Landings
 
-**How to use (CFI-G Area IV).** FAA-S-8081-8C Area IV Task A requires the DPE to select at least one maneuver from Areas VII–XII and have you teach it on the ground as to a student. Prepared lesson plans are allowed; no template is required. Teach from these pages.
 
-**Student standard default.** Completion standards below use **Private Pilot Glider PTS FAA-S-8081-22A** tolerances (primary student). Where Commercial Glider PTS FAA-S-8081-23B is tighter, that difference is noted. The CFI-G PTS itself is instructional (teach/demonstrate/analyze); numeric flying tolerances live in the private/commercial PTS referenced by Area IV.
+**How to use.** These are maneuver lesson plans for teaching a student. Use each lesson’s objective, sequence, and completion standards on the ground and in the air.
+
+**Student standards.** Completion standards use **Private Pilot Glider (FAA-S-8081-22A)** tolerances for a primary student. Where **Commercial Glider (FAA-S-8081-23B)** is tighter, that difference is noted.
 
 **FLF / Schweizer 2-33.** Speeds in mph are from the FLF 2-33 supplement / K&L flight manual (nose static, zero instrument error assumed). Knots are conversions for PTS wording. Fly the mph figure on an mph ASI. Dual column = 1,040 lb unless this ship is placarded 1,080 lb.
 
-**Area VII note (FAA-S-8081-8C):** Evaluator selects kind of launch based on applicant qualifications. Within aerotow, ground tow, self-launch, and landings subgroups, at least one task is selected in each selected subgroup per the PTS notes.
+**Area VII note:** Covers aerotow, ground tow, self-launch, and landings subgroups. Teach the launch kinds relevant to the aircraft and local ops.
 
 ## Lessons in this file
 - [Aerotow — Before Takeoff Check](#aerotow-before-takeoff-check)
@@ -385,7 +386,7 @@ The student will describe correct response for:
 2. Towline break  
 3. Towplane power failure at altitude  
 4. Glider release failure  
-5. Glider and towplane release failure (**oral only** per common PTS practice)
+5. Glider and towplane release failure (typically taught as oral/discussion)
 
 **Height framework (teach as judgment, not a single magic number):** runway remaining → land ahead; too low to turn → land ahead under control; when height/field allow → abbreviated pattern / briefed return. GFH discusses planning altitudes (often cited ~200 ft as a teaching planning number)—**use field SOP and proficiency.**
 
@@ -393,7 +394,7 @@ The student will describe correct response for:
 
 ### 2. Setup and safety
 
-- Brief with towplane pilot before flight; simulate only as examiner/instructor directs.
+- Brief with towplane pilot before flight; simulate only as the instructor directs.
 - Intervene immediately on any low-altitude turn that is unsafe; take controls.
 - 2-33: after break, establish approach attitude/speed (normal approach 55 mph + wind factor per GFM).
 
@@ -449,7 +450,7 @@ Same instructional skeleton as aerotow before-takeoff (VII.A), plus ground-tow s
 
 ### 2. Setup and safety
 
-- FLF primary ops are aerotow; teach ground tow for PTS completeness and if examiner selects based on qualifications.
+- FLF primary ops are aerotow; still teach ground tow when the student will fly or brief ground launches.
 - Intervene: wrong hook, no break plan, or launch without ready signal—stop.
 
 ### 3. Teaching sequence
@@ -598,7 +599,7 @@ Scenario drill with timed answers; whiteboard height bands identical in spirit t
 
 ### 1. Objective and completion standard
 
-**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. Teach these tasks for CFI-G completeness when the applicant’s qualifications/aircraft include self-launch, and for oral competence. Do not invent 2-33 engine procedures.
+**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. When teaching these tasks, use the specific motorglider GFM for the aircraft flown. Do not invent 2-33 engine procedures.
 
 Student will use checklist; apply atmospheric starting considerations; prevent glider movement after start; avoid excessively high RPM.
 
@@ -645,7 +646,7 @@ Explain checklist discipline → demonstrate clear call → student performs sta
 
 ### 1. Objective and completion standard
 
-**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. Teach these tasks for CFI-G completeness when the applicant’s qualifications/aircraft include self-launch, and for oral competence. Do not invent 2-33 engine procedures.
+**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. When teaching these tasks, use the specific motorglider GFM for the aircraft flown. Do not invent 2-33 engine procedures.
 
 **Completion:** Brake check; complies with markings/signals; correct wind control positions; safe speed/spacing. (CFI-G VII.L.)
 
@@ -688,7 +689,7 @@ Explain wind control positions → demonstrate brake check timing → student te
 
 ### 1. Objective and completion standard
 
-**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. Teach these tasks for CFI-G completeness when the applicant’s qualifications/aircraft include self-launch, and for oral competence. Do not invent 2-33 engine procedures.
+**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. When teaching these tasks, use the specific motorglider GFM for the aircraft flown. Do not invent 2-33 engine procedures.
 
 **Completion:** Checklist complete; engine within limits; takeoff/emergency review done; area clear. (CFI-G VII.M.)
 
@@ -730,7 +731,7 @@ Student runs checklist aloud; instructor injects a marginal oil-temp or mag issu
 
 ### 1. Objective and completion standard
 
-**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. Teach these tasks for CFI-G completeness when the applicant’s qualifications/aircraft include self-launch, and for oral competence. Do not invent 2-33 engine procedures.
+**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. When teaching these tasks, use the specific motorglider GFM for the aircraft flown. Do not invent 2-33 engine procedures.
 
 **Student flying standard (Commercial PTS often cited for climb):** rotate at recommended speed; climb speed **±5 knots** (FAA-S-8081-23B). Private PTS also requires recommended rotate/climb discipline—use the GFM speeds for the aircraft used.
 
@@ -775,7 +776,7 @@ Explain power/pitch scan → demonstrate crosswind aileron on roll → student t
 
 ### 1. Objective and completion standard
 
-**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. Teach these tasks for CFI-G completeness when the applicant’s qualifications/aircraft include self-launch, and for oral competence. Do not invent 2-33 engine procedures.
+**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. When teaching these tasks, use the specific motorglider GFM for the aircraft flown. Do not invent 2-33 engine procedures.
 
 Elements: cooling power setting; airspeed; electrical loads; feather/position/stow; static source if required.
 
@@ -820,7 +821,7 @@ Teach checklist as a flow with verbal callouts; emphasize positive control throu
 
 ### 1. Objective and completion standard
 
-**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. Teach these tasks for CFI-G completeness when the applicant’s qualifications/aircraft include self-launch, and for oral competence. Do not invent 2-33 engine procedures.
+**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. When teaching these tasks, use the specific motorglider GFM for the aircraft flown. Do not invent 2-33 engine procedures.
 
 **Completion:** Correct airspeed/altitude decision; proper unfeather/start method; warm-up; control maintained. (CFI-G VII.P.)
 
@@ -863,7 +864,7 @@ Scenario: weak battery vs windmill start; student chooses method from GFM.
 
 ### 1. Objective and completion standard
 
-**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. Teach these tasks for CFI-G completeness when the applicant’s qualifications/aircraft include self-launch, and for oral competence. Do not invent 2-33 engine procedures.
+**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. When teaching these tasks, use the specific motorglider GFM for the aircraft flown. Do not invent 2-33 engine procedures.
 
 **Completion:** Correct priority of action for each abnormality; low-altitude = land as glider. (CFI-G VII.Q.)
 
@@ -1014,7 +1015,7 @@ Student must discuss forward, side, and turning slips **with and without** drag 
 
 ### 1. Objective and completion standard
 
-**Private/Commercial:** maintain recommended approach airspeed **±5 knots**; proper downwind procedures; directional control; smooth braking. Private note: may be oral at examiner discretion.
+**Private/Commercial:** maintain recommended approach airspeed **±5 knots**; proper downwind procedures; directional control; smooth braking. Private note: may be covered as oral discussion when flight demonstration is not practical.
 
 Teach:
 

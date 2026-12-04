@@ -9,7 +9,7 @@
   "instructor_affirmation": "I treat every ground launch as a short flight that can end in seconds—brief speeds, signals, and the break plan first.",
   "student_objective": "Complete a ground-tow (auto/winch) before-takeoff check with correct hitch, signals, speeds, and emergencies briefed.",
   "objective_and_completion_standard": "Same instructional skeleton as aerotow before-takeoff (VII.A), plus ground-tow specifics:\n\n- CG hook for ground launch (nose hook can pull nose down / overload tail—teach the hazard).\n- Cable layout; max placarded ground-launch speed; weak link; winch/car crew; flag/paddle signals.\n- If launch starts before ready signal → release immediately.\n\n**2-33:** Max auto/winch 69 mph (1,040 lb); normal 55–60 mph; CG or forward release allowed per GFM for 2-33/2-33A (not 2-33B forward-release rule). Do not full-aft climb until safe recovery height (GFM ~75–100 ft).\n\n**Completion:** Checklist + ground-tow emergency brief complete; correct hitch verified. (CFI-G VII.H.)",
-  "setup_and_safety": "- FLF primary ops are aerotow; teach ground tow for PTS completeness and if examiner selects based on qualifications.\n- Intervene: wrong hook, no break plan, or launch without ready signal—stop.",
+  "setup_and_safety": "- FLF primary ops are aerotow; still teach ground tow when the student will fly or brief ground launches.\n- Intervene: wrong hook, no break plan, or launch without ready signal—stop.",
   "teaching_sequence": "1. Explain differences from aerotow (CG hook, speed signals, back-release concept).\n2. Demonstrate flag/paddle meanings; cable layout in crosswind (slightly into wind / glider angled).\n3. Student teaches the brief back.",
   "common_errors": [
     {

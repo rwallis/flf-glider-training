@@ -8,7 +8,7 @@
   "title": "Self-Launch — Engine Shutdown In Flight",
   "instructor_affirmation": "I shut the engine down on the checklist—because a half-feathered prop ruins the glide I promised the student.",
   "student_objective": "Shut down and secure the engine/propeller in flight per the manufacturer’s procedure while maintaining aircraft control.",
-  "objective_and_completion_standard": "**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. Teach these tasks for CFI-G completeness when the applicant’s qualifications/aircraft include self-launch, and for oral competence. Do not invent 2-33 engine procedures.\n\nElements: cooling power setting; airspeed; electrical loads; feather/position/stow; static source if required.\n\n**Completion:** Follows GFM sequence; maintains control; prop secured as required. (CFI-G VII.O.)",
+  "objective_and_completion_standard": "**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. When teaching these tasks, use the specific motorglider GFM for the aircraft flown. Do not invent 2-33 engine procedures.\n\nElements: cooling power setting; airspeed; electrical loads; feather/position/stow; static source if required.\n\n**Completion:** Follows GFM sequence; maintains control; prop secured as required. (CFI-G VII.O.)",
   "setup_and_safety": "Practice at safe altitude; go-around to restart plan briefed. Intervene if airspeed decays toward stall during procedure.",
   "teaching_sequence": "Teach checklist as a flow with verbal callouts; emphasize positive control throughout.",
   "common_errors": [

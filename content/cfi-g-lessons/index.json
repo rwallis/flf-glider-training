@@ -1,19 +1,20 @@
 {
+  "title": "CFI-G Maneuver Lesson Plans",
+  "description": "Maneuver lesson plans for teaching a student — Areas VII–XII. Each lesson has an instructor affirmation, student objective, teaching sequence, common errors, and references.",
   "source_pts": "FAA-S-8081-8C",
   "source_pts_title": "Flight Instructor Practical Test Standards for Glider Category",
   "source_pts_date": "November 2023 (effective May 31, 2024)",
-  "area_iv_note": "The DPE selects at least one maneuver from Areas VII–XII and asks the applicant to present a preflight lesson as taught to a student. Previously developed lesson plans may be used; no required template (FAA-S-8081-8C Area IV Task A).",
   "verification_notes": [
     "Club-specific weak-link ring color/rating for FLF 2-33 — regulation band verified (§91.309); specific club hardware not in GFM.",
-    "2-33 steep-turn entry speed — not printed in GFM; lessons flag verify/club technique.",
+    "2-33 steep-turn entry speed — not printed in GFM; confirm club technique before teaching.",
     "Minimum aero-tow speed — not a GFM limitation; normal band 60–70 mph only.",
-    "Exact local rope-break decision heights — GFH planning numbers cited as teaching aids; field SOP rules.",
-    "Published L/D: GFM states 23:1; FLF digitized polar peaks ≈22.2 dual at 54 mph — both noted.",
-    "AIH page cites use Chapter 7 (Planning Instructional Activity / Lesson Plans ~7-7) from current FAA-H-8083-9 chapter PDF; full handbook pagination may vary by printing.",
+    "Exact local rope-break decision heights — GFH planning numbers are teaching aids; follow field SOP.",
+    "Published L/D: GFM states 23:1; FLF digitized polar peaks ≈22.2 dual at 54 mph — both noted in lessons.",
+    "AIH page cites use Chapter 7 (Planning Instructional Activity / Lesson Plans ~7-7); full handbook pagination may vary by printing.",
     "GFH page numbers use FAA-H-8083-13B TOC section numbers (e.g., ~7-14 slack line); confirm against the edition on your shelf.",
-    "Commercial study guide tolerance card lists normal approach ±5 kt and stop within 100 ft — that matches commercial PTS; private approach is +10/−5 kt and stop within 200 ft. Lessons teach both.",
-    "Self-launch numeric procedures — no 2-33 engine data (N/A); require the specific motorglider GFM when those tasks are flown.",
-    "Downwind “do not attempt above X wind” — PTS asks for instructional knowledge of a windspeed limit; no universal FAA number—use GFM/field rule or teach risk factors."
+    "Approach stop-distance and airspeed tolerances differ for private (+10/−5 kt, 200 ft) vs commercial (±5 kt, 100 ft). Lessons teach both.",
+    "Self-launch numeric procedures — no 2-33 engine data (N/A); use the specific motorglider GFM when teaching those tasks.",
+    "Downwind landings — no universal FAA “do not attempt above X wind” number; use GFM/field rule or teach the risk factors."
   ],
   "areas": [
     {

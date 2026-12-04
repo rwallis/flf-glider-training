@@ -18,10 +18,13 @@ export async function loadLessonPlanIndex({ force = false } = {}) {
 export async function listLessonPlanSummaries({ force = false } = {}) {
   const index = await loadLessonPlanIndex({ force });
   return {
+    title: index.title || 'CFI-G Maneuver Lesson Plans',
+    description:
+      index.description ||
+      'Maneuver lesson plans for teaching a student — Areas VII–XII.',
     source_pts: index.source_pts,
     source_pts_title: index.source_pts_title,
     source_pts_date: index.source_pts_date,
-    area_iv_note: index.area_iv_note,
     verification_notes: index.verification_notes || [],
     areas: index.areas || [],
     lessons: index.lessons || [],
