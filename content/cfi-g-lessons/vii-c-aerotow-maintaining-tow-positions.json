@@ -1,0 +1,44 @@
+{
+  "id": "vii-c-aerotow-maintaining-tow-positions",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "C",
+  "pts_task": "FAA-S-8081-8C Area VII Task C",
+  "title": "Aerotow — Maintaining Tow Positions",
+  "instructor_affirmation": "I fly the towplane’s path—not my own idea of a turn—so the rope stays honest.",
+  "student_objective": "Recognize and hold high and low tow, transition through the wake, and fly turns matching the towplane’s bank and path.",
+  "objective_and_completion_standard": "The student will:\n\n- Describe high tow (just above wake—normal) and low tow (just below wake), wake location, and transition technique (wings level through wake).\n- Fly/teach turns on tow: match bank; aim toward towplane outside wingtip; avoid early/steep or late/shallow banks that create slack or climb.\n\n**Completion:** Stable high and low positions; controlled wake transition; turns without chronic slack or climbing the towplane. (CFI-G VII.C; Private PTS IV.C.)",
+  "setup_and_safety": "- Start outside the pattern; adequate altitude for box/transition practice.\n- Limits: do not climb so high that towplane pitch/control is compromised—release if in doubt.\n- Clearing: continuous scan; announce position changes to tow pilot when briefing.\n- Intervene: loss of towplane behind nose; banked wake penetration; vertical position that lifts towplane tail—take controls / release call.",
+  "teaching_sequence": "1. **Explain:** Wake geometry (propwash + wingtip vortices); canopy sight picture for high tow.\n2. **Demonstrate:** Sketch “high → through wake → low”; turn geometry with matched bank.\n3. **Feel:** Wake bump with wings level; rope tension change with bank mismatch.\n4. **Practice:** Student describes transition steps, then turn rules, then teaches back with the model.",
+  "common_errors": [
+    {
+      "cue": "Banked while descending through wake",
+      "cause": "Trying to “turn into” position",
+      "correction": "Wings level through wake; then reposition"
+    },
+    {
+      "cue": "Slack in every turn",
+      "cause": "Bank steeper/earlier than towplane",
+      "correction": "Match bank; same path; outside-wingtip aim point"
+    },
+    {
+      "cue": "Climbs high in shallow turn",
+      "cause": "Bank less than towplane / late turn",
+      "correction": "Increase bank to match; lower nose slightly as needed"
+    },
+    {
+      "cue": "Loses towplane under nose",
+      "cause": "Pitch too high / poor scan",
+      "correction": "Lower nose to keep towplane in sight; release if lost"
+    }
+  ],
+  "teaching_aid": "Model airplane+glider on a string; wake box sketch.",
+  "understanding_check": "“Show me high tow, low tow, and a left turn on tow with the models—narrate bank and rope.”",
+  "references": [
+    "GFH Ch. 7 Aerotow Climb-Out (~7-11); Ch. 12 Tow Positions, Turns (~12-6 to 12-7)",
+    "AIH Ch. 7",
+    "FLF commercial study guide Aerotow C",
+    "PTS: FAA-S-8081-8C VII.C; Private FAA-S-8081-22A IV.C"
+  ]
+}

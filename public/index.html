@@ -910,6 +910,193 @@
       font-size: 0.88rem;
       margin: 8px 0 12px;
     }
+    .lesson-search {
+      width: 100%;
+      margin: 8px 0 12px;
+      padding: 10px 12px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      font-size: 1rem;
+      background: #fff;
+    }
+    .lesson-area {
+      margin: 16px 0 10px;
+    }
+    .lesson-area h3 {
+      margin: 0 0 8px;
+      font-size: 0.95rem;
+      color: var(--sky-deep);
+      font-weight: 800;
+    }
+    .lesson-list {
+      display: grid;
+      gap: 8px;
+    }
+    .lesson-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      width: 100%;
+      text-align: left;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px 12px;
+      color: inherit;
+      cursor: pointer;
+    }
+    .lesson-row:hover { border-color: #b7d0df; background: #f8fbfd; }
+    .lesson-row .lesson-check {
+      flex: 0 0 auto;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 2px solid var(--line);
+      display: grid;
+      place-items: center;
+      font-size: 0.75rem;
+      color: transparent;
+      margin-top: 2px;
+    }
+    .lesson-row.is-studied .lesson-check {
+      border-color: var(--grass);
+      background: #e8f5e9;
+      color: var(--grass);
+      font-weight: 800;
+    }
+    .lesson-row .lesson-code {
+      flex: 0 0 auto;
+      min-width: 3.2rem;
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: #fff;
+      background: var(--sky-deep);
+      border-radius: 8px;
+      padding: 4px 6px;
+      text-align: center;
+      line-height: 1.15;
+    }
+    .lesson-row .lesson-title {
+      flex: 1 1 auto;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+    .lesson-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .lesson-affirm {
+      background: #E8F2F8;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin: 0 0 12px;
+      font-size: 0.95rem;
+    }
+    .lesson-affirm .kicker {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .lesson-objective {
+      margin: 0 0 14px;
+      font-size: 0.95rem;
+    }
+    .lesson-section {
+      margin: 0 0 16px;
+    }
+    .lesson-section h3 {
+      margin: 0 0 8px;
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--sky-deep);
+    }
+    .lesson-body {
+      font-size: 0.92rem;
+      color: var(--ink);
+    }
+    .lesson-body p { margin: 0 0 8px; }
+    .lesson-body ul, .lesson-body ol {
+      margin: 0 0 8px;
+      padding-left: 1.2rem;
+    }
+    .lesson-body li { margin: 0 0 4px; }
+    .lesson-errors {
+      display: grid;
+      gap: 8px;
+    }
+    .lesson-error-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 0.88rem;
+    }
+    .lesson-error-card .err-label {
+      display: block;
+      font-size: 0.66rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 2px;
+    }
+    .lesson-error-card .err-block + .err-block { margin-top: 8px; }
+    .lesson-errors-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+      display: none;
+    }
+    .lesson-errors-table th,
+    .lesson-errors-table td {
+      border: 1px solid var(--line);
+      padding: 8px;
+      text-align: left;
+      vertical-align: top;
+    }
+    .lesson-errors-table th {
+      background: #E8F2F8;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--muted);
+    }
+    @media (min-width: 640px) {
+      .lesson-errors { display: none; }
+      .lesson-errors-table { display: table; }
+    }
+    .lesson-footer {
+      margin-top: 18px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-weight: 700;
+    }
+    .lesson-caveats {
+      margin: 10px 0 14px;
+    }
+    .lesson-caveats summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--sky-deep);
+      font-size: 0.9rem;
+    }
+    .lesson-caveats ul {
+      margin: 8px 0 0;
+      padding-left: 1.15rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .lesson-caveats li { margin-bottom: 4px; }
     @media (max-width: 420px) {
       .polar-sliders { grid-template-columns: 1fr; }
     }
@@ -1971,6 +2158,7 @@
     <button type="button" data-view="home"><span>⌂</span>Home</button>
     <button type="button" data-view="study"><span>✎</span>Study</button>
     <button type="button" data-view="vocabulary"><span>Aa</span>Vocab</button>
+    <button type="button" data-view="lessons"><span>▤</span>Lessons</button>
     <button type="button" data-view="classes" id="navClassesBtn" class="nav-admin-hidden"><span>☰</span>Classes</button>
     <button type="button" data-view="aircraft"><span>✈</span>Aircraft</button>
     <button type="button" data-view="progress"><span>★</span>League</button>
@@ -2034,6 +2222,15 @@
           again: 0,
           anim: null // deal | exit-next | exit-prev
         }
+      },
+      lessons: {
+        loading: false,
+        error: null,
+        filter: '',
+        index: null,
+        selectedId: null,
+        detail: null,
+        studied: {}
       },
       imports: [],
       admin: {
@@ -2166,6 +2363,70 @@
       }
       if (open) html += '</u>';
       return html;
+    }
+
+    /** Escape + light markdown: **bold**, bullets/numbers, paragraphs. */
+    function formatLessonText(value) {
+      const raw = String(value ?? '').trim();
+      if (!raw) return '';
+      const inline = (text) =>
+        escapeHtml(text).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+      const blocks = raw.split(/\n{2,}/);
+      return blocks
+        .map((block) => {
+          const lines = block.split('\n').map((l) => l.trimEnd());
+          const isUl = lines.every((l) => !l.trim() || /^[-*]\s+/.test(l.trim()));
+          const isOl = lines.every((l) => !l.trim() || /^\d+\.\s+/.test(l.trim()));
+          if (isUl && lines.some((l) => /^[-*]\s+/.test(l.trim()))) {
+            const items = lines
+              .filter((l) => /^[-*]\s+/.test(l.trim()))
+              .map((l) => `<li>${inline(l.trim().replace(/^[-*]\s+/, ''))}</li>`)
+              .join('');
+            return `<ul>${items}</ul>`;
+          }
+          if (isOl && lines.some((l) => /^\d+\.\s+/.test(l.trim()))) {
+            const items = lines
+              .filter((l) => /^\d+\.\s+/.test(l.trim()))
+              .map((l) => `<li>${inline(l.trim().replace(/^\d+\.\s+/, ''))}</li>`)
+              .join('');
+            return `<ol>${items}</ol>`;
+          }
+          return `<p>${lines.map((l) => inline(l)).join('<br>')}</p>`;
+        })
+        .join('');
+    }
+
+    const LESSON_STUDIED_KEY = 'flf-lesson-studied-v1';
+
+    function loadLessonStudied() {
+      try {
+        const raw = localStorage.getItem(LESSON_STUDIED_KEY);
+        const parsed = raw ? JSON.parse(raw) : {};
+        return parsed && typeof parsed === 'object' ? parsed : {};
+      } catch {
+        return {};
+      }
+    }
+
+    function saveLessonStudied(map) {
+      try {
+        localStorage.setItem(LESSON_STUDIED_KEY, JSON.stringify(map || {}));
+      } catch (_) {
+        /* ignore quota */
+      }
+    }
+
+    function isLessonStudied(id) {
+      return Boolean(state.lessons.studied?.[id]);
+    }
+
+    function toggleLessonStudied(id) {
+      if (!id) return;
+      const next = { ...(state.lessons.studied || {}) };
+      if (next[id]) delete next[id];
+      else next[id] = true;
+      state.lessons.studied = next;
+      saveLessonStudied(next);
     }
 
     function isAdminUser() {
@@ -2663,6 +2924,232 @@
             </article>
           `).join('') || '<div class="empty">No terms match that search.</div>'}
         </div>
+      `;
+    }
+
+    async function loadLessonPlansIndex() {
+      if (state.lessons.index && !state.lessons.loading) return state.lessons.index;
+      state.lessons.loading = true;
+      state.lessons.error = null;
+      try {
+        const data = await api('/api/lesson-plans');
+        state.lessons.index = data;
+        if (!state.lessons.studied || !Object.keys(state.lessons.studied).length) {
+          state.lessons.studied = loadLessonStudied();
+        }
+        return data;
+      } catch (err) {
+        state.lessons.error = err.message || 'Failed to load lesson plans';
+        throw err;
+      } finally {
+        state.lessons.loading = false;
+      }
+    }
+
+    async function openLessonPlansView() {
+      state.view = 'lessons';
+      state.lessons.selectedId = null;
+      state.lessons.detail = null;
+      state.lessons.filter = state.lessons.filter || '';
+      state.lessons.studied = loadLessonStudied();
+      render();
+      try {
+        await loadLessonPlansIndex();
+      } catch (_) {
+        /* error stored on state */
+      }
+      render();
+    }
+
+    async function openLessonDetail(id) {
+      if (!id) return;
+      state.lessons.selectedId = id;
+      state.lessons.detail = null;
+      state.lessons.loading = true;
+      state.lessons.error = null;
+      render();
+      try {
+        const data = await api('/api/lesson-plans/' + encodeURIComponent(id));
+        state.lessons.detail = data.lesson;
+      } catch (err) {
+        state.lessons.error = err.message || 'Failed to load lesson';
+      } finally {
+        state.lessons.loading = false;
+        render();
+      }
+    }
+
+    function filteredLessonSummaries(index, filter) {
+      const lessons = index?.lessons || [];
+      const q = String(filter || '').trim().toLowerCase();
+      if (!q) return lessons;
+      return lessons.filter((l) => {
+        const hay = [
+          l.title,
+          l.pts_task,
+          l.task,
+          l.area,
+          l.area_title,
+          `area ${l.area}`,
+          `${l.area}.${l.task}`
+        ]
+          .join(' ')
+          .toLowerCase();
+        return hay.includes(q);
+      });
+    }
+
+    function renderLessonDetail(lesson) {
+      const studied = isLessonStudied(lesson.id);
+      const errors = Array.isArray(lesson.common_errors) ? lesson.common_errors : [];
+      const errorCards = errors
+        .map(
+          (row) => `
+          <article class="lesson-error-card">
+            <div class="err-block"><span class="err-label">Cue</span>${escapeHtml(row.cue || '')}</div>
+            <div class="err-block"><span class="err-label">Cause</span>${escapeHtml(row.cause || '')}</div>
+            <div class="err-block"><span class="err-label">Correction</span>${escapeHtml(row.correction || '')}</div>
+          </article>`
+        )
+        .join('');
+      const errorRows = errors
+        .map(
+          (row) => `
+          <tr>
+            <td>${escapeHtml(row.cue || '')}</td>
+            <td>${escapeHtml(row.cause || '')}</td>
+            <td>${escapeHtml(row.correction || '')}</td>
+          </tr>`
+        )
+        .join('');
+      const refs = (lesson.references || [])
+        .map((r) => `<li>${escapeHtml(r)}</li>`)
+        .join('');
+      return `
+        <div class="lesson-toolbar">
+          <button type="button" class="secondary" data-lesson-back>← All lessons</button>
+          <button type="button" class="${studied ? '' : 'secondary'}" data-lesson-studied="${escapeHtml(lesson.id)}">
+            ${studied ? '✓ Studied' : 'Mark studied'}
+          </button>
+        </div>
+        <p class="hint" style="margin:0 0 4px">Area ${escapeHtml(lesson.area)} Task ${escapeHtml(lesson.task)} · ${escapeHtml(lesson.area_title || '')}</p>
+        <h2 style="margin:0 0 10px;font-size:1.15rem">${escapeHtml(lesson.title)}</h2>
+        <div class="lesson-affirm">
+          <span class="kicker">Instructor affirmation</span>
+          ${escapeHtml(lesson.instructor_affirmation || '')}
+        </div>
+        <p class="lesson-objective"><strong>Student objective:</strong> ${escapeHtml(lesson.student_objective || '')}</p>
+
+        <section class="lesson-section">
+          <h3>1. Objective and completion standard</h3>
+          <div class="lesson-body">${formatLessonText(lesson.objective_and_completion_standard)}</div>
+        </section>
+        <section class="lesson-section">
+          <h3>2. Setup and safety</h3>
+          <div class="lesson-body">${formatLessonText(lesson.setup_and_safety)}</div>
+        </section>
+        <section class="lesson-section">
+          <h3>3. Teaching sequence</h3>
+          <div class="lesson-body">${formatLessonText(lesson.teaching_sequence)}</div>
+        </section>
+        <section class="lesson-section">
+          <h3>4. Common errors</h3>
+          <div class="lesson-errors">${errorCards || '<div class="empty">No common errors listed.</div>'}</div>
+          <table class="lesson-errors-table">
+            <thead><tr><th>Cue you notice</th><th>Likely cause</th><th>Correction you coach</th></tr></thead>
+            <tbody>${errorRows || '<tr><td colspan="3">No common errors listed.</td></tr>'}</tbody>
+          </table>
+        </section>
+        <section class="lesson-section">
+          <h3>5. Teaching aid and understanding check</h3>
+          <div class="lesson-body">
+            ${lesson.teaching_aid ? `<p><strong>Aid:</strong> ${escapeHtml(lesson.teaching_aid)}</p>` : ''}
+            ${lesson.understanding_check ? `<p><strong>Check:</strong> ${escapeHtml(lesson.understanding_check)}</p>` : ''}
+          </div>
+        </section>
+        <section class="lesson-section">
+          <h3>6. References</h3>
+          <div class="lesson-body"><ul>${refs}</ul></div>
+        </section>
+        <footer class="lesson-footer">PTS task: ${escapeHtml(lesson.pts_task || '')}</footer>
+      `;
+    }
+
+    function renderLessons() {
+      if (state.lessons.loading && !state.lessons.index && !state.lessons.detail) {
+        return '<div class="empty">Loading lesson plans…</div>';
+      }
+      if (state.lessons.error && !state.lessons.detail && state.lessons.selectedId) {
+        return `
+          <div class="lesson-toolbar">
+            <button type="button" class="secondary" data-lesson-back>← All lessons</button>
+          </div>
+          <div class="empty">${escapeHtml(state.lessons.error)}</div>
+        `;
+      }
+      if (state.lessons.selectedId) {
+        if (state.lessons.loading && !state.lessons.detail) {
+          return `
+            <div class="lesson-toolbar">
+              <button type="button" class="secondary" data-lesson-back>← All lessons</button>
+            </div>
+            <div class="empty">Loading lesson…</div>
+          `;
+        }
+        if (state.lessons.detail) return renderLessonDetail(state.lessons.detail);
+      }
+
+      const index = state.lessons.index;
+      if (state.lessons.error && !index) {
+        return `<div class="empty">${escapeHtml(state.lessons.error)}</div>`;
+      }
+      if (!index) return '<div class="empty">Loading lesson plans…</div>';
+
+      const filter = state.lessons.filter || '';
+      const matched = filteredLessonSummaries(index, filter);
+      const matchedIds = new Set(matched.map((l) => l.id));
+      const areas = (index.areas || []).slice().sort((a, b) => (a.area_order || 0) - (b.area_order || 0));
+      const byId = new Map((index.lessons || []).map((l) => [l.id, l]));
+      const caveats = (index.verification_notes || [])
+        .map((n) => `<li>${escapeHtml(n)}</li>`)
+        .join('');
+
+      const groups = areas
+        .map((area) => {
+          const rows = (area.lesson_ids || [])
+            .map((id) => byId.get(id))
+            .filter((l) => l && matchedIds.has(l.id));
+          if (!rows.length) return '';
+          return `
+            <section class="lesson-area">
+              <h3>Area ${escapeHtml(area.area)} · ${escapeHtml(area.area_title || '')}</h3>
+              <div class="lesson-list">
+                ${rows
+                  .map((l) => {
+                    const studied = isLessonStudied(l.id);
+                    return `
+                    <button type="button" class="lesson-row ${studied ? 'is-studied' : ''}" data-lesson-open="${escapeHtml(l.id)}">
+                      <span class="lesson-check" aria-hidden="true">${studied ? '✓' : ''}</span>
+                      <span class="lesson-code">${escapeHtml(l.area)}.${escapeHtml(l.task)}</span>
+                      <span class="lesson-title">${escapeHtml(l.title)}</span>
+                    </button>`;
+                  })
+                  .join('')}
+              </div>
+            </section>`;
+        })
+        .join('');
+
+      return `
+        <h2 style="margin:0 0 6px;font-size:1.1rem">CFI-G Lesson Plans</h2>
+        <p class="hint">${escapeHtml(index.area_iv_note || 'Prepared maneuver lesson plans for Areas VII–XII.')}</p>
+        <p class="hint" style="margin-top:4px">Source: ${escapeHtml(index.source_pts || 'FAA-S-8081-8C')} · ${escapeHtml(index.source_pts_date || '')} · ${index.count || matched.length} lessons</p>
+        <details class="lesson-caveats warn">
+          <summary>Items that could not be fully verified</summary>
+          <ul>${caveats}</ul>
+        </details>
+        <input type="search" class="lesson-search" id="lessonFilter" placeholder="Search by title, area, or task (e.g. slack, VII.D)" value="${escapeHtml(filter)}" />
+        ${groups || '<div class="empty">No lessons match that search.</div>'}
       `;
     }
 
@@ -5454,6 +5941,13 @@
           sub.textContent = `Vocabulary · ${trackLabel(state.vocabulary.courseId)}`;
         }
       }
+      if (state.view === 'lessons') {
+        if (state.lessons.detail?.title) {
+          sub.textContent = `Lesson · ${state.lessons.detail.title}`;
+        } else {
+          sub.textContent = 'CFI-G · Areas VII–XII lesson plans';
+        }
+      }
       if (state.view === 'classes') {
         sub.textContent = state.class.session?.title
           ? `Classes · ${state.class.session.title}`
@@ -5475,6 +5969,7 @@
       if (state.view === 'home') app.innerHTML = renderHome();
       else if (state.view === 'study') app.innerHTML = renderStudy();
       else if (state.view === 'vocabulary') app.innerHTML = renderVocabulary();
+      else if (state.view === 'lessons') app.innerHTML = renderLessons();
       else if (state.view === 'classes') app.innerHTML = renderClasses();
       else if (state.view === 'adminClass') app.innerHTML = renderAdminClass();
       else if (state.view === 'aircraft') {
@@ -5490,6 +5985,41 @@
     }
 
     function bind() {
+      const lessonFilter = app.querySelector('#lessonFilter');
+      if (lessonFilter) {
+        lessonFilter.addEventListener('input', () => {
+          state.lessons.filter = lessonFilter.value || '';
+          render();
+          const again = app.querySelector('#lessonFilter');
+          if (again) {
+            again.focus();
+            const len = again.value.length;
+            try { again.setSelectionRange(len, len); } catch (_) { /* ignore */ }
+          }
+        });
+      }
+      app.querySelectorAll('[data-lesson-open]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          openLessonDetail(btn.dataset.lessonOpen);
+        });
+      });
+      const lessonBack = app.querySelector('[data-lesson-back]');
+      if (lessonBack) {
+        lessonBack.addEventListener('click', () => {
+          state.lessons.selectedId = null;
+          state.lessons.detail = null;
+          state.lessons.error = null;
+          render();
+        });
+      }
+      const lessonStudiedBtn = app.querySelector('[data-lesson-studied]');
+      if (lessonStudiedBtn) {
+        lessonStudiedBtn.addEventListener('click', () => {
+          toggleLessonStudied(lessonStudiedBtn.dataset.lessonStudied);
+          render();
+        });
+      }
+
       const flagBtn = app.querySelector('#flagCardBtn');
       if (flagBtn) {
         flagBtn.addEventListener('click', async () => {
@@ -6653,6 +7183,10 @@
           }
         }
         render();
+        return;
+      }
+      if (state.view === 'lessons') {
+        await openLessonPlansView();
         return;
       }
       if (state.view === 'progress') {

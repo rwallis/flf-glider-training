@@ -1,0 +1,44 @@
+{
+  "id": "vii-e-aerotow-boxing-the-wake",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "E",
+  "pts_task": "FAA-S-8081-8C Area VII Task E",
+  "title": "Aerotow — Boxing the Wake",
+  "instructor_affirmation": "I box the wake with small hands—rectangle outside the wake, rope always working, towplane undisturbed.",
+  "student_objective": "Fly a rectangular path slightly outside the wake with coordinated controls and a taut towline.",
+  "objective_and_completion_standard": "The student will:\n\n- Brief the tow pilot; perform outside the pattern, typically no lower than ~1,000 ft AGL (club/GFH practice—confirm local SOP).\n- Sequence (either direction OK): high → through wake to low → lateral → climb through wake to high on that side → cross high → descend → cross low → return high.\n- Keep rectangle modest; smooth rates; maintain tension.\n\n**Completion:** Recognizable rectangle slightly outside wake; coordinated; no abrupt position changes. (CFI-G VII.E; Private PTS IV.E.)",
+  "setup_and_safety": "- Tow pilot briefed and willing; clear of pattern/thermals crowded with traffic.\n- Limits: avoid huge side loads on towplane; abort to high tow if position unstable.\n- Intervene: diving at towplane, excessive lateral offset, or student task-saturated—take controls, return high tow.",
+  "teaching_sequence": "1. **Explain:** Purpose (wake awareness + precise tow control).\n2. **Demonstrate:** Draw the box; walk it with models.\n3. **Feel:** Wake bump on vertical legs; tension cue on lateral legs.\n4. **Practice:** Student teaches the box step-by-step; then “common error” quiz.",
+  "common_errors": [
+    {
+      "cue": "Huge box / big side load",
+      "cause": "Overcontrolling / “more room” myth",
+      "correction": "Shrink the rectangle; small inputs"
+    },
+    {
+      "cue": "Dives at towplane on descent leg",
+      "cause": "Pitch to “get down fast”",
+      "correction": "Gentle descent, wings level through wake"
+    },
+    {
+      "cue": "Abrupt corners create slack",
+      "cause": "Hurried reposition",
+      "correction": "Smooth rates; pause to stabilize each side"
+    },
+    {
+      "cue": "Starts in the pattern",
+      "cause": "Poor planning",
+      "correction": "Delay maneuver; relocate away from pattern"
+    }
+  ],
+  "teaching_aid": "Whiteboard rectangle around a wake sketch; string models.",
+  "understanding_check": "“Teach the box as if I’m the student—include when you would abandon it.”",
+  "references": [
+    "GFH Ch. 7 Boxing the Wake (~7-15)",
+    "AIH Ch. 7",
+    "FLF commercial study guide Aerotow E",
+    "PTS: FAA-S-8081-8C VII.E; Private FAA-S-8081-22A IV.E"
+  ]
+}

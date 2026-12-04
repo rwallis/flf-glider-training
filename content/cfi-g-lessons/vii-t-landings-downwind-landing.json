@@ -1,0 +1,38 @@
+{
+  "id": "vii-t-landings-downwind-landing",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "T",
+  "pts_task": "FAA-S-8081-8C Area VII Task T",
+  "title": "Landings — Downwind Landing",
+  "instructor_affirmation": "I keep indicated approach speed honest downwind—because the groundspeed will already be lying to the student’s eyes.",
+  "student_objective": "Plan and fly a downwind landing at recommended indicated airspeed with correct path control and rollout discipline.",
+  "objective_and_completion_standard": "**Private/Commercial:** maintain recommended approach airspeed **±5 knots**; proper downwind procedures; directional control; smooth braking. Private note: may be oral at examiner discretion.\n\nTeach:\n\n- When downwind landing is appropriate (e.g., some rope-break outcomes) vs poor choice with long into-wind runway available.\n- Higher groundspeed → longer float/rollout; same IAS target.\n- Windspeed above which not to attempt (judgment + GFM/field rules—**state local limit if published; else teach risk factors**).\n\n**2-33:** GFM: high-wind downwind—brake full on and keep flying controls as long as possible.",
+  "setup_and_safety": "- Ensure enough runway before accepting downwind.\n- Intervene if student adds large extra IAS “for the tailwind” and energy becomes unmanageable.",
+  "teaching_sequence": "Compare into-wind vs downwind pictures at same IAS; student estimates rollout difference qualitatively.",
+  "common_errors": [
+    {
+      "cue": "Adds large extra IAS for tailwind",
+      "cause": "Groundspeed cue confusion",
+      "correction": "Hold recommended IAS; manage path with brakes"
+    },
+    {
+      "cue": "Forced onto ground hot",
+      "cause": "Fear of floating",
+      "correction": "Patience in roundout; brakes as appropriate"
+    },
+    {
+      "cue": "Chooses downwind with better into-wind option",
+      "cause": "Poor ADM",
+      "correction": "Decision lesson: prefer into-wind when available"
+    }
+  ],
+  "teaching_aid": "Runway sketch with wind arrow and landing distance contrast.",
+  "understanding_check": "“After a rope break, you’re landing downwind—what stays the same and what changes?”",
+  "references": [
+    "GFH Ch. 7 Downwind Landing (~7-38)",
+    "2-33 GFM; FLF commercial study guide S",
+    "PTS: FAA-S-8081-8C VII.T; Private IV.S"
+  ]
+}

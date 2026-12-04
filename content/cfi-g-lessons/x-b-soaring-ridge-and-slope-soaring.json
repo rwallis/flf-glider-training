@@ -1,0 +1,43 @@
+{
+  "id": "x-b-soaring-ridge-and-slope-soaring",
+  "area": "X",
+  "area_order": 10,
+  "area_title": "Soaring Techniques",
+  "task": "B",
+  "pts_task": "FAA-S-8081-8C Area X Task B",
+  "title": "Soaring — Ridge and Slope Soaring",
+  "instructor_affirmation": "I keep the ridge on a safe side—extra speed, turns away, and a field that still works if the wind dies.",
+  "student_objective": "Explain and (when available) demonstrate safe ridge/slope soaring: entry, lateral terrain clearance, ridge-crossing technique, and landing options.",
+  "objective_and_completion_standard": "Teach: orographic lift requirements; terrain height estimate; entry; coordinated flight; safe lateral distance; re-entry; ridge approach/crossing; always within glide of landing area; traffic/orientation; changing weather.\n\n**Common fatal pattern to emphasize:** approaching ridge at ~90° or from downwind/lee; turning into terrain.\n\n**FLF geography:** may be primarily oral if no local ridge—still required knowledge.\n\n**Completion:** Instructional competence; safe demo if conditions exist. (CFI-G X.B.)",
+  "setup_and_safety": "- Extra speed in turbulence; never lee-side loiter.\n- Intervene immediately if turn toward terrain or loss of escape route.",
+  "teaching_sequence": "1. Wind-into-slope diagram.\n2. Passing traffic: ridge-on-right continues (teach standard ridge etiquette).\n3. Crossing ridge: angle, speed, far-side landing plan.",
+  "common_errors": [
+    {
+      "cue": "Turns toward ridge",
+      "cause": "Traffic pressure / poor plan",
+      "correction": "Turn away only; yield early"
+    },
+    {
+      "cue": "Lee side below crest",
+      "cause": "Trying to “sneak” lift",
+      "correction": "Exit to safe side; discuss rotor/sink"
+    },
+    {
+      "cue": "No landing option",
+      "cause": "Hope for continued lift",
+      "correction": "Set escape altitude/field before entering"
+    },
+    {
+      "cue": "Slow in turbulence",
+      "cause": "Min-sink habit",
+      "correction": "Carry margin; Va awareness"
+    }
+  ],
+  "teaching_aid": "Topo sketch with wind arrows; etiquette diagram.",
+  "understanding_check": "“Wind is 20 kt perpendicular to the ridge—teach entry, a pass with opposing traffic, and a crossing.”",
+  "references": [
+    "GFH Ch. 9 Weather for Slope Soaring; Ch. 10 Ridge/Slope (~10-12 to 10-18)",
+    "Commercial study guide VI.B",
+    "PTS: FAA-S-8081-8C X.B; Private VI.B"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "vii-l-self-launch-taxiing",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "L",
+  "pts_task": "FAA-S-8081-8C Area VII Task L",
+  "title": "Self-Launch — Taxiing",
+  "instructor_affirmation": "I taxi a powered sailplane with wingtip awareness first—speed second.",
+  "student_objective": "Taxi with proper brake check, wind-aware controls, safe speed, and clearance from hazards considering wingspan.",
+  "objective_and_completion_standard": "**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. Teach these tasks for CFI-G completeness when the applicant’s qualifications/aircraft include self-launch, and for oral competence. Do not invent 2-33 engine procedures.\n\n**Completion:** Brake check; complies with markings/signals; correct wind control positions; safe speed/spacing. (CFI-G VII.L.)",
+  "setup_and_safety": "Intervene for excessive taxi speed or wingtip conflict.",
+  "teaching_sequence": "Explain wind control positions → demonstrate brake check timing → student teaches a taxi route with hazard callouts.",
+  "common_errors": [
+    {
+      "cue": "Taxi too fast",
+      "cause": "Airplane habit",
+      "correction": "Slow to walking-pace judgment for glider wings"
+    },
+    {
+      "cue": "Wrong stick for wind",
+      "cause": "Incomplete wind analysis",
+      "correction": "Brief quartering head/tail cases from GFM"
+    },
+    {
+      "cue": "Ignores wingspan at taxiway edges",
+      "cause": "Narrow attention",
+      "correction": "Call wingtip clearance out loud"
+    }
+  ],
+  "teaching_aid": "Airport diagram; wind arrow.",
+  "understanding_check": "“Quartering tailwind taxi—where is the stick, and why?”",
+  "references": [
+    "GFH Ch. 7 Taxiing (~7-26)",
+    "PTS: FAA-S-8081-8C VII.L; Private FAA-S-8081-22A IV.L"
+  ]
+}

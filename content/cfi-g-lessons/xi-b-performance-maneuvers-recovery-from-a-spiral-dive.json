@@ -1,0 +1,43 @@
+{
+  "id": "xi-b-performance-maneuvers-recovery-from-a-spiral-dive",
+  "area": "XI",
+  "area_order": 11,
+  "area_title": "Performance Maneuvers",
+  "task": "B",
+  "pts_task": "FAA-S-8081-8C Area XI Task B",
+  "title": "Performance Maneuvers — Recovery from a Spiral Dive",
+  "instructor_affirmation": "I name the spiral early—reduce bank, then unload—because pulling only digs the grave deeper.",
+  "student_objective": "Recognize a developing high-speed spiral and recover with the correct smooth control sequence.",
+  "objective_and_completion_standard": "Teach: causes (steep turn gone wrong, disorientation, chasing nose with elevator while banked); recognition (high bank, rapidly increasing IAS, high sink, G onset); recovery; smooth controls.\n\n**Recovery sequence (instructional standard from GFH spiral-dive guidance):**  \n1) Reduce bank with coordinated aileron/rudder  \n2) Ease out of the dive (smooth back-pressure once wings nearer level)  \n3) Avoid abrupt pullup (overstress / accelerated stall)  \n4) Return to stable glide\n\n**2-33:** Vne 98 mph; Va 65 mph; limit load +4.67g—spiral can reach dangerous speed/load quickly.\n\n**Completion:** Correct recognition and sequence; no delayed recovery. (CFI-G XI.B; GFH Ch. 8 Spiral Dives ~8-10.)",
+  "setup_and_safety": "- Demonstrate only with safe altitude and intentional mild entry under instructor control as appropriate; much of this lesson is recognition/oral + careful flight demo.\n- Intervene instantly if speed toward Vne or student pulls while steeply banked.",
+  "teaching_sequence": "1. Contrast spin vs spiral (ASI high in spiral; stalled/yawing in spin).\n2. Board the recovery order.\n3. Student teaches recovery without touching elevator first.",
+  "common_errors": [
+    {
+      "cue": "Doesn’t recognize spiral",
+      "cause": "Thinks it’s a steep turn to “hold”",
+      "correction": "Call out rising IAS + bank as spiral cues"
+    },
+    {
+      "cue": "Pulls first while banked",
+      "cause": "Airplane habit / panic",
+      "correction": "Bank first, then pitch"
+    },
+    {
+      "cue": "Abrupt pullout",
+      "cause": "Fear of ground/speed",
+      "correction": "Smooth unload within Va/Vne discipline"
+    },
+    {
+      "cue": "Delays recovery",
+      "cause": "Hope it stabilizes",
+      "correction": "Immediate structured recovery"
+    }
+  ],
+  "teaching_aid": "Two-column “spin vs spiral” card.",
+  "understanding_check": "“IAS rising through 80 mph, bank 60°—speak the recovery while moving the model.”",
+  "references": [
+    "GFH Ch. 8 Spiral Dives (~8-10)",
+    "AIH Ch. 7",
+    "PTS: FAA-S-8081-8C XI.B"
+  ]
+}

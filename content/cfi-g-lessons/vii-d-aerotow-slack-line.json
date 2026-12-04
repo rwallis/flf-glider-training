@@ -1,0 +1,44 @@
+{
+  "id": "vii-d-aerotow-slack-line",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "D",
+  "pts_task": "FAA-S-8081-8C Area VII Task D",
+  "title": "Aerotow — Slack Line",
+  "instructor_affirmation": "I treat the first bow in the rope as an emergency in slow motion—fix it early or release.",
+  "student_objective": "Recognize situations that create slack, correct with the proper technique, and release immediately when the slack is hazardous.",
+  "objective_and_completion_standard": "The student will:\n\n- List causes: inside bank in turns, towplane descent/speed-up, diving from high tow, abrupt wake-box corners, gusts.\n- Apply correction: slip back into alignment; if needed, small dive-brake to sit back, then ease brakes off as rope tightens (avoid snatch).\n- State immediate-release criteria: severe bow, wrap risk, loss of rope/towplane sight.\n\n**Completion:** Corrective action at first indication; no shock-loading; release decision verbalized correctly. (CFI-G VII.D; Private PTS IV.D.)",
+  "setup_and_safety": "- Practice only with altitude and briefed tow pilot; prefer discussion + controlled mild slack if demonstrated in flight later.\n- Limits: never snatch a large bow; structural risk to hook/weak link/glider.\n- Intervene: student freezes or yaws wildly; bow growing—take controls and release if needed.",
+  "teaching_sequence": "1. **Explain:** Why slack is dangerous (snatch loads; rope over wing/tail).\n2. **Demonstrate:** Model the bow; show slip-back path; show “spoilers on briefly, then off smoothly.”\n3. **Feel:** Tension returning gradually vs crack of a snatch (describe; do not demonstrate snatch).\n4. **Practice:** Scenario cards—student picks correction or “release now.”",
+  "common_errors": [
+    {
+      "cue": "Watches a growing bow",
+      "cause": "Hope / delayed decision",
+      "correction": "Call “slack—correct or release”; act at first bow"
+    },
+    {
+      "cue": "Closes dive brakes late after using them",
+      "cause": "Timing error",
+      "correction": "Ease drag off as rope straightens; avoid sudden acceleration"
+    },
+    {
+      "cue": "Large rudder swings",
+      "cause": "Trying to “shake” slack out",
+      "correction": "Small lateral realignment; coordinated slip"
+    },
+    {
+      "cue": "Dives at towplane from high position",
+      "cause": "Overfix for position",
+      "correction": "Shallow reposition; release if closing fast"
+    }
+  ],
+  "teaching_aid": "Rope/string on models to show bow vs taut line.",
+  "understanding_check": "“Name three causes of slack and your first correction for each—when do you release?”",
+  "references": [
+    "GFH Ch. 7 Slack Line (~7-14)",
+    "AIH Ch. 7",
+    "FLF commercial study guide Aerotow D",
+    "PTS: FAA-S-8081-8C VII.D; Private FAA-S-8081-22A IV.D"
+  ]
+}

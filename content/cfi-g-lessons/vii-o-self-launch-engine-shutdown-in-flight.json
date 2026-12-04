@@ -1,0 +1,37 @@
+{
+  "id": "vii-o-self-launch-engine-shutdown-in-flight",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "O",
+  "pts_task": "FAA-S-8081-8C Area VII Task O",
+  "title": "Self-Launch — Engine Shutdown In Flight",
+  "instructor_affirmation": "I shut the engine down on the checklist—because a half-feathered prop ruins the glide I promised the student.",
+  "student_objective": "Shut down and secure the engine/propeller in flight per the manufacturer’s procedure while maintaining aircraft control.",
+  "objective_and_completion_standard": "**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. Teach these tasks for CFI-G completeness when the applicant’s qualifications/aircraft include self-launch, and for oral competence. Do not invent 2-33 engine procedures.\n\nElements: cooling power setting; airspeed; electrical loads; feather/position/stow; static source if required.\n\n**Completion:** Follows GFM sequence; maintains control; prop secured as required. (CFI-G VII.O.)",
+  "setup_and_safety": "Practice at safe altitude; go-around to restart plan briefed. Intervene if airspeed decays toward stall during procedure.",
+  "teaching_sequence": "Teach checklist as a flow with verbal callouts; emphasize positive control throughout.",
+  "common_errors": [
+    {
+      "cue": "Rushes feather at wrong speed",
+      "cause": "Checklist compression",
+      "correction": "Slow down; hit GFM airspeed first"
+    },
+    {
+      "cue": "Forgets electrical load shed",
+      "cause": "Omitted item",
+      "correction": "Restart checklist from electrical step"
+    },
+    {
+      "cue": "Nose drops / speed runs while busy",
+      "cause": "Heads-down",
+      "correction": "Chunk checklist; scan attitude between items"
+    }
+  ],
+  "teaching_aid": "GFM shutdown/feather checklist card.",
+  "understanding_check": "“Teach shutdown as a demonstration lesson—where do you look between checklist items?”",
+  "references": [
+    "GFH Ch. 7 Climb-Out & Engine Shutdown (~7-29)",
+    "PTS: FAA-S-8081-8C VII.O; Private FAA-S-8081-22A IV.O"
+  ]
+}

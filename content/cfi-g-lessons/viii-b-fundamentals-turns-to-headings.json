@@ -1,0 +1,38 @@
+{
+  "id": "viii-b-fundamentals-turns-to-headings",
+  "area": "VIII",
+  "area_order": 8,
+  "area_title": "Fundamentals of Flight",
+  "task": "B",
+  "pts_task": "FAA-S-8081-8C Area VIII Task B",
+  "title": "Fundamentals — Turns to Headings",
+  "instructor_affirmation": "I teach the turn as one coordinated motion—bank, back-pressure, and rudder against adverse yaw together.",
+  "student_objective": "Enter, maintain, and roll out of turns to assigned headings with coordinated controls and stable airspeed.",
+  "objective_and_completion_standard": "**Private PTS:** airspeed **±10 knots**; rollout **±10°**.\n\n**Commercial PTS:** airspeed **±5 knots**; rollout **±10°**.\n\nTeach: pitch/bank/airspeed relationship; adverse yaw; load factor rise with bank; smooth roll-in/out.",
+  "setup_and_safety": "- Clear before turn; moderate bank for fundamentals (save steep for XI.A).\n- Intervene on skidding base-to-final type patterns if demonstrated low—keep this lesson at altitude.",
+  "teaching_sequence": "1. Explain adverse yaw and yaw-string centered.\n2. Demonstrate lead for rollout (roll out before heading).\n3. Student calls headings and coaches themselves aloud.",
+  "common_errors": [
+    {
+      "cue": "Skidding entry (yaw string out)",
+      "cause": "Rudder lagging aileron",
+      "correction": "Simultaneous rudder with aileron"
+    },
+    {
+      "cue": "Bank not established / wanders",
+      "cause": "Weak reference attitude",
+      "correction": "Pick horizon bank picture; freeze"
+    },
+    {
+      "cue": "Rolls out then corrects 20–30°",
+      "cause": "No lead / compass lag",
+      "correction": "Begin rollout early; verify with outside reference"
+    }
+  ],
+  "teaching_aid": "Heading bug / DG if installed; otherwise landmark headings + yaw string.",
+  "understanding_check": "“Turn right to 090—teach the rollout lead as you demonstrate with the model.”",
+  "references": [
+    "GFH Ch. 7 Turns (~7-41); Ch. 3 Turning Flight / adverse yaw",
+    "AIH Ch. 7",
+    "PTS: FAA-S-8081-8C VIII.B; Private VII.B"
+  ]
+}

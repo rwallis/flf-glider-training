@@ -1,0 +1,43 @@
+{
+  "id": "xi-a-performance-maneuvers-steep-turns",
+  "area": "XI",
+  "area_order": 11,
+  "area_title": "Performance Maneuvers",
+  "task": "A",
+  "pts_task": "FAA-S-8081-8C Area XI Task A",
+  "title": "Performance Maneuvers — Steep Turns",
+  "instructor_affirmation": "I clear, set entry speed, and respect the load factor—45° is steep enough to teach truth without inviting a spiral.",
+  "student_objective": "Perform steep turns with understanding of load factor, stall-speed increase, and overbanking tendency.",
+  "objective_and_completion_standard": "**Private PTS:** bank **45° ±5°**; airspeed **±10 knots**; recover within **10°** of desired heading; recommended entry speed.\n\n**Commercial PTS:** **720°** turn; bank **45° ±5°**; airspeed **±5 knots**; rollout on entry heading **±10°**.\n\n**Physics:** ~1.4g at 45° level; stall speed rises ~√1.4 ≈ 19%. Overbanking tendency—hold bank.\n\n**2-33:** Utility category; Va 65 mph. GFM does not publish a dedicated steep-turn entry speed—**verify club technique / compute margin above turning stall.** Dual wings-level stall 38 mph → rough 45° stall order ~45 mph; carry safe margin. **Flag: exact entry speed not printed in GFM.**",
+  "setup_and_safety": "- Clear area; altitude sufficient for recovery.\n- Intervene if bank/speed depart toward spiral (nose down, rapidly rising IAS)—reduce bank first, then unload.",
+  "teaching_sequence": "1. Explain load factor vs stall speed with numbers.\n2. Demonstrate entry: speed set → bank → back-pressure → opposite aileron as needed.\n3. Student calls bank and IAS aloud each 90°.",
+  "common_errors": [
+    {
+      "cue": "Bank 35↔60 wander",
+      "cause": "Weak visual bank reference",
+      "correction": "Pick wing-to-horizon picture; freeze"
+    },
+    {
+      "cue": "Speed bleeds at entry",
+      "cause": "Bank without back-pressure",
+      "correction": "Add back-pressure as bank increases"
+    },
+    {
+      "cue": "Speed runaway / spiral developing",
+      "cause": "Pulling while bank steep",
+      "correction": "Reduce bank, then pitch; do not pull harder"
+    },
+    {
+      "cue": "Lost heading on rollout",
+      "cause": "Eyes inside",
+      "correction": "Outside reference; lead rollout"
+    }
+  ],
+  "teaching_aid": "Load-factor table sketch; model glider bank demo.",
+  "understanding_check": "“Why does stall speed rise in this turn, and what is your first fix if IAS starts racing up?”",
+  "references": [
+    "GFH Ch. 3 Load Factor / Turning; Ch. 7 performance maneuvers",
+    "FLF commercial study guide VII.C Steep Turns; 2-33 supplement Va/stall notes",
+    "PTS: FAA-S-8081-8C XI.A; Private VII.C; Commercial steep turns"
+  ]
+}

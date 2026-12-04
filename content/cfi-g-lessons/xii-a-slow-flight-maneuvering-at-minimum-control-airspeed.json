@@ -1,0 +1,43 @@
+{
+  "id": "xii-a-slow-flight-maneuvering-at-minimum-control-airspeed",
+  "area": "XII",
+  "area_order": 12,
+  "area_title": "Slow Flight, Stalls, and Spins",
+  "task": "A",
+  "pts_task": "FAA-S-8081-8C Area XII Task A",
+  "title": "Slow Flight — Maneuvering at Minimum Control Airspeed",
+  "instructor_affirmation": "I set slow flight where the next ounce of AOA is a stall—and I pick up a low wing with rudder first.",
+  "student_objective": "Establish and maintain minimum controllable airspeed in straight and turning flight with smooth, coordinated controls.",
+  "objective_and_completion_standard": "Definition: speed at which any further AOA increase (or configuration/load change) would stall.\n\n**Private PTS:** heading **±10°** straight; bank **±10°** in turns.\n\n**Commercial PTS:** heading **±10°** straight; bank **±5°** in turns.\n\nAdd speed in turbulence or as bank increases. Raising a low wing: **rudder first**; aileron into a near-stalled wing can aggravate.\n\n**2-33 dual:** stall ~38 mph brakes closed; buffet ~39–42 mph—MCA lives just above buffet with controllable margin.",
+  "setup_and_safety": "- Complete no lower than a safe altitude; clear area.\n- Intervene at first unrecognized stall indication.",
+  "teaching_sequence": "1. Establish target attitude/speed from GFM cues.\n2. Turns at shallow bank only.\n3. Induced distraction: raise wing with rudder technique.",
+  "common_errors": [
+    {
+      "cue": "Accelerates into “kinda slow” normal glide",
+      "cause": "Avoidance of buffet",
+      "correction": "Ease to true MCA with coach callouts"
+    },
+    {
+      "cue": "Aileron picks up low wing near stall",
+      "cause": "Habit",
+      "correction": "Rudder to pick up; aileron neutral/cautious"
+    },
+    {
+      "cue": "Stall during assigned MCA",
+      "cause": "Too slow / too much bank",
+      "correction": "Lower nose slightly; reduce bank; reset"
+    },
+    {
+      "cue": "Rough controls",
+      "cause": "Overcontrolling",
+      "correction": "Fingertip pressures; trim"
+    }
+  ],
+  "teaching_aid": "ASI target bug (tape) + yaw string.",
+  "understanding_check": "“Right wing drops at MCA—what’s your first control, and why not aileron?”",
+  "references": [
+    "GFH Ch. 7 Slow Flight (~7-45)",
+    "FLF commercial study guide IX.A; session `ppg-04-aerodynamics-stalls`",
+    "PTS: FAA-S-8081-8C XII.A; Private IX.A; Commercial MCA task"
+  ]
+}
