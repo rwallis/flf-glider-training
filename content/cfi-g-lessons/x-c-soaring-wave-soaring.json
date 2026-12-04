@@ -1,0 +1,43 @@
+{
+  "id": "x-c-soaring-wave-soaring",
+  "area": "X",
+  "area_order": 10,
+  "area_title": "Soaring Techniques",
+  "task": "C",
+  "pts_task": "FAA-S-8081-8C Area X Task C",
+  "title": "Soaring — Wave Soaring",
+  "instructor_affirmation": "I treat rotor as a wall—enter the wave only where the smooth lift lives, with oxygen and airspace planned.",
+  "student_objective": "Explain wave formation, entry, smooth-lift flying, rotor avoidance, airspeeds, ATC/airspace, and high-altitude equipment/training needs.",
+  "objective_and_completion_standard": "Teach CFI-G X.C elements including rotor/wave turbulence recognition and high-altitude equipment.\n\n**Usually oral at FLF** unless wave resources exist. Still a selected-task candidate.\n\n**Completion:** Instructional competence on all listed elements/common errors. (CFI-G X.C.)",
+  "setup_and_safety": "- Emphasize: violent turbulence → leave (near rotor).\n- Oxygen/hypoxia link to aeromedical (Area II.A)—coordinate, don’t duplicate whole lesson.",
+  "teaching_sequence": "1. Lenticular vs rotor cloud sketch.\n2. Entry upwind of rotor / local SOP.\n3. Airspace (Class A) and oxygen planning.\n4. Descent planning with daylight/fields.",
+  "common_errors": [
+    {
+      "cue": "Erratic speed in rotor",
+      "cause": "Fighting turbulence too long",
+      "correction": "Attitude flying; exit to safe area"
+    },
+    {
+      "cue": "Climbs into unauthorized airspace",
+      "cause": "No ATC plan",
+      "correction": "Brief clearance needs before climb"
+    },
+    {
+      "cue": "No oxygen plan",
+      "cause": "“Just a little higher”",
+      "correction": "Hard stop altitudes without O2 training/equipment"
+    },
+    {
+      "cue": "Late descent",
+      "cause": "Climb addiction",
+      "correction": "Set turnaround time/altitude"
+    }
+  ],
+  "teaching_aid": "Wave/rotor cross-section; oxygen equipment if available.",
+  "understanding_check": "“Teach wave entry and three reasons you would abandon the climb.”",
+  "references": [
+    "GFH Ch. 9 Mountain Waves; Ch. 10 Wave Soaring (~10-21 to 10-25)",
+    "Commercial study guide VI.C; FLF weather lesson (lenticulars/rotor)",
+    "PTS: FAA-S-8081-8C X.C; Private VI.C"
+  ]
+}

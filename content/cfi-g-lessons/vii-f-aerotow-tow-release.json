@@ -1,0 +1,44 @@
+{
+  "id": "vii-f-aerotow-tow-release",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "F",
+  "pts_task": "FAA-S-8081-8C Area VII Task F",
+  "title": "Aerotow — Tow Release",
+  "instructor_affirmation": "I clear both ways, release with a working rope, and turn only after I see the rope leave.",
+  "student_objective": "Release with normal towline tension after clearing, confirm rope departure, and make the proper clearing turn.",
+  "objective_and_completion_standard": "The student will:\n\n- Clear in the direction the glider will turn and the direction the towplane will turn.\n- Release with normal tension (not slack); watch rope leave the hook.\n- Execute level/climbing clearing turn (commonly right—follow local/towplane convention); scan for traffic in thermal/pattern.\n- Know when immediate release is required (unsafe tow, loss of towplane, etc.).\n\n**Completion:** Tensioned release; confirmed separation; proper turn; no release into nearby traffic. (CFI-G VII.F; Private PTS IV.F.)",
+  "setup_and_safety": "- Stable high tow; planned release area clear.\n- Intervene: student releases on slack, turns into towplane, or fails to confirm rope gone—take controls if still attached or conflict imminent.",
+  "teaching_sequence": "1. **Explain:** Why tension helps hook open and signals tow pilot; clearing-turn purpose.\n2. **Demonstrate:** Clear–release–confirm–turn sequence with models.\n3. **Feel:** Release handle travel; rope departure visual.\n4. **Practice:** Student narrates a release including traffic in a thermal.",
+  "common_errors": [
+    {
+      "cue": "Releases on slack",
+      "cause": "Rushed / poor position",
+      "correction": "Stabilize taut high tow first"
+    },
+    {
+      "cue": "Turns toward towplane",
+      "cause": "Habit / disorientation",
+      "correction": "Pre-brief turn direction; look before turn"
+    },
+    {
+      "cue": "No confirm of rope gone",
+      "cause": "Assumed release",
+      "correction": "Eyes on hook/rope; if unsure, still on tow"
+    },
+    {
+      "cue": "Releases near other traffic",
+      "cause": "Tunnel vision on maneuver",
+      "correction": "Clear first; delay release if needed"
+    }
+  ],
+  "teaching_aid": "Model tow pair; point to “look right, look left.”",
+  "understanding_check": "“Walk me through release from high tow including what you do if the rope doesn’t leave.”",
+  "references": [
+    "GFH Ch. 7 Aerotow Release (~7-16); Ch. 12 Release (~12-7)",
+    "AIH Ch. 7",
+    "FLF commercial study guide Aerotow F",
+    "PTS: FAA-S-8081-8C VII.F; Private FAA-S-8081-22A IV.F"
+  ]
+}

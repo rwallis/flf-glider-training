@@ -1,5 +1,6 @@
 import { resolveIsAdmin, resolveUserKey } from './auth/middleware.js';
 import { getSessionUser } from './auth/session.js';
+import { getLessonPlan, listLessonPlanSummaries } from './lessonPlans.js';
 import {
   nextProgress,
   parseImportPayload,
@@ -49,6 +50,28 @@ export function registerGliderApi(app, { store, config }) {
       })
     );
   }
+
+  app.get('/api/lesson-plans', async (_req, res) => {
+    try {
+      const payload = await listLessonPlanSummaries();
+      res.json(payload);
+    } catch (error) {
+      res.status(500).json({ error: error.message || String(error) });
+    }
+  });
+
+  app.get('/api/lesson-plans/:id', async (req, res) => {
+    try {
+      const lesson = await getLessonPlan(req.params.id);
+      if (!lesson) {
+        res.status(404).json({ error: 'lesson not found' });
+        return;
+      }
+      res.json({ lesson });
+    } catch (error) {
+      res.status(500).json({ error: error.message || String(error) });
+    }
+  });
 
   app.get('/api/tracks', async (_req, res) => {
     const tracks = await listCoursesWithCounts();

@@ -1,0 +1,44 @@
+{
+  "id": "vii-g-aerotow-abnormal-occurrences",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "G",
+  "pts_task": "FAA-S-8081-8C Area VII Task G",
+  "title": "Aerotow — Abnormal Occurrences",
+  "instructor_affirmation": "I decide the low-altitude plan on the ground—so when the rope breaks, I only execute.",
+  "student_objective": "Explain and, where simulated, fly correct responses to towplane power loss, towline break, power failure at altitude, glider release failure, and dual release failure (oral).",
+  "objective_and_completion_standard": "The student will describe correct response for:\n\n1. Towplane power loss on takeoff  \n2. Towline break  \n3. Towplane power failure at altitude  \n4. Glider release failure  \n5. Glider and towplane release failure (typically taught as oral/discussion)\n\n**Height framework (teach as judgment, not a single magic number):** runway remaining → land ahead; too low to turn → land ahead under control; when height/field allow → abbreviated pattern / briefed return. GFH discusses planning altitudes (often cited ~200 ft as a teaching planning number)—**use field SOP and proficiency.**\n\n**Completion:** Agreed preflight plan; correct priority (fly the glider, nose down to approach speed before turning); dual release failure explained orally. (CFI-G VII.G.)",
+  "setup_and_safety": "- Brief with towplane pilot before flight; simulate only as the instructor directs.\n- Intervene immediately on any low-altitude turn that is unsafe; take controls.\n- 2-33: after break, establish approach attitude/speed (normal approach 55 mph + wind factor per GFM).",
+  "teaching_sequence": "1. **Explain:** Shared mental model with towplane (towplane moves left on abort; glider lands ahead/right as briefed).\n2. **Demonstrate:** Whiteboard heights vs options; rope-still-on-hook after break.\n3. **Practice:** Rapid-fire scenarios; student must answer in ≤10 seconds with first action.",
+  "common_errors": [
+    {
+      "cue": "Immediate turn-back from very low",
+      "cause": "Plan was “always return”",
+      "correction": "Rewrite plan: land ahead when unsafe to turn"
+    },
+    {
+      "cue": "Pulls up after break",
+      "cause": "Startle / energy misconception",
+      "correction": "Nose to approach attitude first"
+    },
+    {
+      "cue": "Follows disabled towplane",
+      "cause": "Formation habit",
+      "correction": "Separate; fly own landing plan"
+    },
+    {
+      "cue": "Cannot state dual-release plan",
+      "cause": "Skipped oral item",
+      "correction": "Teach high-tow left of towplane / wing rock / oral procedures from GFH & signals lesson"
+    }
+  ],
+  "teaching_aid": "Field diagram with height bands; emergency signal card.",
+  "understanding_check": "“Rope breaks at 80 feet over the runway—first three actions. Same break at 500 feet—first three actions.”",
+  "references": [
+    "GFH Ch. 8 Aerotow Abnormal & Emergency; Ch. 12 Emergencies (~12-10 to 12-11)",
+    "AIH Ch. 7; risk management emphasis",
+    "FLF commercial study guide Aerotow G; session `ppg-06-aerotow-emergencies` in repo content",
+    "PTS: FAA-S-8081-8C VII.G; Private FAA-S-8081-22A IV.G"
+  ]
+}

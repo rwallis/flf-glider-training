@@ -1,0 +1,38 @@
+{
+  "id": "vii-j-ground-tow-abnormal-occurrences",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "J",
+  "pts_task": "FAA-S-8081-8C Area VII Task J",
+  "title": "Ground Tow — Abnormal Occurrences",
+  "instructor_affirmation": "I rehearse the cable break until the nose-down response is automatic.",
+  "student_objective": "State and apply correct responses to overrunning the towline, launch power failure/towline break, inability to release, and porpoising; know emergency severance methods.",
+  "objective_and_completion_standard": "Cover CFI-G VII.J elements:\n\n- Agree course of action with crewmembers before launch.\n- Overrunning towline → release; don’t settle onto slack cable.\n- Power failure/break → nose to approach attitude/speed immediately; land ahead or abbreviated pattern by height.\n- Cannot release → CG back-release expectation; GFM procedure if it fails.\n- Porpoising → stabilize with smaller inputs.\n- Emergency release/severance methods.\n\n**Completion:** Rapid correct first actions; no low unsafe turn. (CFI-G VII.J.)",
+  "setup_and_safety": "- Same intervention philosophy as aerotow abnormals.\n- 2-33 max ground launch 69 mph—overspeed is both failed task and structural concern.",
+  "teaching_sequence": "Scenario drill with timed answers; whiteboard height bands identical in spirit to aerotow.",
+  "common_errors": [
+    {
+      "cue": "Delays nose-down after break",
+      "cause": "Startle",
+      "correction": "Drill: break → pitch → speed → decide"
+    },
+    {
+      "cue": "Turns without energy/height",
+      "cause": "Optimism bias",
+      "correction": "Land-ahead default when uncertain"
+    },
+    {
+      "cue": "No plan if back-release fails",
+      "cause": "Assumed automatic",
+      "correction": "Open GFM procedure and teach it"
+    }
+  ],
+  "teaching_aid": "Emergency card for winch/auto.",
+  "understanding_check": "“Cable breaks at 100 feet—speak your actions out loud while you move the model.”",
+  "references": [
+    "GFH Ch. 8 ground-launch emergencies",
+    "FLF commercial study guide Ground tow J",
+    "PTS: FAA-S-8081-8C VII.J; Private FAA-S-8081-22A IV.J"
+  ]
+}

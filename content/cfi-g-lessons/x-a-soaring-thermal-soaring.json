@@ -1,0 +1,43 @@
+{
+  "id": "x-a-soaring-thermal-soaring",
+  "area": "X",
+  "area_order": 10,
+  "area_title": "Soaring Techniques",
+  "task": "A",
+  "pts_task": "FAA-S-8081-8C Area X Task A",
+  "title": "Soaring — Thermal Soaring",
+  "instructor_affirmation": "I clear the thermal before I own it—see, enter, center, and always leave a landable field under the circle.",
+  "student_objective": "Find, enter, center, and remain in a thermal with coordinated flight, orientation, traffic scan, and proper speeds—or demonstrate full instructional knowledge orally if conditions do not permit.",
+  "objective_and_completion_standard": "CFI-G X note: evaluator selects soaring task for geography/conditions; oral allowed if demonstration impossible.\n\nTeach: thermal production; recognition; entry; structure/turn direction (rising wing); coordination; orientation to ground/wind/traffic; speeds in/between thermals; re-entry.\n\n**Speeds:** min sink in thermal; speed-to-fly between. **2-33** spiraling speeds from GFM; bank raises stall/min sink.\n\n**Completion:** Instructional competence on elements/common errors; flight demo when conditions allow. (CFI-G X.A.)",
+  "setup_and_safety": "- Collision avoidance primary; circle with traffic direction already established.\n- Intervene if student thermals beyond glide of landable fields or into traffic conflict.",
+  "teaching_sequence": "1. Ground: thermal structure sketch; rising-wing rule.\n2. Entry: tighten toward core when lift peaks.\n3. Lookout cadence; leave-early decision for overdevelopment (link weather lesson).",
+  "common_errors": [
+    {
+      "cue": "Fixed 30° circle never recentered",
+      "cause": "No structure analysis",
+      "correction": "Shift circle toward surges; change bank for core size"
+    },
+    {
+      "cue": "No traffic scan",
+      "cause": "Vario fixation",
+      "correction": "Scan between vario glances; call traffic"
+    },
+    {
+      "cue": "Climbs out of glide range",
+      "cause": "Soar greed",
+      "correction": "Set a floor altitude; leave with a field"
+    },
+    {
+      "cue": "Wrong speed between thermals",
+      "cause": "Always min sink",
+      "correction": "Apply speed-to-fly in sink"
+    }
+  ],
+  "teaching_aid": "Thermal cross-section sketch; toy gliders for multi-ship rules.",
+  "understanding_check": "“You hit lift with the left wing rising—teach your first 360 and how you’ll re-enter if you fall out downwind.”",
+  "references": [
+    "GFH Ch. 9 Thermals; Ch. 10 Thermal Soaring (~10-1 to 10-12)",
+    "FLF weather session / commercial study guide VI.A",
+    "PTS: FAA-S-8081-8C X.A; Private VI.A"
+  ]
+}

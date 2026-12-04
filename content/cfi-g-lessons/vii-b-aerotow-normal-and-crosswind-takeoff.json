@@ -1,0 +1,45 @@
+{
+  "id": "vii-b-aerotow-normal-and-crosswind-takeoff",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "B",
+  "pts_task": "FAA-S-8081-8C Area VII Task B",
+  "title": "Aerotow — Normal and Crosswind Takeoff",
+  "instructor_affirmation": "I keep the towplane’s wings level in my mind—my job is a smooth liftoff that never lifts their tail.",
+  "student_objective": "Signal correctly, maintain directional control, lift off at the proper attitude, and stay aligned behind the towplane through climbout—including crosswind technique.",
+  "objective_and_completion_standard": "The student will perform (or teach) a normal/crosswind aerotow takeoff:\n\n- Correct configuration and positioning; proper initial control positions; correct pre-launch/launch signals.\n- Directional control on the roll; crosswind technique (upwind aileron as needed, wings level, track).\n- Proper lift-off attitude; maintain alignment; climbout technique without climbing high before the towplane flies.\n\n**Completion (instructional + student skill):** Smooth liftoff; remains aligned; does not snatch the towplane’s tail. If no crosswind, crosswind elements may be oral (Private PTS IV.B note).\n\n**2-33:** After elevator authority, lift skid/nosewheel and hold takeoff attitude; flies off ~35–40 mph. Trim set before takeoff per GFM.",
+  "setup_and_safety": "- Configuration: dive brakes locked closed; correct aerotow hook; wing runner holding level.\n- Limits: stay within normal tow band after airborne; max aero tow 98 mph.\n- Clearing: runway, pattern, and towplane ready signal.\n- Intervene: PIO / porpoising that threatens towplane; wing low toward runway lights; climbing high while towplane still rolling—take controls or call stop.",
+  "teaching_sequence": "1. **Explain:** Liftoff picture—hold a few feet until towplane flies; why early high tow reduces towplane control.\n2. **Demonstrate (ground):** Hand model of towplane+glider; show “low then match climb.” Crosswind: crab/track and wingtip clearance.\n3. **Feel cues:** Elevator lightens; tow tension; need for small pitch inputs on belly/nose hook.\n4. **Practice:** Student narrates the takeoff sequence; coach pitch discipline and wing-low correction.",
+  "common_errors": [
+    {
+      "cue": "Pops into high tow before towplane flies",
+      "cause": "Over-rotation / chasing climb",
+      "correction": "Hold takeoff attitude a few feet; match towplane after it lifts"
+    },
+    {
+      "cue": "Wing low on roll, near lights",
+      "cause": "Steering with bank instead of rudder/aileron combo",
+      "correction": "Wings level; directional control with rudder; upwind aileron as needed"
+    },
+    {
+      "cue": "Pitch PIO on takeoff",
+      "cause": "Overcontrolling with rising tension",
+      "correction": "Smaller inputs; freeze attitude; release if unsafe"
+    },
+    {
+      "cue": "Wrong/no launch signal",
+      "cause": "Rushed or incomplete scan of wing runner",
+      "correction": "Freeze; redo signals; no takeup until clear ready"
+    }
+  ],
+  "teaching_aid": "Model glider + sketch of runway track in crosswind.",
+  "understanding_check": "“Talk me through a crosswind aerotow takeoff from signal to 200 feet—what do you do with the stick and why?”",
+  "references": [
+    "GFH Ch. 7 Aerotow Takeoff (~7-1 to 7-11); Ch. 12 Takeoff & Climb",
+    "AIH Ch. 7 lesson plans; Ch. 5 teaching process",
+    "2-33 GFM / FLF 2-33 supplement (liftoff ~35–40 mph; trim)",
+    "FLF commercial study guide Aerotow B",
+    "PTS: FAA-S-8081-8C VII.B; Private FAA-S-8081-22A IV.B"
+  ]
+}

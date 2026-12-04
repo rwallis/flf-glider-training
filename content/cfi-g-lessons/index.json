@@ -1,0 +1,386 @@
+{
+  "title": "CFI-G Maneuver Lesson Plans",
+  "description": "Maneuver lesson plans for teaching a student — Areas VII–XII. Each lesson has an instructor affirmation, student objective, teaching sequence, common errors, and references.",
+  "source_pts": "FAA-S-8081-8C",
+  "source_pts_title": "Flight Instructor Practical Test Standards for Glider Category",
+  "source_pts_date": "November 2023 (effective May 31, 2024)",
+  "verification_notes": [
+    "Club-specific weak-link ring color/rating for FLF 2-33 — regulation band verified (§91.309); specific club hardware not in GFM.",
+    "2-33 steep-turn entry speed — not printed in GFM; confirm club technique before teaching.",
+    "Minimum aero-tow speed — not a GFM limitation; normal band 60–70 mph only.",
+    "Exact local rope-break decision heights — GFH planning numbers are teaching aids; follow field SOP.",
+    "Published L/D: GFM states 23:1; FLF digitized polar peaks ≈22.2 dual at 54 mph — both noted in lessons.",
+    "AIH page cites use Chapter 7 (Planning Instructional Activity / Lesson Plans ~7-7); full handbook pagination may vary by printing.",
+    "GFH page numbers use FAA-H-8083-13B TOC section numbers (e.g., ~7-14 slack line); confirm against the edition on your shelf.",
+    "Approach stop-distance and airspeed tolerances differ for private (+10/−5 kt, 200 ft) vs commercial (±5 kt, 100 ft). Lessons teach both.",
+    "Self-launch numeric procedures — no 2-33 engine data (N/A); use the specific motorglider GFM when teaching those tasks.",
+    "Downwind landings — no universal FAA “do not attempt above X wind” number; use GFM/field rule or teach the risk factors."
+  ],
+  "areas": [
+    {
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "lesson_ids": [
+        "vii-a-aerotow-before-takeoff-check",
+        "vii-b-aerotow-normal-and-crosswind-takeoff",
+        "vii-c-aerotow-maintaining-tow-positions",
+        "vii-d-aerotow-slack-line",
+        "vii-e-aerotow-boxing-the-wake",
+        "vii-f-aerotow-tow-release",
+        "vii-g-aerotow-abnormal-occurrences",
+        "vii-h-ground-tow-before-takeoff-check",
+        "vii-i-ground-tow-normal-and-crosswind-takeoff",
+        "vii-j-ground-tow-abnormal-occurrences",
+        "vii-k-self-launch-engine-starting",
+        "vii-l-self-launch-taxiing",
+        "vii-m-self-launch-before-takeoff-check",
+        "vii-n-self-launch-normal-and-crosswind-takeoff-and-climb",
+        "vii-o-self-launch-engine-shutdown-in-flight",
+        "vii-p-self-launch-engine-restart-in-flight",
+        "vii-q-self-launch-abnormal-occurrences",
+        "vii-r-landings-normal-and-crosswind-landing",
+        "vii-s-landings-slips-to-landing",
+        "vii-t-landings-downwind-landing"
+      ]
+    },
+    {
+      "area": "VIII",
+      "area_title": "Fundamentals of Flight",
+      "area_order": 8,
+      "lesson_ids": [
+        "viii-a-fundamentals-straight-glides",
+        "viii-b-fundamentals-turns-to-headings"
+      ]
+    },
+    {
+      "area": "IX",
+      "area_title": "Performance Airspeeds",
+      "area_order": 9,
+      "lesson_ids": [
+        "ix-a-performance-airspeeds-minimum-sink",
+        "ix-b-performance-airspeeds-speed-to-fly"
+      ]
+    },
+    {
+      "area": "X",
+      "area_title": "Soaring Techniques",
+      "area_order": 10,
+      "lesson_ids": [
+        "x-a-soaring-thermal-soaring",
+        "x-b-soaring-ridge-and-slope-soaring",
+        "x-c-soaring-wave-soaring"
+      ]
+    },
+    {
+      "area": "XI",
+      "area_title": "Performance Maneuvers",
+      "area_order": 11,
+      "lesson_ids": [
+        "xi-a-performance-maneuvers-steep-turns",
+        "xi-b-performance-maneuvers-recovery-from-a-spiral-dive"
+      ]
+    },
+    {
+      "area": "XII",
+      "area_title": "Slow Flight, Stalls, and Spins",
+      "area_order": 12,
+      "lesson_ids": [
+        "xii-a-slow-flight-maneuvering-at-minimum-control-airspeed",
+        "xii-b-stalls-recognition-and-recovery",
+        "xii-c-spins-entry-recognition-and-recovery"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "vii-a-aerotow-before-takeoff-check",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "A",
+      "pts_task": "FAA-S-8081-8C Area VII Task A",
+      "title": "Aerotow — Before Takeoff Check"
+    },
+    {
+      "id": "vii-b-aerotow-normal-and-crosswind-takeoff",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "B",
+      "pts_task": "FAA-S-8081-8C Area VII Task B",
+      "title": "Aerotow — Normal and Crosswind Takeoff"
+    },
+    {
+      "id": "vii-c-aerotow-maintaining-tow-positions",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "C",
+      "pts_task": "FAA-S-8081-8C Area VII Task C",
+      "title": "Aerotow — Maintaining Tow Positions"
+    },
+    {
+      "id": "vii-d-aerotow-slack-line",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "D",
+      "pts_task": "FAA-S-8081-8C Area VII Task D",
+      "title": "Aerotow — Slack Line"
+    },
+    {
+      "id": "vii-e-aerotow-boxing-the-wake",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "E",
+      "pts_task": "FAA-S-8081-8C Area VII Task E",
+      "title": "Aerotow — Boxing the Wake"
+    },
+    {
+      "id": "vii-f-aerotow-tow-release",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "F",
+      "pts_task": "FAA-S-8081-8C Area VII Task F",
+      "title": "Aerotow — Tow Release"
+    },
+    {
+      "id": "vii-g-aerotow-abnormal-occurrences",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "G",
+      "pts_task": "FAA-S-8081-8C Area VII Task G",
+      "title": "Aerotow — Abnormal Occurrences"
+    },
+    {
+      "id": "vii-h-ground-tow-before-takeoff-check",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "H",
+      "pts_task": "FAA-S-8081-8C Area VII Task H",
+      "title": "Ground Tow — Before Takeoff Check"
+    },
+    {
+      "id": "vii-i-ground-tow-normal-and-crosswind-takeoff",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "I",
+      "pts_task": "FAA-S-8081-8C Area VII Task I",
+      "title": "Ground Tow — Normal and Crosswind Takeoff"
+    },
+    {
+      "id": "vii-j-ground-tow-abnormal-occurrences",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "J",
+      "pts_task": "FAA-S-8081-8C Area VII Task J",
+      "title": "Ground Tow — Abnormal Occurrences"
+    },
+    {
+      "id": "vii-k-self-launch-engine-starting",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "K",
+      "pts_task": "FAA-S-8081-8C Area VII Task K",
+      "title": "Self-Launch — Engine Starting"
+    },
+    {
+      "id": "vii-l-self-launch-taxiing",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "L",
+      "pts_task": "FAA-S-8081-8C Area VII Task L",
+      "title": "Self-Launch — Taxiing"
+    },
+    {
+      "id": "vii-m-self-launch-before-takeoff-check",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "M",
+      "pts_task": "FAA-S-8081-8C Area VII Task M",
+      "title": "Self-Launch — Before Takeoff Check"
+    },
+    {
+      "id": "vii-n-self-launch-normal-and-crosswind-takeoff-and-climb",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "N",
+      "pts_task": "FAA-S-8081-8C Area VII Task N",
+      "title": "Self-Launch — Normal and Crosswind Takeoff and Climb"
+    },
+    {
+      "id": "vii-o-self-launch-engine-shutdown-in-flight",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "O",
+      "pts_task": "FAA-S-8081-8C Area VII Task O",
+      "title": "Self-Launch — Engine Shutdown In Flight"
+    },
+    {
+      "id": "vii-p-self-launch-engine-restart-in-flight",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "P",
+      "pts_task": "FAA-S-8081-8C Area VII Task P",
+      "title": "Self-Launch — Engine Restart In Flight"
+    },
+    {
+      "id": "vii-q-self-launch-abnormal-occurrences",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "Q",
+      "pts_task": "FAA-S-8081-8C Area VII Task Q",
+      "title": "Self-Launch — Abnormal Occurrences"
+    },
+    {
+      "id": "vii-r-landings-normal-and-crosswind-landing",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "R",
+      "pts_task": "FAA-S-8081-8C Area VII Task R",
+      "title": "Landings — Normal and Crosswind Landing"
+    },
+    {
+      "id": "vii-s-landings-slips-to-landing",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "S",
+      "pts_task": "FAA-S-8081-8C Area VII Task S",
+      "title": "Landings — Slips to Landing"
+    },
+    {
+      "id": "vii-t-landings-downwind-landing",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "T",
+      "pts_task": "FAA-S-8081-8C Area VII Task T",
+      "title": "Landings — Downwind Landing"
+    },
+    {
+      "id": "viii-a-fundamentals-straight-glides",
+      "area": "VIII",
+      "area_title": "Fundamentals of Flight",
+      "area_order": 8,
+      "task": "A",
+      "pts_task": "FAA-S-8081-8C Area VIII Task A",
+      "title": "Fundamentals — Straight Glides"
+    },
+    {
+      "id": "viii-b-fundamentals-turns-to-headings",
+      "area": "VIII",
+      "area_title": "Fundamentals of Flight",
+      "area_order": 8,
+      "task": "B",
+      "pts_task": "FAA-S-8081-8C Area VIII Task B",
+      "title": "Fundamentals — Turns to Headings"
+    },
+    {
+      "id": "ix-a-performance-airspeeds-minimum-sink",
+      "area": "IX",
+      "area_title": "Performance Airspeeds",
+      "area_order": 9,
+      "task": "A",
+      "pts_task": "FAA-S-8081-8C Area IX Task A",
+      "title": "Performance Airspeeds — Minimum Sink"
+    },
+    {
+      "id": "ix-b-performance-airspeeds-speed-to-fly",
+      "area": "IX",
+      "area_title": "Performance Airspeeds",
+      "area_order": 9,
+      "task": "B",
+      "pts_task": "FAA-S-8081-8C Area IX Task B",
+      "title": "Performance Airspeeds — Speed-to-Fly"
+    },
+    {
+      "id": "x-a-soaring-thermal-soaring",
+      "area": "X",
+      "area_title": "Soaring Techniques",
+      "area_order": 10,
+      "task": "A",
+      "pts_task": "FAA-S-8081-8C Area X Task A",
+      "title": "Soaring — Thermal Soaring"
+    },
+    {
+      "id": "x-b-soaring-ridge-and-slope-soaring",
+      "area": "X",
+      "area_title": "Soaring Techniques",
+      "area_order": 10,
+      "task": "B",
+      "pts_task": "FAA-S-8081-8C Area X Task B",
+      "title": "Soaring — Ridge and Slope Soaring"
+    },
+    {
+      "id": "x-c-soaring-wave-soaring",
+      "area": "X",
+      "area_title": "Soaring Techniques",
+      "area_order": 10,
+      "task": "C",
+      "pts_task": "FAA-S-8081-8C Area X Task C",
+      "title": "Soaring — Wave Soaring"
+    },
+    {
+      "id": "xi-a-performance-maneuvers-steep-turns",
+      "area": "XI",
+      "area_title": "Performance Maneuvers",
+      "area_order": 11,
+      "task": "A",
+      "pts_task": "FAA-S-8081-8C Area XI Task A",
+      "title": "Performance Maneuvers — Steep Turns"
+    },
+    {
+      "id": "xi-b-performance-maneuvers-recovery-from-a-spiral-dive",
+      "area": "XI",
+      "area_title": "Performance Maneuvers",
+      "area_order": 11,
+      "task": "B",
+      "pts_task": "FAA-S-8081-8C Area XI Task B",
+      "title": "Performance Maneuvers — Recovery from a Spiral Dive"
+    },
+    {
+      "id": "xii-a-slow-flight-maneuvering-at-minimum-control-airspeed",
+      "area": "XII",
+      "area_title": "Slow Flight, Stalls, and Spins",
+      "area_order": 12,
+      "task": "A",
+      "pts_task": "FAA-S-8081-8C Area XII Task A",
+      "title": "Slow Flight — Maneuvering at Minimum Control Airspeed"
+    },
+    {
+      "id": "xii-b-stalls-recognition-and-recovery",
+      "area": "XII",
+      "area_title": "Slow Flight, Stalls, and Spins",
+      "area_order": 12,
+      "task": "B",
+      "pts_task": "FAA-S-8081-8C Area XII Task B",
+      "title": "Stalls — Recognition and Recovery"
+    },
+    {
+      "id": "xii-c-spins-entry-recognition-and-recovery",
+      "area": "XII",
+      "area_title": "Slow Flight, Stalls, and Spins",
+      "area_order": 12,
+      "task": "C",
+      "pts_task": "FAA-S-8081-8C Area XII Task C",
+      "title": "Spins — Entry, Recognition, and Recovery"
+    }
+  ],
+  "count": 32
+}

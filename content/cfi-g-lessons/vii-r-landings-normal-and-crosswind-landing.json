@@ -1,0 +1,44 @@
+{
+  "id": "vii-r-landings-normal-and-crosswind-landing",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "R",
+  "pts_task": "FAA-S-8081-8C Area VII Task R",
+  "title": "Landings — Normal and Crosswind Landing",
+  "instructor_affirmation": "I make the aim point honest—speed with pitch, path with dive brakes, and the stop point before I turn final.",
+  "student_objective": "Fly a normal/crosswind approach and landing to a designated area with correct speed, energy management, and directional control.",
+  "objective_and_completion_standard": "**Private PTS (FAA-S-8081-22A) completion standards:**\n\n- Recommended approach airspeed **+10 / −5 knots**\n- Crosswind correction and directional control throughout\n- Smooth roundout/touchdown in designated area, no appreciable drift, longitudinal axis aligned\n- Stop short of and within **200 feet** of designated point (without rolling past)\n\n**Commercial PTS (FAA-S-8081-23B):** approach **±5 knots**; stop within **100 feet** of designated point.\n\n**2-33:** Normal approach **55 mph** (~48 kt). Wind factor per GFM: add ~1 mph IAS per 1 mph wind. Max demonstrated crosswind **17 mph**. Dive brakes = path control; pitch = speed. Flare with brakes open ~2–5 ft at ~43–47 mph.\n\n**If no crosswind:** crosswind knowledge oral.",
+  "setup_and_safety": "- Stabilized final; bank ≤45° to final (pattern standard).\n- Intervene: low energy / high sink with brakes open in unsafe band (2-33: 38–45 mph with brakes open called unsafe in GFM); wing drop in crosswind—take controls.",
+  "teaching_sequence": "1. Explain pitch/path split.\n2. Demonstrate aim-point / brake relationship on whiteboard.\n3. Crosswind: crab vs wing-low as taught for 2-33 (GFM: crab then align).\n4. Student teaches a full final including stop-point planning.",
+  "common_errors": [
+    {
+      "cue": "Fast and floating past point",
+      "cause": "Extra speed “for safety” without plan",
+      "correction": "Set target IAS; use brakes to hold aim point"
+    },
+    {
+      "cue": "Slow, high sink, firm landing",
+      "cause": "Brakes open + low IAS",
+      "correction": "Restore approach speed first; then path"
+    },
+    {
+      "cue": "Dives at point, brakes closed",
+      "cause": "Path control with pitch",
+      "correction": "Raise nose to speed; open brakes for path"
+    },
+    {
+      "cue": "Hard braking / nose-over risk",
+      "cause": "Late realization about stop point",
+      "correction": "Plan stop early; light-to-medium brake"
+    }
+  ],
+  "teaching_aid": "Aim-point diagram; 2-33 speed card.",
+  "understanding_check": "“Your aim point is short and you’re fast—what do you change first, pitch or dive brakes?”",
+  "references": [
+    "GFH Ch. 7 Normal Approach & Landing / Crosswind (~7-33 to 7-37)",
+    "2-33 GFM; FLF 2-33 supplement landing section",
+    "FLF commercial study guide Landings Q (note: guide’s ±5 / 100 ft reflects commercial; private differs as above)",
+    "PTS: FAA-S-8081-8C VII.R; Private IV.Q; Commercial landing task"
+  ]
+}

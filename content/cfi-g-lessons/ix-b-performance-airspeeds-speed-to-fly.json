@@ -1,0 +1,38 @@
+{
+  "id": "ix-b-performance-airspeeds-speed-to-fly",
+  "area": "IX",
+  "area_order": 9,
+  "area_title": "Performance Airspeeds",
+  "task": "B",
+  "pts_task": "FAA-S-8081-8C Area IX Task B",
+  "title": "Performance Airspeeds — Speed-to-Fly",
+  "instructor_affirmation": "I teach speed-to-fly as a decision—not a single magic number stamped on the panel.",
+  "student_objective": "Determine an appropriate speed-to-fly for a given situation and maintain it within tolerance.",
+  "objective_and_completion_standard": "**Private & Commercial PTS:** determine speed-to-fly for the situation; maintain **±5 knots**.\n\nTeach factors: sink between thermals → faster than best L/D; expected next climb (MacCready); headwind → faster for distance; tailwind → slower but not below min sink; weight/ballast shifts polar.\n\n**2-33 note:** No MacCready ring in GFM. Use: min sink in lift; best glide (~45 solo / 50 dual mph for published 23:1) in still air; GFM headwind example adds wind to best-glide for penetration. Digitised polar peak dual L/D ≈22.2 at 54 mph (FLF polar JSON)—**if quoting L/D, prefer GFM statement vs measured polar and flag the difference.**",
+  "setup_and_safety": "- Give a concrete scenario (e.g., 3 kt sink, next thermal expected weak/strong).\n- Intervene if student pushes toward Vne unnecessarily.",
+  "teaching_sequence": "1. Polar tangent constructions (sink / headwind).\n2. Student computes/selects a speed for your scenario and flies/holds it.\n3. Contrast “pretty vario” vs correct cruise decision.",
+  "common_errors": [
+    {
+      "cue": "One speed for every day",
+      "cause": "No decision framework",
+      "correction": "Force a scenario change mid-lesson"
+    },
+    {
+      "cue": "MacCready set too high, arrives low",
+      "cause": "Optimistic climb assumption",
+      "correction": "Set ring to achievable climb; leave margin"
+    },
+    {
+      "cue": "Chases vario with large pitch",
+      "cause": "Overcontrolling",
+      "correction": "Small pitch; average the airmass"
+    }
+  ],
+  "teaching_aid": "Polar sketch; optional MacCready ring photo; 2-33 speed card for practical substitutes.",
+  "understanding_check": "“Between thermals you’re in sink and the next climb looks strong—do you fly faster or slower than best glide, and why?”",
+  "references": [
+    "GFH Ch. 5 speed-to-fly / polar (~5-11 to 5-13); Ch. 4 instruments (MacCready)",
+    "FLF polar JSON; 2-33 supplement speed-to-fly discussion; commercial study guide V.B",
+    "PTS: FAA-S-8081-8C IX.B; Private V.B; Commercial V.B"
+  ]
+}

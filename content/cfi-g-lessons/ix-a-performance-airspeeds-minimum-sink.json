@@ -1,0 +1,38 @@
+{
+  "id": "ix-a-performance-airspeeds-minimum-sink",
+  "area": "IX",
+  "area_order": 9,
+  "area_title": "Performance Airspeeds",
+  "task": "A",
+  "pts_task": "FAA-S-8081-8C Area IX Task A",
+  "title": "Performance Airspeeds — Minimum Sink",
+  "instructor_affirmation": "I point to the polar peak—minimum sink is a speed you choose on purpose when lift is paying you.",
+  "student_objective": "Determine minimum-sink airspeed for the situation and maintain it within tolerance.",
+  "objective_and_completion_standard": "**Private & Commercial PTS:** determine min-sink for the situation and maintain **±5 knots**.\n\n**Aerodynamics:** min sink is slower than best L/D; used in lift to minimize descent rate. Weight/bank raise the speed. Ballast shifts polar.\n\n**2-33 (GFM):** solo ~38 mph (2.6 fps); dual ~42 mph (3.1 fps); 1,080 lb ~44 mph. Thermal spiraling speeds slightly above (solo 39 / dual 43 mph).",
+  "setup_and_safety": "- Smooth air preferred for precise hold; add margin in turbulence.\n- Intervene near buffet if student over-slows.",
+  "teaching_sequence": "1. Show polar: peak sink vs tangent best L/D.\n2. Student picks today’s weight column from speed card.\n3. Hold speed ±5 kt equivalent (~±6 mph) while describing vario behavior.",
+  "common_errors": [
+    {
+      "cue": "Flies best glide in weak lift calling it min sink",
+      "cause": "Concept mix-up",
+      "correction": "Return to polar; mark both points"
+    },
+    {
+      "cue": "Speed wanders while staring at vario",
+      "cause": "Chase instrument",
+      "correction": "Trim to speed; glance vario; small pitch only"
+    },
+    {
+      "cue": "Wrong weight’s speed",
+      "cause": "Used solo numbers dual",
+      "correction": "Check loading; reselect from GFM table"
+    }
+  ],
+  "teaching_aid": "2-33 polar (`sgs-233-polar.json` / GFM performance curves) + speed card.",
+  "understanding_check": "“Dual 2-33 in a weak thermal—what speed and why isn’t it 50 mph?”",
+  "references": [
+    "GFH Ch. 5 Glider Performance (polar, min sink ~Figs 5-11+)",
+    "2-33 GFM performance; FLF 2-33 supplement speed card; commercial study guide V.A",
+    "PTS: FAA-S-8081-8C IX.A; Private V.A; Commercial V.A"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "xii-c-spins-entry-recognition-and-recovery",
+  "area": "XII",
+  "area_order": 12,
+  "area_title": "Slow Flight, Stalls, and Spins",
+  "task": "C",
+  "pts_task": "FAA-S-8081-8C Area XII Task C",
+  "title": "Spins — Entry, Recognition, and Recovery",
+  "instructor_affirmation": "I only spin airplanes approved for it—and I recover by the book before I talk about anything else.",
+  "student_objective": "Teach spin aerodynamics, approval status, unintentional-spin avoidance, and intentional spin entry/recovery—or present a certified logbook record of instructional spin competency if the evaluator accepts it in lieu of flight.",
+  "objective_and_completion_standard": "**CFI-G XII.C NOTE:** Evaluator may accept a logbook record attesting instructional competency in spin entries, spins, and recoveries, certified by the instructing CFI, in lieu of this task.\n\nTeach: spin aerodynamics; airworthiness category/type certificate approval; weight/CG/coordination effects; unintentional spin situations; imminent recovery; intentional entry altitude; maintaining spin; orientation; recovery altitude; student anxiety.\n\n**2-33:** Utility category—aerobatic maneuvers **except spins** are prohibited → **spins are an approved maneuver** on type. Still use GFM recovery and limitations; confirm this serial’s manual.\n\n**Recovery (typical PARE-style teaching; confirm GFM):** power N/A → ailerons neutral → full opposite rudder → stick forward to break stall → neutralize rudder after rotation stops → smooth pullout within speeds.\n\n**Completion:** Instructional competence; flight demo unless logbook alternative accepted. (CFI-G XII.C.)",
+  "setup_and_safety": "- High altitude; approved glider; parachutes as required by ops/GFM/regulation for the flight.\n- Hard deck for recovery start/completion per instructor SOP (PTS emphasizes minimum recovery altitude awareness).\n- Intervene immediately on incorrect recovery or spiral misidentified as spin.",
+  "teaching_sequence": "1. Spin vs spiral discrimination.\n2. Incipient vs developed (GFH Ch. 8 phases).\n3. Entry only after clearing + altitude call.\n4. Anxiety: brief what student will feel; positive transfer from prior stall work.",
+  "common_errors": [
+    {
+      "cue": "Attempts spin in non-approved glider",
+      "cause": "Assumption",
+      "correction": "Check TCDS/GFM first—never demonstrate illegally"
+    },
+    {
+      "cue": "Misidentifies spiral as spin",
+      "cause": "High IAS ignored",
+      "correction": "Check ASI: high → spiral recovery"
+    },
+    {
+      "cue": "Ailerons used in spin",
+      "cause": "Incorrect technique",
+      "correction": "Neutral ailerons until recovered"
+    },
+    {
+      "cue": "High-speed pullout",
+      "cause": "Panic",
+      "correction": "Smooth pull within Va/Vne"
+    },
+    {
+      "cue": "Disorientation",
+      "cause": "Lack of outside/instrument plan",
+      "correction": "Pick a horizon reference; verbalize count of turns"
+    }
+  ],
+  "teaching_aid": "Spin-vs-spiral card; GFM spin page; AC 61-67 highlights.",
+  "understanding_check": "“Is the 2-33 approved for spins? Teach recovery as a demonstration lesson in 60 seconds.”",
+  "references": [
+    "GFH Ch. 3 Spins; Ch. 8 Spins (~8-10 to 8-12); AC 61-67; 14 CFR part 23 / TCDS G2EA",
+    "2-33 GFM / FLF 2-33 supplement (utility/spin approval note)",
+    "CFI-G question bank topics `cfi_stalls` / performance maneuvers in `content/cfi-g-import`",
+    "PTS: FAA-S-8081-8C XII.C"
+  ]
+}
