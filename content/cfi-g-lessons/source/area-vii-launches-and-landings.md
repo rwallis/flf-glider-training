@@ -282,20 +282,22 @@ The student will:
 
 - Tow pilot briefed and willing; clear of pattern/thermals crowded with traffic.
 - Limits: avoid huge side loads on towplane; abort to high tow if position unstable.
-- Intervene: diving at towplane, excessive lateral offset, or student task-saturated—take controls, return high tow.
+- Transition high↔low smoothly—aggressive pitch can bow the rope (GFH Slack Line).
+- Intervene: diving at towplane, excessive lateral offset, growing rope bow, or student task-saturated—take controls, return high tow.
 
 ### 3. Teaching sequence
 
-1. **Explain:** Purpose (wake awareness + precise tow control).
+1. **Explain:** Purpose (wake awareness + precise tow control); smooth high↔low transitions to avoid rope bows.
 2. **Demonstrate:** Draw the box; walk it with models.
-3. **Feel:** Wake bump on vertical legs; tension cue on lateral legs.
+3. **Feel:** Wake bump on vertical legs; tension cue on lateral legs; bow risk if high↔low is abrupt.
 4. **Practice:** Student teaches the box step-by-step; then “common error” quiz.
 
 ### 4. Common errors
 
 | Cue you notice | Likely cause | Correction you coach |
 | --- | --- | --- |
-| Huge box / big side load | Overcontrolling / “more room” myth | Shrink the rectangle; small inputs |
+| Huge box / big side load | Overcontrolling / making the box too big | Shrink the rectangle; small inputs |
+| Slack/bow forming in tow rope | Aggressive high↔low transition (glider overruns) | Smooth slow pitch; spoilers as needed; recover gently—no snap (GFH Slack Line) |
 | Dives at towplane on descent leg | Pitch to “get down fast” | Gentle descent, wings level through wake |
 | Abrupt corners create slack | Hurried reposition | Smooth rates; pause to stabilize each side |
 | Starts in the pattern | Poor planning | Delay maneuver; relocate away from pattern |
@@ -308,7 +310,7 @@ The student will:
 
 ### 6. References
 
-- GFH Ch. 7 Boxing the Wake (~7-15)
+- GFH Ch. 7 Boxing the Wake (~7-15); Slack Line (~7-14); Ch. 8 Slack Line
 - AIH Ch. 7
 - FLF commercial study guide Aerotow E
 - PTS: FAA-S-8081-8C VII.E; Private FAA-S-8081-22A IV.E
