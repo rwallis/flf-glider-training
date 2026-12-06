@@ -6,7 +6,7 @@
   "task": "F",
   "pts_task": "FAA-S-8081-8C Area VII Task F",
   "title": "Aerotow — Tow Release",
-  "instructor_affirmation": "I clear both ways, release with a working rope, and turn only after I see the rope leave.",
+  "instructor_affirmation": "I clear both ways, release with the rope under normal tension, and turn only after I see the rope leave.",
   "student_objective": "Release with normal towline tension after clearing, confirm rope departure, and make the proper clearing turn.",
   "objective_and_completion_standard": "The student will:\n\n- Clear in the direction the glider will turn and the direction the towplane will turn.\n- Release with normal tension (not slack); watch rope leave the hook.\n- Execute level/climbing clearing turn (commonly right—follow local/towplane convention); scan for traffic in thermal/pattern.\n- Know when immediate release is required (unsafe tow, loss of towplane, etc.).\n\n**Completion:** Tensioned release; confirmed separation; proper turn; no release into nearby traffic. (CFI-G VII.F; Private PTS IV.F.)",
   "setup_and_safety": "- Stable high tow; planned release area clear.\n- Intervene: student releases on slack, turns into towplane, or fails to confirm rope gone—take controls if still attached or conflict imminent.",
