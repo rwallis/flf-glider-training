@@ -333,7 +333,7 @@ The student will:
 
 ## Aerotow — Tow Release
 
-> **Affirmation:** I clear both ways, release with a working rope, and turn only after I see the rope leave.
+> **Affirmation:** I clear both ways, release with the rope under normal tension, and turn only after I see the rope leave.
 
 **Student objective:** Release with normal towline tension after clearing, confirm rope departure, and make the proper clearing turn.
 
