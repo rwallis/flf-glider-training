@@ -4050,10 +4050,10 @@
     },
     {
       "card_id": "cfi_g_bank_552",
-      "summary": "Auto launch pitch limits (classic bank): do not exceed about 15° at 50 ft, 30° at 100 ft, and 45° at 200 ft. Progressive pitch protects against early rope break / whip-stall.",
+      "summary": "Ground-launch pitch guide from the Soaring Flight Manual (p. 13-9): do not exceed about 15° at 50 ft, 30° at 100 ft, and 45° at 200 ft AGL. Progressive pitch protects against an early rope break / whip-stall. GFH Ch. 7 gives no per-height angles — optimum climb pitch is established by about 200 ft AGL; Fig. 7-22 winch 30°/60°/70° are winch-operator elevation angles, not pilot pitch.",
       "links": [
         {
-          "label": "Glider Flying Handbook — Auto / Winch Launch",
+          "label": "Glider Flying Handbook Ch. 7 — ground launch (no per-height pitch table; see Soaring Flight Manual p. 13-9 for 15°/30°/45° guide)",
           "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_ch07.pdf"
         }
       ]
@@ -10510,19 +10510,11 @@
     },
     {
       "card_id": "commercial_written_301",
-      "summary": "Use the linked references to deepen the “why,” not just memorize the letter. Commercial written items often turn on a nearby rule or a look-alike definition.",
+      "summary": "Ground-launch pitch guide from the Soaring Flight Manual (p. 13-9): do not exceed about 15° at 50 ft, 30° at 100 ft, and 45° at 200 ft AGL. Progressive pitch protects against an early rope break / whip-stall. GFH Ch. 7 gives no per-height angles — optimum climb pitch is established by about 200 ft AGL; Fig. 7-22 winch 30°/60°/70° are winch-operator elevation angles, not pilot pitch.",
       "links": [
         {
-          "label": "14 CFR Part 91 — General Operating Rules",
-          "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91"
-        },
-        {
-          "label": "49 CFR Part 830 — NTSB Notification and Reporting",
-          "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-VIII/part-830"
-        },
-        {
-          "label": "Glider Flying Handbook",
-          "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook"
+          "label": "Glider Flying Handbook Ch. 7 — ground launch (no per-height pitch table; see Soaring Flight Manual p. 13-9 for 15°/30°/45° guide)",
+          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_ch07.pdf"
         }
       ]
     },
