@@ -186,6 +186,64 @@ CREATE INDEX IF NOT EXISTS glider_class_enrollments_user_idx
   ON glider_class_enrollments (user_key);
 `;
 
+const LESSON_PROGRESS_SQL = `
+CREATE TABLE IF NOT EXISTS glider_lesson_progress (
+  id BIGSERIAL PRIMARY KEY,
+  user_key TEXT NOT NULL,
+  lesson_id TEXT NOT NULL,
+  status TEXT NOT NULL DEFAULT 'not_started',
+  completed_at TIMESTAMPTZ,
+  updated_by TEXT NOT NULL DEFAULT '',
+  updated_by_name TEXT NOT NULL DEFAULT '',
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  UNIQUE (user_key, lesson_id)
+);
+
+CREATE INDEX IF NOT EXISTS glider_lesson_progress_user_idx
+  ON glider_lesson_progress (user_key);
+
+CREATE INDEX IF NOT EXISTS glider_lesson_progress_lesson_idx
+  ON glider_lesson_progress (lesson_id);
+
+CREATE TABLE IF NOT EXISTS glider_lesson_progress_history (
+  id BIGSERIAL PRIMARY KEY,
+  progress_id BIGINT NOT NULL REFERENCES glider_lesson_progress(id) ON DELETE CASCADE,
+  user_key TEXT NOT NULL,
+  lesson_id TEXT NOT NULL,
+  status TEXT NOT NULL,
+  previous_status TEXT,
+  changed_by TEXT NOT NULL DEFAULT '',
+  changed_by_name TEXT NOT NULL DEFAULT '',
+  completed_at TIMESTAMPTZ,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE INDEX IF NOT EXISTS glider_lesson_progress_history_progress_idx
+  ON glider_lesson_progress_history (progress_id, created_at DESC);
+
+CREATE INDEX IF NOT EXISTS glider_lesson_progress_history_user_lesson_idx
+  ON glider_lesson_progress_history (user_key, lesson_id, created_at DESC);
+
+CREATE TABLE IF NOT EXISTS glider_lesson_notes (
+  id BIGSERIAL PRIMARY KEY,
+  progress_id BIGINT REFERENCES glider_lesson_progress(id) ON DELETE SET NULL,
+  user_key TEXT NOT NULL,
+  lesson_id TEXT NOT NULL,
+  author_key TEXT NOT NULL,
+  author_name TEXT NOT NULL DEFAULT '',
+  author_role TEXT NOT NULL,
+  body TEXT NOT NULL,
+  shared_with_student BOOLEAN NOT NULL DEFAULT FALSE,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE INDEX IF NOT EXISTS glider_lesson_notes_user_lesson_idx
+  ON glider_lesson_notes (user_key, lesson_id, created_at DESC);
+
+CREATE INDEX IF NOT EXISTS glider_lesson_notes_progress_idx
+  ON glider_lesson_notes (progress_id, created_at DESC);
+`;
+
 const WEEKLY_QUIZ_SQL = `
 CREATE TABLE IF NOT EXISTS glider_weekly_quizzes (
   week_start DATE PRIMARY KEY,
@@ -304,6 +362,7 @@ export async function ensureGliderSchema(db) {
   await db.query(CARD_FLAGS_SQL);
   await db.query(SCHEDULED_CLASSES_SQL);
   await db.query(WEEKLY_QUIZ_SQL);
+  await db.query(LESSON_PROGRESS_SQL);
   return true;
 }
 

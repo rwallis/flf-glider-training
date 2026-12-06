@@ -1,5 +1,11 @@
 import { resolveIsAdmin, resolveUserKey } from './auth/middleware.js';
 import { getSessionUser } from './auth/session.js';
+import {
+  LESSON_DONE_AGING_DAYS,
+  LESSON_STATUSES,
+  areaProgressCounts,
+  isValidUserKey
+} from './lessonProgress.js';
 import { getLessonPlan, listLessonPlanSummaries } from './lessonPlans.js';
 import {
   nextProgress,
@@ -27,6 +33,39 @@ function requireAdmin(req, res, config) {
     return false;
   }
   return true;
+}
+
+function actorIdentity(req, config) {
+  const userKey = resolveUserKey(req, config);
+  const sessionUser = getSessionUser(req);
+  return {
+    userKey,
+    name: sessionUser?.name || sessionUser?.email || userKey || '',
+    isInstructor: resolveIsAdmin(req, config)
+  };
+}
+
+/** Resolve which student's lesson progress the caller may view/edit. */
+function resolveLessonProgressTarget(req, res, config) {
+  const actor = actorIdentity(req, config);
+  if (!actor.userKey) {
+    res.status(401).json({ error: 'Authentication required' });
+    return null;
+  }
+  const requested = String(req.query.user_key || req.query.user || req.body?.user_key || req.body?.userKey || '')
+    .trim();
+  if (!requested || requested === actor.userKey) {
+    return { ...actor, targetUserKey: actor.userKey };
+  }
+  if (!actor.isInstructor) {
+    res.status(403).json({ error: 'Students can only access their own lesson progress' });
+    return null;
+  }
+  if (!isValidUserKey(requested)) {
+    res.status(400).json({ error: 'invalid user_key' });
+    return null;
+  }
+  return { ...actor, targetUserKey: requested };
 }
 
 /** Bank / source question number for QA ordering (commercial_written_042 → 42). */
@@ -70,6 +109,139 @@ export function registerGliderApi(app, { store, config }) {
       res.json({ lesson });
     } catch (error) {
       res.status(500).json({ error: error.message || String(error) });
+    }
+  });
+
+  // --- Per-student lesson progress (instructors = is_admin) ---
+
+  app.get('/api/lesson-progress/students', async (req, res) => {
+    try {
+      if (!requireAdmin(req, res, config)) return;
+      const students = await store.listLessonStudents();
+      res.json({ students });
+    } catch (error) {
+      const status = Number(error?.status) || 500;
+      res.status(status).json({ error: error.message || String(error) });
+    }
+  });
+
+  app.get('/api/lesson-progress', async (req, res) => {
+    try {
+      const target = resolveLessonProgressTarget(req, res, config);
+      if (!target) return;
+      const progress = await store.listLessonProgressForUser(target.targetUserKey);
+      const index = await listLessonPlanSummaries();
+      const areas = areaProgressCounts(index.lessons || [], progress);
+      res.json({
+        user_key: target.targetUserKey,
+        is_instructor_view: target.isInstructor,
+        aging_days: LESSON_DONE_AGING_DAYS,
+        statuses: LESSON_STATUSES,
+        progress,
+        areas
+      });
+    } catch (error) {
+      const status = Number(error?.status) || 500;
+      res.status(status).json({ error: error.message || String(error) });
+    }
+  });
+
+  app.get('/api/lesson-progress/:lessonId', async (req, res) => {
+    try {
+      const target = resolveLessonProgressTarget(req, res, config);
+      if (!target) return;
+      const lesson = await getLessonPlan(req.params.lessonId);
+      if (!lesson) {
+        res.status(404).json({ error: 'lesson not found' });
+        return;
+      }
+      const detail = await store.getLessonProgress(target.targetUserKey, req.params.lessonId, {
+        isInstructor: target.isInstructor
+      });
+      res.json({
+        user_key: target.targetUserKey,
+        is_instructor_view: target.isInstructor,
+        aging_days: LESSON_DONE_AGING_DAYS,
+        lesson: { id: lesson.id, title: lesson.title, area: lesson.area, task: lesson.task },
+        ...detail
+      });
+    } catch (error) {
+      const status = Number(error?.status) || 500;
+      res.status(status).json({ error: error.message || String(error) });
+    }
+  });
+
+  app.put('/api/lesson-progress/:lessonId', async (req, res) => {
+    try {
+      if (!requireAdmin(req, res, config)) return;
+      const target = resolveLessonProgressTarget(req, res, config);
+      if (!target) return;
+      const lesson = await getLessonPlan(req.params.lessonId);
+      if (!lesson) {
+        res.status(404).json({ error: 'lesson not found' });
+        return;
+      }
+      const actor = actorIdentity(req, config);
+      const progress = await store.setLessonProgressStatus(
+        target.targetUserKey,
+        req.params.lessonId,
+        req.body?.status,
+        { actorKey: actor.userKey, actorName: actor.name }
+      );
+      const detail = await store.getLessonProgress(target.targetUserKey, req.params.lessonId, {
+        isInstructor: true
+      });
+      res.json({ ok: true, progress, notes: detail.notes, history: detail.history });
+    } catch (error) {
+      const status = Number(error?.status) || 500;
+      res.status(status).json({ error: error.message || String(error) });
+    }
+  });
+
+  app.post('/api/lesson-progress/:lessonId/notes', async (req, res) => {
+    try {
+      const target = resolveLessonProgressTarget(req, res, config);
+      if (!target) return;
+      const lesson = await getLessonPlan(req.params.lessonId);
+      if (!lesson) {
+        res.status(404).json({ error: 'lesson not found' });
+        return;
+      }
+      const actor = actorIdentity(req, config);
+      const authorRole = actor.isInstructor ? 'instructor' : 'student';
+      if (!actor.isInstructor && target.targetUserKey !== actor.userKey) {
+        res.status(403).json({ error: 'Students can only add notes on their own lessons' });
+        return;
+      }
+      const note = await store.addLessonNote(target.targetUserKey, req.params.lessonId, {
+        authorKey: actor.userKey,
+        authorName: actor.name,
+        authorRole,
+        body: req.body?.body ?? req.body?.note,
+        sharedWithStudent: Boolean(req.body?.shared_with_student ?? req.body?.sharedWithStudent)
+      });
+      res.status(201).json({ ok: true, note });
+    } catch (error) {
+      const status = Number(error?.status) || 500;
+      res.status(status).json({ error: error.message || String(error) });
+    }
+  });
+
+  app.patch('/api/lesson-progress/notes/:noteId', async (req, res) => {
+    try {
+      if (!requireAdmin(req, res, config)) return;
+      const shared = Boolean(req.body?.shared_with_student ?? req.body?.sharedWithStudent);
+      const note = await store.setLessonNoteShared(req.params.noteId, shared, {
+        actorIsInstructor: true
+      });
+      if (!note) {
+        res.status(404).json({ error: 'note not found' });
+        return;
+      }
+      res.json({ ok: true, note });
+    } catch (error) {
+      const status = Number(error?.status) || 500;
+      res.status(status).json({ error: error.message || String(error) });
     }
   });
 

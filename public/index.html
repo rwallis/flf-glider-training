@@ -958,11 +958,213 @@
       color: transparent;
       margin-top: 2px;
     }
-    .lesson-row.is-studied .lesson-check {
+    .lesson-row.is-studied .lesson-check,
+    .lesson-row.is-done .lesson-check {
       border-color: var(--grass);
       background: #e8f5e9;
       color: var(--grass);
       font-weight: 800;
+    }
+    .lesson-row.is-in-progress .lesson-check {
+      border-color: #c4841d;
+      background: linear-gradient(90deg, #f0b429 50%, #fff 50%);
+      color: transparent;
+    }
+    .lesson-row .lesson-status-label {
+      flex: 0 0 auto;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #8a5a00;
+      margin-top: 4px;
+    }
+    .lesson-row.is-aged {
+      border-color: #e0a454;
+      background: #fff8ee;
+    }
+    .lesson-row .lesson-aged-flag {
+      flex: 0 0 auto;
+      font-size: 0.68rem;
+      font-weight: 800;
+      color: #7a4b00;
+      background: #ffe6bf;
+      border-radius: 8px;
+      padding: 3px 6px;
+      margin-top: 2px;
+    }
+    .lesson-student-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin: 8px 0 12px;
+      padding: 10px 12px;
+      background: #E8F2F8;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+    }
+    .lesson-student-bar label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--sky-deep);
+    }
+    .lesson-student-bar select {
+      flex: 1 1 160px;
+      min-width: 140px;
+      padding: 8px 10px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      font-size: 0.95rem;
+      background: #fff;
+    }
+    .lesson-area-counts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 0 0 10px;
+    }
+    .lesson-area-count {
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: var(--sky-deep);
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 4px 10px;
+    }
+    .lesson-status-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 0 0 10px;
+    }
+    .lesson-status-pills button {
+      font-size: 0.82rem;
+      padding: 8px 12px;
+    }
+    .lesson-status-pills button.active-not-started {
+      background: #E8F2F8;
+      color: var(--sky-deep);
+      box-shadow: inset 0 0 0 2px var(--sky-deep);
+    }
+    .lesson-status-pills button.active-in-progress {
+      background: #fff4e5;
+      color: #7a4b00;
+      box-shadow: inset 0 0 0 2px #c4841d;
+    }
+    .lesson-status-pills button.active-done {
+      background: var(--grass);
+      box-shadow: inset 0 0 0 2px #1b5e20;
+    }
+    .lesson-done-meta {
+      margin: 0 0 12px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .lesson-done-meta.aged {
+      color: #7a4b00;
+      font-weight: 700;
+    }
+    .lesson-progress-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 10px;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+    .lesson-progress-badge .lesson-check {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 2px solid var(--line);
+      display: grid;
+      place-items: center;
+      font-size: 0.75rem;
+      color: transparent;
+    }
+    .lesson-progress-badge.is-done .lesson-check {
+      border-color: var(--grass);
+      background: #e8f5e9;
+      color: var(--grass);
+      font-weight: 800;
+    }
+    .lesson-progress-badge.is-in-progress .lesson-check {
+      border-color: #c4841d;
+      background: linear-gradient(90deg, #f0b429 50%, #fff 50%);
+    }
+    .lesson-notes {
+      margin: 16px 0 8px;
+      display: grid;
+      gap: 10px;
+    }
+    .lesson-notes h3 {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--sky-deep);
+    }
+    .lesson-note {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 10px 12px;
+    }
+    .lesson-note.student-entry {
+      border-left: 4px solid var(--sky);
+    }
+    .lesson-note.instructor-entry {
+      border-left: 4px solid var(--grass);
+    }
+    .lesson-note .note-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 10px;
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .lesson-note .note-role {
+      font-weight: 800;
+      color: var(--sky-deep);
+    }
+    .lesson-note .note-body {
+      white-space: pre-wrap;
+      font-size: 0.92rem;
+    }
+    .lesson-note-form textarea {
+      width: 100%;
+      min-height: 72px;
+      padding: 10px 12px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      font: inherit;
+      resize: vertical;
+    }
+    .lesson-note-form .row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-top: 8px;
+    }
+    .lesson-note-form label.share {
+      display: inline-flex;
+      gap: 6px;
+      align-items: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .lesson-history {
+      margin-top: 14px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .lesson-history details summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--sky-deep);
+    }
+    .lesson-history li {
+      margin: 4px 0;
     }
     .lesson-row .lesson-code {
       flex: 0 0 auto;
@@ -2230,7 +2432,15 @@
         index: null,
         selectedId: null,
         detail: null,
-        studied: {}
+        progress: {},
+        areas: [],
+        students: [],
+        selectedStudentKey: null,
+        detailBundle: null,
+        noteDraft: '',
+        shareDraft: false,
+        statusSaving: false,
+        noteSaving: false
       },
       imports: [],
       admin: {
@@ -2396,41 +2606,101 @@
         .join('');
     }
 
-    const LESSON_STUDIED_KEY = 'flf-lesson-studied-v1';
-
-    function loadLessonStudied() {
-      try {
-        const raw = localStorage.getItem(LESSON_STUDIED_KEY);
-        const parsed = raw ? JSON.parse(raw) : {};
-        return parsed && typeof parsed === 'object' ? parsed : {};
-      } catch {
-        return {};
-      }
-    }
-
-    function saveLessonStudied(map) {
-      try {
-        localStorage.setItem(LESSON_STUDIED_KEY, JSON.stringify(map || {}));
-      } catch (_) {
-        /* ignore quota */
-      }
-    }
-
-    function isLessonStudied(id) {
-      return Boolean(state.lessons.studied?.[id]);
-    }
-
-    function toggleLessonStudied(id) {
-      if (!id) return;
-      const next = { ...(state.lessons.studied || {}) };
-      if (next[id]) delete next[id];
-      else next[id] = true;
-      state.lessons.studied = next;
-      saveLessonStudied(next);
-    }
-
     function isAdminUser() {
       return Boolean(state.isAdmin);
+    }
+
+    function lessonProgressTargetKey() {
+      if (isAdminUser() && state.lessons.selectedStudentKey) {
+        return state.lessons.selectedStudentKey;
+      }
+      return state.user?.userKey || null;
+    }
+
+    function lessonProgressQuery() {
+      const target = lessonProgressTargetKey();
+      const selfKey = state.user?.userKey || null;
+      if (isAdminUser() && target && selfKey && target !== selfKey) {
+        return '?user_key=' + encodeURIComponent(target);
+      }
+      return '';
+    }
+
+    function lessonStatusFor(id) {
+      const row = state.lessons.progress?.[id];
+      return row?.status || 'not_started';
+    }
+
+    function lessonProgressRow(id) {
+      return state.lessons.progress?.[id] || null;
+    }
+
+    function lessonStatusClass(status) {
+      if (status === 'done') return 'is-done is-studied';
+      if (status === 'in_progress') return 'is-in-progress';
+      return '';
+    }
+
+    function lessonCheckMarkup(status) {
+      if (status === 'done') return '✓';
+      return '';
+    }
+
+    function formatLessonNoteWhen(iso) {
+      if (!iso) return '';
+      try {
+        return new Intl.DateTimeFormat('en-US', {
+          timeZone: 'America/Chicago',
+          dateStyle: 'medium',
+          timeStyle: 'short'
+        }).format(new Date(iso));
+      } catch {
+        return String(iso);
+      }
+    }
+
+    async function loadLessonStudents() {
+      if (!isAdminUser()) {
+        state.lessons.students = [];
+        return;
+      }
+      try {
+        const data = await api('/api/lesson-progress/students');
+        state.lessons.students = data.students || [];
+        if (!state.lessons.selectedStudentKey && state.lessons.students.length) {
+          state.lessons.selectedStudentKey = state.lessons.students[0].user_key;
+        }
+      } catch (err) {
+        state.lessons.students = [];
+        console.warn('lesson students', err);
+      }
+    }
+
+    async function loadLessonProgressMap() {
+      const q = lessonProgressQuery();
+      // Instructors with no student selected yet still load their own map as empty fallback.
+      try {
+        const data = await api('/api/lesson-progress' + q);
+        state.lessons.progress = data.progress || {};
+        state.lessons.areas = data.areas || [];
+      } catch (err) {
+        state.lessons.progress = {};
+        state.lessons.areas = [];
+        throw err;
+      }
+    }
+
+    async function loadLessonProgressDetail(lessonId) {
+      const q = lessonProgressQuery();
+      const data = await api('/api/lesson-progress/' + encodeURIComponent(lessonId) + q);
+      state.lessons.detailBundle = data;
+      if (data.progress) {
+        state.lessons.progress = {
+          ...(state.lessons.progress || {}),
+          [lessonId]: data.progress
+        };
+      }
+      return data;
     }
 
     function canSeeClassesFeature() {
@@ -2934,9 +3204,6 @@
       try {
         const data = await api('/api/lesson-plans');
         state.lessons.index = data;
-        if (!state.lessons.studied || !Object.keys(state.lessons.studied).length) {
-          state.lessons.studied = loadLessonStudied();
-        }
         return data;
       } catch (err) {
         state.lessons.error = err.message || 'Failed to load lesson plans';
@@ -2950,11 +3217,13 @@
       state.view = 'lessons';
       state.lessons.selectedId = null;
       state.lessons.detail = null;
+      state.lessons.detailBundle = null;
       state.lessons.filter = state.lessons.filter || '';
-      state.lessons.studied = loadLessonStudied();
       render();
       try {
         await loadLessonPlansIndex();
+        await loadLessonStudents();
+        await loadLessonProgressMap();
       } catch (_) {
         /* error stored on state */
       }
@@ -2965,17 +3234,96 @@
       if (!id) return;
       state.lessons.selectedId = id;
       state.lessons.detail = null;
+      state.lessons.detailBundle = null;
+      state.lessons.noteDraft = '';
+      state.lessons.shareDraft = false;
       state.lessons.loading = true;
       state.lessons.error = null;
       render();
       try {
         const data = await api('/api/lesson-plans/' + encodeURIComponent(id));
         state.lessons.detail = data.lesson;
+        await loadLessonProgressDetail(id);
       } catch (err) {
         state.lessons.error = err.message || 'Failed to load lesson';
       } finally {
         state.lessons.loading = false;
         render();
+      }
+    }
+
+    async function setLessonStatus(lessonId, status) {
+      if (!isAdminUser() || !lessonId) return;
+      state.lessons.statusSaving = true;
+      render();
+      try {
+        const q = lessonProgressQuery();
+        const body = { status };
+        const target = lessonProgressTargetKey();
+        if (target) body.user_key = target;
+        const data = await api('/api/lesson-progress/' + encodeURIComponent(lessonId) + q, {
+          method: 'PUT',
+          body: JSON.stringify(body)
+        });
+        state.lessons.progress = {
+          ...(state.lessons.progress || {}),
+          [lessonId]: data.progress
+        };
+        if (state.lessons.detailBundle) {
+          state.lessons.detailBundle.progress = data.progress;
+          state.lessons.detailBundle.notes = data.notes || state.lessons.detailBundle.notes;
+          state.lessons.detailBundle.history = data.history || state.lessons.detailBundle.history;
+        }
+        await loadLessonProgressMap();
+        toast('Lesson status updated');
+      } catch (err) {
+        toast(err.message || 'Could not update status');
+      } finally {
+        state.lessons.statusSaving = false;
+        render();
+      }
+    }
+
+    async function submitLessonNote(lessonId) {
+      const body = String(state.lessons.noteDraft || '').trim();
+      if (!body || !lessonId) return;
+      state.lessons.noteSaving = true;
+      render();
+      try {
+        const q = lessonProgressQuery();
+        const payload = { body };
+        const target = lessonProgressTargetKey();
+        if (isAdminUser() && target) payload.user_key = target;
+        if (isAdminUser()) payload.shared_with_student = Boolean(state.lessons.shareDraft);
+        await api('/api/lesson-progress/' + encodeURIComponent(lessonId) + '/notes' + q, {
+          method: 'POST',
+          body: JSON.stringify(payload)
+        });
+        state.lessons.noteDraft = '';
+        state.lessons.shareDraft = false;
+        await loadLessonProgressDetail(lessonId);
+        toast(isAdminUser() ? 'Note saved' : 'Reflection saved');
+      } catch (err) {
+        toast(err.message || 'Could not save note');
+      } finally {
+        state.lessons.noteSaving = false;
+        render();
+      }
+    }
+
+    async function toggleLessonNoteShare(noteId, shared) {
+      if (!isAdminUser() || !noteId) return;
+      try {
+        await api('/api/lesson-progress/notes/' + encodeURIComponent(noteId), {
+          method: 'PATCH',
+          body: JSON.stringify({ shared_with_student: Boolean(shared) })
+        });
+        if (state.lessons.selectedId) {
+          await loadLessonProgressDetail(state.lessons.selectedId);
+        }
+        render();
+      } catch (err) {
+        toast(err.message || 'Could not update share');
       }
     }
 
@@ -2999,8 +3347,72 @@
       });
     }
 
+    function renderLessonNotesBlock(lessonId) {
+      const bundle = state.lessons.detailBundle || {};
+      const notes = Array.isArray(bundle.notes) ? bundle.notes : [];
+      const history = Array.isArray(bundle.history) ? bundle.history : [];
+      const instructor = isAdminUser();
+      const noteItems = notes
+        .map((n) => {
+          const studentEntry = n.author_role === 'student';
+          const shareToggle = instructor && !studentEntry
+            ? `<label class="share"><input type="checkbox" data-lesson-note-share="${escapeHtml(String(n.id))}" ${n.shared_with_student ? 'checked' : ''}/> Share with student</label>`
+            : studentEntry
+              ? '<span class="note-role">Student entry</span>'
+              : n.shared_with_student
+                ? '<span>Shared with you</span>'
+                : '';
+          return `
+            <article class="lesson-note ${studentEntry ? 'student-entry' : 'instructor-entry'}">
+              <div class="note-meta">
+                <span class="note-role">${studentEntry ? 'Student' : 'Instructor'}</span>
+                <span>${escapeHtml(n.author_name || n.author_key || '')}</span>
+                <span>${escapeHtml(formatLessonNoteWhen(n.created_at))}</span>
+                ${shareToggle}
+              </div>
+              <div class="note-body">${escapeHtml(n.body || '')}</div>
+            </article>`;
+        })
+        .join('');
+      const historyItems = history
+        .map((h) => {
+          const label = ({ not_started: 'Not started', in_progress: 'In progress', done: 'Done' })[h.status] || h.status;
+          const prev = ({ not_started: 'Not started', in_progress: 'In progress', done: 'Done' })[h.previous_status] || h.previous_status || '—';
+          return `<li>${escapeHtml(formatLessonNoteWhen(h.created_at))} · ${escapeHtml(h.changed_by_name || h.changed_by || 'Instructor')}: ${escapeHtml(prev)} → ${escapeHtml(label)}</li>`;
+        })
+        .join('');
+      const formLabel = instructor ? 'Instructor note' : 'Your reflection or question';
+      const shareRow = instructor
+        ? `<label class="share"><input type="checkbox" id="lessonNoteShareDraft" ${state.lessons.shareDraft ? 'checked' : ''}/> Share with student</label>`
+        : '';
+      return `
+        <section class="lesson-notes">
+          <h3>Notes log</h3>
+          ${noteItems || '<div class="empty">No notes yet.</div>'}
+          <div class="lesson-note-form">
+            <label class="hint" for="lessonNoteDraft">${escapeHtml(formLabel)}</label>
+            <textarea id="lessonNoteDraft" placeholder="${instructor ? 'Teaching notes for this student…' : 'Questions or reflections…'}">${escapeHtml(state.lessons.noteDraft || '')}</textarea>
+            <div class="row">
+              ${shareRow}
+              <button type="button" data-lesson-note-submit="${escapeHtml(lessonId)}" ${state.lessons.noteSaving ? 'disabled' : ''}>
+                ${state.lessons.noteSaving ? 'Saving…' : 'Add entry'}
+              </button>
+            </div>
+          </div>
+          ${instructor && historyItems ? `
+          <div class="lesson-history">
+            <details>
+              <summary>Status history</summary>
+              <ul>${historyItems}</ul>
+            </details>
+          </div>` : ''}
+        </section>`;
+    }
+
     function renderLessonDetail(lesson) {
-      const studied = isLessonStudied(lesson.id);
+      const progress = state.lessons.detailBundle?.progress || lessonProgressRow(lesson.id) || { status: 'not_started' };
+      const status = progress.status || 'not_started';
+      const instructor = isAdminUser();
       const errors = Array.isArray(lesson.common_errors) ? lesson.common_errors : [];
       const errorCards = errors
         .map(
@@ -3025,15 +3437,29 @@
       const refs = (lesson.references || [])
         .map((r) => `<li>${escapeHtml(r)}</li>`)
         .join('');
+      const statusPills = instructor
+        ? `<div class="lesson-status-pills">
+            <button type="button" class="${status === 'not_started' ? 'active-not-started' : 'secondary'}" data-lesson-status="not_started" ${state.lessons.statusSaving ? 'disabled' : ''}>Not started</button>
+            <button type="button" class="${status === 'in_progress' ? 'active-in-progress' : 'secondary'}" data-lesson-status="in_progress" ${state.lessons.statusSaving ? 'disabled' : ''}>In progress</button>
+            <button type="button" class="${status === 'done' ? 'active-done' : 'secondary'}" data-lesson-status="done" ${state.lessons.statusSaving ? 'disabled' : ''}>Done</button>
+          </div>`
+        : '';
+      const statusLabel = status === 'done' ? 'Done' : status === 'in_progress' ? 'In progress' : 'Not started';
+      const doneMeta = status === 'done' && progress.done_label
+        ? `<p class="lesson-done-meta ${progress.aged ? 'aged' : ''}">${escapeHtml(progress.done_label)}${progress.aged && instructor ? ' · reopen recommended' : ''}</p>`
+        : '';
       return `
         <div class="lesson-toolbar">
           <button type="button" class="secondary" data-lesson-back>← All lessons</button>
-          <button type="button" class="${studied ? '' : 'secondary'}" data-lesson-studied="${escapeHtml(lesson.id)}">
-            ${studied ? '✓ Studied' : 'Mark studied'}
-          </button>
         </div>
         <p class="hint" style="margin:0 0 4px">Area ${escapeHtml(lesson.area)} Task ${escapeHtml(lesson.task)} · ${escapeHtml(lesson.area_title || '')}</p>
         <h2 style="margin:0 0 10px;font-size:1.15rem">${escapeHtml(lesson.title)}</h2>
+        <div class="lesson-progress-badge ${lessonStatusClass(status)}">
+          <span class="lesson-check" aria-hidden="true">${lessonCheckMarkup(status)}</span>
+          <span>${escapeHtml(statusLabel)}</span>
+        </div>
+        ${statusPills}
+        ${doneMeta}
         <div class="lesson-affirm">
           <span class="kicker">Instructor affirmation</span>
           ${escapeHtml(lesson.instructor_affirmation || '')}
@@ -3071,6 +3497,7 @@
           <h3>6. References</h3>
           <div class="lesson-body"><ul>${refs}</ul></div>
         </section>
+        ${renderLessonNotesBlock(lesson.id)}
         <footer class="lesson-footer">PTS task: ${escapeHtml(lesson.pts_task || '')}</footer>
       `;
     }
@@ -3114,24 +3541,58 @@
         .map((n) => `<li>${escapeHtml(n)}</li>`)
         .join('');
 
+      const instructor = isAdminUser();
+      const areaCountByCode = new Map((state.lessons.areas || []).map((a) => [String(a.area), a]));
+      const studentPicker = instructor
+        ? `<div class="lesson-student-bar">
+            <label for="lessonStudentPicker">Student</label>
+            <select id="lessonStudentPicker">
+              ${(state.lessons.students || [])
+                .map((s) => {
+                  const selected = s.user_key === state.lessons.selectedStudentKey ? 'selected' : '';
+                  const label = s.name || s.email || s.user_key;
+                  return `<option value="${escapeHtml(s.user_key)}" ${selected}>${escapeHtml(label)}</option>`;
+                })
+                .join('') || '<option value="">No students yet</option>'}
+            </select>
+          </div>
+          <div class="lesson-area-counts">
+            ${(state.lessons.areas || [])
+              .map((a) => `<span class="lesson-area-count">Area ${escapeHtml(a.area)} · ${a.done}/${a.total}</span>`)
+              .join('') || '<span class="hint">Progress counts appear after students are selected.</span>'}
+          </div>`
+        : '';
+
       const groups = areas
         .map((area) => {
           const rows = (area.lesson_ids || [])
             .map((id) => byId.get(id))
             .filter((l) => l && matchedIds.has(l.id));
           if (!rows.length) return '';
+          const count = areaCountByCode.get(String(area.area));
+          const countLabel = instructor && count
+            ? ` <span class="hint" style="font-weight:600">(${count.done}/${count.total})</span>`
+            : '';
           return `
             <section class="lesson-area">
-              <h3>Area ${escapeHtml(area.area)} · ${escapeHtml(area.area_title || '')}</h3>
+              <h3>Area ${escapeHtml(area.area)} · ${escapeHtml(area.area_title || '')}${countLabel}</h3>
               <div class="lesson-list">
                 ${rows
                   .map((l) => {
-                    const studied = isLessonStudied(l.id);
+                    const row = lessonProgressRow(l.id);
+                    const status = row?.status || 'not_started';
+                    const aged = instructor && Boolean(row?.aged);
+                    const statusExtra = status === 'in_progress'
+                      ? '<span class="lesson-status-label">In progress</span>'
+                      : aged
+                        ? '<span class="lesson-aged-flag">Aged</span>'
+                        : '';
                     return `
-                    <button type="button" class="lesson-row ${studied ? 'is-studied' : ''}" data-lesson-open="${escapeHtml(l.id)}">
-                      <span class="lesson-check" aria-hidden="true">${studied ? '✓' : ''}</span>
+                    <button type="button" class="lesson-row ${lessonStatusClass(status)}${aged ? ' is-aged' : ''}" data-lesson-open="${escapeHtml(l.id)}">
+                      <span class="lesson-check" aria-hidden="true">${lessonCheckMarkup(status)}</span>
                       <span class="lesson-code">${escapeHtml(l.area)}.${escapeHtml(l.task)}</span>
                       <span class="lesson-title">${escapeHtml(l.title)}</span>
+                      ${statusExtra}
                     </button>`;
                   })
                   .join('')}
@@ -3144,6 +3605,7 @@
         <h2 style="margin:0 0 6px;font-size:1.1rem">${escapeHtml(index.title || 'Lesson Plans')}</h2>
         <p class="hint">${escapeHtml(index.description || 'Maneuver lesson plans for teaching a student — Areas VII–XII.')}</p>
         <p class="hint" style="margin-top:4px">${index.count || matched.length} lessons</p>
+        ${studentPicker}
         ${caveats ? `
         <details class="lesson-caveats warn">
           <summary>Local teaching notes (verify against GFM / field SOP)</summary>
@@ -6009,17 +6471,56 @@
         lessonBack.addEventListener('click', () => {
           state.lessons.selectedId = null;
           state.lessons.detail = null;
+          state.lessons.detailBundle = null;
           state.lessons.error = null;
           render();
         });
       }
-      const lessonStudiedBtn = app.querySelector('[data-lesson-studied]');
-      if (lessonStudiedBtn) {
-        lessonStudiedBtn.addEventListener('click', () => {
-          toggleLessonStudied(lessonStudiedBtn.dataset.lessonStudied);
+      const lessonStudentPicker = app.querySelector('#lessonStudentPicker');
+      if (lessonStudentPicker) {
+        lessonStudentPicker.addEventListener('change', async () => {
+          state.lessons.selectedStudentKey = lessonStudentPicker.value || null;
+          state.lessons.selectedId = null;
+          state.lessons.detail = null;
+          state.lessons.detailBundle = null;
+          render();
+          try {
+            await loadLessonProgressMap();
+          } catch (err) {
+            toast(err.message || 'Could not load student progress');
+          }
           render();
         });
       }
+      app.querySelectorAll('[data-lesson-status]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const lessonId = state.lessons.selectedId;
+          setLessonStatus(lessonId, btn.dataset.lessonStatus);
+        });
+      });
+      const lessonNoteDraft = app.querySelector('#lessonNoteDraft');
+      if (lessonNoteDraft) {
+        lessonNoteDraft.addEventListener('input', () => {
+          state.lessons.noteDraft = lessonNoteDraft.value || '';
+        });
+      }
+      const lessonNoteShareDraft = app.querySelector('#lessonNoteShareDraft');
+      if (lessonNoteShareDraft) {
+        lessonNoteShareDraft.addEventListener('change', () => {
+          state.lessons.shareDraft = Boolean(lessonNoteShareDraft.checked);
+        });
+      }
+      const lessonNoteSubmit = app.querySelector('[data-lesson-note-submit]');
+      if (lessonNoteSubmit) {
+        lessonNoteSubmit.addEventListener('click', () => {
+          submitLessonNote(lessonNoteSubmit.dataset.lessonNoteSubmit);
+        });
+      }
+      app.querySelectorAll('[data-lesson-note-share]').forEach((input) => {
+        input.addEventListener('change', () => {
+          toggleLessonNoteShare(input.dataset.lessonNoteShare, input.checked);
+        });
+      });
 
       const flagBtn = app.querySelector('#flagCardBtn');
       if (flagBtn) {
