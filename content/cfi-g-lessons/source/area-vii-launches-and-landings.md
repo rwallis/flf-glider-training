@@ -613,8 +613,6 @@ Scenario drill with timed answers; whiteboard height bands identical in spirit t
 
 ### 1. Objective and completion standard
 
-**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. When teaching these tasks, use the specific motorglider GFM for the aircraft flown. Do not invent 2-33 engine procedures.
-
 Student will use checklist; apply atmospheric starting considerations; prevent glider movement after start; avoid excessively high RPM.
 
 **Completion:** Safe start procedure without omitted checklist items. (CFI-G VII.K.)
@@ -660,8 +658,6 @@ Explain checklist discipline → demonstrate clear call → student performs sta
 
 ### 1. Objective and completion standard
 
-**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. When teaching these tasks, use the specific motorglider GFM for the aircraft flown. Do not invent 2-33 engine procedures.
-
 **Completion:** Brake check; complies with markings/signals; correct wind control positions; safe speed/spacing. (CFI-G VII.L.)
 
 ### 2. Setup and safety
@@ -703,8 +699,6 @@ Explain wind control positions → demonstrate brake check timing → student te
 
 ### 1. Objective and completion standard
 
-**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. When teaching these tasks, use the specific motorglider GFM for the aircraft flown. Do not invent 2-33 engine procedures.
-
 **Completion:** Checklist complete; engine within limits; takeoff/emergency review done; area clear. (CFI-G VII.M.)
 
 ### 2. Setup and safety
@@ -744,8 +738,6 @@ Student runs checklist aloud; instructor injects a marginal oil-temp or mag issu
 **Student objective:** Perform a normal/crosswind takeoff and climb at recommended speeds with directional control and correct power management.
 
 ### 1. Objective and completion standard
-
-**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. When teaching these tasks, use the specific motorglider GFM for the aircraft flown. Do not invent 2-33 engine procedures.
 
 **Student flying standard (Commercial PTS often cited for climb):** rotate at recommended speed; climb speed **±5 knots** (FAA-S-8081-23B). Private PTS also requires recommended rotate/climb discipline—use the GFM speeds for the aircraft used.
 
@@ -790,8 +782,6 @@ Explain power/pitch scan → demonstrate crosswind aileron on roll → student t
 
 ### 1. Objective and completion standard
 
-**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. When teaching these tasks, use the specific motorglider GFM for the aircraft flown. Do not invent 2-33 engine procedures.
-
 Elements: cooling power setting; airspeed; electrical loads; feather/position/stow; static source if required.
 
 **Completion:** Follows GFM sequence; maintains control; prop secured as required. (CFI-G VII.O.)
@@ -835,8 +825,6 @@ Teach checklist as a flow with verbal callouts; emphasize positive control throu
 
 ### 1. Objective and completion standard
 
-**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. When teaching these tasks, use the specific motorglider GFM for the aircraft flown. Do not invent 2-33 engine procedures.
-
 **Completion:** Correct airspeed/altitude decision; proper unfeather/start method; warm-up; control maintained. (CFI-G VII.P.)
 
 ### 2. Setup and safety
@@ -877,8 +865,6 @@ Scenario: weak battery vs windmill start; student chooses method from GFM.
 **Student objective:** Describe recommended pilot actions for power loss/failed restart, smoke/fire, oil/fuel pressure issues, overheat, electrical malfunction, and canopy opening.
 
 ### 1. Objective and completion standard
-
-**FLF / 2-33 note:** The Schweizer 2-33 is not a self-launch glider. When teaching these tasks, use the specific motorglider GFM for the aircraft flown. Do not invent 2-33 engine procedures.
 
 **Completion:** Correct priority of action for each abnormality; low-altitude = land as glider. (CFI-G VII.Q.)
 
