@@ -1230,6 +1230,9 @@
       padding-left: 1.2rem;
     }
     .lesson-body li { margin: 0 0 4px; }
+    .lesson-body li > ul, .lesson-body li > ol {
+      margin: 4px 0 2px;
+    }
     .lesson-errors {
       display: grid;
       gap: 8px;
@@ -2575,16 +2578,58 @@
       return html;
     }
 
-    /** Escape + light markdown: **bold**, bullets/numbers, paragraphs. */
+    /** Escape + light markdown: **bold**, bullets/numbers (incl. indented nested lists), paragraphs. */
     function formatLessonText(value) {
       const raw = String(value ?? '').trim();
       if (!raw) return '';
       const inline = (text) =>
         escapeHtml(text).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+      const listLineRe = /^(\s*)([-*]|\d+\.)\s+(.*)$/;
+      const renderNestedList = (items) => {
+        if (!items.length) return '';
+        const tag = items[0].ordered ? 'ol' : 'ul';
+        return `<${tag}>${items
+          .map((item) => {
+            const kids = item.children?.length ? renderNestedList(item.children) : '';
+            return `<li>${inline(item.text)}${kids}</li>`;
+          })
+          .join('')}</${tag}>`;
+      };
+      const parseListBlock = (lines) => {
+        const parsed = [];
+        for (const line of lines) {
+          if (!line.trim()) continue;
+          const m = line.match(listLineRe);
+          if (!m) return null;
+          parsed.push({
+            indent: m[1].replace(/\t/g, '  ').length,
+            ordered: /^\d+\.$/.test(m[2]),
+            text: m[3],
+            children: []
+          });
+        }
+        if (!parsed.length) return null;
+        const root = [];
+        const stack = [{ indent: -1, children: root }];
+        for (const item of parsed) {
+          while (stack.length > 1 && item.indent <= stack[stack.length - 1].indent) {
+            stack.pop();
+          }
+          const parent = stack[stack.length - 1];
+          parent.children.push(item);
+          stack.push(item);
+        }
+        return renderNestedList(root);
+      };
       const blocks = raw.split(/\n{2,}/);
       return blocks
         .map((block) => {
           const lines = block.split('\n').map((l) => l.trimEnd());
+          const nonEmpty = lines.filter((l) => l.trim());
+          if (nonEmpty.length && nonEmpty.every((l) => listLineRe.test(l))) {
+            const html = parseListBlock(lines);
+            if (html) return html;
+          }
           const isUl = lines.every((l) => !l.trim() || /^[-*]\s+/.test(l.trim()));
           const isOl = lines.every((l) => !l.trim() || /^\d+\.\s+/.test(l.trim()));
           if (isUl && lines.some((l) => /^[-*]\s+/.test(l.trim()))) {
