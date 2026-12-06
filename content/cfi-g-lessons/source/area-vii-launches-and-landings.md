@@ -939,6 +939,9 @@ Tabletop scenarios; student must state “aviate path” before checklist memory
 | Slow, high sink, firm landing | Brakes open + low IAS | Restore approach speed first; then path |
 | Dives at point, brakes closed | Path control with pitch | Raise nose to speed; open brakes for path |
 | Hard braking / nose-over risk | Late realization about stop point | Plan stop early; light-to-medium brake |
+| Late wind awareness on base (drift/crab surprise) | Didn’t read wind early on downwind/base | Check drift and ground track on downwind and base; plan the base and turn-to-final for that wind |
+| Overshoots centerline / turns final late or low | Turn point not adjusted for wind / delayed decision | Move the turn-to-final earlier or later for wind so you roll out aligned and stable |
+| Too low on final in a headwind | Pattern/path not planned for slower groundspeed | Allow for headwind on the approach angle; use spoilers/dive brakes and pattern-altitude judgment early—don’t chase path with pitch |
 
 ### 5. Teaching aid and understanding check
 
