@@ -6,7 +6,7 @@
   "task": "S",
   "pts_task": "FAA-S-8081-8C Area VII Task S",
   "title": "Landings — Slips to Landing",
-  "instructor_affirmation": "I teach the slip as precision path control—attitude known, ASI doubted, recovery finished before the flare.",
+  "instructor_affirmation": "I use the slip as a precision path control—attitude known, ASI doubted, recovery finished before the flare.",
   "student_objective": "Recognize when a slip is needed and fly a forward, side, or turning slip to landing—demonstration without drag devices—then recover to a smooth touchdown.",
   "objective_and_completion_standard": "Student must discuss forward, side, and turning slips **with and without** drag devices.\n\n**Demonstration standard:** establish slip **without** drag devices; maintain ground track and approach attitude; smooth recovery; touchdown in designated area. (Private/Commercial slips tasks; CFI-G VII.S.)\n\n**2-33:** Rudder-limited forward slip (little bank + full rudder). GFM recommends normal approach speed; recover with ≥50 ft remaining; dive brakes usually make low slips unnecessary. ASI may lie in slip—fly known attitude.",
   "setup_and_safety": "- High enough to recover aligned before flare.\n- Intervene if skidding recovery or wingtip hazard near ground.",

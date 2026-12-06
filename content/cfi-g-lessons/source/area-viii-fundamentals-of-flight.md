@@ -14,7 +14,7 @@
 ---
 ## Fundamentals — Straight Glides
 
-> **Instructor affirmation:** I make pitch the airspeed captain—trim is the autopilot that lets the student look outside.
+> **Affirmation:** I make pitch the airspeed captain—trim is the autopilot that lets me look outside.
 
 **Student objective:** Track a landmark at a specified airspeed with smooth control and correct use of trim and dive brakes/spoilers.
 
@@ -63,7 +63,7 @@
 
 ## Fundamentals — Turns to Headings
 
-> **Instructor affirmation:** I teach the turn as one coordinated motion—bank, back-pressure, and rudder against adverse yaw together.
+> **Affirmation:** I fly the turn as one coordinated motion—bank, back-pressure, and rudder against adverse yaw together.
 
 **Student objective:** Enter, maintain, and roll out of turns to assigned headings with coordinated controls and stable airspeed.
 

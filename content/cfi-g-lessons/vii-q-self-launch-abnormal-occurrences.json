@@ -6,7 +6,7 @@
   "task": "Q",
   "pts_task": "FAA-S-8081-8C Area VII Task Q",
   "title": "Self-Launch — Abnormal Occurrences",
-  "instructor_affirmation": "I teach powered-glider abnormals as glider problems first—engine checklist second.",
+  "instructor_affirmation": "I treat powered-glider abnormals as glider problems first—engine checklist second.",
   "student_objective": "Describe recommended pilot actions for power loss/failed restart, smoke/fire, oil/fuel pressure issues, overheat, electrical malfunction, and canopy opening.",
   "objective_and_completion_standard": "**Completion:** Correct priority of action for each abnormality; low-altitude = land as glider. (CFI-G VII.Q.)",
   "setup_and_safety": "Use GFM emergency checklists for the aircraft used. Intervene if student troubleshoots below safe altitude.",

@@ -126,7 +126,7 @@ function parseLesson(block) {
   const titleMatch = block.match(/^##\s+(.+)$/m);
   const title = titleMatch ? titleMatch[1].trim() : 'Untitled';
   const affirmationMatch = block.match(
-    />\s*\*\*Instructor affirmation:\*\*\s*([\s\S]*?)(?=\n\n|\n\*\*Student objective)/i
+    />\s*\*\*Affirmation:\*\*\s*([\s\S]*?)(?=\n\n|\n\*\*Student objective)/i
   );
   const objectiveMatch = block.match(/\*\*Student objective:\*\*\s*([\s\S]*?)(?=\n###|\n---)/i);
   const ptsTask = parsePtsFooter(block);
@@ -221,7 +221,7 @@ async function main() {
   const index = {
     title: 'CFI-G Maneuver Lesson Plans',
     description:
-      'Maneuver lesson plans for teaching a student — Areas VII–XII. Each lesson has an instructor affirmation, student objective, teaching sequence, common errors, and references.',
+      'Maneuver lesson plans for teaching a student — Areas VII–XII. Each lesson has an affirmation, student objective, teaching sequence, common errors, and references.',
     source_pts: 'FAA-S-8081-8C',
     source_pts_title: 'Flight Instructor Practical Test Standards for Glider Category',
     source_pts_date: 'November 2023 (effective May 31, 2024)',

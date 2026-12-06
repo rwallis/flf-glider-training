@@ -6,7 +6,7 @@
   "task": "O",
   "pts_task": "FAA-S-8081-8C Area VII Task O",
   "title": "Self-Launch — Engine Shutdown In Flight",
-  "instructor_affirmation": "I shut the engine down on the checklist—because a half-feathered prop ruins the glide I promised the student.",
+  "instructor_affirmation": "I shut the engine down on the checklist—because a half-feathered prop ruins the glide I planned.",
   "student_objective": "Shut down and secure the engine/propeller in flight per the manufacturer’s procedure while maintaining aircraft control.",
   "objective_and_completion_standard": "Elements: cooling power setting; airspeed; electrical loads; feather/position/stow; static source if required.\n\n**Completion:** Follows GFM sequence; maintains control; prop secured as required. (CFI-G VII.O.)",
   "setup_and_safety": "Practice at safe altitude; go-around to restart plan briefed. Intervene if airspeed decays toward stall during procedure.",
