@@ -31,6 +31,21 @@
       "cue": "Hard braking / nose-over risk",
       "cause": "Late realization about stop point",
       "correction": "Plan stop early; light-to-medium brake"
+    },
+    {
+      "cue": "Late wind awareness on base (drift/crab surprise)",
+      "cause": "Didn’t read wind early on downwind/base",
+      "correction": "Check drift and ground track on downwind and base; plan the base and turn-to-final for that wind"
+    },
+    {
+      "cue": "Overshoots centerline / turns final late or low",
+      "cause": "Turn point not adjusted for wind / delayed decision",
+      "correction": "Move the turn-to-final earlier or later for wind so you roll out aligned and stable"
+    },
+    {
+      "cue": "Too low on final in a headwind",
+      "cause": "Pattern/path not planned for slower groundspeed",
+      "correction": "Allow for headwind on the approach angle; use spoilers/dive brakes and pattern-altitude judgment early—don’t chase path with pitch"
     }
   ],
   "teaching_aid": "Aim-point diagram; 2-33 speed card.",
