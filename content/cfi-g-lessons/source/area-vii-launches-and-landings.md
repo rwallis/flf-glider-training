@@ -273,7 +273,7 @@ The student will:
 The student will:
 
 - Brief the tow pilot; perform outside the pattern, typically no lower than ~1,000 ft AGL (club/GFH practice—confirm local SOP).
-- Sequence (either direction OK): high → through wake to low → lateral → climb through wake to high on that side → cross high → descend → cross low → return high.
+- Sequence: High tow → through the wake to low → cross low to the left → climb to high outside the wake → cross high → descend → cross low to the middle (low tow) → through the wake to high.
 - Keep rectangle modest; smooth rates; maintain tension.
 
 **Completion:** Recognizable rectangle slightly outside wake; coordinated; no abrupt position changes. (CFI-G VII.E; Private PTS IV.E.)
@@ -288,9 +288,9 @@ The student will:
 ### 3. Teaching sequence
 
 1. **Explain:** Purpose (wake awareness + precise tow control); smooth high↔low transitions to avoid rope bows.
-2. **Demonstrate:** Draw the box; walk it with models.
-3. **Feel:** Wake bump on vertical legs; tension cue on lateral legs; bow risk if high↔low is abrupt.
-4. **Practice:** Student teaches the box step-by-step; then “common error” quiz.
+2. **Demonstrate:** Draw the left-side box (high → low → left → high outside wake → cross high → descend → low middle → high); walk it with models.
+3. **Feel:** Wake bump on through-wake verticals (high→low and return low→high); tension cue on lateral legs; bow risk if high↔low is abrupt.
+4. **Practice:** Student teaches the box step-by-step in this order; then “common error” quiz.
 
 ### 4. Common errors
 
@@ -298,15 +298,15 @@ The student will:
 | --- | --- | --- |
 | Huge box / big side load | Overcontrolling / making the box too big | Shrink the rectangle; small inputs |
 | Slack/bow forming in tow rope | Aggressive high↔low transition (glider overruns) | Smooth slow pitch; spoilers as needed; recover gently—no snap (GFH Slack Line) |
-| Dives at towplane on descent leg | Pitch to “get down fast” | Gentle descent, wings level through wake |
+| Dives at towplane on descent leg | Pitch to “get down fast” | Gentle descent; climb/descend outside the wake on the side legs |
 | Abrupt corners create slack | Hurried reposition | Smooth rates; pause to stabilize each side |
 | Starts in the pattern | Poor planning | Delay maneuver; relocate away from pattern |
 
 ### 5. Teaching aid and understanding check
 
-**Aid:** Whiteboard rectangle around a wake sketch; string models.
+**Aid:** Whiteboard rectangle around a wake sketch with the left-side path labeled; string models.
 
-**Check:** “Teach the box as if I’m the student—include when you would abandon it.”
+**Check:** “Teach the left-side box sequence as if I’m the student—include when you would abandon it.”
 
 ### 6. References
 
