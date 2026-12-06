@@ -34,7 +34,7 @@
 ---
 ## Aerotow — Before Takeoff Check
 
-> **Instructor affirmation:** I brief the launch before the rope tightens—checklist, hook, signals, and the low-altitude plan we will fly.
+> **Affirmation:** I brief the launch before the rope tightens—checklist, hook, signals, and the low-altitude plan I will fly.
 
 **Student objective:** Complete a thorough aerotow before-takeoff check, brief the crew on signals/speeds/emergencies, and confirm the correct hook and release.
 
@@ -95,7 +95,7 @@ The student will, with the glider configured for aerotow and the crew briefed:
 
 ## Aerotow — Normal and Crosswind Takeoff
 
-> **Instructor affirmation:** I keep the towplane’s wings level in my mind—my job is a smooth liftoff that never lifts their tail.
+> **Affirmation:** I keep the towplane’s wings level in my mind—my job is a smooth liftoff that never lifts their tail.
 
 **Student objective:** Signal correctly, maintain directional control, lift off at the proper attitude, and stay aligned behind the towplane through climbout—including crosswind technique.
 
@@ -154,7 +154,7 @@ The student will perform (or teach) a normal/crosswind aerotow takeoff:
 
 ## Aerotow — Maintaining Tow Positions
 
-> **Instructor affirmation:** I fly the towplane’s path—not my own idea of a turn—so the rope stays honest.
+> **Affirmation:** I fly the towplane’s path—not my own idea of a turn—so the rope stays honest.
 
 **Student objective:** Recognize and hold high and low tow, transition through the wake, and fly turns matching the towplane’s bank and path.
 
@@ -213,7 +213,7 @@ The student will:
 
 ## Aerotow — Slack Line
 
-> **Instructor affirmation:** I treat the first bow in the rope as an emergency in slow motion—fix it early or release.
+> **Affirmation:** I treat the first bow in the rope as an emergency in slow motion—fix it early or release.
 
 **Student objective:** Recognize situations that create slack, correct with the proper technique, and release immediately when the slack is hazardous.
 
@@ -268,7 +268,7 @@ The student will:
 
 ## Aerotow — Boxing the Wake
 
-> **Instructor affirmation:** I box the wake with small hands—rectangle outside the wake, rope always working, towplane undisturbed.
+> **Affirmation:** I box the wake with small hands—rectangle outside the wake, rope always working, towplane undisturbed.
 
 **Student objective:** Fly a rectangular path slightly outside the wake with coordinated controls and a taut towline.
 
@@ -333,7 +333,7 @@ The student will:
 
 ## Aerotow — Tow Release
 
-> **Instructor affirmation:** I clear both ways, release with a working rope, and turn only after I see the rope leave.
+> **Affirmation:** I clear both ways, release with a working rope, and turn only after I see the rope leave.
 
 **Student objective:** Release with normal towline tension after clearing, confirm rope departure, and make the proper clearing turn.
 
@@ -388,7 +388,7 @@ The student will:
 
 ## Aerotow — Abnormal Occurrences
 
-> **Instructor affirmation:** I decide the low-altitude plan on the ground—so when the rope breaks, I only execute.
+> **Affirmation:** I decide the low-altitude plan on the ground—so when the rope breaks, I only execute.
 
 **Student objective:** Explain and, where simulated, fly correct responses to towplane power loss, towline break, power failure at altitude, glider release failure, and dual release failure (oral).
 
@@ -446,7 +446,7 @@ The student will describe correct response for:
 
 ## Ground Tow — Before Takeoff Check
 
-> **Instructor affirmation:** I treat every ground launch as a short flight that can end in seconds—brief speeds, signals, and the break plan first.
+> **Affirmation:** I treat every ground launch as a short flight that can end in seconds—brief speeds, signals, and the break plan first.
 
 **Student objective:** Complete a ground-tow (auto/winch) before-takeoff check with correct hitch, signals, speeds, and emergencies briefed.
 
@@ -500,7 +500,7 @@ Same instructional skeleton as aerotow before-takeoff (VII.A), plus ground-tow s
 
 ## Ground Tow — Normal and Crosswind Takeoff
 
-> **Instructor affirmation:** I climb on a ground tow with airspeed as the truth—pitch is backwards from free flight until I release.
+> **Affirmation:** I climb on a ground tow with airspeed as the truth—pitch is backwards from free flight until I release.
 
 **Student objective:** Execute a controlled ground-tow takeoff and climb within placarded speeds, with correct pitch, track, and release technique.
 
@@ -555,7 +555,7 @@ The student will:
 
 ## Ground Tow — Abnormal Occurrences
 
-> **Instructor affirmation:** I rehearse the cable break until the nose-down response is automatic.
+> **Affirmation:** I rehearse the cable break until the nose-down response is automatic.
 
 **Student objective:** State and apply correct responses to overrunning the towline, launch power failure/towline break, inability to release, and porpoising; know emergency severance methods.
 
@@ -607,7 +607,7 @@ Scenario drill with timed answers; whiteboard height bands identical in spirit t
 
 ## Self-Launch — Engine Starting
 
-> **Instructor affirmation:** I clear the prop arc like it is the most important piece of airspace on the airport.
+> **Affirmation:** I clear the prop arc like it is the most important piece of airspace on the airport.
 
 **Student objective:** Start the engine using the appropriate checklist with safe prop clearance and correct control of RPM/movement after start.
 
@@ -652,7 +652,7 @@ Explain checklist discipline → demonstrate clear call → student performs sta
 
 ## Self-Launch — Taxiing
 
-> **Instructor affirmation:** I taxi a powered sailplane with wingtip awareness first—speed second.
+> **Affirmation:** I taxi a powered sailplane with wingtip awareness first—speed second.
 
 **Student objective:** Taxi with proper brake check, wind-aware controls, safe speed, and clearance from hazards considering wingspan.
 
@@ -693,7 +693,7 @@ Explain wind control positions → demonstrate brake check timing → student te
 
 ## Self-Launch — Before Takeoff Check
 
-> **Instructor affirmation:** I treat the powered before-takeoff check as a go/no-go gate—engine numbers and the failure plan both have to be honest.
+> **Affirmation:** I treat the powered before-takeoff check as a go/no-go gate—engine numbers and the failure plan both have to be honest.
 
 **Student objective:** Position safely, run the checklist, verify engine instruments for takeoff, and review performance and emergencies.
 
@@ -733,7 +733,7 @@ Student runs checklist aloud; instructor injects a marginal oil-temp or mag issu
 
 ## Self-Launch — Normal and Crosswind Takeoff and Climb
 
-> **Instructor affirmation:** I rotate and climb on the numbers—because a self-launch still becomes a glider if the noise stops.
+> **Affirmation:** I rotate and climb on the numbers—because a self-launch still becomes a glider if the noise stops.
 
 **Student objective:** Perform a normal/crosswind takeoff and climb at recommended speeds with directional control and correct power management.
 
@@ -776,7 +776,7 @@ Explain power/pitch scan → demonstrate crosswind aileron on roll → student t
 
 ## Self-Launch — Engine Shutdown In Flight
 
-> **Instructor affirmation:** I shut the engine down on the checklist—because a half-feathered prop ruins the glide I promised the student.
+> **Affirmation:** I shut the engine down on the checklist—because a half-feathered prop ruins the glide I planned.
 
 **Student objective:** Shut down and secure the engine/propeller in flight per the manufacturer’s procedure while maintaining aircraft control.
 
@@ -819,7 +819,7 @@ Teach checklist as a flow with verbal callouts; emphasize positive control throu
 
 ## Self-Launch — Engine Restart In Flight
 
-> **Instructor affirmation:** I brief a restart ceiling—so we never trade a landable field for an engine that might not light.
+> **Affirmation:** I brief a restart ceiling—so I never trade a landable field for an engine that might not light.
 
 **Student objective:** Restart the engine in flight using proper airspeed, altitude judgment, propeller/engine procedures, and warm-up while maintaining control.
 
@@ -860,7 +860,7 @@ Scenario: weak battery vs windmill start; student chooses method from GFM.
 
 ## Self-Launch — Abnormal Occurrences
 
-> **Instructor affirmation:** I teach powered-glider abnormals as glider problems first—engine checklist second.
+> **Affirmation:** I treat powered-glider abnormals as glider problems first—engine checklist second.
 
 **Student objective:** Describe recommended pilot actions for power loss/failed restart, smoke/fire, oil/fuel pressure issues, overheat, electrical malfunction, and canopy opening.
 
@@ -900,7 +900,7 @@ Tabletop scenarios; student must state “aviate path” before checklist memory
 
 ## Landings — Normal and Crosswind Landing
 
-> **Instructor affirmation:** I make the aim point honest—speed with pitch, path with dive brakes, and the stop point before I turn final.
+> **Affirmation:** I make the aim point honest—speed with pitch, path with dive brakes, and the stop point before I turn final.
 
 **Student objective:** Fly a normal/crosswind approach and landing to a designated area with correct speed, energy management, and directional control.
 
@@ -962,7 +962,7 @@ Tabletop scenarios; student must state “aviate path” before checklist memory
 
 ## Landings — Slips to Landing
 
-> **Instructor affirmation:** I teach the slip as precision path control—attitude known, ASI doubted, recovery finished before the flare.
+> **Affirmation:** I use the slip as a precision path control—attitude known, ASI doubted, recovery finished before the flare.
 
 **Student objective:** Recognize when a slip is needed and fly a forward, side, or turning slip to landing—demonstration without drag devices—then recover to a smooth touchdown.
 
@@ -1012,7 +1012,7 @@ Student must discuss forward, side, and turning slips **with and without** drag 
 
 ## Landings — Downwind Landing
 
-> **Instructor affirmation:** I keep indicated approach speed honest downwind—because the groundspeed will already be lying to the student’s eyes.
+> **Affirmation:** I keep indicated approach speed honest downwind—because the groundspeed will already be lying to my eyes.
 
 **Student objective:** Plan and fly a downwind landing at recommended indicated airspeed with correct path control and rollout discipline.
 

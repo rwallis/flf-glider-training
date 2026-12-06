@@ -14,7 +14,7 @@
 ---
 ## Performance Airspeeds — Minimum Sink
 
-> **Instructor affirmation:** I point to the polar peak—minimum sink is a speed you choose on purpose when lift is paying you.
+> **Affirmation:** I fly the polar peak—minimum sink is a speed I choose on purpose when lift is paying me.
 
 **Student objective:** Determine minimum-sink airspeed for the situation and maintain it within tolerance.
 
@@ -63,7 +63,7 @@
 
 ## Performance Airspeeds — Speed-to-Fly
 
-> **Instructor affirmation:** I teach speed-to-fly as a decision—not a single magic number stamped on the panel.
+> **Affirmation:** I treat speed-to-fly as a decision—not a single magic number stamped on the panel.
 
 **Student objective:** Determine an appropriate speed-to-fly for a given situation and maintain it within tolerance.
 

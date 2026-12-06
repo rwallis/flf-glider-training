@@ -17,7 +17,7 @@
 ---
 ## Slow Flight — Maneuvering at Minimum Control Airspeed
 
-> **Instructor affirmation:** I set slow flight where the next ounce of AOA is a stall—and I pick up a low wing with rudder first.
+> **Affirmation:** I set slow flight where the next ounce of AOA is a stall—and I pick up a low wing with rudder first.
 
 **Student objective:** Establish and maintain minimum controllable airspeed in straight and turning flight with smooth, coordinated controls.
 
@@ -71,7 +71,7 @@ Add speed in turbulence or as bank increases. Raising a low wing: **rudder first
 
 ## Stalls — Recognition and Recovery
 
-> **Instructor affirmation:** I recover at the first buffet—because teaching a deep stall near the ground is how we write accident reports.
+> **Affirmation:** I recover at the first buffet—because a deep stall near the ground is how we write accident reports.
 
 **Student objective:** Recognize the approach to stall and recover promptly in straight and turning configurations, with and without dive brakes as specified.
 
@@ -130,7 +130,7 @@ Teach factors: weight, CG, load factor, dive brakes, bank; uncoordinated stall �
 
 ## Spins — Entry, Recognition, and Recovery
 
-> **Instructor affirmation:** I only spin airplanes approved for it—and I recover by the book before I talk about anything else.
+> **Affirmation:** I only spin airplanes approved for it—and I recover by the book before anything else.
 
 **Student objective:** Teach spin aerodynamics, approval status, unintentional-spin avoidance, and intentional spin entry/recovery—or present a certified logbook record of instructional spin competency if the evaluator accepts it in lieu of flight.
 

@@ -14,7 +14,7 @@
 ---
 ## Performance Maneuvers — Steep Turns
 
-> **Instructor affirmation:** I clear, set entry speed, and respect the load factor—45° is steep enough to teach truth without inviting a spiral.
+> **Affirmation:** I clear, set entry speed, and respect the load factor—45° is steep enough to feel the truth without inviting a spiral.
 
 **Student objective:** Perform steep turns with understanding of load factor, stall-speed increase, and overbanking tendency.
 
@@ -66,7 +66,7 @@
 
 ## Performance Maneuvers — Recovery from a Spiral Dive
 
-> **Instructor affirmation:** I name the spiral early—reduce bank, then unload—because pulling only digs the grave deeper.
+> **Affirmation:** I name the spiral early—reduce bank, then unload—because pulling only digs the grave deeper.
 
 **Student objective:** Recognize a developing high-speed spiral and recover with the correct smooth control sequence.
 

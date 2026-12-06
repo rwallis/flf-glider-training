@@ -17,7 +17,7 @@
 ---
 ## Soaring — Thermal Soaring
 
-> **Instructor affirmation:** I clear the thermal before I own it—see, enter, center, and always leave a landable field under the circle.
+> **Affirmation:** I clear the thermal before I own it—see, enter, center, and always leave a landable field under the circle.
 
 **Student objective:** Find, enter, center, and remain in a thermal with coordinated flight, orientation, traffic scan, and proper speeds—or demonstrate full instructional knowledge orally if conditions do not permit.
 
@@ -69,7 +69,7 @@ Teach: thermal production; recognition; entry; structure/turn direction (rising 
 
 ## Soaring — Ridge and Slope Soaring
 
-> **Instructor affirmation:** I keep the ridge on a safe side—extra speed, turns away, and a field that still works if the wind dies.
+> **Affirmation:** I keep the ridge on a safe side—extra speed, turns away, and a field that still works if the wind dies.
 
 **Student objective:** Explain and (when available) demonstrate safe ridge/slope soaring: entry, lateral terrain clearance, ridge-crossing technique, and landing options.
 
@@ -121,7 +121,7 @@ Teach: orographic lift requirements; terrain height estimate; entry; coordinated
 
 ## Soaring — Wave Soaring
 
-> **Instructor affirmation:** I treat rotor as a wall—enter the wave only where the smooth lift lives, with oxygen and airspace planned.
+> **Affirmation:** I treat rotor as a wall—I enter the wave only where the smooth lift lives, with oxygen and airspace planned.
 
 **Student objective:** Explain wave formation, entry, smooth-lift flying, rotor avoidance, airspeeds, ATC/airspace, and high-altitude equipment/training needs.
 
