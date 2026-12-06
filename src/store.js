@@ -1,6 +1,10 @@
 import { randomUUID } from 'node:crypto';
 import { collectSessionSeedContent } from './classroom/packages.js';
 import {
+  createMemoryLessonProgressMethods,
+  createPgLessonProgressMethods
+} from './lessonProgressStore.js';
+import {
   loadCardDetails,
   loadCardFigures,
   loadSeedFile,
@@ -676,6 +680,7 @@ export function createMemoryStore(seed) {
   };
 
   return {
+    ...createMemoryLessonProgressMethods(state),
     async getStudySchedule() {
       return normalizeStudySchedule(state.settings.get(STUDY_SCHEDULE_KEY));
     },
@@ -1347,6 +1352,7 @@ export function createMemoryStore(seed) {
 
 export function createPgStore(db) {
   return {
+    ...createPgLessonProgressMethods(db),
     async getStudySchedule() {
       const { rows } = await db.query(
         'SELECT value FROM glider_settings WHERE key = $1',
