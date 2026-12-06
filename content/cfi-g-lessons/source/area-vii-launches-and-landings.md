@@ -292,9 +292,17 @@ The student will:
 ### 3. Teaching sequence
 
 1. **Explain:** Purpose (wake awareness + precise tow control); smooth high↔low transitions to avoid rope bows.
-2. **Demonstrate:** Draw the left-side box (high → low → left → high outside wake → cross high → descend → low middle → high); walk it with models.
+2. **Demonstrate:** On the whiteboard, sketch the towplane, the wake, and your glider's path, then trace the box one leg at a time. Repeat it with model aircraft:
+    1. Start in high tow.
+    2. Go down through the wake to low tow.
+    3. Move left across low tow.
+    4. Climb to high tow, outside the wake.
+    5. Move across at high tow.
+    6. Descend, staying outside the wake.
+    7. Move across low to the middle (low tow).
+    8. Go up through the wake back to high tow.
 3. **Feel:** Wake bump on through-wake verticals (high→low and return low→high); tension cue on lateral legs; bow risk if high↔low is abrupt.
-4. **Practice:** Student teaches the box step-by-step in this order; then “common error” quiz.
+4. **Practice:** Student talks you through all eight legs from memory; then common error quiz.
 
 ### 4. Common errors
 
@@ -308,9 +316,9 @@ The student will:
 
 ### 5. Teaching aid and understanding check
 
-**Aid:** Whiteboard rectangle around a wake sketch with the left-side path labeled; string models.
+**Aid:** Whiteboard rectangle around a wake sketch with the box path labeled; string models.
 
-**Check:** “Teach the left-side box sequence as if I’m the student—include when you would abandon it.”
+**Check:** “Teach the box as if I’m the student—include when you would abandon it.”
 
 ### 6. References
 
