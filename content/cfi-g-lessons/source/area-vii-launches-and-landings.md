@@ -162,24 +162,27 @@ The student will perform (or teach) a normal/crosswind aerotow takeoff:
 
 The student will:
 
-- Describe high tow (just above wake—normal) and low tow (just below wake), wake location, and transition technique (wings level through wake).
+- Describe high tow (just above wake—normal US climb/tow) and low tow (just below wake), wake location, and transition technique (wings level through wake).
+- State when each position is used: high tow as the standard; low tow when needed (e.g. level/cross-country tow per GFH; local SOP).
+- Before a planned release from low tow: wings-level through the wake to high tow, stabilize, then release (see VII.F).
 - Fly/teach turns on tow: match bank; aim toward towplane outside wingtip; avoid early/steep or late/shallow banks that create slack or climb.
 
-**Completion:** Stable high and low positions; controlled wake transition; turns without chronic slack or climbing the towplane. (CFI-G VII.C; Private PTS IV.C.)
+**Completion:** Stable high and low positions; controlled wake transition; can explain high vs low use and the low→high→release step; turns without chronic slack or climbing the towplane. (CFI-G VII.C; Private PTS IV.C.)
 
 ### 2. Setup and safety
 
 - Start outside the pattern; adequate altitude for box/transition practice.
 - Limits: do not climb so high that towplane pitch/control is compromised—release if in doubt.
+- Low-tow caution: a rope/weak-link break or towplane release in low tow can trail the rope toward the glider or towplane tail (fouling risk); the glider is also nearer the wake. For a planned release, move low → high first, then release.
 - Clearing: continuous scan; announce position changes to tow pilot when briefing.
 - Intervene: loss of towplane behind nose; banked wake penetration; vertical position that lifts towplane tail—take controls / release call.
 
 ### 3. Teaching sequence
 
-1. **Explain:** Wake geometry (propwash + wingtip vortices); canopy sight picture for high tow.
-2. **Demonstrate:** Sketch “high → through wake → low”; turn geometry with matched bank.
+1. **Explain:** Wake geometry (propwash + wingtip vortices); high tow as normal/standard; when low tow is used; canopy sight picture for high tow.
+2. **Demonstrate:** Sketch “high → through wake → low”; turn geometry with matched bank; then “if releasing from low: through wake to high → stabilize → release.”
 3. **Feel:** Wake bump with wings level; rope tension change with bank mismatch.
-4. **Practice:** Student describes transition steps, then turn rules, then teaches back with the model.
+4. **Practice:** Student describes transition steps, high vs low use, the low→high→release step, then turn rules; teaches back with the model.
 
 ### 4. Common errors
 
@@ -189,12 +192,13 @@ The student will:
 | Slack in every turn | Bank steeper/earlier than towplane | Match bank; same path; outside-wingtip aim point |
 | Climbs high in shallow turn | Bank less than towplane / late turn | Increase bank to match; lower nose slightly as needed |
 | Loses towplane under nose | Pitch too high / poor scan | Lower nose to keep towplane in sight; release if lost |
+| Plans/releases from low tow | Forgot fouling risk / rushed release | Wings-level through wake to high tow; stabilize; then release |
 
 ### 5. Teaching aid and understanding check
 
 **Aid:** Model airplane+glider on a string; wake box sketch.
 
-**Check:** “Show me high tow, low tow, and a left turn on tow with the models—narrate bank and rope.”
+**Check:** “Show me high tow, low tow, and a left turn on tow with the models—narrate bank and rope. When is each position used, and what do you do before releasing if you’re in low tow?”
 
 ### 6. References
 

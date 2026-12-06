@@ -8,9 +8,9 @@
   "title": "Aerotow — Maintaining Tow Positions",
   "instructor_affirmation": "I fly the towplane’s path—not my own idea of a turn—so the rope stays honest.",
   "student_objective": "Recognize and hold high and low tow, transition through the wake, and fly turns matching the towplane’s bank and path.",
-  "objective_and_completion_standard": "The student will:\n\n- Describe high tow (just above wake—normal) and low tow (just below wake), wake location, and transition technique (wings level through wake).\n- Fly/teach turns on tow: match bank; aim toward towplane outside wingtip; avoid early/steep or late/shallow banks that create slack or climb.\n\n**Completion:** Stable high and low positions; controlled wake transition; turns without chronic slack or climbing the towplane. (CFI-G VII.C; Private PTS IV.C.)",
-  "setup_and_safety": "- Start outside the pattern; adequate altitude for box/transition practice.\n- Limits: do not climb so high that towplane pitch/control is compromised—release if in doubt.\n- Clearing: continuous scan; announce position changes to tow pilot when briefing.\n- Intervene: loss of towplane behind nose; banked wake penetration; vertical position that lifts towplane tail—take controls / release call.",
-  "teaching_sequence": "1. **Explain:** Wake geometry (propwash + wingtip vortices); canopy sight picture for high tow.\n2. **Demonstrate:** Sketch “high → through wake → low”; turn geometry with matched bank.\n3. **Feel:** Wake bump with wings level; rope tension change with bank mismatch.\n4. **Practice:** Student describes transition steps, then turn rules, then teaches back with the model.",
+  "objective_and_completion_standard": "The student will:\n\n- Describe high tow (just above wake—normal US climb/tow) and low tow (just below wake), wake location, and transition technique (wings level through wake).\n- State when each position is used: high tow as the standard; low tow when needed (e.g. level/cross-country tow per GFH; local SOP).\n- Before a planned release from low tow: wings-level through the wake to high tow, stabilize, then release (see VII.F).\n- Fly/teach turns on tow: match bank; aim toward towplane outside wingtip; avoid early/steep or late/shallow banks that create slack or climb.\n\n**Completion:** Stable high and low positions; controlled wake transition; can explain high vs low use and the low→high→release step; turns without chronic slack or climbing the towplane. (CFI-G VII.C; Private PTS IV.C.)",
+  "setup_and_safety": "- Start outside the pattern; adequate altitude for box/transition practice.\n- Limits: do not climb so high that towplane pitch/control is compromised—release if in doubt.\n- Low-tow caution: a rope/weak-link break or towplane release in low tow can trail the rope toward the glider or towplane tail (fouling risk); the glider is also nearer the wake. For a planned release, move low → high first, then release.\n- Clearing: continuous scan; announce position changes to tow pilot when briefing.\n- Intervene: loss of towplane behind nose; banked wake penetration; vertical position that lifts towplane tail—take controls / release call.",
+  "teaching_sequence": "1. **Explain:** Wake geometry (propwash + wingtip vortices); high tow as normal/standard; when low tow is used; canopy sight picture for high tow.\n2. **Demonstrate:** Sketch “high → through wake → low”; turn geometry with matched bank; then “if releasing from low: through wake to high → stabilize → release.”\n3. **Feel:** Wake bump with wings level; rope tension change with bank mismatch.\n4. **Practice:** Student describes transition steps, high vs low use, the low→high→release step, then turn rules; teaches back with the model.",
   "common_errors": [
     {
       "cue": "Banked while descending through wake",
@@ -31,10 +31,15 @@
       "cue": "Loses towplane under nose",
       "cause": "Pitch too high / poor scan",
       "correction": "Lower nose to keep towplane in sight; release if lost"
+    },
+    {
+      "cue": "Plans/releases from low tow",
+      "cause": "Forgot fouling risk / rushed release",
+      "correction": "Wings-level through wake to high tow; stabilize; then release"
     }
   ],
   "teaching_aid": "Model airplane+glider on a string; wake box sketch.",
-  "understanding_check": "“Show me high tow, low tow, and a left turn on tow with the models—narrate bank and rope.”",
+  "understanding_check": "“Show me high tow, low tow, and a left turn on tow with the models—narrate bank and rope. When is each position used, and what do you do before releasing if you’re in low tow?”",
   "references": [
     "GFH Ch. 7 Aerotow Climb-Out (~7-11); Ch. 12 Tow Positions, Turns (~12-6 to 12-7)",
     "AIH Ch. 7",
