@@ -1,0 +1,327 @@
+{
+  "version": 1,
+  "description": "Private written bank number remaps from 2026-12-08 rescan. old_num content identity moves to new_num; new scan numbering authoritative.",
+  "remaps": [
+    {
+      "old_num": 161,
+      "new_num": 159,
+      "from_id": "private_written_161",
+      "to_id": "private_written_159"
+    },
+    {
+      "old_num": 162,
+      "new_num": 160,
+      "from_id": "private_written_162",
+      "to_id": "private_written_160"
+    },
+    {
+      "old_num": 163,
+      "new_num": 161,
+      "from_id": "private_written_163",
+      "to_id": "private_written_161"
+    },
+    {
+      "old_num": 164,
+      "new_num": 162,
+      "from_id": "private_written_164",
+      "to_id": "private_written_162"
+    },
+    {
+      "old_num": 165,
+      "new_num": 163,
+      "from_id": "private_written_165",
+      "to_id": "private_written_163"
+    },
+    {
+      "old_num": 169,
+      "new_num": 167,
+      "from_id": "private_written_169",
+      "to_id": "private_written_167"
+    },
+    {
+      "old_num": 172,
+      "new_num": 170,
+      "from_id": "private_written_172",
+      "to_id": "private_written_170"
+    },
+    {
+      "old_num": 173,
+      "new_num": 172,
+      "from_id": "private_written_173",
+      "to_id": "private_written_172"
+    },
+    {
+      "old_num": 174,
+      "new_num": 173,
+      "from_id": "private_written_174",
+      "to_id": "private_written_173"
+    },
+    {
+      "old_num": 175,
+      "new_num": 174,
+      "from_id": "private_written_175",
+      "to_id": "private_written_174"
+    },
+    {
+      "old_num": 176,
+      "new_num": 175,
+      "from_id": "private_written_176",
+      "to_id": "private_written_175"
+    },
+    {
+      "old_num": 203,
+      "new_num": 202,
+      "from_id": "private_written_203",
+      "to_id": "private_written_202"
+    },
+    {
+      "old_num": 204,
+      "new_num": 203,
+      "from_id": "private_written_204",
+      "to_id": "private_written_203"
+    },
+    {
+      "old_num": 205,
+      "new_num": 204,
+      "from_id": "private_written_205",
+      "to_id": "private_written_204"
+    },
+    {
+      "old_num": 208,
+      "new_num": 205,
+      "from_id": "private_written_208",
+      "to_id": "private_written_205"
+    },
+    {
+      "old_num": 209,
+      "new_num": 208,
+      "from_id": "private_written_209",
+      "to_id": "private_written_208"
+    },
+    {
+      "old_num": 212,
+      "new_num": 211,
+      "from_id": "private_written_212",
+      "to_id": "private_written_211"
+    },
+    {
+      "old_num": 213,
+      "new_num": 212,
+      "from_id": "private_written_213",
+      "to_id": "private_written_212"
+    },
+    {
+      "old_num": 214,
+      "new_num": 213,
+      "from_id": "private_written_214",
+      "to_id": "private_written_213"
+    },
+    {
+      "old_num": 215,
+      "new_num": 214,
+      "from_id": "private_written_215",
+      "to_id": "private_written_214"
+    },
+    {
+      "old_num": 360,
+      "new_num": 359,
+      "from_id": "private_written_360",
+      "to_id": "private_written_359"
+    },
+    {
+      "old_num": 373,
+      "new_num": 372,
+      "from_id": "private_written_373",
+      "to_id": "private_written_372"
+    },
+    {
+      "old_num": 374,
+      "new_num": 373,
+      "from_id": "private_written_374",
+      "to_id": "private_written_373"
+    },
+    {
+      "old_num": 375,
+      "new_num": 374,
+      "from_id": "private_written_375",
+      "to_id": "private_written_374"
+    },
+    {
+      "old_num": 396,
+      "new_num": 395,
+      "from_id": "private_written_396",
+      "to_id": "private_written_395"
+    },
+    {
+      "old_num": 397,
+      "new_num": 396,
+      "from_id": "private_written_397",
+      "to_id": "private_written_396"
+    },
+    {
+      "old_num": 398,
+      "new_num": 397,
+      "from_id": "private_written_398",
+      "to_id": "private_written_397"
+    },
+    {
+      "old_num": 399,
+      "new_num": 398,
+      "from_id": "private_written_399",
+      "to_id": "private_written_398"
+    },
+    {
+      "old_num": 400,
+      "new_num": 399,
+      "from_id": "private_written_400",
+      "to_id": "private_written_399"
+    },
+    {
+      "old_num": 402,
+      "new_num": 401,
+      "from_id": "private_written_402",
+      "to_id": "private_written_401"
+    },
+    {
+      "old_num": 403,
+      "new_num": 402,
+      "from_id": "private_written_403",
+      "to_id": "private_written_402"
+    },
+    {
+      "old_num": 404,
+      "new_num": 403,
+      "from_id": "private_written_404",
+      "to_id": "private_written_403"
+    },
+    {
+      "old_num": 405,
+      "new_num": 404,
+      "from_id": "private_written_405",
+      "to_id": "private_written_404"
+    },
+    {
+      "old_num": 406,
+      "new_num": 405,
+      "from_id": "private_written_406",
+      "to_id": "private_written_405"
+    },
+    {
+      "old_num": 407,
+      "new_num": 406,
+      "from_id": "private_written_407",
+      "to_id": "private_written_406"
+    }
+  ],
+  "wrong_content_replace_in_place": [
+    446,
+    449
+  ],
+  "judgment_calls": [
+    "Added remap #360\u2192#359 after verifying page 19: old #360 was the landing-behind question that the new scan numbers #359; new #360 is departing-behind (answer B).",
+    "Added remap #174\u2192#173: old #174 OAT/density-altitude stem matches new #173 (new stem truncated in OCR but clearly same item); new #174 is \u201cWhat force makes an airplane turn?\u201d.",
+    "Answer-letter #99 applied (key cell 99.C clearly legible on p.27); also fixed old choices which duplicated \u201c30 minutes\u201d and omitted \u201c10 minutes\u201d.",
+    "Answer-letter #334 deferred: card was hand-rewritten for Figure 49 usability (runways closed); bank stem differs \u2014 left for Ron.",
+    "Answer-letter #410/#411 deferred: hand-edited stems/choices already key the correct antidote text; new OCR is truncated. No meaning discrepancy.",
+    "All 27 automated OCR-error-in-old items deferred: after cleaning, new column OCR still has footer bleed or is not clearly better than current import/overrides."
+  ],
+  "applied": {
+    "new_cards": [
+      16,
+      211,
+      234,
+      263,
+      274,
+      359,
+      372,
+      462,
+      463
+    ],
+    "wrong_content_replaced": [
+      446,
+      449
+    ],
+    "remap_slots_updated": [
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      167,
+      169,
+      170,
+      172,
+      173,
+      174,
+      175,
+      176,
+      202,
+      203,
+      204,
+      205,
+      208,
+      209,
+      212,
+      213,
+      214,
+      215,
+      360,
+      373,
+      374,
+      375,
+      395,
+      396,
+      397,
+      398,
+      399,
+      400,
+      401,
+      402,
+      403,
+      404,
+      405,
+      406,
+      407
+    ],
+    "answer_letter": [
+      99
+    ],
+    "deferred_answer_letter": [
+      334,
+      410,
+      411
+    ],
+    "ocr_old_applied": [],
+    "ocr_old_deferred": [
+      7,
+      10,
+      24,
+      40,
+      57,
+      74,
+      90,
+      92,
+      111,
+      128,
+      150,
+      166,
+      188,
+      207,
+      228,
+      248,
+      268,
+      288,
+      310,
+      331,
+      350,
+      368,
+      384,
+      438,
+      461,
+      471,
+      473
+    ]
+  }
+}
