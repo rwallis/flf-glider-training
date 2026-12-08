@@ -18042,7 +18042,7 @@
     },
     {
       "card_id": "private_written_099",
-      "summary": "Between cabin altitudes above 12,500 through 14,000 MSL, required flight crewmembers must use supplemental oxygen for that portion of the flight exceeding 30 minutes (91.211). Continuous use from the first minute is the above-14,000 crew rule, not this band.",
+      "summary": "Between 12,500 and 14,000 feet MSL cabin altitude, use supplemental oxygen for flight time beyond 30 minutes at those altitudes. The 10-minute distractor is a common mix-up with other oxygen rules.",
       "links": [
         {
           "label": "14 CFR Part 91 — General Operating Rules",
@@ -18906,7 +18906,7 @@
     },
     {
       "card_id": "private_written_166",
-      "summary": "Northern Hemisphere turning error (UNOS): from a north heading the compass lags. Entering a right turn from north, the card initially shows a turn toward the west. Acceleration errors appear on east/west headings (ANDS), not as the “turn west from north” case.",
+      "summary": "On east or west headings, acceleration makes the Northern Hemisphere magnetic compass show a turn toward north; deceleration shows a turn toward south. This is the ANDS memory aid (Accelerate North, Decelerate South).",
       "links": [
         {
           "label": "Pilot’s Handbook of Aeronautical Knowledge (PHAK)",
@@ -21070,7 +21070,7 @@
     },
     {
       "card_id": "private_written_310",
-      "summary": "Group obstruction symbols also list the top in bold MSL—here 432 feet MSL near the Savannah 330° radial. Do not substitute a nearby AGL figure or a different obstacle’s elevation.",
+      "summary": "Group obstruction symbols also list the top in bold MSL—here 432 feet MSL near the Savannah 350° radial. Do not pick the AGL-only figure or a nearby different MSL height.",
       "links": [
         {
           "label": "FAA VFR sectional / chart users guide",
@@ -21142,7 +21142,7 @@
     },
     {
       "card_id": "private_written_314",
-      "summary": "Nav-aid symbols distinguish VOR, VOR/DME, and VORTAC by the DME/TACAN cue on the compass rose. DFW’s charted facility is VOR/DME—not a plain VOR and not a VORTAC with TACAN channels.",
+      "summary": "On Figure 25 area 5, DFW’s nav-aid symbol is VOR/DME (not VORTAC). Nav-aid symbols distinguish VOR, VOR/DME, and VORTAC by the DME/TACAN cue on the compass rose.",
       "links": [
         {
           "label": "FAA VFR sectional / chart users guide",
@@ -21430,7 +21430,7 @@
     },
     {
       "card_id": "private_written_332",
-      "summary": "This question is about ridge soaring. Enough lift to soar a ridge is on the upwind face when a moderate wind is forced up the slope. A mountain wave forms on the downwind side. Strong wind over an isolated peak is turbulence, not reliable slope lift.",
+      "summary": "In generally stable weather, ridge lift on the upwind side of hills with moderate winds is the reliable soaring source. Mountain waves and isolated-peak lift need different wind/stability setups than “generally stable.”",
       "links": [
         {
           "label": "Glider Flying Handbook",
@@ -21466,7 +21466,7 @@
     },
     {
       "card_id": "private_written_334",
-      "summary": "On this airport diagram, runways 4 and 22 are marked with an X, so they are closed. Runway 18/36 is open. An X painted on a runway means do not land or take off on it.",
+      "summary": "On the airport diagram, Area C is marked as a closed runway (typically shown with an X). Do not land or take off on a closed runway; use the open runway/taxiway areas instead.",
       "links": [
         {
           "label": "AIM — Airport Marking Aids and Signs",
@@ -22168,7 +22168,7 @@
     },
     {
       "card_id": "private_written_376",
-      "summary": "Advisory Circular subject series 60 covers Airmen topics; 70 is Airspace and 90 is Air Traffic/General Operations. Match the series number to the subject family, not the individual AC title alone.",
+      "summary": "FAA advisory circulars on Airspace are under subject number 70. Airmen series is 60; Air Traffic is 90—do not confuse the series titles.",
       "links": [
         {
           "label": "Pilot’s Handbook of Aeronautical Knowledge (PHAK)",
@@ -22258,7 +22258,7 @@
     },
     {
       "card_id": "private_written_382",
-      "summary": "Weight-and-balance CG = total moment ÷ total weight; use the figure’s arm stations for empty glider, forward pilot, and aft passenger, then compare to the published CG limits. Mis-adding moments or swapping seat arms yields the out-of-limits forward distractors.",
+      "summary": "Weight-and-balance CG = total moment ÷ total weight using the figure’s arm stations (empty glider, forward pilot, aft passenger), then compare to published CG limits. This bank item refers to Figure 54; mis-adding moments or swapping seat arms yields the out-of-limits forward distractors.",
       "links": [
         {
           "label": "Glider Flying Handbook",
@@ -22690,7 +22690,7 @@
     },
     {
       "card_id": "private_written_408",
-      "summary": "Anti-authority (“rules don’t apply here”) is reversed with the antidote “Follow the rules.” Match each hazardous attitude to its paired phrase—do not reuse macho or impulsivity antidotes.",
+      "summary": "Impulsivity (“do it quickly”) is countered by “Not so fast—think first.” “It could happen to me” is the invulnerability antidote—match the attitude named in the stem before picking the phrase.",
       "links": [
         {
           "label": "Pilot’s Handbook of Aeronautical Knowledge (PHAK)",
@@ -22708,7 +22708,7 @@
     },
     {
       "card_id": "private_written_409",
-      "summary": "Impulsivity (“do it quickly”) is countered by “Not so fast—think first.” Invulnerability’s antidote is different (“It could happen to me”), so read which attitude the stem names before picking the phrase.",
+      "summary": "Invulnerability (“it will not happen to me”) is reversed with “It could happen to me.” Soft-pedaling risk (“it cannot be that bad”) keeps the same mindset.",
       "links": [
         {
           "label": "Pilot’s Handbook of Aeronautical Knowledge (PHAK)",
@@ -22726,7 +22726,7 @@
     },
     {
       "card_id": "private_written_410",
-      "summary": "Macho (“I can do it—watch this”) is reversed with “Taking chances is foolish.” “Nothing will happen” is invulnerability talk, not the macho antidote.",
+      "summary": "Macho (“I can do it”) is reversed with “Taking chances is foolish.” “Nothing will happen” is invulnerability talk, not the macho antidote. Choice order on the scan puts the correct phrase at B.",
       "links": [
         {
           "label": "Pilot’s Handbook of Aeronautical Knowledge (PHAK)",
@@ -22744,7 +22744,7 @@
     },
     {
       "card_id": "private_written_411",
-      "summary": "Resignation (“what’s the use”) is countered with “I am not helpless.” Blaming someone else keeps the resignation mindset; the antidote restores personal action.",
+      "summary": "Resignation (“what’s the use”) is countered with “I am not helpless.” Blaming someone else keeps the resignation mindset; the antidote restores personal action. Choice order on the scan puts the correct phrase at C.",
       "links": [
         {
           "label": "Pilot’s Handbook of Aeronautical Knowledge (PHAK)",
@@ -22866,7 +22866,7 @@
     },
     {
       "card_id": "private_written_420",
-      "summary": "Angle of attack is the acute angle between the chord line and the relative wind—the one that drives lift and stall. Angle of incidence is fixed in the airframe; dihedral is the upward wing slant for roll stability.",
+      "summary": "Angle of attack is the angle between the chord line and the relative wind—the one that drives lift and stall. Angle of incidence is fixed in the airframe; “lift” is a force, not an angle name on this item.",
       "links": [
         {
           "label": "Pilot’s Handbook of Aeronautical Knowledge (PHAK)",
@@ -22894,7 +22894,7 @@
     },
     {
       "card_id": "private_written_422",
-      "summary": "Newton’s third law is action–reaction (equal and opposite). F=ma is the second law; conservation of energy is a different principle—do not mix the three on the exam.",
+      "summary": "A downwind emergency landing means a higher groundspeed at touchdown, a longer ground roll, and a real chance of overshooting the aiming point. Do not expect better control from higher airspeed alone—manage energy and runway remaining.",
       "links": [
         {
           "label": "Pilot’s Handbook of Aeronautical Knowledge (PHAK)",
@@ -22908,7 +22908,7 @@
     },
     {
       "card_id": "private_written_423",
-      "summary": "As AOA changes, the center of pressure moves chordwise; that shift changes pitching moment, so aerodynamic balance and controllability change. It is not primarily a lift-coefficient or “lifting capacity” definition question.",
+      "summary": "As center of pressure moves with angle of attack, pitching moments change, so aerodynamic balance and controllability are affected. Lift/drag ratio and raw lifting capacity are related ideas but not what this item asks.",
       "links": [
         {
           "label": "Pilot’s Handbook of Aeronautical Knowledge (PHAK)",
@@ -22922,7 +22922,7 @@
     },
     {
       "card_id": "private_written_424",
-      "summary": "Wake sinks behind a heavy jet: stay above its approach path all the way to touchdown and land beyond its touchdown point. Flying below or “2,000 ft behind and low” puts you into the vortices.",
+      "summary": "For vortex avoidance when landing behind a large aircraft, stay above its final approach path all the way to touchdown so you remain clear of the sinking vortices. Dropping well below the path puts you into the wake.",
       "links": [
         {
           "label": "Aeronautical Information Manual (AIM)",
@@ -23346,7 +23346,7 @@
     },
     {
       "card_id": "private_written_452",
-      "summary": "When dialing a new squawk, avoid brushing through 7600—the lost-communications code that triggers ATC lost-comm handling. 7500 (hijack) and 7700 (emergency) are the other special codes to treat the same way.",
+      "summary": "When dialing a new squawk, avoid brushing through 7500—the hijack/emergency unlawful interference code. Treat 7500, 7600 (lost comm), and 7700 (emergency) as codes you must not select by mistake.",
       "links": [
         {
           "label": "Aeronautical Information Manual (AIM)",
@@ -23679,6 +23679,11 @@
           "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
         }
       ]
+    },
+    {
+      "card_id": "private_written_360",
+      "summary": "When departing behind a heavy aircraft, climb above and stay upwind of its path so you stay clear of sinking wake vortices that trail downward and drift with the wind. Going below or downwind puts you into the vortices.",
+      "links": []
     }
   ]
 }

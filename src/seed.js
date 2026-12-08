@@ -3,7 +3,7 @@ import { readdir, readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { collectSessionSeedContent } from './classroom/packages.js';
-import { migratePrivateBankCardIds } from './privateBankRemap.js';
+import { migratePrivateBankCardIds, retireAbsentPrivateBankCards } from './privateBankRemap.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const SEED_PATH = path.join(__dirname, '..', 'content', 'seed.json');
@@ -195,6 +195,30 @@ const CORRECTED_IDS = [
   'private_written_407',
   'private_written_446',
   'private_written_449',
+  // 2026-12-08 rescan — remaining Y/N + apply-unless (new scan authoritative):
+  'private_written_015',
+  'private_written_027',
+  'private_written_120',
+  'private_written_166',
+  'private_written_233',
+  'private_written_235',
+  'private_written_238',
+  'private_written_265',
+  'private_written_266',
+  'private_written_277',
+  'private_written_311',
+  'private_written_314',
+  'private_written_347',
+  'private_written_354',
+  'private_written_376',
+  'private_written_380',
+  'private_written_381',
+  'private_written_382',
+  'private_written_420',
+  'private_written_422',
+  'private_written_423',
+  'private_written_424',
+  'private_written_452',
   'cfi_g_bank_135',
   'cfi_g_bank_141',
   'cfi_g_bank_156',
@@ -213,7 +237,9 @@ const CORRECTED_IDS = [
 ];
 
 // Private bank #16/#211/#234/#263/#274/#359/#372 restored from 2026-12-08 rescan.
+// #290 absent from scan (not renumbered) — retire if present in DB.
 const RETIRED_CORRECTION_IDS = [
+  'private_written_290',
   'cfi_g_bank_533',
   'cfi_g_bank_A moist air mass',
   'foi_written_154'
@@ -244,7 +270,7 @@ const STUB_FIXES = [
 
 function seedLogicStamp() {
   return JSON.stringify({
-    rev: 3, // private bank answer-letter apply #334/#360/#410/#411
+    rev: 4, // private bank rescan apply-all + retire #290
     retired1080: RETIRED_1080_IDS,
     correctedIds: CORRECTED_IDS,
     retiredCorrectionIds: RETIRED_CORRECTION_IDS,
@@ -540,6 +566,7 @@ function emptySeedResult(extra = {}) {
     correction_cards_retired: 0,
     flags_resolved: 0,
     private_bank_remaps: null,
+    private_bank_retirements: null,
     content_unchanged: false,
     ...extra
   };
@@ -966,6 +993,8 @@ export async function seedGliderContent(db, { force = false } = {}) {
   // Remap student progress / flags / weekly-quiz rows after card bodies exist.
   // Idempotent; see content/private-import/rescan-remaps.json and privateBankRemap.js.
   const remapResult = await migratePrivateBankCardIds(db, { force: false });
+  // Retire absent cards (e.g. #290); scrub quiz JSON + delete card/progress.
+  const retireResult = await retireAbsentPrivateBankCards(db, { force: false });
 
   await saveFingerprint(db, fingerprint);
 
@@ -986,6 +1015,7 @@ export async function seedGliderContent(db, { force = false } = {}) {
     corrections_applied: correctionsApplied,
     correction_cards_retired: retiredCorrections.rowCount || 0,
     flags_resolved: flagsResolved,
-    private_bank_remaps: remapResult
+    private_bank_remaps: remapResult,
+    private_bank_retirements: retireResult
   });
 }
