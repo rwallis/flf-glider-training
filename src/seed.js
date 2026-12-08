@@ -244,7 +244,7 @@ const STUB_FIXES = [
 
 function seedLogicStamp() {
   return JSON.stringify({
-    rev: 2, // private bank 2026-12-08 rescan clear-cut apply
+    rev: 3, // private bank answer-letter apply #334/#360/#410/#411
     retired1080: RETIRED_1080_IDS,
     correctedIds: CORRECTED_IDS,
     retiredCorrectionIds: RETIRED_CORRECTION_IDS,
