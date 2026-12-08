@@ -2,7 +2,7 @@
   "track_id": "private",
   "topic_title": "Private Pilot Glider question bank",
   "filename": "IMG_0003.pdf",
-  "note": "OCR from GPGS Private Glider bank IMG_0003.pdf · 473 MC (24 inactive X skipped) · answer key pp.27-28 · course track private",
+  "note": "OCR from GPGS Private Glider bank (rescanned 2026-12-08 high-res) · 448 active MC · answer key pp.27-28 · course track private · clear-cut rescan fixes applied; ambiguous items left for review",
   "topics": [
     {
       "id": "priv_certs",
@@ -472,6 +472,26 @@
         "Neither | or 2"
       ],
       "source": "Private written · #15 · IMG_0003.pdf",
+      "tags": [
+        "imported",
+        "private_written",
+        "multiple_choice",
+        "private",
+        "priv_airworthy"
+      ],
+      "topic_id": "priv_airworthy",
+      "topic_title": "Airworthiness"
+    },
+    {
+      "id": "private_written_016",
+      "question": "Which operation would be described as preventive maintenance?",
+      "answer": "Replenishing hydraulic fluid",
+      "choices": [
+        "Replenishing hydraulic fluid",
+        "Repair portions of skin sheets by making additional seams",
+        "Repair of landing gear brace struts"
+      ],
+      "source": "Private written · #16 · IMG_0003.pdf",
       "tags": [
         "imported",
         "private_written",
@@ -2128,7 +2148,7 @@
       "answer": "that flight time in excess of 30 minutes at those altitudes.",
       "choices": [
         "the entire flight time at those altitudes.",
-        "that flight time in excess of 30 minutes at those altitudes.",
+        "that flight time in excess of 10 minutes at those altitudes.",
         "that flight time in excess of 30 minutes at those altitudes."
       ],
       "source": "Private written · #99 · IMG_0003.pdf",
@@ -3145,11 +3165,11 @@
     {
       "id": "private_written_159",
       "question": "As altitude increases, the indicated airspeed at which a given airplane stalls in a particular configuration will",
-      "answer": "remain the same regardless of altitude.",
+      "answer": "remain the same regardless of altitude",
       "choices": [
-        "decrease as the true airspeed decreases.",
-        "decrease as the true airspeed increases.",
-        "remain the same regardless of altitude."
+        "decrease as the true airspeed decreases",
+        "decrease as the true airspeed increases",
+        "remain the same regardless of altitude"
       ],
       "source": "Private written · #159 · IMG_0003.pdf",
       "tags": [
@@ -3165,11 +3185,11 @@
     {
       "id": "private_written_160",
       "question": "What does the red line on an airspeed indicator represent?",
-      "answer": "Never-exceed speed.",
+      "answer": "Never-exceed speed",
       "choices": [
-        "Maneuvering speed.",
-        "Turbulent or rough-air speed.",
-        "Never-exceed speed."
+        "Maneuvering speed",
+        "Turbulent or rough-air speed",
+        "Never-exceed speed"
       ],
       "source": "Private written · #160 · IMG_0003.pdf",
       "tags": [
@@ -3184,12 +3204,12 @@
     },
     {
       "id": "private_written_161",
-      "question": "As altitude increases. the indicated airspeed at which a given airplane stalls in a particular configuration will",
-      "answer": "remain the same regardless of altitude",
+      "question": "Which color identifies the never-exceed speed?",
+      "answer": "The red radial line",
       "choices": [
-        "decrease as the true airspeed decreases",
-        "decrease as the true airspeed increases",
-        "remain the same regardless of altitude"
+        "Lower limit of the yellow arc",
+        "Upper limit of the white arc",
+        "The red radial line"
       ],
       "source": "Private written · #161 · IMG_0003.pdf",
       "tags": [
@@ -3204,12 +3224,12 @@
     },
     {
       "id": "private_written_162",
-      "question": "What does the red line on an airspeed indicator represent?",
-      "answer": "Never-exceed speed",
+      "question": "What is an important airspeed limitation that is not",
+      "answer": "lor coded on airspeed indicators?",
       "choices": [
-        "Maneuvering speed",
-        "Turbulent or rough-air speed",
-        "Never-exceed speed"
+        "Never-exceed speed",
+        "Maximum structural cruising speed",
+        "lor coded on airspeed indicators?"
       ],
       "source": "Private written · #162 · IMG_0003.pdf",
       "tags": [
@@ -3224,12 +3244,12 @@
     },
     {
       "id": "private_written_163",
-      "question": "Which color identifies the never-exceed speed?",
-      "answer": "The red radial line",
+      "question": "Deviation in a magnetic compass is caused by the",
+      "answer": "magnetic fields within the aircraft distorting the lines of magnetic force",
       "choices": [
-        "Lower limit of the yellow arc",
-        "Upper limit of the white arc",
-        "The red radial line"
+        "presence of flaws in the permanent magnets of the",
+        "difference in the location between true north and magnetic north",
+        "magnetic fields within the aircraft distorting the lines of magnetic force"
       ],
       "source": "Private written · #163 · IMG_0003.pdf",
       "tags": [
@@ -3244,12 +3264,12 @@
     },
     {
       "id": "private_written_164",
-      "question": "What is an important airspeed limitation that is not",
-      "answer": "Maximum structural cruising speed",
+      "question": "In the Northern Hemisphere, a magnetic compass will normally indicate initially a turn toward the west if",
+      "answer": "a right turn is entered from a north heading",
       "choices": [
-        "Never-exceed speed",
-        "Maximum structural cruising speed",
-        "lor coded on airspeed indicators?"
+        "a left turn is entered from a north heading",
+        "a right turn is entered from a north heading",
+        "an aircraft is accelerated while on a north heading"
       ],
       "source": "Private written · #164 · IMG_0003.pdf",
       "tags": [
@@ -3264,12 +3284,12 @@
     },
     {
       "id": "private_written_165",
-      "question": "Deviation in a magnetic compass is caused by the",
-      "answer": "magnetic fields within the aircraft distorting the lines of magnetic force",
+      "question": "In the Northern Hemisphere, a magnetic compass will normally indicate initially a turn toward the east if",
+      "answer": "a left turn is entered from a north heading",
       "choices": [
-        "presence of flaws in the permanent magnets of the",
-        "difference in the location between true north and magnetic north",
-        "magnetic fields within the aircraft distorting the lines of magnetic force"
+        "an aircraft is decelerated while on a south heading",
+        "an aircraft is accelerated while on a north heading",
+        "a left turn is entered from a north heading"
       ],
       "source": "Private written · #165 · IMG_0003.pdf",
       "tags": [
@@ -3304,12 +3324,12 @@
     },
     {
       "id": "private_written_167",
-      "question": "In the Northern Hemisphere. a magnetic compass will normally indicate initiaily a turn toward the east if",
-      "answer": "a left turn is entered from a north heading",
+      "question": "In the Northern Hemisphere, the magnetic compass will normally indicate a turn toward the south when",
+      "answer": "the aircraft is decelerated while on a west heading",
       "choices": [
-        "an aircratt is decelerated while on a south heading",
-        "an aircraft is accelerated while on a north heading",
-        "a left turn is entered from a north heading"
+        "a left turn is entered from an east heading",
+        "a right turn is entered from a west heading",
+        "the aircraft is decelerated while on a west heading"
       ],
       "source": "Private written · #167 · IMG_0003.pdf",
       "tags": [
@@ -3344,12 +3364,12 @@
     },
     {
       "id": "private_written_169",
-      "question": "In the Northern Hemisphere. the magnetic compass will normally indicate a turn toward the south when",
-      "answer": "aright turn is entered from a west heading",
+      "question": "In the Northern Hemisphere, if a glider is accelerated or decelerated, the magnetic compass will normally indicate",
+      "answer": "correctly only when on a north or south heading",
       "choices": [
-        "a left turn is entered from an east heading",
-        "aright turn is entered from a west heading",
-        "the aircratt is decelerated while on a west heading"
+        "a turn toward north while decelerating on an east heading",
+        "correctly only when on a north or south heading",
+        "a turn toward south while accelerating on a west heading"
       ],
       "source": "Private written · #169 · IMG_0003.pdf",
       "tags": [
@@ -3365,11 +3385,11 @@
     {
       "id": "private_written_170",
       "question": "During flight, when are the indications of a magnetic compass accurate?",
-      "answer": "Only in straight-and-level unaccelerated flight.",
+      "answer": "Only in straight-and-level unaccelerated flight",
       "choices": [
-        "Only in straight-and-level unaccelerated flight.",
-        "As long as the airspeed is constant.",
-        "During turns if the bank does not exceed 18°."
+        "Only in straight-and-level unaccelerated flight",
+        "As long as the airspeed is constant",
+        "During turns if the bank does not exceed 18°"
       ],
       "source": "Private written · #170 · IMG_0003.pdf",
       "tags": [
@@ -3404,12 +3424,12 @@
     },
     {
       "id": "private_written_172",
-      "question": "During flight. when are the indications of a magnetic compass accurate?",
-      "answer": "Only in straight-and-level unaccelerated flight",
+      "question": "Loading an airplane to the most aft CG will cause the airplane to be",
+      "answer": "less stable at all speeds",
       "choices": [
-        "Only in straight-and-level unaccelerated flight",
-        "difficully in recovering from a stalled condition",
-        "During turns if the bank does not exceed 18: 7E: An airplane has been loaded in such a manner that the CG is ocated alt of the aft CG limit, One undesirable flight characteristic a pilot might e\\perienee with this airplane would be Asa longer takeott run"
+        "less stable at all speeds",
+        "less stable at slow speeds, but more stable at high speeds",
+        "less stable at high speeds, but more stable at low speeds"
       ],
       "source": "Private written · #172 · IMG_0003.pdf",
       "tags": [
@@ -3424,12 +3444,12 @@
     },
     {
       "id": "private_written_173",
-      "question": "Loading an airplane to the most aft CG will cause the airplane to be",
-      "answer": "less stable at high speeds. but more stable at low speeds",
+      "question": "If the outside air temperature (OAT) at a given altitude is warmer than standard, the density altitude is",
+      "answer": "higher than pressure altitude.",
       "choices": [
-        "less stable at all speeds",
-        "less stable at slow speeds. but more stable at high speeds",
-        "less stable at high speeds. but more stable at low speeds"
+        "equal to pressure altitude.",
+        "lower than pressure altitude.",
+        "higher than pressure altitude."
       ],
       "source": "Private written · #173 · IMG_0003.pdf",
       "tags": [
@@ -3444,12 +3464,12 @@
     },
     {
       "id": "private_written_174",
-      "question": "If the outside air temperature (OAT) at a given altitude is warmer than standard, the density altitude is",
-      "answer": "higher than pressure altitude.",
+      "question": "What force makes an airplane turn?",
+      "answer": "The horizontal component of lift",
       "choices": [
-        "lower than pressure altitude.",
-        "the same as pressure altitude.",
-        "higher than pressure altitude."
+        "The horizontal component of lift",
+        "The vertical component of lift",
+        "Centrifugal force"
       ],
       "source": "Private written · #174 · IMG_0003.pdf",
       "tags": [
@@ -3464,12 +3484,12 @@
     },
     {
       "id": "private_written_175",
-      "question": "What force makes an airplane turn?",
-      "answer": "The horizontal component of lift.",
+      "question": "In what flight condition must an aircraft be placed in order to spin?",
+      "answer": "Stalled",
       "choices": [
-        "The horizontal component of lift.",
-        "The vertical component of lift.",
-        "Centrifugal force."
+        "Partially stalled with one wing low",
+        "In a steep diving spiral",
+        "Stalled"
       ],
       "source": "Private written · #175 · IMG_0003.pdf",
       "tags": [
@@ -3484,12 +3504,12 @@
     },
     {
       "id": "private_written_176",
-      "question": "In what flight condition must an aircraft be placed in order to spin?",
-      "answer": "Stalled.",
+      "question": "During a spin to the left, which wing(s) is/are stalled?",
+      "answer": "Both wings are stalled",
       "choices": [
-        "Partially stalled with one wing low.",
-        "In a steep diving spiral.",
-        "Stalled."
+        "Both wings are stalled",
+        "Neither wing is stalled",
+        "Only the left wing is stalled"
       ],
       "source": "Private written · #176 · IMG_0003.pdf",
       "tags": [
@@ -4004,12 +4024,12 @@
     },
     {
       "id": "private_written_202",
-      "question": "96. what is the approximate change in indication?",
-      "answer": "Altimeter will indicate 150 feet higher",
+      "question": "Under which condition will pressure altitude be equal to true altitude?",
+      "answer": "When standard atmospheric conditions exist",
       "choices": [
-        "Altimeter will indicate .15\" Hg higher",
-        "Altimeter will indicate 150 feet higher",
-        "Altimeter will indicate 150 feet lower"
+        "When the atmospheric pressure is",
+        "When standard atmospheric conditions exist",
+        "When indicated altitude is equal to the pressure altitude"
       ],
       "source": "Private written · #202 · IMG_0003.pdf",
       "tags": [
@@ -4024,12 +4044,12 @@
     },
     {
       "id": "private_written_203",
-      "question": "Under which condition will pressure altitude be equal to true altitude?",
-      "answer": "When indicated altitude is equal to the pressure altitude",
+      "question": "Under what condition is pressure altitude and density",
+      "answer": "At standard temperature",
       "choices": [
-        "When the atmospheric pressure is 29.92\" Hg",
-        "When standard atmospheric conditions exist",
-        "When indicated altitude is equal to the pressure altitude"
+        "At sea level, when the temperature is 0°F",
+        "When the altimeter has no installation error",
+        "At standard temperature"
       ],
       "source": "Private written · #203 · IMG_0003.pdf",
       "tags": [
@@ -4044,12 +4064,12 @@
     },
     {
       "id": "private_written_204",
-      "question": "Under what condition is pressure altitude and density",
-      "answer": "At standard temperature",
+      "question": "Ifa flight is made from an area of low pressure into an area of high pressure without the altimeter setting being adjusted, the altimeter will indicate",
+      "answer": "lower than the actual altitude above sea level",
       "choices": [
-        "At sca level. when the temperature is 0°F",
-        "When the altimeter has no installation error",
-        "At standard temperature"
+        "the actual altitude above sea level",
+        "higher than the actual altitude above sea level",
+        "lower than the actual altitude above sea level"
       ],
       "source": "Private written · #204 · IMG_0003.pdf",
       "tags": [
@@ -4064,12 +4084,12 @@
     },
     {
       "id": "private_written_205",
-      "question": "Ifa flight is made from an area of low pressure into an area of high pressure without the altimeter setting being adjusted. the altimeter will indicate",
+      "question": "Ifa flight is made from an area of high pressure into an area of lower pressure without the altimeter setting",
       "answer": "higher than the actual altitude above sea level",
       "choices": [
-        "the actual altitude above sea level",
+        "lower than the actual altitude above sea level",
         "higher than the actual altitude above sea level",
-        "lower than the actual altitude above sea level"
+        "the actual altitude above sea level"
       ],
       "source": "Private written · #205 · IMG_0003.pdf",
       "tags": [
@@ -4124,12 +4144,12 @@
     },
     {
       "id": "private_written_208",
-      "question": "Ha flight is made from an area of high pressure into an area of lower pressure without the altimeter setting",
-      "answer": "higher than the actual! altitude above sca level",
+      "question": "Which factor would tend to increase the density",
+      "answer": "An increase in ambient temperature",
       "choices": [
-        "lower than the actual altitude above sea level",
-        "higher than the actual! altitude above sca level",
-        "the actual altitude above sea level"
+        "An increase in barometric pressure",
+        "An increase in ambient temperature",
+        "A decrease in relative humidity"
       ],
       "source": "Private written · #208 · IMG_0003.pdf",
       "tags": [
@@ -4144,12 +4164,12 @@
     },
     {
       "id": "private_written_209",
-      "question": "Which factor would tend to increase the density",
-      "answer": "An increase in ambient temperature",
+      "question": "The wind at 5,000 feet AGL is southwesterly while the surface wind is southerly. This difference in direction is primarily due to",
+      "answer": "friction between the wind and the surface",
       "choices": [
-        "An increase in barometric pressure",
-        "An increase in ambient temperature",
-        "A decrease in relative humidity"
+        "stronger pressure gradient at higher altitudes",
+        "friction between the wind and the surface",
+        "stronger Coriolis force at the surface"
       ],
       "source": "Private written · #209 · IMG_0003.pdf",
       "tags": [
@@ -4183,13 +4203,33 @@
       "topic_title": "Weather"
     },
     {
-      "id": "private_written_212",
+      "id": "private_written_211",
       "question": "The amount of water vapor which air can hold depends on the",
-      "answer": "dewpoint",
+      "answer": "air temperature",
       "choices": [
         "dewpoint",
         "air temperature",
         "stability of the air"
+      ],
+      "source": "Private written · #211 · IMG_0003.pdf",
+      "tags": [
+        "imported",
+        "private_written",
+        "multiple_choice",
+        "private",
+        "priv_weather"
+      ],
+      "topic_id": "priv_weather",
+      "topic_title": "Weather"
+    },
+    {
+      "id": "private_written_212",
+      "question": "Clouds, fog, or dew will always form when",
+      "answer": "water vapor condenses",
+      "choices": [
+        "water vapor condenses",
+        "water vapor is present",
+        "relative humidity reaches 100 percent"
       ],
       "source": "Private written · #212 · IMG_0003.pdf",
       "tags": [
@@ -4204,12 +4244,12 @@
     },
     {
       "id": "private_written_213",
-      "question": "Clouds, fog. or dew will always form when",
-      "answer": "water vapor condenses",
+      "question": "What are the processes by which moisture is added to unsaturated air?",
+      "answer": "Evaporation and sublimation",
       "choices": [
-        "water vapor condenses",
-        "water vapor is present",
-        "relative humidity reaches 100 percent"
+        "Evaporation and sublimation",
+        "Heating and condensation",
+        "Supersaturation and evaporation"
       ],
       "source": "Private written · #213 · IMG_0003.pdf",
       "tags": [
@@ -4224,12 +4264,12 @@
     },
     {
       "id": "private_written_214",
-      "question": "What are the processes by which moisture is added to unsaturated air?",
-      "answer": "Heating and condensation",
+      "question": "Which conditions result in the formation of frost?",
+      "answer": "The temperature of the collecting surface is at or below the dewpoint of the adjacent air and the dewpoint is below freezing",
       "choices": [
-        "Evaporation and sublimation",
-        "Heating and condensation",
-        "Supersaturation and evaporation"
+        "The temperature of the collecting surface is at or below freezing when small droplets of moisture fall on the surface",
+        "The temperature of the collecting surface is at or below the dewpoint of the adjacent air and the dewpoint is below freezing",
+        "The temperature of the surrounding air is at or below freezing when small drops of moisture fall on the"
       ],
       "source": "Private written · #214 · IMG_0003.pdf",
       "tags": [
@@ -4244,12 +4284,12 @@
     },
     {
       "id": "private_written_215",
-      "question": "Which conditions result in the formation of frost\"",
-      "answer": "The temperature of the surrounding air is at or below freezing when small drops of moisture fall on the",
+      "question": "The presence of ice pellets at the surface is evidence that there",
+      "answer": "is a temperature inversion with freezing rain at a higher",
       "choices": [
-        "The temperature of the collecting surface is at or below freezing when small droplets of moisture fall on the surface",
-        "The temperature of the collecting surface is at or below the dewpoint of the adjacent air and the dewpoint is below freezing",
-        "The temperature of the surrounding air is at or below freezing when small drops of moisture fall on the"
+        "are thunderstorms in the area",
+        "has been cold frontal passage",
+        "is a temperature inversion with freezing rain at a higher"
       ],
       "source": "Private written · #215 · IMG_0003.pdf",
       "tags": [
@@ -4621,6 +4661,26 @@
       ],
       "topic_id": "priv_misc",
       "topic_title": "Private miscellaneous"
+    },
+    {
+      "id": "private_written_234",
+      "question": "One of the most easily recognized discontinuities across a front is",
+      "answer": "a change in temperature",
+      "choices": [
+        "a change in temperature",
+        "an increase in cloud coverage",
+        "an increase in relative humidity"
+      ],
+      "source": "Private written · #234 · IMG_0003.pdf",
+      "tags": [
+        "imported",
+        "private_written",
+        "multiple_choice",
+        "private",
+        "priv_weather"
+      ],
+      "topic_id": "priv_weather",
+      "topic_title": "Weather"
     },
     {
       "id": "private_written_235",
@@ -5183,6 +5243,26 @@
       "topic_title": "Weather"
     },
     {
+      "id": "private_written_263",
+      "question": "When telephoning a weather briefing facility for preflight weather information, pilots should state",
+      "answer": "whether they intend to fly VFR only",
+      "choices": [
+        "whether they intend to fly VFR only",
+        "that they possess a current pilot certificate",
+        "the full name and address of the formation commander"
+      ],
+      "source": "Private written · #263 · IMG_0003.pdf",
+      "tags": [
+        "imported",
+        "private_written",
+        "multiple_choice",
+        "private",
+        "priv_weather"
+      ],
+      "topic_id": "priv_weather",
+      "topic_title": "Weather"
+    },
+    {
       "id": "private_written_264",
       "question": "To get a complete weather briefing for the planned flight, the pilot should request",
       "answer": "a standard briefing.",
@@ -5381,6 +5461,26 @@
       ],
       "topic_id": "priv_weather",
       "topic_title": "Weather"
+    },
+    {
+      "id": "private_written_274",
+      "question": "FAA advisory circulars (some free, others at cost) are available to all pilots and are obtained by",
+      "answer": "downloading online",
+      "choices": [
+        "downloading online",
+        "subscribing to the Federal Register",
+        "distribution from the nearest FAA district office"
+      ],
+      "source": "Private written · #274 · IMG_0003.pdf",
+      "tags": [
+        "imported",
+        "private_written",
+        "multiple_choice",
+        "private",
+        "priv_regs"
+      ],
+      "topic_id": "priv_regs",
+      "topic_title": "Regulations & publications"
     },
     {
       "id": "private_written_276",
@@ -6843,13 +6943,33 @@
       "topic_title": "Scanning & collision avoidance"
     },
     {
-      "id": "private_written_360",
+      "id": "private_written_359",
       "question": "When landing behind a large aircraft, the pilot should avoid wake turbulence by staying",
-      "answer": "above the large aircraft's final approach path and landing beyond the large aircraft's touchdown point.",
+      "answer": "above the large aircraft's final approach path and landing beyond the large aircraft's touchdown point",
       "choices": [
-        "above the large aircraft's final approach path and landing beyond the large aircraft's touchdown point.",
-        "below the large aircraft's final approach path and landing before the large aircraft's touchdown point.",
-        "above the large aircraft's final approach path and landing before the large aircraft's touchdown point."
+        "above the large aircraft's final approach path and landing beyond the large aircraft's touchdown point",
+        "below the large aircraft's final approach path and landing before the large aircraft's touchdown point",
+        "above the large aircraft's final approach path and landing before the large aircraft's touchdown point"
+      ],
+      "source": "Private written · #359 · IMG_0003.pdf",
+      "tags": [
+        "imported",
+        "private_written",
+        "multiple_choice",
+        "private",
+        "priv_scan"
+      ],
+      "topic_id": "priv_scan",
+      "topic_title": "Scanning & collision avoidance"
+    },
+    {
+      "id": "private_written_360",
+      "question": "When departing behind a heavy aircraft, the pilot should avoid wake turbulence by maneuvering the aircraft",
+      "answer": "above and upwind from the heavy aircraft",
+      "choices": [
+        "below and downwind from the heavy aircraft",
+        "above and upwind from the heavy aircraft",
+        "below and upwind from the heavy aircraft"
       ],
       "source": "Private written · #360 · IMG_0003.pdf",
       "tags": [
@@ -7083,13 +7203,33 @@
       "topic_title": "Aeromedical & human factors"
     },
     {
-      "id": "private_written_373",
+      "id": "private_written_372",
       "question": "A state of temporary confusion resulting from misleading information being sent to the brain by various sensory organs is defined as",
-      "answer": "spatial disorientation.",
+      "answer": "spatial disorientation",
       "choices": [
-        "spatial disorientation.",
-        "hyperventilation.",
-        "hypoxia."
+        "spatial disorientation",
+        "hyperventilation",
+        "hypoxia"
+      ],
+      "source": "Private written · #372 · IMG_0003.pdf",
+      "tags": [
+        "imported",
+        "private_written",
+        "multiple_choice",
+        "private",
+        "priv_aeromedical"
+      ],
+      "topic_id": "priv_aeromedical",
+      "topic_title": "Aeromedical & human factors"
+    },
+    {
+      "id": "private_written_373",
+      "question": "Pilots are more subject to spatial disorientation if",
+      "answer": "body signals are used to interpret flight attitude",
+      "choices": [
+        "they ignore the sensations of muscles and inner ear",
+        "body signals are used to interpret flight attitude",
+        "eyes are moved often in the process of cross-checking the flight instruments"
       ],
       "source": "Private written · #373 · IMG_0003.pdf",
       "tags": [
@@ -7104,12 +7244,12 @@
     },
     {
       "id": "private_written_374",
-      "question": "Pilots are more subject to spatial disorientation if",
-      "answer": "body signals are used to interpret flight attitude.",
+      "question": "If a pilot experiences spatial disorientation during flight in a restricted visibility condition, the best way to overcome the effect is to",
+      "answer": "rely upon the aircraft instrument indications",
       "choices": [
-        "they ignore the sensations of muscles and inner ear.",
-        "body signals are used to interpret flight attitude.",
-        "eyes are moved often in the process of cross-checking the flight instruments."
+        "rely upon the aircraft instrument indications",
+        "concentrate on yaw, pitch, and roll sensations",
+        "consciously slow the breathing rate until symptoms clear and then resume normal breathing rate"
       ],
       "source": "Private written · #374 · IMG_0003.pdf",
       "tags": [
@@ -7124,12 +7264,12 @@
     },
     {
       "id": "private_written_375",
-      "question": "Ifa pilot experiences spatial disorientation during flight in a restricted visibility condition. the best way to overcome the effect is to",
-      "answer": "rely upon the aircraft instrument indications",
+      "question": "FAA advisory circulars containing subject matter specifically related to Airmen are issued under which subject number?",
+      "answer": "60",
       "choices": [
-        "rely upon the aircraft instrument indications",
-        "concentrate on yaw. pitch. and roll sensations",
-        "consciously slow the breathing rate until symptoms. clear and then resume normil breathing rate"
+        "60",
+        "70",
+        "90"
       ],
       "source": "Private written · #375 · IMG_0003.pdf",
       "tags": [
@@ -7505,11 +7645,11 @@
     {
       "id": "private_written_395",
       "question": "(Refer to Figure 56.) Which illustration is a signal to the towplane to reduce airspeed?",
-      "answer": "12.",
+      "answer": "12",
       "choices": [
-        "7.",
-        "10.",
-        "12."
+        "7",
+        "10",
+        "12"
       ],
       "source": "Private written · #395 · IMG_0003.pdf",
       "tags": [
@@ -7524,12 +7664,12 @@
     },
     {
       "id": "private_written_396",
-      "question": "(Refer to Figure 56.) Which illustration is a signal to the towplane to reduce airspeed?",
-      "answer": "12",
+      "question": "(Refer to Figure 56.) Which illustration means the towplane cannot release?",
+      "answer": "9",
       "choices": [
-        "7",
-        "10",
-        "12"
+        "6",
+        "8",
+        "9"
       ],
       "source": "Private written · #396 · IMG_0003.pdf",
       "tags": [
@@ -7544,12 +7684,12 @@
     },
     {
       "id": "private_written_397",
-      "question": "(Refer to Figure 56.) Which illustration means the towplane cannot release?",
-      "answer": "8",
+      "question": "What corrective action should the sailplane pilot take during takeoff if the towplane is still on the ground and the sailplane is airborne and drifting to the left?",
+      "answer": "Crab into the wind so as to maintain a position directly",
       "choices": [
-        "6",
-        "8",
-        "9"
+        "Crab into the wind by holding upwind (right) rudder pressure",
+        "Crab into the wind so as to maintain a position directly",
+        "Establish a right-wing low drift correction to remain in the flightpath of the towplane"
       ],
       "source": "Private written · #397 · IMG_0003.pdf",
       "tags": [
@@ -7564,12 +7704,12 @@
     },
     {
       "id": "private_written_398",
-      "question": "What corrective action should the sailplane pilot take during takeoff if the towplane is still on the ground and the sailplane is airborne and drifting to the left?",
-      "answer": "Crab into the wind so as to maintain a position directly",
+      "question": "An indication that the glider has begun a turn too soon on aerotow is that the",
+      "answer": "towplane's nose is pulled to the outside of the turn",
       "choices": [
-        "Crab into the wind by holding upwind (right) rudder pressure",
-        "Crab into the wind so as to maintain a position directly",
-        "Establish a right-wing low drift correction to remain in the flightpath of the towplane"
+        "glider's nose is pulled to the outside of the turn",
+        "towplane's nose is pulled to the outside of the turn",
+        "towplane will pitch up"
       ],
       "source": "Private written · #398 · IMG_0003.pdf",
       "tags": [
@@ -7584,12 +7724,12 @@
     },
     {
       "id": "private_written_399",
-      "question": "An indication that the glider has begun a turn too soon on aerotow is that the",
-      "answer": "glider's nose is pulled to the outside of the turn",
+      "question": "The sailplane has become airborne and the towplane oses power before leaving the ground. The sailplane should release immediately,",
+      "answer": "and maneuver to the right of the towplane",
       "choices": [
-        "glider's nose is pulled to the outside of the turn",
-        "towplane's nose is pulled to the outside of the turn",
-        "towplane will pitch up"
+        "and maneuver to the right of the towplane",
+        "extend the spoilers, and land straight ahead",
+        "and maneuver to the left of the towplane"
       ],
       "source": "Private written · #399 · IMG_0003.pdf",
       "tags": [
@@ -7604,12 +7744,12 @@
     },
     {
       "id": "private_written_400",
-      "question": "The sailplane has become airborne and the towplane oses power before leaving the ground. The sailplane should release immediately,",
-      "answer": "and maneuver to the lefi of the towplane",
+      "question": "What should a glider pilot do if a towline breaks below 200 feet AGL?",
+      "answer": "Land straight ahead or make slight turns to reach a suitable landing area.",
       "choices": [
-        "and maneuver to the right of the towplanc",
-        "extend the spoilers. and land straight ahead",
-        "and maneuver to the lefi of the towplane"
+        "Turn into the wind, then back to the runway for a downwind landing.",
+        "Turn away from the wind, then back to the runway for a downwind landing.",
+        "Land straight ahead or make slight turns to reach a suitable landing area."
       ],
       "source": "Private written · #400 · IMG_0003.pdf",
       "tags": [
@@ -7624,12 +7764,12 @@
     },
     {
       "id": "private_written_401",
-      "question": "What should a glider pilot do if a towline breaks",
-      "answer": "Land straight ahead or make slight turns to reach a suitable landing area",
+      "question": "A pilot unintentionally enters a steep diving spiral to the left. What is the proper way to recover from this attitude without overstressing the glider?",
+      "answer": "Relax the back pressure and shallow the bank; then apply up-elevator pressure until the nose has been raised to the desired position",
       "choices": [
-        "Turn into the wind, then back to the runway for a downwind landing",
-        "Turn away from the wind. then back to the runway fora downwind landing",
-        "Land straight ahead or make slight turns to reach a suitable landing area"
+        "Apply up-clevator pressure to raise the nose",
+        "Apply more up-clevator pressure and then use right aileron pressure to control the overbanking tendency",
+        "Relax the back pressure and shallow the bank; then apply up-elevator pressure until the nose has been raised to the desired position"
       ],
       "source": "Private written · #401 · IMG_0003.pdf",
       "tags": [
@@ -7644,12 +7784,12 @@
     },
     {
       "id": "private_written_402",
-      "question": "A pilot unintentionally enters a steep diving spiral to the left. What is the proper way to recover from this",
-      "answer": "Relax the back pressure and shallow the bank: then apply up-elevator pressure until the nose has been raised to the desired position",
+      "question": "What corrective action should be taken if, while thermalling at minimum sink speed in turbulent air, the left wing drops while turning to the left?",
+      "answer": "Lower the nose before applying opposite (right) aileron pressure",
       "choices": [
-        "Apply up-clevator pressure to raise the nose",
-        "Apply more up-clevator pressure and then use right aileron pressure to control the overbanking tendency",
-        "Relax the back pressure and shallow the bank: then apply up-elevator pressure until the nose has been raised to the desired position"
+        "Apply more opposite (right) aileron pressure than opposite (right) rudder pressure to counteract the overbanking tendency",
+        "Apply opposite (right) rudder pressure to slow the rate of turn",
+        "Lower the nose before applying opposite (right) aileron pressure"
       ],
       "source": "Private written · #402 · IMG_0003.pdf",
       "tags": [
@@ -7664,12 +7804,12 @@
     },
     {
       "id": "private_written_403",
-      "question": "What corrective action should be taken if. while thermalling at minimum sink speed in turbulent air. the left wing drops while turning to the left?",
-      "answer": "Apply opposite (right) rudder pressure to slow the rate of turn",
+      "question": "A sailplane pilot can differentiate between a spin and a spiral dive because in a spiral dive,",
+      "answer": "the G loads increase.",
       "choices": [
-        "Apply more opposite (right) aileron pressure than opposite (right) rudder pressure to counteract the overbanking tendency",
-        "Apply opposite (right) rudder pressure to slow the rate of turn",
-        "Lower the nose before applying opposite (right) aileron pressure"
+        "the speed remains constant.",
+        "the G loads increase.",
+        "there is a small loss of altitude in each rotation."
       ],
       "source": "Private written · #403 · IMG_0003.pdf",
       "tags": [
@@ -7684,12 +7824,12 @@
     },
     {
       "id": "private_written_404",
-      "question": "A sailplane pilot can differentiate between a spin and a spiral dive because in a spiral dive",
-      "answer": "the G loads increase.",
+      "question": "How are forward slips normally performed?",
+      "answer": "With dive brakes or spoilers fully open",
       "choices": [
-        "the speed remains constant.",
-        "the G loads increase.",
-        "there is a small loss of altitude in each rotation."
+        "With the direction of the slip away from any crosswind that exists",
+        "With dive brakes or spoilers fully open",
+        "With rudder and aileron deflection on the same side"
       ],
       "source": "Private written · #404 · IMG_0003.pdf",
       "tags": [
@@ -7704,12 +7844,12 @@
     },
     {
       "id": "private_written_405",
-      "question": "How are forward slips normally performed?",
-      "answer": "With rudder and aileron deflection on the same side",
+      "question": "What would be a proper action or procedure to use if the pilot is getting too low on a cross-country flight in a sailplane?",
+      "answer": "Have a suitable landing area selected upon reaching",
       "choices": [
-        "With the direction of the slip away from any crosswind that exists",
-        "With dive brakes or spoilers fully open",
-        "With rudder and aileron deflection on the same side"
+        "Continue on course until descending to 1.000 feet above the ground and then plan the landing approach",
+        "Fly directly into the wind and make a straight-in approach at the end of the glide",
+        "Have a suitable landing area selected upon reaching"
       ],
       "source": "Private written · #405 · IMG_0003.pdf",
       "tags": [
@@ -7724,12 +7864,12 @@
     },
     {
       "id": "private_written_406",
-      "question": "What would be a proper action or procedure to use if the pilot is getting too low on a cross-country flight in a sailplane?",
-      "answer": "Continue on course until descending to 1.000 feet above the ground and then plan the landing approach",
+      "question": "What is it often called when a pilot pushes his or her capabilities and the aircraft's limits by trying to maintain visual contact with the terrain in low visibility and ceiling?",
+      "answer": "Scud running",
       "choices": [
-        "Continue on course until descending to 1.000 feet above the ground and then plan the landing approach",
-        "Fly directly into the wind and make a straight-in approach at the end of the glide",
-        "Have a suitable landing area selected upon reaching"
+        "Scud running",
+        "Mind set",
+        "Peer pressure"
       ],
       "source": "Private written · #406 · IMG_0003.pdf",
       "tags": [
@@ -7744,12 +7884,12 @@
     },
     {
       "id": "private_written_407",
-      "question": "What is it often called when a pilot pushes his or her capabilities and the aircraft's limits by trving to maintain visual contact with the terrain in low visibility and ceiling?",
-      "answer": "Peer pressure",
+      "question": "What antidotal phrase can help reverse the hazardous",
+      "answer": "Follow the rules",
       "choices": [
-        "Scud running",
-        "Mind set",
-        "Peer pressure"
+        "Rules do not apply in this situation",
+        "I know what I am doing",
+        "Follow the rules"
       ],
       "source": "Private written · #407 · IMG_0003.pdf",
       "tags": [
@@ -8464,12 +8604,12 @@
     },
     {
       "id": "private_written_446",
-      "question": "Somme Advisors Circulars (\\CS) are available tree of charge while the remaining ACs imust be purchased, Mtb aviation ACS may be obtained by following the procedtires inthe AC Checklist AC U0-2) oF bs",
-      "answer": "Variation of territin elevation, Unequal heating of the Earth's surface: C",
+      "question": "(Refer to Figure 20, area 1.) What minimum radio equipment is required to land and take off at Norfolk International?",
+      "answer": "Mode C transponder, ADSB and two-way radio.",
       "choices": [
-        "Contacting the local airport Fixed Base Operator and requesting the desired AC 1 reterriay othe EVV internet home page and following the inks tothe AGS",
-        "Variation of territin elevation, Unequal heating of the Earth's surface: C",
-        "reading the ACS in the \\eronautical information Manus AIM. Aol What causes variations in allimeter settings between weuther reporting points?"
+        "Mode C transponder, ADSB and omni receiver.",
+        "Mode C transponder, ADSB and two-way radio.",
+        "Mode C transponder, ADSB omni receiver, and DME."
       ],
       "source": "Private written · #446 · IMG_0003.pdf",
       "tags": [
@@ -8524,12 +8664,12 @@
     },
     {
       "id": "private_written_449",
-      "question": "Phe lateral dimensions of Class D airspace are based on",
-      "answer": "the instrument approach procedures for which the controlled airspace is established",
+      "question": "When turning onto a taxiway from another taxiway, what is the purpose of the taxiway directional sign?",
+      "answer": "Indicates designation and direction of taxiway leading out of an intersection.",
       "choices": [
-        "Five statute miles from the geographical center of the airport,",
-        "The number of the airports that Hie within the class D airspace",
-        "the instrument approach procedures for which the controlled airspace is established"
+        "Indicates direction to take-off runway.",
+        "Indicates designation and direction of exit taxiway from runway.",
+        "Indicates designation and direction of taxiway leading out of an intersection."
       ],
       "source": "Private written · #449 · IMG_0003.pdf",
       "tags": [
@@ -8761,6 +8901,46 @@
       ],
       "topic_id": "priv_weather",
       "topic_title": "Weather"
+    },
+    {
+      "id": "private_written_462",
+      "question": "(Refer to Figure 23, area 3 and Legend I.) For information about parachute jumping operations at Tri-County Airport, refer to",
+      "answer": "Chart Supplement",
+      "choices": [
+        "notes on the border of the chart",
+        "Chart Supplement",
+        "the Notice to Air Mission (NOTAM) publication"
+      ],
+      "source": "Private written · #462 · IMG_0003.pdf",
+      "tags": [
+        "imported",
+        "private_written",
+        "multiple_choice",
+        "private",
+        "priv_systems"
+      ],
+      "topic_id": "priv_systems",
+      "topic_title": "Systems & instruments"
+    },
+    {
+      "id": "private_written_463",
+      "question": "What effect, if any, does high humidity have on aircraft performance?",
+      "answer": "It decreases performance",
+      "choices": [
+        "It decreases performance",
+        "It increases performance",
+        "It has no effect on performance"
+      ],
+      "source": "Private written · #463 · IMG_0003.pdf",
+      "tags": [
+        "imported",
+        "private_written",
+        "multiple_choice",
+        "private",
+        "priv_systems"
+      ],
+      "topic_id": "priv_systems",
+      "topic_title": "Systems & instruments"
     },
     {
       "id": "private_written_464",

@@ -3,6 +3,7 @@ import { readdir, readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { collectSessionSeedContent } from './classroom/packages.js';
+import { migratePrivateBankCardIds } from './privateBankRemap.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const SEED_PATH = path.join(__dirname, '..', 'content', 'seed.json');
@@ -126,6 +127,7 @@ const RETIRED_1080_IDS = [
 ];
 
 const CORRECTED_IDS = [
+  // Prior flagged/hand fixes still force-refresh on seed:
   'private_written_174',
   'private_written_175',
   'private_written_176',
@@ -148,12 +150,51 @@ const CORRECTED_IDS = [
   'private_written_368',
   'private_written_373',
   'private_written_374',
+  'private_written_375',
   'private_written_384',
   'private_written_404',
   'private_written_408',
   'private_written_409',
   'private_written_410',
   'private_written_411',
+  // 2026-12-08 rescan clear-cut updates (new cards insert via seed; these refresh bodies):
+  'private_written_099',
+  'private_written_159',
+  'private_written_160',
+  'private_written_161',
+  'private_written_162',
+  'private_written_163',
+  'private_written_164',
+  'private_written_165',
+  'private_written_167',
+  'private_written_169',
+  'private_written_170',
+  'private_written_172',
+  'private_written_173',
+  'private_written_202',
+  'private_written_203',
+  'private_written_204',
+  'private_written_205',
+  'private_written_208',
+  'private_written_209',
+  'private_written_212',
+  'private_written_213',
+  'private_written_214',
+  'private_written_215',
+  'private_written_395',
+  'private_written_396',
+  'private_written_397',
+  'private_written_398',
+  'private_written_399',
+  'private_written_400',
+  'private_written_401',
+  'private_written_402',
+  'private_written_403',
+  'private_written_405',
+  'private_written_406',
+  'private_written_407',
+  'private_written_446',
+  'private_written_449',
   'cfi_g_bank_135',
   'cfi_g_bank_141',
   'cfi_g_bank_156',
@@ -171,14 +212,8 @@ const CORRECTED_IDS = [
   'foi_written_276'
 ];
 
+// Private bank #16/#211/#234/#263/#274/#359/#372 restored from 2026-12-08 rescan.
 const RETIRED_CORRECTION_IDS = [
-  'private_written_016',
-  'private_written_211',
-  'private_written_234',
-  'private_written_263',
-  'private_written_274',
-  'private_written_359',
-  'private_written_372',
   'cfi_g_bank_533',
   'cfi_g_bank_A moist air mass',
   'foi_written_154'
@@ -186,7 +221,7 @@ const RETIRED_CORRECTION_IDS = [
 
 const FLAGGED_IDS = [
   'private_written_136',
-  'private_written_175',
+  'private_written_174', // was 175 before rescan remap
   'private_written_192',
   'private_written_193',
   'private_written_284',
@@ -197,7 +232,7 @@ const FLAGGED_IDS = [
   'private_written_350',
   'private_written_352',
   'private_written_368',
-  'private_written_372',
+  'private_written_372', // restored + remap target from 373
   'private_written_373',
   'private_written_442'
 ];
@@ -209,7 +244,7 @@ const STUB_FIXES = [
 
 function seedLogicStamp() {
   return JSON.stringify({
-    rev: 1,
+    rev: 2, // private bank 2026-12-08 rescan clear-cut apply
     retired1080: RETIRED_1080_IDS,
     correctedIds: CORRECTED_IDS,
     retiredCorrectionIds: RETIRED_CORRECTION_IDS,
@@ -504,6 +539,7 @@ function emptySeedResult(extra = {}) {
     corrections_applied: 0,
     correction_cards_retired: 0,
     flags_resolved: 0,
+    private_bank_remaps: null,
     content_unchanged: false,
     ...extra
   };
@@ -927,6 +963,10 @@ export async function seedGliderContent(db, { force = false } = {}) {
     );
   }
 
+  // Remap student progress / flags / weekly-quiz rows after card bodies exist.
+  // Idempotent; see content/private-import/rescan-remaps.json and privateBankRemap.js.
+  const remapResult = await migratePrivateBankCardIds(db, { force: false });
+
   await saveFingerprint(db, fingerprint);
 
   return emptySeedResult({
@@ -945,6 +985,7 @@ export async function seedGliderContent(db, { force = false } = {}) {
     renamed_sfm_to_poh: renamed.rowCount || 0,
     corrections_applied: correctionsApplied,
     correction_cards_retired: retiredCorrections.rowCount || 0,
-    flags_resolved: flagsResolved
+    flags_resolved: flagsResolved,
+    private_bank_remaps: remapResult
   });
 }

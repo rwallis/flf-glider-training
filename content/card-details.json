@@ -18832,38 +18832,6 @@
     },
     {
       "card_id": "private_written_159",
-      "summary": "For a given weight and configuration, indicated stall speed is essentially constant with altitude because the wing stalls at a critical AOA tied to dynamic pressure. True airspeed at stall rises with altitude; do not equate TAS changes with IAS stall changes.",
-      "links": [
-        {
-          "label": "Pilot’s Handbook of Aeronautical Knowledge (PHAK)",
-          "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
-        },
-        {
-          "label": "Glider Flying Handbook",
-          "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook"
-        }
-      ]
-    },
-    {
-      "card_id": "private_written_160",
-      "summary": "The red line (red radial) on the ASI is VNE — never-exceed speed. Maneuvering speed (VA) and rough-air / design cruise limits are different markings or unpublished values — do not swap them for the red line.",
-      "links": [
-        {
-          "label": "Pilot’s Handbook of Aeronautical Knowledge (PHAK)",
-          "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
-        },
-        {
-          "label": "Glider Flying Handbook",
-          "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook"
-        },
-        {
-          "label": "14 CFR Part 1 — Definitions",
-          "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-A/part-1"
-        }
-      ]
-    },
-    {
-      "card_id": "private_written_161",
       "summary": "Indicated stall speed in a given configuration stays essentially the same as altitude increases; the wing still stalls at the same critical AOA for that IAS. True airspeed at stall increases with altitude — that is the common mix-up.",
       "links": [
         {
@@ -18877,7 +18845,7 @@
       ]
     },
     {
-      "card_id": "private_written_162",
+      "card_id": "private_written_160",
       "summary": "ASI red line = VNE (never-exceed). VA (maneuvering) and rough-air speeds are not the red radial — VA often is not color-coded at all.",
       "links": [
         {
@@ -18891,7 +18859,7 @@
       ]
     },
     {
-      "card_id": "private_written_163",
+      "card_id": "private_written_161",
       "summary": "Never-exceed speed (VNE) is marked by the red radial line. The lower yellow-arc limit is VNO (max structural cruise); the white-arc top is VFE (max flap-extended) — neither is VNE.",
       "links": [
         {
@@ -18905,7 +18873,7 @@
       ]
     },
     {
-      "card_id": "private_written_164",
+      "card_id": "private_written_162",
       "summary": "Maneuvering speed (VA) is an important structural limit that is not color-coded on the ASI — you get it from the POH/placard. VNE is the red line and VNO is the green/yellow junction; those are coded. (OCR may scramble the keyed choice — teach VA as the uncoded limit.)",
       "links": [
         {
@@ -18923,7 +18891,7 @@
       ]
     },
     {
-      "card_id": "private_written_165",
+      "card_id": "private_written_163",
       "summary": "Magnetic compass deviation is error from magnetic fields in the aircraft (electrical gear, metal) distorting the local field — corrected with a compass card. Variation is the true-vs-magnetic north geographic difference; magnet flaws are not the definition of deviation.",
       "links": [
         {
@@ -18952,7 +18920,7 @@
     },
     {
       "card_id": "private_written_167",
-      "summary": "From a north heading the compass lags: a left turn (toward west) initially shows a turn toward the east. Acceleration on north is not an ANDS case — acceleration errors show on east/west headings.",
+      "summary": "Northern Hemisphere: starting a left turn from an east heading (turning toward north) produces an initial indication toward the south because of magnetic dip/lead. Do not confuse that with deceleration on west (ANDS) or a right turn from west.",
       "links": [
         {
           "label": "Pilot’s Handbook of Aeronautical Knowledge (PHAK)",
@@ -18979,22 +18947,8 @@
       ]
     },
     {
-      "card_id": "private_written_169",
-      "summary": "Northern Hemisphere: starting a left turn from an east heading (turning toward north) produces an initial indication toward the south because of magnetic dip/lead. Do not confuse that with deceleration on west (ANDS) or a right turn from west.",
-      "links": [
-        {
-          "label": "Pilot’s Handbook of Aeronautical Knowledge (PHAK)",
-          "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
-        },
-        {
-          "label": "Aeronautical Information Manual (AIM)",
-          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
-        }
-      ]
-    },
-    {
       "card_id": "private_written_170",
-      "summary": "Magnetic compass indications are reliable only in straight-and-level, unaccelerated flight — turns, climbs, and speed changes introduce dip/acceleration errors. Constant airspeed alone is not enough if you are turning or accelerating.",
+      "summary": "Trust the magnetic compass only in straight-and-level unaccelerated flight; turns and speed changes produce known dip and ANDS errors. (OCR may mash this stem with an aft-CG item — the accurate-compass rule is the intended concept.)",
       "links": [
         {
           "label": "Pilot’s Handbook of Aeronautical Knowledge (PHAK)",
@@ -19022,20 +18976,6 @@
     },
     {
       "card_id": "private_written_172",
-      "summary": "Trust the magnetic compass only in straight-and-level unaccelerated flight; turns and speed changes produce known dip and ANDS errors. (OCR may mash this stem with an aft-CG item — the accurate-compass rule is the intended concept.)",
-      "links": [
-        {
-          "label": "Pilot’s Handbook of Aeronautical Knowledge (PHAK)",
-          "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
-        },
-        {
-          "label": "Aeronautical Information Manual (AIM)",
-          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
-        }
-      ]
-    },
-    {
-      "card_id": "private_written_173",
       "summary": "Loading to the most aft CG reduces longitudinal stability at all speeds — the restoring moment arm shrinks. Exam traps offer “less stable only at high” or “only at low”; FAA teaching is less stable throughout the speed range, with stall recovery also degraded.",
       "links": [
         {
@@ -19049,7 +18989,7 @@
       ]
     },
     {
-      "card_id": "private_written_174",
+      "card_id": "private_written_173",
       "summary": "When OAT is warmer than standard at a given pressure altitude, air is less dense, so density altitude is higher than pressure altitude. Cooler-than-standard does the opposite (DA lower than PA).",
       "links": [
         {
@@ -19067,7 +19007,7 @@
       ]
     },
     {
-      "card_id": "private_written_175",
+      "card_id": "private_written_174",
       "summary": "In a coordinated turn, the horizontal component of lift is the force that pulls the airplane onto the curved path. The vertical component of lift mainly opposes weight. Centrifugal force is the inertial reaction you feel in the turn, not the aerodynamic force that changes the flight path.",
       "links": [
         {
@@ -19081,7 +19021,7 @@
       ]
     },
     {
-      "card_id": "private_written_176",
+      "card_id": "private_written_175",
       "summary": "A spin requires a stall (critical AOA exceeded) plus yaw — both wings are stalled, with one more deeply stalled. A steep diving spiral can be fast and high-G but is not a spin unless the wings are stalled.",
       "links": [
         {
@@ -19458,20 +19398,6 @@
     },
     {
       "card_id": "private_written_202",
-      "summary": "Raising the altimeter setting 0.15 in Hg (e.g., 29.96→30.11) raises indicated altitude about 150 ft—same 1 in ≈ 1,000 ft scale. The setting change itself is not an altitude answer; watch for the “indicate .15\" Hg higher” trap.",
-      "links": [
-        {
-          "label": "Pilot’s Handbook of Aeronautical Knowledge (PHAK)",
-          "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
-        },
-        {
-          "label": "Aeronautical Information Manual (AIM)",
-          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
-        }
-      ]
-    },
-    {
-      "card_id": "private_written_203",
       "summary": "Pressure altitude equals true altitude only when the entire column matches the standard atmosphere. Setting 29.92 alone makes indicated equal pressure altitude; that does not guarantee pressure altitude equals true height AGL/MSL.",
       "links": [
         {
@@ -19485,7 +19411,7 @@
       ]
     },
     {
-      "card_id": "private_written_204",
+      "card_id": "private_written_203",
       "summary": "Density altitude equals pressure altitude when temperature is standard for that pressure altitude. Sea-level 0 °F or “no installation error” does not make them the same.",
       "links": [
         {
@@ -19499,8 +19425,22 @@
       ]
     },
     {
-      "card_id": "private_written_205",
+      "card_id": "private_written_204",
       "summary": "Flying from low toward high pressure without resetting, the altimeter lags with the old low setting and reads lower than you really are. Opposite of “high to low, look out below.”",
+      "links": [
+        {
+          "label": "Pilot’s Handbook of Aeronautical Knowledge (PHAK)",
+          "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
+        },
+        {
+          "label": "Aeronautical Information Manual (AIM)",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
+        }
+      ]
+    },
+    {
+      "card_id": "private_written_205",
+      "summary": "High pressure into lower pressure without updating the setting: the altimeter keeps the old high setting and indicates higher than actual—true altitude is below what you read (“high to low, look out below”).",
       "links": [
         {
           "label": "Pilot’s Handbook of Aeronautical Knowledge (PHAK)",
@@ -19542,20 +19482,6 @@
     },
     {
       "card_id": "private_written_208",
-      "summary": "High pressure into lower pressure without updating the setting: the altimeter keeps the old high setting and indicates higher than actual—true altitude is below what you read (“high to low, look out below”).",
-      "links": [
-        {
-          "label": "Pilot’s Handbook of Aeronautical Knowledge (PHAK)",
-          "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
-        },
-        {
-          "label": "Aeronautical Information Manual (AIM)",
-          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
-        }
-      ]
-    },
-    {
-      "card_id": "private_written_209",
       "summary": "Higher ambient temperature thins the air and raises density altitude. Higher pressure or lower humidity densifies the air and lowers DA—those choices reverse the effect.",
       "links": [
         {
@@ -19584,20 +19510,6 @@
     },
     {
       "card_id": "private_written_211",
-      "summary": "Same concept as the standard dewpoint definition: cool the parcel to saturation temperature—that is dewpoint. “Dew always forms” at that mark is a common wrong wording; condensation needs a surface and other conditions too.",
-      "links": [
-        {
-          "label": "Aviation Weather Handbook",
-          "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation"
-        },
-        {
-          "label": "Pilot’s Handbook of Aeronautical Knowledge (PHAK)",
-          "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
-        }
-      ]
-    },
-    {
-      "card_id": "private_written_212",
       "summary": "How much water vapor air can hold is set by air temperature—warmer air has higher capacity. Dewpoint tells how much vapor is already present; stability does not set holding capacity.",
       "links": [
         {
@@ -19611,7 +19523,7 @@
       ]
     },
     {
-      "card_id": "private_written_213",
+      "card_id": "private_written_212",
       "summary": "Visible cloud, fog, or dew requires condensation (or deposition) of water vapor. Merely having vapor, or even 100% RH without condensation onto nuclei/surfaces, is not enough for those products to “always” form.",
       "links": [
         {
@@ -19625,7 +19537,7 @@
       ]
     },
     {
-      "card_id": "private_written_214",
+      "card_id": "private_written_213",
       "summary": "Moisture enters unsaturated air by evaporation (liquid→vapor) and sublimation (ice→vapor). Heating/condensation and supersaturation are not the adding processes—condensation removes vapor from the air.",
       "links": [
         {
@@ -19639,7 +19551,7 @@
       ]
     },
     {
-      "card_id": "private_written_215",
+      "card_id": "private_written_214",
       "summary": "Frost forms by deposition when the collecting surface is at or below the dewpoint and that dewpoint is below freezing—vapor goes straight to ice. Freezing rain/drizzle on a cold surface is a different icing process.",
       "links": [
         {
@@ -21986,24 +21898,6 @@
     },
     {
       "card_id": "private_written_359",
-      "summary": "Maximum caution on landing wake is a light quartering tailwind—it keeps vortices on and along the runway. Do not confuse that with a quartering headwind, which usually clears the runway sooner.",
-      "links": [
-        {
-          "label": "Aeronautical Information Manual (AIM)",
-          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
-        },
-        {
-          "label": "Pilot’s Handbook of Aeronautical Knowledge (PHAK)",
-          "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
-        },
-        {
-          "label": "AC 90-48 — Pilots’ Role in Collision Avoidance",
-          "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_90-48D.pdf"
-        }
-      ]
-    },
-    {
-      "card_id": "private_written_360",
       "summary": "Landing behind a large aircraft: stay at or above its final-approach path, note the touchdown point, and land beyond it so you stay out of sinking vortices. Flying below and touching down short is the classic trap into the wake.",
       "links": [
         {
@@ -22220,24 +22114,6 @@
     },
     {
       "card_id": "private_written_372",
-      "summary": "Reduce spatial-disorientation risk by believing the instruments rather than vestibular/muscle feel when outside references are poor. Fast outside–panel eye switching is a distractor that can make the problem worse.",
-      "links": [
-        {
-          "label": "Pilot’s Handbook of Aeronautical Knowledge (PHAK)",
-          "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak"
-        },
-        {
-          "label": "Aeronautical Information Manual (AIM)",
-          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
-        },
-        {
-          "label": "Glider Flying Handbook",
-          "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook"
-        }
-      ]
-    },
-    {
-      "card_id": "private_written_373",
       "summary": "That definition is spatial disorientation: the brain is getting misleading signals from the eyes, inner ear, or body. Hyperventilation is breathing off too much carbon dioxide. Hypoxia is not enough oxygen. They are separate problems with different fixes.",
       "links": [
         {
@@ -22255,7 +22131,7 @@
       ]
     },
     {
-      "card_id": "private_written_374",
+      "card_id": "private_written_373",
       "summary": "You are more prone to spatial disorientation when you use body/inner-ear signals to judge attitude instead of instruments. Ignoring those sensations and cross-checking instruments is protective, not the hazard.",
       "links": [
         {
@@ -22273,7 +22149,7 @@
       ]
     },
     {
-      "card_id": "private_written_375",
+      "card_id": "private_written_374",
       "summary": "Once disoriented in restricted visibility, recover by relying on aircraft instrument indications and flying the attitude they show. Concentrating on yaw/pitch/roll “feel” or treating it like hyperventilation keeps you in the sensory trap.",
       "links": [
         {
@@ -22616,24 +22492,6 @@
     },
     {
       "card_id": "private_written_395",
-      "summary": "Reduce-airspeed to the towplane is illustration 12 on the signal plate. Stop-ops (7) and glider can’t-release (10) are different emergencies—memorize 12 as the speed-change request.",
-      "links": [
-        {
-          "label": "Glider Flying Handbook",
-          "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook"
-        },
-        {
-          "label": "Aeronautical Information Manual (AIM)",
-          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
-        },
-        {
-          "label": "14 CFR Part 91 — General Operating Rules",
-          "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91"
-        }
-      ]
-    },
-    {
-      "card_id": "private_written_396",
       "summary": "Same reduce-airspeed cue: Figure 56 illustration 12 asks the towplane to slow. Keep it separate from stop (7) and can’t-release (10) so speed management does not get answered as an emergency release problem.",
       "links": [
         {
@@ -22651,7 +22509,7 @@
       ]
     },
     {
-      "card_id": "private_written_397",
+      "card_id": "private_written_396",
       "summary": "Towplane cannot release is illustration 8—mirror opposite of the glider’s can’t-release (10). Pick by which aircraft is signaling, not by “release” wording alone.",
       "links": [
         {
@@ -22669,7 +22527,7 @@
       ]
     },
     {
-      "card_id": "private_written_398",
+      "card_id": "private_written_397",
       "summary": "With the towplane still rolling and the glider airborne, crab into the wind to stay directly behind the towplane’s track—yaw-string/alignment behind the tug, not a wing-low bank that can yank the wing. Holding only “upwind rudder” without tracking behind the tug is incomplete.",
       "links": [
         {
@@ -22687,7 +22545,7 @@
       ]
     },
     {
-      "card_id": "private_written_399",
+      "card_id": "private_written_398",
       "summary": "Turning too early on aerotow pulls the glider’s nose toward the outside of the turn via towline tension—the tug is still going straight while you have already banked. Towplane nose pull or tug pitch-up are different geometry cues.",
       "links": [
         {
@@ -22705,7 +22563,7 @@
       ]
     },
     {
-      "card_id": "private_written_400",
+      "card_id": "private_written_399",
       "summary": "If the glider is up and the towplane loses power still on the runway, release immediately and clear to the left of the towplane so both have room. Landing straight ahead with spoilers or clearing right conflicts with the standard left clear-out.",
       "links": [
         {
@@ -22724,24 +22582,6 @@
     },
     {
       "card_id": "private_written_401",
-      "summary": "After a towline break at low altitude, land straight ahead or use only slight turns to a suitable area—do not force a downwind 180 back to the runway. Wind-toward or wind-away turnbacks are the classic low-break trap.",
-      "links": [
-        {
-          "label": "Glider Flying Handbook",
-          "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook"
-        },
-        {
-          "label": "Private Pilot PTS / ACS (Glider)",
-          "url": "https://www.faa.gov/training_testing/testing/test_standards"
-        },
-        {
-          "label": "14 CFR Part 91 — General Operating Rules",
-          "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91"
-        }
-      ]
-    },
-    {
-      "card_id": "private_written_402",
       "summary": "A steep diving spiral is recovered by relaxing back-pressure and shallowing bank first, then gently raising the nose—pulling up while steeply banked tightens the spiral and raises load factor. More up-elevator plus aileron against overbank is the wrong sequence.",
       "links": [
         {
@@ -22759,7 +22599,7 @@
       ]
     },
     {
-      "card_id": "private_written_403",
+      "card_id": "private_written_402",
       "summary": "At min-sink in a thermal, a dropping inside wing is often the start of a stall/spin—use opposite rudder to slow the turn rate before grabbing aileron. Heavy opposite aileron at high AOA can worsen the drop; shove the nose only after yaw is controlled if needed.",
       "links": [
         {
@@ -22777,7 +22617,7 @@
       ]
     },
     {
-      "card_id": "private_written_404",
+      "card_id": "private_written_403",
       "summary": "In a spiral dive, airspeed and G loads rise with each turn; a spin holds roughly steady low speed and lower G with altitude loss per turn. Constant speed or little altitude loss points to a spin, not a spiral.",
       "links": [
         {
@@ -22795,7 +22635,7 @@
       ]
     },
     {
-      "card_id": "private_written_405",
+      "card_id": "private_written_404",
       "summary": "In gliders, forward slips for steepening the approach are normally flown with dive brakes or spoilers fully open so the slip adds drag without a big speed rise. Opposite rudder/aileron create the slip; “same-side” controls and ignoring spoilers are the usual wrong picks.",
       "links": [
         {
@@ -22813,7 +22653,7 @@
       ]
     },
     {
-      "card_id": "private_written_406",
+      "card_id": "private_written_405",
       "summary": "Getting low on XC: have a suitable landing area picked by about 2,000 feet AGL and a specific field by 1,500—do not press on course until 1,000 before planning. Denial until pattern altitude is the accident pattern this rule prevents.",
       "links": [
         {
@@ -22831,7 +22671,7 @@
       ]
     },
     {
-      "card_id": "private_written_407",
+      "card_id": "private_written_406",
       "summary": "Pushing ceilings/visibility to keep visual contact with terrain is called scud running—a classic VFR-into-IMC setup. Peer pressure and mindset are related ADM factors, but the maneuver itself is named scud running.",
       "links": [
         {
