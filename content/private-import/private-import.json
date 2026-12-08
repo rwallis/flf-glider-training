@@ -464,12 +464,12 @@
     },
     {
       "id": "private_written_015",
-      "question": "Who may perform preventive maintenance on an aircraft and approve it for return to service? 1. Student or Reereational pilot. 2. Private or Commercial pilot.'3. None of the above",
+      "question": "Who may perform preventive maintenance on an aircraft and approve it for return to service? 1. Student or Recreational pilot. 2. Private or Commercial pilot. 3. None of the above",
       "answer": "2",
       "choices": [
-        "l",
+        "1",
         "2",
-        "Neither | or 2"
+        "Neither 1 or 2"
       ],
       "source": "Private written · #15 · IMG_0003.pdf",
       "tags": [
@@ -2145,11 +2145,11 @@
     {
       "id": "private_written_099",
       "question": "When operating an aircraft at cabin pressure altitudes above 12,500 feet MSL up to and including 14,000 feet MSL, supplemental oxygen shall be used during",
-      "answer": "that flight time in excess of 30 minutes at those altitudes.",
+      "answer": "that flight time in excess of 30 minutes at those altitudes",
       "choices": [
-        "the entire flight time at those altitudes.",
-        "that flight time in excess of 10 minutes at those altitudes.",
-        "that flight time in excess of 30 minutes at those altitudes."
+        "the entire flight time at those altitudes",
+        "that flight time in excess of 10 minutes at those altitudes",
+        "that flight time in excess of 30 minutes at those altitudes"
       ],
       "source": "Private written · #99 · IMG_0003.pdf",
       "tags": [
@@ -2465,11 +2465,11 @@
     {
       "id": "private_written_120",
       "question": "Completion of an annual inspection and the return of the aircraft to service should always be indicated by",
-      "answer": "an appropriate notauion in the aircraft maintenance records",
+      "answer": "an appropriate notation in the aircraft maintenance records",
       "choices": [
         "the relicensing date on the Registration Certificate",
-        "an appropriate notauion in the aircraft maintenance records",
-        "an inspection sticker placed on the instrument panei that ists the annual inspection completian date"
+        "an appropriate notation in the aircraft maintenance records",
+        "an inspection sticker placed on the instrument panel that lists the annual inspection completion date"
       ],
       "source": "Private written · #120 · IMG_0003.pdf",
       "tags": [
@@ -3304,12 +3304,12 @@
     },
     {
       "id": "private_written_166",
-      "question": "In the Northern Hemisphere. a magnetic compass will normally indicate initially a turn toward the west if",
-      "answer": "an aircraft is accelerated while on a north heading",
+      "question": "In the Northern Hemisphere, a magnetic compass will normally indicate a turn toward the north if",
+      "answer": "an aircraft is accelerated while on an east or west heading",
       "choices": [
-        "a left turn is entered from a north heading,",
-        "a right turn is entered from a north heading",
-        "an aircraft is accelerated while on a north heading"
+        "an aircraft is decelerated while on an east or west heading",
+        "a left turn is entered from a west heading",
+        "an aircraft is accelerated while on an east or west heading"
       ],
       "source": "Private written · #166 · IMG_0003.pdf",
       "tags": [
@@ -4645,11 +4645,11 @@
     {
       "id": "private_written_233",
       "question": "The boundary between two different air masses is referred to as a",
-      "answer": "trom",
+      "answer": "front",
       "choices": [
         "frontolysis",
         "frontogenesis",
-        "trom"
+        "front"
       ],
       "source": "Private written · #233 · IMG_0003.pdf",
       "tags": [
@@ -4684,12 +4684,12 @@
     },
     {
       "id": "private_written_235",
-      "question": "One of the most easily recognized discontinuities across a front is Ava change in temperature,",
+      "question": "One weather phenomenon which will always occur when flying across a front is a change in the",
       "answer": "wind direction",
       "choices": [
         "wind direction",
-        "an increase in cloud coverave",
-        "an increase in relative humidity 2335: One weather phenomenon which will always occur when flying across a front is a change in the"
+        "type of precipitation",
+        "stability of the air mass"
       ],
       "source": "Private written · #235 · IMG_0003.pdf",
       "tags": [
@@ -4745,11 +4745,11 @@
     {
       "id": "private_written_238",
       "question": "Where does wind shear occur?",
-      "answer": "Atall altitudes. in all directions",
+      "answer": "At all altitudes, in all directions",
       "choices": [
         "Only at higher altitudes",
         "Only at lower altitudes",
-        "Atall altitudes. in all directions"
+        "At all altitudes, in all directions"
       ],
       "source": "Private written · #238 · IMG_0003.pdf",
       "tags": [
@@ -5284,10 +5284,10 @@
     },
     {
       "id": "private_written_265",
-      "question": "Which type weather briefing should a pilot request. When departing within the hour. if no preliminary weather information has been received?",
+      "question": "Which type weather briefing should a pilot request, when departing within the hour, if no preliminary weather information has been received?",
       "answer": "Standard briefing",
       "choices": [
-        "Outlook brieling",
+        "Outlook briefing",
         "Abbreviated briefing",
         "Standard briefing"
       ],
@@ -5305,11 +5305,11 @@
     {
       "id": "private_written_266",
       "question": "Which type of weather briefing should a pilot request to supplement mass disseminated data?",
-      "answer": "An abbreviated bricting",
+      "answer": "An abbreviated briefing",
       "choices": [
         "An outlook briefing",
         "A supplemental briefing",
-        "An abbreviated bricting"
+        "An abbreviated briefing"
       ],
       "source": "Private written · #266 · IMG_0003.pdf",
       "tags": [
@@ -5504,12 +5504,12 @@
     },
     {
       "id": "private_written_277",
-      "question": "What should pilots state initia/Ilv when telephoning a weather bricfing facility tor preflight weather information?",
-      "answer": "The intended route of flight and destination,",
+      "question": "What should pilots state initially when telephoning a weather briefing facility for preflight weather information?",
+      "answer": "The intended route of flight and destination",
       "choices": [
         "The intended route of flight radio frequencies",
         "The address of the pilot in command",
-        "The intended route of flight and destination,"
+        "The intended route of flight and destination"
       ],
       "source": "Private written · #277 · IMG_0003.pdf",
       "tags": [
@@ -6024,12 +6024,12 @@
     },
     {
       "id": "private_written_310",
-      "question": "(Refer to Figure 23, area 3.) The top of the group obstruction approximately 11 nautical miles from the Savannah VORTAC on the 330° radial is",
-      "answer": "432 feet MSL.",
+      "question": "(Refer to Figure 23, area 3.) The top of the group obstruction approximately 11 nautical miles from the Savannah VORTAC on the 350° radial is",
+      "answer": "432 feet MSL",
       "choices": [
-        "400 feet AGL.",
-        "454 feet MSL.",
-        "432 feet MSL."
+        "400 feet AGL",
+        "454 feet MSL",
+        "432 feet MSL"
       ],
       "source": "Private written · #310 · IMG_0003.pdf",
       "tags": [
@@ -6044,12 +6044,12 @@
     },
     {
       "id": "private_written_311",
-      "question": "(Refer to Figure 24.) What minimum altitude is necessary to vertically clear the obstacle on the northeast side of Airpark East Airport by 500 feet?",
-      "answer": "1,273 feet MSL.",
+      "question": "(Refer to Figure 24, area 1.) What minimum altitude is necessary to vertically clear the obstacle on the northeast side of Airpark East Airport by 500 feet?",
+      "answer": "1,273 feet MSL",
       "choices": [
-        "1,010 feet MSL.",
-        "1,273 feet MSL.",
-        "1,283 feet MSL."
+        "1,010 feet MSL",
+        "1,273 feet MSL",
+        "1,283 feet MSL"
       ],
       "source": "Private written · #311 · IMG_0003.pdf",
       "tags": [
@@ -6104,12 +6104,12 @@
     },
     {
       "id": "private_written_314",
-      "question": "(Refer to Figure 25, area 3.) The navigation facility at Dallas-Ft. Worth International (DFW) is a",
-      "answer": "VOR/DME.",
+      "question": "(Refer to Figure 25, area 5.) The navigation facility at Dallas-Ft. Worth International (DFW) is a",
+      "answer": "VOR/DME",
       "choices": [
-        "VOR.",
-        "VORTAC.",
-        "VOR/DME."
+        "VOR",
+        "VORTAC",
+        "VOR/DME"
       ],
       "source": "Private written · #314 · IMG_0003.pdf",
       "tags": [
@@ -6424,12 +6424,12 @@
     },
     {
       "id": "private_written_332",
-      "question": "Where and under what condition can enough lift be found to soar a ridge?",
-      "answer": "On the upwind side of hills or ridges with moderate winds present.",
+      "question": "Where and under what condition can enough lift be found for soaring when the weather is generally stable?",
+      "answer": "On the upwind side of hills or ridges with moderate winds present",
       "choices": [
-        "On the upwind side of hills or ridges with moderate winds present.",
-        "In mountain waves that form on the upwind side of the mountains.",
-        "Over isolated peaks when strong winds are present."
+        "On the upwind side of hills or ridges with moderate winds present",
+        "In mountain waves that form on the upwind side of the mountains",
+        "Over isolated peaks when strong winds are present"
       ],
       "source": "Private written · #332 · IMG_0003.pdf",
       "tags": [
@@ -6465,11 +6465,11 @@
     {
       "id": "private_written_334",
       "question": "(Refer to Figure 49.) Area C on the airport depicted is classified as a",
-      "answer": "closed runway.",
+      "answer": "closed runway",
       "choices": [
-        "stabilized area.",
-        "multiple heliport.",
-        "closed runway."
+        "stabilized area",
+        "multiple heliport",
+        "closed runway"
       ],
       "source": "Private written · #334 · IMG_0003.pdf",
       "tags": [
@@ -6729,7 +6729,7 @@
       "choices": [
         "Left-hand traffic and Runway 18",
         "Right-hand traffic and Runway 18",
-        "Leti-hand traffic and Rumway 22"
+        "Left-hand traffic and Runway 22"
       ],
       "source": "Private written · #347 · IMG_0003.pdf",
       "tags": [
@@ -6844,12 +6844,12 @@
     },
     {
       "id": "private_written_354",
-      "question": "Wingtip vortices are created only when an aircratt is",
-      "answer": "developing litt",
+      "question": "Wingtip vortices are created only when an aircraft is",
+      "answer": "developing lift",
       "choices": [
         "operating at high airspeeds",
         "heavily loaded",
-        "developing litt"
+        "developing lift"
       ],
       "source": "Private written · #354 · IMG_0003.pdf",
       "tags": [
@@ -6965,11 +6965,11 @@
     {
       "id": "private_written_360",
       "question": "When departing behind a heavy aircraft, the pilot should avoid wake turbulence by maneuvering the aircraft",
-      "answer": "above and upwind from the heavy aircraft.",
+      "answer": "above and upwind from the heavy aircraft",
       "choices": [
-        "below and downwind from the heavy aircraft.",
-        "above and upwind from the heavy aircraft.",
-        "below and upwind from the heavy aircraft."
+        "below and downwind from the heavy aircraft",
+        "above and upwind from the heavy aircraft",
+        "below and upwind from the heavy aircraft"
       ],
       "source": "Private written · #360 · IMG_0003.pdf",
       "tags": [
@@ -7284,7 +7284,7 @@
     },
     {
       "id": "private_written_376",
-      "question": "FAA advisory circulars containing subject matter specifically related to Airmen are issued under which subject number?",
+      "question": "FAA advisory circulars containing subject matter specifically related to Airspace are issued under which subject number?",
       "answer": "70",
       "choices": [
         "60",
@@ -7344,10 +7344,10 @@
     },
     {
       "id": "private_written_380",
-      "question": "A pilot plans to Hy solo in the front seat of a bwoplace lider which displays the following placards on the instrument panel: MINIMUM PILOT WEIGHT: 138 PB AVANEMUEN PILOT WEIGIEG: 220 1L.BNOTE: Seat balfast should be used as necessary. The recommended ow ing speed for all tows ts 55 - 63 knots. What action should be taken if the pilot's weight is 115 pounds?",
+      "question": "A pilot plans to fly solo in the front seat of a two-place glider which displays the following placards on the instrument panel: MINIMUM PILOT WEIGHT: 135 LB MAXIMUM PILOT WEIGHT: 220 LB NOTE: Seat ballast should be used as necessary. The recommended towing speed for all tows is 55 - 65 knots. What action should be taken if the pilot's weight is 115 pounds?",
       "answer": "Add 20 pounds of seat ballast",
       "choices": [
-        "Add 29 pounds of seat ballast to the rear seat",
+        "Add 20 pounds of seat ballast to the rear seat",
         "Add 55 pounds of seat ballast to obtain the average pilot weight of 170 pounds",
         "Add 20 pounds of seat ballast"
       ],
@@ -7364,11 +7364,11 @@
     },
     {
       "id": "private_written_381",
-      "question": "A pilot plans to ty solo in the front seat of a tvoplace glider which displays the tollow ing placards on the instrument panel: MINIMUM PILOT WEIGHT: 134 LB MAXIMUM PILOT WEIGHT: 220 LB NOTE: Seat ballast should be used as necessary, The recommended owing speed for all tows is 35 - 65 knots. What action should be taken ifthe pilots weight is 125 pounds?",
-      "answer": "Add 1) pounds of seat ballast",
+      "question": "A pilot plans to fly solo in the front seat of a two-place glider which displays the following placards on the instrument panel: MINIMUM PILOT WEIGHT: 135 LB MAXIMUM PILOT WEIGHT: 220 LB NOTE: Seat ballast should be used as necessary. The recommended towing speed for all tows is 55 - 65 knots. What action should be taken if the pilot's weight is 125 pounds?",
+      "answer": "Add 10 pounds of seat ballast",
       "choices": [
         "Add 10 pounds of seat ballast to the rear seat",
-        "Add 1) pounds of seat ballast",
+        "Add 10 pounds of seat ballast",
         "Add 45 pounds of seat ballast to obtain the average pilot weight of 170 pounds"
       ],
       "source": "Private written · #381 · IMG_0003.pdf",
@@ -7384,11 +7384,11 @@
     },
     {
       "id": "private_written_382",
-      "question": "(Refer to Figure 34.) Caleulate the weight and balance of the glider and determine if the CG is within imits. Pilot (fwd. seat) 160 Ib. Passenger (aft seat) 18S tb",
+      "question": "(Refer to Figure 54.) Calculate the weight and balance of the glider and determine if the CG is within limits. Pilot (fwd. seat) 160 lb. Passenger (aft seat) 185 lb.",
       "answer": "CG 83.43 inches aft of datum - within limits",
       "choices": [
-        "CG 71.65 inches allof datum - out of limits forward",
-        "CG 74.67 inches aft of datum - within limits",
+        "CG 71.65 inches aft of datum - out of limits forward",
+        "CG 79.67 inches aft of datum - within limits",
         "CG 83.43 inches aft of datum - within limits"
       ],
       "source": "Private written · #382 · IMG_0003.pdf",
@@ -7904,12 +7904,12 @@
     },
     {
       "id": "private_written_408",
-      "question": "What antidotal phrase can help reverse the hazardous attitude of invulnerability?",
-      "answer": "Follow the rules.",
+      "question": "What antidotal phrase can help reverse the hazardous attitude of Impulsivity?",
+      "answer": "Not so fast, think first",
       "choices": [
-        "Rules do not apply in this situation.",
-        "I know what I am doing.",
-        "Follow the rules."
+        "It could happen to me",
+        "Do it quickly to get it over with",
+        "Not so fast, think first"
       ],
       "source": "Private written · #408 · IMG_0003.pdf",
       "tags": [
@@ -7924,12 +7924,12 @@
     },
     {
       "id": "private_written_409",
-      "question": "What antidotal phrase can help reverse the hazardous attitude of impulsivity?",
-      "answer": "Not so fast. Think first.",
+      "question": "What antidotal phrase can help reverse the hazardous attitude of Invulnerability?",
+      "answer": "It could happen to me",
       "choices": [
-        "It could happen to me.",
-        "Do it quickly to get it over with.",
-        "Not so fast. Think first."
+        "It will not happen to me",
+        "It cannot be that bad",
+        "It could happen to me"
       ],
       "source": "Private written · #409 · IMG_0003.pdf",
       "tags": [
@@ -7945,11 +7945,11 @@
     {
       "id": "private_written_410",
       "question": "What antidotal phrase can help reverse the hazardous attitude of Macho?",
-      "answer": "Taking chances is foolish.",
+      "answer": "Taking chances is foolish",
       "choices": [
-        "I can do it.",
-        "Taking chances is foolish.",
-        "Nothing will happen."
+        "I can do it",
+        "Taking chances is foolish",
+        "Nothing will happen"
       ],
       "source": "Private written · #410 · IMG_0003.pdf",
       "tags": [
@@ -7965,11 +7965,11 @@
     {
       "id": "private_written_411",
       "question": "What antidotal phrase can help reverse the hazardous attitude of Resignation?",
-      "answer": "I am not helpless.",
+      "answer": "I am not helpless",
       "choices": [
-        "What is the use.",
-        "Someone else is responsible.",
-        "I am not helpless."
+        "What is the use",
+        "Someone else is responsible",
+        "I am not helpless"
       ],
       "source": "Private written · #411 · IMG_0003.pdf",
       "tags": [
@@ -8104,12 +8104,12 @@
     },
     {
       "id": "private_written_420",
-      "question": "The acute angle between the chord line of an airfoil and the relative wind is known as the angle of",
-      "answer": "attack.",
+      "question": "The angle between the chord line of an airfoil and the relative wind is known as the angle of",
+      "answer": "attack",
       "choices": [
-        "incidence.",
-        "attack.",
-        "dihedral."
+        "lift",
+        "attack",
+        "incidence"
       ],
       "source": "Private written · #420 · IMG_0003.pdf",
       "tags": [
@@ -8144,12 +8144,12 @@
     },
     {
       "id": "private_written_422",
-      "question": "Which statement is based on Newton's Third Law of Motion?",
-      "answer": "For every action there is an equal and opposite reaction.",
+      "question": "If an emergency situation requires a downwind landing, pilots should expect a faster",
+      "answer": "groundspeed at touchdown, a longer ground roll, and the likelihood of overshooting the desired touchdown point",
       "choices": [
-        "Force equals mass times acceleration.",
-        "For every action there is an equal and opposite reaction.",
-        "Energy cannot be created or destroyed."
+        "airspeed at touchdown, a longer ground roll, and better control throughout the landing roll",
+        "groundspeed at touchdown, a longer ground roll, and the likelihood of overshooting the desired touchdown point",
+        "groundspeed at touchdown, a shorter ground roll, and the likelihood of undershooting the desired touchdown point"
       ],
       "source": "Private written · #422 · IMG_0003.pdf",
       "tags": [
@@ -8165,11 +8165,11 @@
     {
       "id": "private_written_423",
       "question": "Changes in the center of pressure of a wing affect the aircraft's",
-      "answer": "aerodynamic balance and controllability.",
+      "answer": "aerodynamic balance and controllability",
       "choices": [
-        "lift coefficient.",
-        "lifting capacity.",
-        "aerodynamic balance and controllability."
+        "lift/drag ratio",
+        "lifting capacity",
+        "aerodynamic balance and controllability"
       ],
       "source": "Private written · #423 · IMG_0003.pdf",
       "tags": [
@@ -8185,11 +8185,11 @@
     {
       "id": "private_written_424",
       "question": "When landing behind a large aircraft, which procedure should be followed for vortex avoidance?",
-      "answer": "Stay above its final approach flightpath all the way to touchdown.",
+      "answer": "Stay above its final approach flightpath all the way to touchdown",
       "choices": [
-        "Stay above its final approach flightpath all the way to touchdown.",
-        "Stay below and to one side of its final approach flightpath.",
-        "Stay below its final approach flightpath and land at least 2,000 feet behind."
+        "Stay above its final approach flightpath all the way to touchdown",
+        "Stay below and to one side of its final approach flightpath",
+        "Stay well below its final approach flightpath and land at least 2,000 feet behind"
       ],
       "source": "Private written · #424 · IMG_0003.pdf",
       "tags": [
@@ -8705,11 +8705,11 @@
     {
       "id": "private_written_452",
       "question": "When making transponder code changes, pilots should avoid inadvertent selection of which code?",
-      "answer": "7600.",
+      "answer": "7500",
       "choices": [
-        "7200.",
-        "7500.",
-        "7600."
+        "7200",
+        "7000",
+        "7500"
       ],
       "source": "Private written · #452 · IMG_0003.pdf",
       "tags": [

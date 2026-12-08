@@ -1,7 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { mergeProgressRows, loadPrivateBankRemaps } from './src/privateBankRemap.js';
+import {
+  mergeProgressRows,
+  loadPrivateBankRemaps,
+  loadPrivateBankRetirements
+} from './src/privateBankRemap.js';
 
 test('mergeProgressRows prefers richer history and sums counters', () => {
   const dest = {
@@ -73,6 +77,11 @@ test('private-import includes restored only-in-new bank numbers', async () => {
   for (const n of [16, 211, 234, 263, 274, 359, 372, 462, 463, 99, 446, 449]) {
     assert.ok(nums.has(n), `missing #${n}`);
   }
+  assert.equal(nums.has(290), false, '#290 must stay absent (scan gap, not remapped)');
+  assert.equal(
+    raw.cards.some((c) => c.id === 'private_written_290'),
+    false
+  );
   const c99 = raw.cards.find((c) => c.id === 'private_written_099');
   assert.ok(c99);
   assert.match(String(c99.choices[1]), /10 minutes/i);
@@ -81,4 +90,29 @@ test('private-import includes restored only-in-new bank numbers', async () => {
   assert.match(String(c446.question), /Norfolk International/i);
   const c449 = raw.cards.find((c) => c.id === 'private_written_449');
   assert.match(String(c449.question), /taxiway directional sign/i);
+});
+
+test('rescan-retire.json lists absent #290 only', async () => {
+  const retired = await loadPrivateBankRetirements();
+  assert.ok(retired.some((r) => r.id === 'private_written_290'));
+  assert.equal(retired.length, 1);
+});
+
+test('rescan apply-all updates key new-scan bodies', async () => {
+  const raw = JSON.parse(
+    await readFile(new URL('./content/private-import/private-import.json', import.meta.url), 'utf8')
+  );
+  const by = Object.fromEntries(raw.cards.map((c) => [c.id, c]));
+  assert.match(String(by.private_written_015.choices[0]), /^1$/);
+  assert.match(String(by.private_written_332.question), /generally stable/i);
+  assert.match(String(by.private_written_334.answer), /closed runway/i);
+  assert.match(String(by.private_written_360.question), /departing behind/i);
+  assert.match(String(by.private_written_376.question), /Airspace/i);
+  assert.match(String(by.private_written_382.question), /Figure 54/i);
+  assert.match(String(by.private_written_408.question), /Impulsivity/i);
+  assert.match(String(by.private_written_409.answer), /It could happen to me/i);
+  assert.equal(by.private_written_410.choices[1], 'Taking chances is foolish');
+  assert.equal(by.private_written_411.choices[2], 'I am not helpless');
+  assert.match(String(by.private_written_422.question), /downwind landing/i);
+  assert.equal(by.private_written_452.answer, '7500');
 });

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "description": "Private bank cards absent from 2026-12-08 scan (not renumbered). Retire from DB idempotently.",
+  "retired": [
+    {
+      "id": "private_written_290",
+      "num": 290,
+      "reason": "Answer key lists 290.C but no stem on pages (289\u2192292; 291=X). Not a remap."
+    }
+  ]
+}

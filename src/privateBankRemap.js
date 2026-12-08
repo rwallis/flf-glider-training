@@ -4,7 +4,9 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REMAP_PATH = path.join(__dirname, '..', 'content', 'private-import', 'rescan-remaps.json');
+const RETIRE_PATH = path.join(__dirname, '..', 'content', 'private-import', 'rescan-retire.json');
 const SETTINGS_KEY = 'private_bank_rescan_remap_v1';
+const RETIRE_SETTINGS_KEY = 'private_bank_rescan_retire_v1';
 
 /**
  * Load remap pairs from content/private-import/rescan-remaps.json.
@@ -24,6 +26,107 @@ export async function loadPrivateBankRemaps() {
       .filter((row) => row.fromId && row.toId && row.fromId !== row.toId);
   } catch {
     return [];
+  }
+}
+
+/**
+ * Load retired card ids from content/private-import/rescan-retire.json.
+ * @returns {Promise<Array<{ id: string, num: number, reason: string }>>}
+ */
+export async function loadPrivateBankRetirements() {
+  try {
+    const raw = JSON.parse(await readFile(RETIRE_PATH, 'utf8'));
+    const rows = Array.isArray(raw?.retired) ? raw.retired : [];
+    return rows
+      .map((row) => ({
+        id: String(row.id || '').trim(),
+        num: Number(row.num),
+        reason: String(row.reason || '').trim()
+      }))
+      .filter((row) => row.id);
+  } catch {
+    return [];
+  }
+}
+
+/**
+ * Scrub a card id out of weekly-quiz JSON arrays (no FK cascade there).
+ */
+async function scrubWeeklyQuizCardIds(db, retireIds) {
+  const retireSet = new Set(retireIds);
+  const { rows: quizzes } = await db.query(`SELECT week_start, card_ids FROM glider_weekly_quizzes`);
+  let quizzesScrubbed = 0;
+  for (const quiz of quizzes) {
+    const ids = Array.isArray(quiz.card_ids) ? quiz.card_ids.map(String) : [];
+    const next = ids.filter((id) => !retireSet.has(id));
+    if (next.length !== ids.length) {
+      await db.query(`UPDATE glider_weekly_quizzes SET card_ids = $2::jsonb WHERE week_start = $1`, [
+        quiz.week_start,
+        JSON.stringify(next)
+      ]);
+      quizzesScrubbed += 1;
+    }
+  }
+  return quizzesScrubbed;
+}
+
+/**
+ * Retire absent private-bank cards (e.g. #290 parse gap). Idempotent via
+ * glider_settings private_bank_rescan_retire_v1. Deletes the card (CASCADE cleans
+ * progress/flags/quiz answers/feedback) and scrubs weekly-quiz card_ids JSON.
+ */
+export async function retireAbsentPrivateBankCards(db, { force = false, retirements = null } = {}) {
+  if (!db) return { skipped: true, reason: 'no_db' };
+
+  const rows = retirements || (await loadPrivateBankRetirements());
+  if (!rows.length) return { skipped: true, reason: 'no_retirements' };
+
+  const existing = await db.query('SELECT value FROM glider_settings WHERE key = $1', [
+    RETIRE_SETTINGS_KEY
+  ]);
+  if (!force && existing.rowCount) {
+    return { skipped: true, reason: 'already_applied', applied: existing.rows[0]?.value };
+  }
+
+  const retireIds = [...new Set(rows.map((r) => r.id))];
+
+  await db.query('BEGIN');
+  try {
+    const quizzesScrubbed = await scrubWeeklyQuizCardIds(db, retireIds);
+
+    // Explicit cleanup first so orphaned rows without FK still go away.
+    await db.query(`DELETE FROM glider_progress WHERE card_id = ANY($1::text[])`, [retireIds]);
+    await db.query(`DELETE FROM glider_card_flags WHERE card_id = ANY($1::text[])`, [retireIds]);
+    await db.query(`DELETE FROM glider_weekly_quiz_answers WHERE card_id = ANY($1::text[])`, [
+      retireIds
+    ]);
+    await db.query(`DELETE FROM glider_weekly_quiz_feedback WHERE card_id = ANY($1::text[])`, [
+      retireIds
+    ]);
+
+    const deleted = await db.query(`DELETE FROM glider_cards WHERE id = ANY($1::text[])`, [
+      retireIds
+    ]);
+
+    const payload = {
+      applied_at: new Date().toISOString(),
+      retired_ids: retireIds,
+      cards_deleted: deleted.rowCount || 0,
+      quizzes_scrubbed: quizzesScrubbed,
+      retirements: rows
+    };
+    await db.query(
+      `INSERT INTO glider_settings (key, value, updated_at)
+       VALUES ($1, $2::jsonb, NOW())
+       ON CONFLICT (key) DO UPDATE SET value = EXCLUDED.value, updated_at = NOW()`,
+      [RETIRE_SETTINGS_KEY, JSON.stringify(payload)]
+    );
+
+    await db.query('COMMIT');
+    return { ok: true, ...payload };
+  } catch (err) {
+    await db.query('ROLLBACK');
+    throw err;
   }
 }
 
