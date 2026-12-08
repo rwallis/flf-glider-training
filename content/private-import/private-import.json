@@ -6464,12 +6464,12 @@
     },
     {
       "id": "private_written_334",
-      "question": "(Refer to Figure 49.) Which runways on the airport diagram are closed?",
-      "answer": "Runways 4 and 22.",
+      "question": "(Refer to Figure 49.) Area C on the airport depicted is classified as a",
+      "answer": "closed runway.",
       "choices": [
-        "Runways 18 and 36.",
-        "Runways 4 and 22.",
-        "Runway 36 only."
+        "stabilized area.",
+        "multiple heliport.",
+        "closed runway."
       ],
       "source": "Private written · #334 · IMG_0003.pdf",
       "tags": [
@@ -6965,11 +6965,11 @@
     {
       "id": "private_written_360",
       "question": "When departing behind a heavy aircraft, the pilot should avoid wake turbulence by maneuvering the aircraft",
-      "answer": "above and upwind from the heavy aircraft",
+      "answer": "above and upwind from the heavy aircraft.",
       "choices": [
-        "below and downwind from the heavy aircraft",
-        "above and upwind from the heavy aircraft",
-        "below and upwind from the heavy aircraft"
+        "below and downwind from the heavy aircraft.",
+        "above and upwind from the heavy aircraft.",
+        "below and upwind from the heavy aircraft."
       ],
       "source": "Private written · #360 · IMG_0003.pdf",
       "tags": [
@@ -7944,12 +7944,12 @@
     },
     {
       "id": "private_written_410",
-      "question": "What antidotal phrase can help reverse the hazardous attitude of macho?",
+      "question": "What antidotal phrase can help reverse the hazardous attitude of Macho?",
       "answer": "Taking chances is foolish.",
       "choices": [
+        "I can do it.",
         "Taking chances is foolish.",
-        "Nothing will happen.",
-        "I can do it."
+        "Nothing will happen."
       ],
       "source": "Private written · #410 · IMG_0003.pdf",
       "tags": [
@@ -7964,12 +7964,12 @@
     },
     {
       "id": "private_written_411",
-      "question": "What antidotal phrase can help reverse the hazardous attitude of resignation?",
+      "question": "What antidotal phrase can help reverse the hazardous attitude of Resignation?",
       "answer": "I am not helpless.",
       "choices": [
+        "What is the use.",
         "Someone else is responsible.",
-        "I am not helpless.",
-        "What's the use."
+        "I am not helpless."
       ],
       "source": "Private written · #411 · IMG_0003.pdf",
       "tags": [
