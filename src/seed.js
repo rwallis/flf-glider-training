@@ -302,7 +302,7 @@ const STUB_FIXES = [
 
 function seedLogicStamp() {
   return JSON.stringify({
-    rev: 6, // private bank text sheet part 2 (Ron-approved)
+    rev: 7, // #334 detail: Area C = closed runway 4/22 on Fig 49
     retired1080: RETIRED_1080_IDS,
     correctedIds: CORRECTED_IDS,
     retiredCorrectionIds: RETIRED_CORRECTION_IDS,
