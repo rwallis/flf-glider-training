@@ -405,11 +405,11 @@
     {
       "id": "private_written_012",
       "question": "May a pilot operate an aircraft that is not in compliance with an Airworthiness Directive (AD)?",
-      "answer": "Yes. if allowed by the AD",
+      "answer": "Yes, if allowed by the AD",
       "choices": [
-        "Yes. under VIR conditions only",
-        "Yes. AD's are only voluntary",
-        "Yes. if allowed by the AD"
+        "Yes, under VFR conditions only",
+        "Yes, AD's are only voluntary",
+        "Yes, if allowed by the AD"
       ],
       "source": "Private written · #12 · IMG_0003.pdf",
       "tags": [
@@ -2449,7 +2449,7 @@
       "choices": [
         "Owner or operator",
         "Repair station",
-        "Mechanic with inspection authorization (fA)"
+        "Mechanic with inspection authorization (IA)"
       ],
       "source": "Private written · #119 · IMG_0003.pdf",
       "tags": [
@@ -3545,9 +3545,9 @@
     {
       "id": "private_written_178",
       "question": "What is ground effect?",
-      "answer": "The result of the interference of the surface of the Farth with the airflow patterns about an airplane",
+      "answer": "The result of the interference of the surface of the Earth with the airflow patterns about an airplane",
       "choices": [
-        "The result of the interference of the surface of the Farth with the airflow patterns about an airplane",
+        "The result of the interference of the surface of the Earth with the airflow patterns about an airplane",
         "The result of an alteration in airflow patterns increasing induced drag about the wings of an airplane",
         "The result of the disruption of the airflow patterns about the wings of an airplane to the point where the wings will no longer support the airplane in flight"
       ],
@@ -3905,10 +3905,10 @@
     {
       "id": "private_written_196",
       "question": "What causes variations in altimeter settings between weather reporting points?",
-      "answer": "Unequal heating of the Earth's surface",
+      "answer": "Unequal heating of the Earth’s surface",
       "choices": [
-        "Unequal heating of the Earth's surface",
-        "Variation of terrain clevation",
+        "Unequal heating of the Earth’s surface",
+        "Variation of terrain elevation",
         "Coriolis force"
       ],
       "source": "Private written · #196 · IMG_0003.pdf",
@@ -3985,10 +3985,10 @@
     {
       "id": "private_written_200",
       "question": "What are the standard temperature and pressure values for sea level?",
-      "answer": "15°C and 29.92\" Hy",
+      "answer": "15°C and 29.92\" Hg",
       "choices": [
-        "15°C and 29.92\" Hy",
-        "59°C and 1013.2 millibars,",
+        "15°C and 29.92\" Hg",
+        "59°C and 1013.2 millibars",
         "59°F and 29.92 millibars"
       ],
       "source": "Private written · #200 · IMG_0003.pdf",
@@ -4864,11 +4864,11 @@
     },
     {
       "id": "private_written_244",
-      "question": "What feature is normaily associated with the cumulus stage of a thunderstorm?",
-      "answer": "Continuous updrati",
+      "question": "What feature is normally associated with the cumulus stage of a thunderstorm?",
+      "answer": "Continuous updraft",
       "choices": [
         "Roll cloud",
-        "Continuous updrati",
+        "Continuous updraft",
         "Frequent lightning"
       ],
       "source": "Private written · #244 · IMG_0003.pdf",
@@ -4905,11 +4905,11 @@
     {
       "id": "private_written_246",
       "question": "What conditions are necessary for the formation of thunderstorms?",
-      "answer": "tHligh humidity, lifting foree. and unstable conditions",
+      "answer": "High humidity, lifting force, and unstable conditions",
       "choices": [
-        "tHligh humidity, lifting foree. and unstable conditions",
-        "High humidity. high temperature. and cumulus clouds",
-        "Lifting force, moist air, and extensive cloud cover,"
+        "High humidity, lifting force, and unstable conditions",
+        "High humidity, high temperature, and cumulus clouds",
+        "Lifting force, moist air, and extensive cloud cover"
       ],
       "source": "Private written · #246 · IMG_0003.pdf",
       "tags": [
@@ -4984,10 +4984,10 @@
     },
     {
       "id": "private_written_250",
-      "question": "A nonfrontal, narrow band of active thunderstorms. that often develop ahead of a cold front is known as a",
+      "question": "A nonfrontal, narrow band of active thunderstorms that often develop ahead of a cold front is known as a A: prefrontal system",
       "answer": "squall line",
       "choices": [
-        "prelrontal system,",
+        "prefrontal system",
         "squall line",
         "dry line"
       ],
@@ -5024,11 +5024,11 @@
     },
     {
       "id": "private_written_252",
-      "question": "What situation is most conducive to the formation of",
-      "answer": "Warm. moist air over low. fatland areas on clear. calm nights",
+      "question": "What situation is most conducive to the formation of radiation fog?",
+      "answer": "Warm, moist air over low, flatland areas on clear, calm nights",
       "choices": [
-        "Warm. moist air over low. fatland areas on clear. calm nights",
-        "Moist. tropical air moving over cold. offshore water",
+        "Warm, moist air over low, flatland areas on clear, calm nights",
+        "Moist, tropical air moving over cold, offshore water",
         "The movement of cold air over much warmer water"
       ],
       "source": "Private written · #252 · IMG_0003.pdf",
@@ -5064,10 +5064,10 @@
     },
     {
       "id": "private_written_254",
-      "question": "In which situation is advection tog most likely to form?",
+      "question": "In which situation is advection fog most likely to form?",
       "answer": "An air mass moving inland from the coast in winter",
       "choices": [
-        "A warm, moist air mass on the windward side of mountains,",
+        "A warm, moist air mass on the windward side of mountains",
         "An air mass moving inland from the coast in winter",
         "A light breeze blowing colder air out to sea"
       ],
@@ -5384,12 +5384,12 @@
     },
     {
       "id": "private_written_270",
-      "question": "For aviation purposes, ceiling is defined as the height above the Earth's surface of the",
-      "answer": "lowest broken or overcast lay er or vertical visibility into an obscuration. Ye",
+      "question": "For aviation purposes, ceiling is defined as the height above the Earth’s surface of the",
+      "answer": "lowest broken or overcast layer or vertical visibility into an obscuration. 2 C: lowest layer of clouds reported as scattered, broken, or thin",
       "choices": [
-        "lowest reported abscuration and the highest layer of clouds reported as overcast",
-        "lowest broken or overcast lay er or vertical visibility into an obscuration. Ye",
-        "lowest layer of clouds reported as scattered. broken. or thin"
+        "lowest reported obscuration and the highest layer of clouds reported as overcast",
+        "lowest broken or overcast layer or vertical visibility into an obscuration. 2 C: lowest layer of clouds reported as scattered, broken, or thin",
+        "lowest layer of clouds reported as scattered, broken, or thin"
       ],
       "source": "Private written · #270 · IMG_0003.pdf",
       "tags": [
@@ -5404,10 +5404,10 @@
     },
     {
       "id": "private_written_271",
-      "question": "(Refer to Figure 13.) What effect do the clouds mentioned in the weather bricting have on soaring",
+      "question": "(Refer to Figure 13.) What effect do the clouds mentioned in the weather briefing have on soaring conditions?",
       "answer": "The scattered clouds indicate thermals at least to the tops of the lower clouds",
       "choices": [
-        "Atl thermals stop at the base of the clouds",
+        "All thermals stop at the base of the clouds",
         "Thermals persist to the tops of the clouds at 25,000 feet",
         "The scattered clouds indicate thermals at least to the tops of the lower clouds"
       ],
@@ -5427,9 +5427,9 @@
       "question": "(Refer to Figure 13.) At what time will thermals begin to form?",
       "answer": "By 1500Z (midmorning) when scattered clouds begin to form",
       "choices": [
-        "Between 1300Z and 15007 while the sky is clear",
+        "Between 1300Z and 1500Z while the sky is clear",
         "By 1500Z (midmorning) when scattered clouds begin to form",
-        "About 20007 (early afternoon) when the wind begins to increase,"
+        "About 2000Z (early afternoon) when the wind begins to increase"
       ],
       "source": "Private written · #272 · IMG_0003.pdf",
       "tags": [
@@ -5444,11 +5444,11 @@
     },
     {
       "id": "private_written_273",
-      "question": "To obtain a continuous transcribed weather briefing. including winds aloft and route forecasts tor a cross",
-      "answer": "Transcribed Weather Broadcast (FT WEB) on an NDB or a VOR facility",
+      "question": "To obtain a continuous transcribed weather briefing, including winds aloft and route forecasts for a cross- country flight, a pilot should monitor a",
+      "answer": "Transcribed Weather Broadcast (TWEB) on an NDB or a VOR facility",
       "choices": [
-        "Transcribed Weather Broadcast (FT WEB) on an NDB or a VOR facility",
-        "VHF radio receiver tuned to an Automatic Terminal nformation Service (ATIS) trequeney",
+        "Transcribed Weather Broadcast (TWEB) on an NDB or a VOR facility",
+        "VHF radio receiver tuned to an Automatic Terminal Information Service (ATIS) frequency",
         "regularly scheduled weather broadcast on a VOR frequency"
       ],
       "source": "Private written · #273 · IMG_0003.pdf",
@@ -5525,10 +5525,10 @@
     {
       "id": "private_written_278",
       "question": "What should pilots state initially when telephoning a weather briefing facility for preflight weather information?",
-      "answer": "Identity themselves as pilots",
+      "answer": "Identify themselves as pilots",
       "choices": [
         "Tell the number of occupants on board",
-        "Identity themselves as pilots",
+        "Identify themselves as pilots",
         "State their total flight time"
       ],
       "source": "Private written · #278 · IMG_0003.pdf",
@@ -5664,11 +5664,11 @@
     },
     {
       "id": "private_written_287",
-      "question": "(Refer to Figure 20 area 4.) What hazards to aireratt may exist in restricted areas such as R-5302B?",
-      "answer": "Unusual. often invisible, hazards such as aerial gunnery or guided missiles",
+      "question": "(Refer to Figure 20 area 4.) What hazards to aircraft may exist in restricted areas such as R-5302B?",
+      "answer": "Unusual, often invisible, hazards such as aerial gunnery or guided missiles",
       "choices": [
-        "Military waining activities that necessitate acrobatic or abrupt flight maneuvers",
-        "Unusual. often invisible, hazards such as aerial gunnery or guided missiles",
+        "Military training activities that necessitate acrobatic or abrupt flight maneuvers",
+        "Unusual, often invisible, hazards such as aerial gunnery or guided missiles",
         "High volume of pilot training or an unusual type of aerial activity"
       ],
       "source": "Private written · #287 · IMG_0003.pdf",
@@ -5784,12 +5784,12 @@
     },
     {
       "id": "private_written_296",
-      "question": "(Refer to Figure 26. area 2.) The visibility and cloud clearance requirements to operate over the town of",
-      "answer": "operstown below 700 feet AGL. are",
+      "question": "(Refer to Figure 26, area 2.) The visibility and cloud clearance requirements to operate over the town of Cooperstown below 700 feet AGL are",
+      "answer": "Class D airspace to 3,200 feet MSL",
       "choices": [
-        "3 miles and clear of clouds",
-        "I mile and 1,000 feet above. 500 feet below. and 2.000 feet horizontally trom clouds",
-        "operstown below 700 feet AGL. are"
+        "Class B airspace to 10,000 feet MSL",
+        "1 mile and 1,000 feet above, 500 feet below, and 2,000 feet horizontally from clouds",
+        "Class D airspace to 3,200 feet MSL"
       ],
       "source": "Private written · #296 · IMG_0003.pdf",
       "tags": [
@@ -6144,12 +6144,12 @@
     },
     {
       "id": "private_written_318",
-      "question": "(Refer to Figure 26. areas 5.) What minimum altitude it should be used lor a go-ahead point at Eckelson in order to arrive at Barnes County Airport at 1.000 feet AGL. if the glide ratio is 22:1 in no wind canditions? Use the recommended satety factor",
-      "answer": "9.359 feet MSL",
+      "question": "(Refer to Figure 26, areas 5.) What minimum altitude should be used for a go-ahead point at Eckelson in order to arrive at Barnes County Airport at 1,000 feet AGL if the glide ratio is 22:1 in no wind conditions? Use the recommended safety factor",
+      "answer": "9,359 feet MSL",
       "choices": [
-        "5.959 feet MSL",
-        "7.960 feet MSL",
-        "9.359 feet MSL"
+        "5,959 feet MSL",
+        "7,960 feet MSL",
+        "9,359 feet MSL"
       ],
       "source": "Private written · #318 · IMG_0003.pdf",
       "tags": [
@@ -6164,10 +6164,10 @@
     },
     {
       "id": "private_written_319",
-      "question": "During the preflight inspection who is responsible tor determining whether the aireratt is safe for flight?",
-      "answer": "Uhe pilot in command",
+      "question": "During the preflight inspection who is responsible for determining whether the aircraft is safe for flight?",
+      "answer": "The pilot in command",
       "choices": [
-        "Uhe pilot in command",
+        "The pilot in command",
         "The owner or operator",
         "The certificated mechanic who performed the annual inspection"
       ],
@@ -6187,7 +6187,7 @@
       "question": "How should an aircraft preflight inspection be accomplished for the first flight of the day?",
       "answer": "Thorough and systematic means recommended by the manufacturer",
       "choices": [
-        "Quick walk around with a check of gas and gil",
+        "Quick walk around with a check of gas and oil",
         "Thorough and systematic means recommended by the manufacturer",
         "Any sequence as determined by the pilot-in-command"
       ],
@@ -6387,9 +6387,9 @@
       "question": "How can a pilot locate bubble thermals?",
       "answer": "Look for birds that are soaring in areas of intermittent heating",
       "choices": [
-        "look for wet areas where recent showers have occurred,",
+        "Look for wet areas where recent showers have occurred",
         "Look for birds that are soaring in areas of intermittent heating",
-        "Fly the area just above the boundary of a temperature nversion,"
+        "Fly the area just above the boundary of a temperature inversion"
       ],
       "source": "Private written · #330 · IMG_0003.pdf",
       "tags": [
@@ -6444,11 +6444,11 @@
     },
     {
       "id": "private_written_333",
-      "question": "An airport's rotating beacon operated during day light hours indicates",
-      "answer": "that weather at the airport located in Class D airspace is",
+      "question": "An airport’s rotating beacon operated during daylight hours indicates",
+      "answer": "that weather at the airport located in Class D airspace is below basic VFR weather minimums",
       "choices": [
         "there are obstructions on the airport",
-        "that weather at the airport located in Class D airspace is",
+        "that weather at the airport located in Class D airspace is below basic VFR weather minimums",
         "the Air Traffic Control tower is not in operation"
       ],
       "source": "Private written · #333 · IMG_0003.pdf",
@@ -6704,12 +6704,12 @@
     },
     {
       "id": "private_written_346",
-      "question": "Which initial action should @ pilot take prior to entering Clays C airspace?",
+      "question": "Which initial action should a pilot take prior to entering Class C airspace?",
       "answer": "Contact approach control on the appropriate frequency",
       "choices": [
         "Contact approach control on the appropriate frequency",
         "Contact the tower and request permission to enter",
-        "ntact the FSS for traffic advisories"
+        "Contact the FSS for traffic advisories"
       ],
       "source": "Private written · #346 · IMG_0003.pdf",
       "tags": [
@@ -6864,12 +6864,12 @@
     },
     {
       "id": "private_written_355",
-      "question": "The greatest vortes strength occurs when the generating aircraft is",
-      "answer": "heavy. clean. and slow",
+      "question": "The greatest vortex strength occurs when the generating aircraft is",
+      "answer": "heavy, clean, and slow",
       "choices": [
-        "tight. dirty. and fast",
-        "heavy. dirty. and fast",
-        "heavy. clean. and slow"
+        "light, dirty, and fast",
+        "heavy, dirty, and fast",
+        "heavy, clean, and slow"
       ],
       "source": "Private written · #355 · IMG_0003.pdf",
       "tags": [
@@ -7064,12 +7064,12 @@
     },
     {
       "id": "private_written_365",
-      "question": "How can you determine if another aircraft is on a",
-      "answer": "There will be no apparent relative motion between your airerafi and the other aircraft",
+      "question": "How can you determine if another aircraft is on a collision course with your aircraft?",
+      "answer": "There will be no apparent relative motion between your aircraft and the other aircraft",
       "choices": [
         "The other aircraft will always appear to get larger and closer at a rapid rate",
-        "The nose of cach aircraft is pointed at the same point in space",
-        "There will be no apparent relative motion between your airerafi and the other aircraft"
+        "The nose of each aircraft is pointed at the same point in space",
+        "There will be no apparent relative motion between your aircraft and the other aircraft"
       ],
       "source": "Private written · #365 · IMG_0003.pdf",
       "tags": [
@@ -7108,7 +7108,7 @@
       "answer": "A state of oxygen deficiency in the body",
       "choices": [
         "A state of oxygen deficiency in the body",
-        "Ap abnormal increase in the volume of air breathed",
+        "An abnormal increase in the volume of air breathed",
         "A condition of gas bubble formation around the joints or muscles"
       ],
       "source": "Private written · #367 · IMG_0003.pdf",
@@ -7404,7 +7404,7 @@
     },
     {
       "id": "private_written_383",
-      "question": "(Refer to Figure Sd.) How is the CG affected if radio and oxy ven equipment weighing 3S pounds is added at station 43.8? The glider weighs 945 pounds with a moment of 78.000,2 pound-inches prior to adding the equipment",
+      "question": "(Refer to Figure 54.) How is the CG affected if radio and oxygen equipment weighing 35 pounds is added at station 43.8? The glider weighs 945 pounds with a moment of 78,000.2 pound-inches prior to adding the equipment",
       "answer": "CG shifts forward 1.38 inches - within limits",
       "choices": [
         "CG shifts forward 0.79 inch - out of limits forward",
@@ -7845,11 +7845,11 @@
     {
       "id": "private_written_405",
       "question": "What would be a proper action or procedure to use if the pilot is getting too low on a cross-country flight in a sailplane?",
-      "answer": "Have a suitable landing area selected upon reaching",
+      "answer": "Have a suitable landing area selected upon reaching 2,000 feet AGL, and a specific field chosen upon reaching 1,500 feet AGL",
       "choices": [
-        "Continue on course until descending to 1.000 feet above the ground and then plan the landing approach",
+        "Continue on course until descending to 1,000 feet above the ground and then plan the landing approach",
         "Fly directly into the wind and make a straight-in approach at the end of the glide",
-        "Have a suitable landing area selected upon reaching"
+        "Have a suitable landing area selected upon reaching 2,000 feet AGL, and a specific field chosen upon reaching 1,500 feet AGL"
       ],
       "source": "Private written · #405 · IMG_0003.pdf",
       "tags": [

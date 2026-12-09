@@ -16600,7 +16600,7 @@
     },
     {
       "card_id": "private_written_012",
-      "summary": "You may operate noncompliant with an AD only when that AD (or an FAA-approved alternative method of compliance) expressly allows continued operation under stated conditions. ADs are not voluntary, and IFR is irrelevant to the exception.",
+      "summary": "An AD must be complied with; you may operate only if the AD itself allows it. “VFR only” or “ADs are voluntary” are incorrect.",
       "links": [
         {
           "label": "14 CFR Part 39 — Airworthiness Directives",
@@ -19370,7 +19370,7 @@
     },
     {
       "card_id": "private_written_200",
-      "summary": "ISA sea level is 15 °C and 29.92 in Hg (about 1013.2 mb). Distractors mix °F with millibars or put 59 °C where 59 °F belongs.",
+      "summary": "Standard sea-level atmosphere is 15°C and 29.92 inches of mercury (Hg). Do not confuse °C with °F or inches Hg with millibars.",
       "links": [
         {
           "label": "Pilot’s Handbook of Aeronautical Knowledge (PHAK)",
@@ -19398,7 +19398,7 @@
     },
     {
       "card_id": "private_written_202",
-      "summary": "Pressure altitude equals true altitude only when the entire column matches the standard atmosphere. Setting 29.92 alone makes indicated equal pressure altitude; that does not guarantee pressure altitude equals true height AGL/MSL.",
+      "summary": "Pressure altitude equals true altitude when standard atmospheric conditions exist (15°C / 29.92\" Hg sea-level standard). Merely setting 29.92 does not make them equal in nonstandard air.",
       "links": [
         {
           "label": "Pilot’s Handbook of Aeronautical Knowledge (PHAK)",
@@ -20512,7 +20512,7 @@
     },
     {
       "card_id": "private_written_271",
-      "summary": "Scattered cumulus in a soaring briefing imply active thermals at least up through those lower cloud tops. Thermals do not all stop at cloud base, and high cirrus at 25,000 feet is not your thermal ceiling.",
+      "summary": "Read the weather briefing’s cloud layers for soaring: scattered lower clouds often mark thermals at least to those cloud tops. “All thermals stop at the base” is too absolute for this item.",
       "links": [
         {
           "label": "Glider Flying Handbook",
@@ -21682,7 +21682,7 @@
     },
     {
       "card_id": "private_written_346",
-      "summary": "Before entering Class C, establish two-way communications with Approach on the charted frequency—Approach owns the shelf/outer area. Calling the tower first for “permission,” or FSS for advisories, is the wrong initial action.",
+      "summary": "Before entering Class C airspace, contact approach control on the appropriate frequency. Tower permission alone is not the initial Class C call.",
       "links": [
         {
           "label": "Aeronautical Information Manual (AIM)",
@@ -22276,7 +22276,7 @@
     },
     {
       "card_id": "private_written_383",
-      "summary": "Adding mass forward of the current CG (station 43.8 vs a ~82-inch CG) shifts CG forward; recompute new moment and weight, then check limits. Direction matters—equipment ahead of CG cannot shift CG aft.",
+      "summary": "Adding weight forward of the CG (e.g., radio/oxygen at a forward station on Figure 54) moves CG forward; compare the new CG to published limits.",
       "links": [
         {
           "label": "Glider Flying Handbook",
@@ -22654,7 +22654,7 @@
     },
     {
       "card_id": "private_written_405",
-      "summary": "Getting low on XC: have a suitable landing area picked by about 2,000 feet AGL and a specific field by 1,500—do not press on course until 1,000 before planning. Denial until pattern altitude is the accident pattern this rule prevents.",
+      "summary": "If you are getting low cross-country, have a suitable landing area selected by about 2,000 feet AGL and a specific field by about 1,500 feet AGL—don’t wait until 1,000 feet to start planning.",
       "links": [
         {
           "label": "Glider Flying Handbook",
