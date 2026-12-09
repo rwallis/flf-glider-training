@@ -248,6 +248,9 @@ const CORRECTED_IDS = [
   'private_written_365',
   'private_written_367',
   'private_written_383',
+  // 2026-12-09 Ron-approved text sheet part 2:
+  'private_written_386',
+  'private_written_454',
   'cfi_g_bank_135',
   'cfi_g_bank_141',
   'cfi_g_bank_156',
@@ -299,7 +302,7 @@ const STUB_FIXES = [
 
 function seedLogicStamp() {
   return JSON.stringify({
-    rev: 5, // private bank text sheet part 1 (Ron-approved)
+    rev: 6, // private bank text sheet part 2 (Ron-approved)
     retired1080: RETIRED_1080_IDS,
     correctedIds: CORRECTED_IDS,
     retiredCorrectionIds: RETIRED_CORRECTION_IDS,

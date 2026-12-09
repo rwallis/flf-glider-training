@@ -130,3 +130,16 @@ test('Ron-approved text sheet part 1 samples', async () => {
   assert.match(String(by.private_written_346.question), /Class C airspace/i);
   assert.match(String(by.private_written_405.choices[2]), /2,000 feet AGL/i);
 });
+
+test('Ron-approved text sheet part 2 samples', async () => {
+  const raw = JSON.parse(
+    await readFile(new URL('./content/private-import/private-import.json', import.meta.url), 'utf8')
+  );
+  const by = Object.fromEntries(raw.cards.map((c) => [c.id, c]));
+  assert.match(String(by.private_written_386.question), /Figure 55/i);
+  assert.match(String(by.private_written_386.question), /5 feet per second/i);
+  assert.equal(by.private_written_386.choices[0], '75 MPH');
+  assert.equal(by.private_written_386.answer, '82 MPH');
+  assert.equal(by.private_written_454.choices[0], 'Class C');
+  assert.equal(by.private_written_454.answer, 'Class E');
+});
