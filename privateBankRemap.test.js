@@ -116,3 +116,17 @@ test('rescan apply-all updates key new-scan bodies', async () => {
   assert.match(String(by.private_written_422.question), /downwind landing/i);
   assert.equal(by.private_written_452.answer, '7500');
 });
+
+test('Ron-approved text sheet part 1 samples', async () => {
+  const raw = JSON.parse(
+    await readFile(new URL('./content/private-import/private-import.json', import.meta.url), 'utf8')
+  );
+  const by = Object.fromEntries(raw.cards.map((c) => [c.id, c]));
+  assert.match(String(by.private_written_012.choices[0]), /VFR/i);
+  assert.match(String(by.private_written_200.choices[0]), /29\.92" Hg/);
+  assert.match(String(by.private_written_200.answer), /29\.92" Hg/);
+  assert.match(String(by.private_written_178.choices[0]), /Earth/i);
+  assert.match(String(by.private_written_254.question), /advection fog/i);
+  assert.match(String(by.private_written_346.question), /Class C airspace/i);
+  assert.match(String(by.private_written_405.choices[2]), /2,000 feet AGL/i);
+});
