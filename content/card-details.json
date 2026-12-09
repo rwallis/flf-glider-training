@@ -22330,7 +22330,7 @@
     },
     {
       "card_id": "private_written_386",
-      "summary": "Find the airspeed on the polar where sink rate equals the asked value (here 5 ft/sec in still air)—interpolate the figure carefully between nearby marks. Do not grab min-sink or best L/D unless that is what the scale shows at that sink rate.",
+      "summary": "On Figure 55, read the polar/sink curve for the airspeed that gives a 5 ft/sec sink rate in still air (82 MPH on this item). Don’t confuse with max-distance or min-sink speeds on nearby questions.",
       "links": [
         {
           "label": "Glider Flying Handbook",
@@ -23378,7 +23378,7 @@
     },
     {
       "card_id": "private_written_454",
-      "summary": "NALF Fentress (NFE) sits in Class E surface (or E starting at a depicted floor)—not the dashed-blue Class D ring and not uncontrolled G from the surface if E is charted. Read the sectional magenta/blue cues for that airport symbol.",
+      "summary": "NALF Fentress (NFE) on the sectional (Figure 20, area 1) is Class E at the surface in this bank item—the correct choice is Class E. Class C/G are distractors; match the chart’s airspace depiction.",
       "links": [
         {
           "label": "FAA VFR sectional / chart users guide",

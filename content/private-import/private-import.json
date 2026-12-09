@@ -7464,10 +7464,10 @@
     },
     {
       "id": "private_written_386",
-      "question": "(refer to Figure 53.) At what speed will the elider",
+      "question": "(Refer to Figure 55.) At what speed will the glider attain a sink rate of 5 feet per second in still air?",
       "answer": "82 MPH",
       "choices": [
-        "tain a sink rate of 5 feet per second in sull air?",
+        "75 MPH",
         "82 MPH",
         "84 MPH"
       ],
@@ -8745,11 +8745,11 @@
     {
       "id": "private_written_454",
       "question": "(Refer to figure 20, area 1.) The NALF Fentress (NFE) Airport is in what type of airspace?",
-      "answer": "Class E.",
+      "answer": "Class E",
       "choices": [
-        "Class D.",
-        "Class E.",
-        "Class G."
+        "Class C",
+        "Class E",
+        "Class G"
       ],
       "source": "Private written · #454 · IMG_0003.pdf",
       "tags": [
