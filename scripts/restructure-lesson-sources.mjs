@@ -11,7 +11,7 @@
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { toRestructuredLesson } from '../src/lessonPlanFormat.js';
+import { cleanObjectiveText, toRestructuredLesson } from '../src/lessonPlanFormat.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, '..');
@@ -66,7 +66,7 @@ function lessonMarkdown(legacy, lesson) {
     '',
     '### 2. Objective',
     '',
-    lesson.objective,
+    cleanObjectiveText(lesson.objective),
     '',
     '### 3. Schedule',
     '',

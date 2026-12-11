@@ -24,7 +24,7 @@ I make pitch the airspeed captain—trim is the autopilot that lets me look outs
 
 ### 2. Objective
 
-**Student objective:** Track a landmark at a specified airspeed with smooth control and correct use of trim and dive brakes/spoilers.
+Track a landmark at a specified airspeed with smooth control and correct use of trim and dive brakes/spoilers.
 
 **Private PTS:** heading **±10°**, airspeed **±10 knots**, while tracking a landmark; show effect of flaps/spoilers/dive brakes on pitch/speed.
 
@@ -115,7 +115,7 @@ I fly the turn as one coordinated motion—bank, back-pressure, and rudder again
 
 ### 2. Objective
 
-**Student objective:** Enter, maintain, and roll out of turns to assigned headings with coordinated controls and stable airspeed.
+Enter, maintain, and roll out of turns to assigned headings with coordinated controls and stable airspeed.
 
 **Private PTS:** airspeed **±10 knots**; rollout **±10°**.
 

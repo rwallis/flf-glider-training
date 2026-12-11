@@ -24,7 +24,7 @@ I fly the polar peak—minimum sink is a speed I choose on purpose when lift is 
 
 ### 2. Objective
 
-**Student objective:** Determine minimum-sink airspeed for the situation and maintain it within tolerance.
+Determine minimum-sink airspeed for the situation and maintain it within tolerance.
 
 **Private & Commercial PTS:** determine min-sink for the situation and maintain **±5 knots**.
 
@@ -113,7 +113,7 @@ I treat speed-to-fly as a decision—not a single magic number stamped on the pa
 
 ### 2. Objective
 
-**Student objective:** Determine an appropriate speed-to-fly for a given situation and maintain it within tolerance.
+Determine an appropriate speed-to-fly for a given situation and maintain it within tolerance.
 
 **Private & Commercial PTS:** determine speed-to-fly for the situation; maintain **±5 knots**.
 

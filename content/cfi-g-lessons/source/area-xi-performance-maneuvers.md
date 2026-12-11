@@ -24,7 +24,7 @@ I clear, set entry speed, and respect the load factor—45° is steep enough to 
 
 ### 2. Objective
 
-**Student objective:** Perform steep turns with understanding of load factor, stall-speed increase, and overbanking tendency.
+Perform steep turns with understanding of load factor, stall-speed increase, and overbanking tendency.
 
 **Private PTS:** bank **45° ±5°**; airspeed **±10 knots**; recover within **10°** of desired heading; recommended entry speed.
 
@@ -118,7 +118,7 @@ I name the spiral early—reduce bank, then unload—because pulling only digs t
 
 ### 2. Objective
 
-**Student objective:** Recognize a developing high-speed spiral and recover with the correct smooth control sequence.
+Recognize a developing high-speed spiral and recover with the correct smooth control sequence.
 
 Teach: causes (steep turn gone wrong, disorientation, chasing nose with elevator while banked); recognition (high bank, rapidly increasing IAS, high sink, G onset); recovery; smooth controls.
 

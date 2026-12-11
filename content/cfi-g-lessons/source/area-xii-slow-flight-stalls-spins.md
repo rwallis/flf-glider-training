@@ -27,7 +27,7 @@ I set slow flight where the next ounce of AOA is a stall—and I pick up a low w
 
 ### 2. Objective
 
-**Student objective:** Establish and maintain minimum controllable airspeed in straight and turning flight with smooth, coordinated controls.
+Establish and maintain minimum controllable airspeed in straight and turning flight with smooth, coordinated controls.
 
 Definition: speed at which any further AOA increase (or configuration/load change) would stall.
 
@@ -122,7 +122,7 @@ I recover at the first buffet—because a deep stall near the ground is how we w
 
 ### 2. Objective
 
-**Student objective:** Recognize the approach to stall and recover promptly in straight and turning configurations, with and without dive brakes as specified.
+Recognize the approach to stall and recover promptly in straight and turning configurations, with and without dive brakes as specified.
 
 **Altitude:** complete no lower than **1,500 ft AGL** (Private & Commercial).
 
@@ -224,7 +224,7 @@ I only spin airplanes approved for it—and I recover by the book before anythin
 
 ### 2. Objective
 
-**Student objective:** Teach spin aerodynamics, approval status, unintentional-spin avoidance, and intentional spin entry/recovery—or present a certified logbook record of instructional spin competency if the evaluator accepts it in lieu of flight.
+Teach spin aerodynamics, approval status, unintentional-spin avoidance, and intentional spin entry/recovery—or present a certified logbook record of instructional spin competency if the evaluator accepts it in lieu of flight.
 
 **CFI-G XII.C NOTE:** Evaluator may accept a logbook record attesting instructional competency in spin entries, spins, and recoveries, certified by the instructing CFI, in lieu of this task.
 

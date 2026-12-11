@@ -44,7 +44,7 @@ I brief the launch before the rope tightens—checklist, hook, signals, and the 
 
 ### 2. Objective
 
-**Student objective:** Complete a thorough aerotow before-takeoff check, brief the crew on signals/speeds/emergencies, and confirm the correct hook and release.
+Complete a thorough aerotow before-takeoff check, brief the crew on signals/speeds/emergencies, and confirm the correct hook and release.
 
 The student will, with the glider configured for aerotow and the crew briefed:
 
@@ -146,7 +146,7 @@ I keep the towplane’s wings level in my mind—my job is a smooth liftoff that
 
 ### 2. Objective
 
-**Student objective:** Signal correctly, maintain directional control, lift off at the proper attitude, and stay aligned behind the towplane through climbout—including crosswind technique.
+Signal correctly, maintain directional control, lift off at the proper attitude, and stay aligned behind the towplane through climbout—including crosswind technique.
 
 The student will perform (or teach) a normal/crosswind aerotow takeoff:
 
@@ -245,7 +245,7 @@ I fly the towplane’s path—not my own idea of a turn—so the rope stays hone
 
 ### 2. Objective
 
-**Student objective:** Recognize and hold high and low tow, transition through the wake, and fly turns matching the towplane’s bank and path.
+Recognize and hold high and low tow, transition through the wake, and fly turns matching the towplane’s bank and path.
 
 The student will:
 
@@ -344,7 +344,7 @@ I treat the first bow in the rope as an emergency in slow motion—fix it early 
 
 ### 2. Objective
 
-**Student objective:** Recognize situations that create slack, correct with the proper technique, and release immediately when the slack is hazardous.
+Recognize situations that create slack, correct with the proper technique, and release immediately when the slack is hazardous.
 
 The student will:
 
@@ -439,7 +439,7 @@ I box the wake with small hands—rectangle outside the wake, rope always workin
 
 ### 2. Objective
 
-**Student objective:** Fly a rectangular path slightly outside the wake with coordinated controls and a taut towline.
+Fly a rectangular path slightly outside the wake with coordinated controls and a taut towline.
 
 The student will:
 
@@ -544,7 +544,7 @@ I clear both ways, release with the rope under normal tension, and turn only aft
 
 ### 2. Objective
 
-**Student objective:** Release with normal towline tension after clearing, confirm rope departure, and make the proper clearing turn.
+Release with normal towline tension after clearing, confirm rope departure, and make the proper clearing turn.
 
 The student will:
 
@@ -639,7 +639,7 @@ I decide the low-altitude plan on the ground—so when the rope breaks, I only e
 
 ### 2. Objective
 
-**Student objective:** Explain and, where simulated, fly correct responses to towplane power loss, towline break, power failure at altitude, glider release failure, and dual release failure (oral).
+Explain and, where simulated, fly correct responses to towplane power loss, towline break, power failure at altitude, glider release failure, and dual release failure (oral).
 
 The student will describe correct response for:
 
@@ -736,7 +736,7 @@ I treat every ground launch as a short flight that can end in seconds—brief sp
 
 ### 2. Objective
 
-**Student objective:** Complete a ground-tow (auto/winch) before-takeoff check with correct hitch, signals, speeds, and emergencies briefed.
+Complete a ground-tow (auto/winch) before-takeoff check with correct hitch, signals, speeds, and emergencies briefed.
 
 Same instructional skeleton as aerotow before-takeoff (VII.A), plus ground-tow specifics:
 
@@ -830,7 +830,7 @@ I climb on a ground tow with airspeed as the truth—pitch is backwards from fre
 
 ### 2. Objective
 
-**Student objective:** Execute a controlled ground-tow takeoff and climb within placarded speeds, with correct pitch, track, and release technique.
+Execute a controlled ground-tow takeoff and climb within placarded speeds, with correct pitch, track, and release technique.
 
 The student will:
 
@@ -924,7 +924,7 @@ I rehearse the cable break until the nose-down response is automatic.
 
 ### 2. Objective
 
-**Student objective:** State and apply correct responses to overrunning the towline, launch power failure/towline break, inability to release, and porpoising; know emergency severance methods.
+State and apply correct responses to overrunning the towline, launch power failure/towline break, inability to release, and porpoising; know emergency severance methods.
 
 Cover CFI-G VII.J elements:
 
@@ -1012,7 +1012,7 @@ I clear the prop arc like it is the most important piece of airspace on the airp
 
 ### 2. Objective
 
-**Student objective:** Start the engine using the appropriate checklist with safe prop clearance and correct control of RPM/movement after start.
+Start the engine using the appropriate checklist with safe prop clearance and correct control of RPM/movement after start.
 
 Student will use checklist; apply atmospheric starting considerations; prevent glider movement after start; avoid excessively high RPM.
 
@@ -1096,7 +1096,7 @@ I taxi a powered sailplane with wingtip awareness first—speed second.
 
 ### 2. Objective
 
-**Student objective:** Taxi with proper brake check, wind-aware controls, safe speed, and clearance from hazards considering wingspan.
+Taxi with proper brake check, wind-aware controls, safe speed, and clearance from hazards considering wingspan.
 
 ### 3. Schedule
 
@@ -1176,7 +1176,7 @@ I treat the powered before-takeoff check as a go/no-go gate—engine numbers and
 
 ### 2. Objective
 
-**Student objective:** Position safely, run the checklist, verify engine instruments for takeoff, and review performance and emergencies.
+Position safely, run the checklist, verify engine instruments for takeoff, and review performance and emergencies.
 
 ### 3. Schedule
 
@@ -1254,7 +1254,7 @@ I rotate and climb on the numbers—because a self-launch still becomes a glider
 
 ### 2. Objective
 
-**Student objective:** Perform a normal/crosswind takeoff and climb at recommended speeds with directional control and correct power management.
+Perform a normal/crosswind takeoff and climb at recommended speeds with directional control and correct power management.
 
 **Student flying standard (Commercial PTS often cited for climb):** rotate at recommended speed; climb speed **±5 knots** (FAA-S-8081-23B). Private PTS also requires recommended rotate/climb discipline—use the GFM speeds for the aircraft used.
 
@@ -1338,7 +1338,7 @@ I shut the engine down on the checklist—because a half-feathered prop ruins th
 
 ### 2. Objective
 
-**Student objective:** Shut down and secure the engine/propeller in flight per the manufacturer’s procedure while maintaining aircraft control.
+Shut down and secure the engine/propeller in flight per the manufacturer’s procedure while maintaining aircraft control.
 
 Elements: cooling power setting; airspeed; electrical loads; feather/position/stow; static source if required.
 
@@ -1417,7 +1417,7 @@ I brief a restart ceiling—so I never trade a landable field for an engine that
 
 ### 2. Objective
 
-**Student objective:** Restart the engine in flight using proper airspeed, altitude judgment, propeller/engine procedures, and warm-up while maintaining control.
+Restart the engine in flight using proper airspeed, altitude judgment, propeller/engine procedures, and warm-up while maintaining control.
 
 ### 3. Schedule
 
@@ -1495,7 +1495,7 @@ I treat powered-glider abnormals as glider problems first—engine checklist sec
 
 ### 2. Objective
 
-**Student objective:** Describe recommended pilot actions for power loss/failed restart, smoke/fire, oil/fuel pressure issues, overheat, electrical malfunction, and canopy opening.
+Describe recommended pilot actions for power loss/failed restart, smoke/fire, oil/fuel pressure issues, overheat, electrical malfunction, and canopy opening.
 
 ### 3. Schedule
 
@@ -1572,7 +1572,7 @@ I make the aim point honest—speed with pitch, path with dive brakes, and the s
 
 ### 2. Objective
 
-**Student objective:** Fly a normal/crosswind approach and landing to a designated area with correct speed, energy management, and directional control.
+Fly a normal/crosswind approach and landing to a designated area with correct speed, energy management, and directional control.
 
 **2-33:** Normal approach **55 mph** (~48 kt). Wind factor per GFM: add ~1 mph IAS per 1 mph wind. Max demonstrated crosswind **17 mph**. Dive brakes = path control; pitch = speed. Flare with brakes open ~2–5 ft at ~43–47 mph.
 
@@ -1673,7 +1673,7 @@ I use the slip as a precision path control—attitude known, ASI doubted, recove
 
 ### 2. Objective
 
-**Student objective:** Recognize when a slip is needed and fly a forward, side, or turning slip to landing—demonstration without drag devices—then recover to a smooth touchdown.
+Recognize when a slip is needed and fly a forward, side, or turning slip to landing—demonstration without drag devices—then recover to a smooth touchdown.
 
 Student must discuss forward, side, and turning slips **with and without** drag devices.
 
@@ -1761,7 +1761,7 @@ I keep indicated approach speed honest downwind—because the groundspeed will a
 
 ### 2. Objective
 
-**Student objective:** Plan and fly a downwind landing at recommended indicated airspeed with correct path control and rollout discipline.
+Plan and fly a downwind landing at recommended indicated airspeed with correct path control and rollout discipline.
 
 **Private/Commercial:** maintain recommended approach airspeed **±5 knots**; proper downwind procedures; directional control; smooth braking. Private note: may be covered as oral discussion when flight demonstration is not practical.
 

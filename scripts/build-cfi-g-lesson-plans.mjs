@@ -14,6 +14,7 @@ import { fileURLToPath } from 'node:url';
 import {
   LESSON_SECTION_ORDER,
   NOTES_LOG_TEXT,
+  cleanObjectiveText,
   isRestructuredLesson,
   toRestructuredLesson
 } from '../src/lessonPlanFormat.js';
@@ -271,7 +272,7 @@ function parseStructuredLesson(block) {
     schedule_version: 2,
     section_order: LESSON_SECTION_ORDER.map((s) => s.key),
     affirmation: sections.affirmation || head.affirmation,
-    objective: sections.objective || '',
+    objective: cleanObjectiveText(sections.objective || ''),
     schedule: schedule.items,
     schedule_total_minutes: schedule.total_minutes,
     planned_flight_minutes: schedule.flight_minutes ?? flight.minutes,

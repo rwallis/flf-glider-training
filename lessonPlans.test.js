@@ -9,6 +9,7 @@ import {
 } from './src/lessonPlans.js';
 import {
   LESSON_SECTION_TITLES,
+  cleanObjectiveText,
   isRestructuredLesson,
   schedulePartLabel,
   teachingSequenceParts,
@@ -122,6 +123,39 @@ test('every schedule is timed, sums to its total, and ends with flight and postf
   }
 });
 
+test('Objective sections carry no "Student objective" label or repeated paragraphs', async () => {
+  for (const lesson of await allLessons()) {
+    assert.doesNotMatch(lesson.objective, /student objective/i, `${lesson.id} label removed`);
+    assert.doesNotMatch(lesson.objective, /^\s*(?:\*\*)?(?:lesson |learning )?objective\s*:/im, `${lesson.id}`);
+    assert.ok(lesson.objective.startsWith(lesson.student_objective), `${lesson.id} objective text kept`);
+    const paragraphs = lesson.objective.split(/\n{2,}/).map((p) => p.replace(/\W+/g, ' ').trim().toLowerCase());
+    assert.equal(new Set(paragraphs).size, paragraphs.length, `${lesson.id} no repeated paragraph`);
+  }
+  const html = await readFile(new URL('./public/index.html', import.meta.url), 'utf8');
+  assert.doesNotMatch(html, /Student objective:/);
+});
+
+test('cleanObjectiveText removes labels, heading lines, and duplicate paragraphs', () => {
+  assert.equal(
+    cleanObjectiveText('**Student objective:** Track a landmark.\n\n**Objective:** Track a landmark.\n\nObjective\n\nHold speed.'),
+    'Track a landmark.\n\nHold speed.'
+  );
+  assert.equal(cleanObjectiveText('Lesson objective: Fly safe turns.'), 'Fly safe turns.');
+  assert.equal(cleanObjectiveText('Track a landmark.\n\nHold speed.'), 'Track a landmark.\n\nHold speed.');
+  assert.equal(cleanObjectiveText(''), '');
+});
+
+test('Objective text stored with the old label is cleaned when the lesson is mapped', () => {
+  const stored = {
+    id: 'x',
+    schedule_version: 2,
+    schedule: [],
+    student_objective: 'Track a landmark.',
+    objective: '**Student objective:** Track a landmark.\n\nHold speed.'
+  };
+  assert.equal(toRestructuredLesson(stored).objective, 'Track a landmark.\n\nHold speed.');
+});
+
 test('getLessonPlan returns structured sections and common errors', async () => {
   const lesson = await getLessonPlan('viii-a-fundamentals-straight-glides', { force: true });
   assert.ok(lesson);
@@ -216,6 +250,8 @@ test('legacy six-section lessons are mapped onto the new structure on read', () 
   assert.equal(mapped.affirmation, legacy.instructor_affirmation);
   assert.ok(mapped.objective.includes('best glide ~50 mph dual'));
   assert.ok(mapped.objective.includes(legacy.student_objective));
+  assert.doesNotMatch(mapped.objective, /Student objective/);
+  assert.ok(mapped.objective.startsWith(legacy.student_objective));
   assert.ok(mapped.completion_standards.includes('Private PTS'));
   assert.ok(mapped.equipment_setup_safety.includes('Clear area'));
   assert.equal(mapped.instructor_actions, legacy.teaching_sequence);

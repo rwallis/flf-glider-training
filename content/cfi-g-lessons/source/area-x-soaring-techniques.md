@@ -27,7 +27,7 @@ I clear the thermal before I own it—see, enter, center, and always leave a lan
 
 ### 2. Objective
 
-**Student objective:** Find, enter, center, and remain in a thermal with coordinated flight, orientation, traffic scan, and proper speeds—or demonstrate full instructional knowledge orally if conditions do not permit.
+Find, enter, center, and remain in a thermal with coordinated flight, orientation, traffic scan, and proper speeds—or demonstrate full instructional knowledge orally if conditions do not permit.
 
 CFI-G X note: evaluator selects soaring task for geography/conditions; oral allowed if demonstration impossible.
 
@@ -116,7 +116,7 @@ I keep the ridge on a safe side—extra speed, turns away, and a field that stil
 
 ### 2. Objective
 
-**Student objective:** Explain and (when available) demonstrate safe ridge/slope soaring: entry, lateral terrain clearance, ridge-crossing technique, and landing options.
+Explain and (when available) demonstrate safe ridge/slope soaring: entry, lateral terrain clearance, ridge-crossing technique, and landing options.
 
 Teach: orographic lift requirements; terrain height estimate; entry; coordinated flight; safe lateral distance; re-entry; ridge approach/crossing; always within glide of landing area; traffic/orientation; changing weather.
 
@@ -205,7 +205,7 @@ I treat rotor as a wall—I enter the wave only where the smooth lift lives, wit
 
 ### 2. Objective
 
-**Student objective:** Explain wave formation, entry, smooth-lift flying, rotor avoidance, airspeeds, ATC/airspace, and high-altitude equipment/training needs.
+Explain wave formation, entry, smooth-lift flying, rotor avoidance, airspeeds, ATC/airspace, and high-altitude equipment/training needs.
 
 Teach CFI-G X.C elements including rotor/wave turbulence recognition and high-altitude equipment.
 

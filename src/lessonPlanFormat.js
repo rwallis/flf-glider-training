@@ -266,6 +266,44 @@ function equipmentIntro(lesson) {
   ).trim()}`;
 }
 
+const OBJECTIVE_LABEL_RE =
+  /^\s*(?:\*\*|__)?\s*(?:student|lesson|learning|overall|performance|terminal)?\s*objectives?\s*(?:\*\*|__)?\s*:\s*(?:\*\*|__)?\s*/i;
+
+const OBJECTIVE_HEADING_RE =
+  /^\s*(?:#{1,6}\s*|(?:\*\*|__))?\s*(?:student|lesson|learning|overall|performance|terminal)?\s*objectives?\s*:?\s*(?:\*\*|__)?\s*:?\s*$/i;
+
+function objectiveKey(text) {
+  return String(text || '')
+    .replace(/\*\*|__/g, '')
+    .replace(/[^a-z0-9]+/gi, ' ')
+    .trim()
+    .toLowerCase();
+}
+
+/**
+ * Objective text as one flowing section: no "Student objective" label or similar
+ * sub-heading, and no paragraph that repeats the objective statement or an
+ * earlier paragraph word for word.
+ */
+export function cleanObjectiveText(text) {
+  const raw = String(text || '').replace(/\r\n/g, '\n').trim();
+  if (!raw) return '';
+  const blocks = raw.split(/\n{2,}/);
+  const kept = [];
+  const seen = new Set();
+  for (let block of blocks) {
+    const lines = block.split('\n').filter((line) => !OBJECTIVE_HEADING_RE.test(line));
+    if (!lines.length) continue;
+    block = lines.join('\n').replace(OBJECTIVE_LABEL_RE, '').trim();
+    if (!block) continue;
+    const key = objectiveKey(block);
+    if (key && seen.has(key)) continue;
+    if (key) seen.add(key);
+    kept.push(block);
+  }
+  return kept.join('\n\n');
+}
+
 export function isRestructuredLesson(lesson) {
   return Boolean(lesson && Array.isArray(lesson.schedule) && lesson.schedule_version === 2);
 }
@@ -277,16 +315,18 @@ export function isRestructuredLesson(lesson) {
  */
 export function toRestructuredLesson(lesson) {
   if (!lesson || typeof lesson !== 'object') return lesson;
-  if (isRestructuredLesson(lesson)) return lesson;
+  if (isRestructuredLesson(lesson)) {
+    const cleaned = cleanObjectiveText(lesson.objective);
+    return cleaned === lesson.objective ? lesson : { ...lesson, objective: cleaned };
+  }
 
   const { objectiveParagraphs, completionParagraphs } = splitObjectiveAndStandards(lesson);
   const schedule = buildSchedule(lesson);
-  const objectiveText = [
-    lesson.student_objective ? `**Student objective:** ${String(lesson.student_objective).trim()}` : '',
-    objectiveParagraphs.join('\n\n')
-  ]
-    .filter(Boolean)
-    .join('\n\n');
+  const objectiveText = cleanObjectiveText(
+    [lesson.student_objective ? String(lesson.student_objective).trim() : '', objectiveParagraphs.join('\n\n')]
+      .filter(Boolean)
+      .join('\n\n')
+  );
 
   return {
     ...lesson,
