@@ -1,0 +1,89 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { readFileSync } from 'node:fs';
+import vm from 'node:vm';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { loadLessonQuizContent, lessonQuizTopicId } from './src/lessonQuizzes.js';
+import { loadLessonPlanIndex } from './src/lessonPlans.js';
+
+const root = path.dirname(fileURLToPath(import.meta.url));
+
+function loadDeepLinks() {
+  const src = readFileSync(path.join(root, 'public/deep-links.js'), 'utf8');
+  const context = { URL, URLSearchParams, decodeURIComponent, encodeURIComponent };
+  context.globalThis = context;
+  vm.createContext(context);
+  vm.runInContext(src, context);
+  return context.FlfDeepLinks;
+}
+
+test('every lesson has a quiz of 5 to 10 three-choice questions', async () => {
+  const index = await loadLessonPlanIndex();
+  const order = [];
+  for (const area of index.areas || []) {
+    for (const id of area.lesson_ids || []) order.push(id);
+  }
+  assert.equal(order.length, 41);
+  const content = await loadLessonQuizContent();
+  assert.equal(content.track.id, 'lessons');
+  assert.equal(content.track.title, 'Lessons');
+  assert.equal(content.lessonCount, order.length);
+  assert.deepEqual(content.catalog.map((lesson) => lesson.id), order);
+  const byTopic = new Map();
+  for (const card of content.cards) {
+    assert.equal(card.track_id, 'lessons');
+    assert.equal(card.choices.length, 3);
+    assert.equal(new Set(card.choices).size, 3);
+    assert.ok(card.choices.includes(card.answer), card.id);
+    assert.ok(card.details?.summary?.length > 20, card.id);
+    assert.equal(/\b(is correct|is wrong|incorrect)\b/i.test(card.details.summary), false, card.id);
+    byTopic.set(card.topic_id, (byTopic.get(card.topic_id) || 0) + 1);
+  }
+  for (const id of order) {
+    const count = byTopic.get(lessonQuizTopicId(id)) || 0;
+    assert.ok(count >= 5 && count <= 10, `${id} has ${count}`);
+  }
+  assert.equal(content.questionCount, content.cards.length);
+  const ids = new Set(content.cards.map((card) => card.id));
+  assert.equal(ids.size, content.cards.length);
+});
+
+test('ground handling quiz parks facing the wind with spoilers open and no tie-down', async () => {
+  const content = await loadLessonQuizContent();
+  const cards = content.cards.filter((card) => card.topic_id === lessonQuizTopicId('vii-ground-handling'));
+  const text = cards.map((card) => `${card.question} ${card.answer} ${card.details.summary}`).join('\n').toLowerCase();
+  assert.match(text, /facing into the wind|facing the wind/);
+  assert.match(text, /spoiler/);
+  assert.match(text, /wheel brake/);
+  assert.equal(/tie[- ]?down/.test(text), false);
+});
+
+test('lesson quiz deep links parse and rebuild', () => {
+  const links = loadDeepLinks();
+  const fromLesson = links.parseAppLocation('/lessons/vii-ground-handling/quiz');
+  assert.equal(fromLesson.view, 'study');
+  assert.equal(fromLesson.track, 'lessons');
+  assert.equal(fromLesson.lessonQuizId, 'vii-ground-handling');
+  assert.equal(fromLesson.lessonQuizOrigin, 'lesson');
+  assert.equal(fromLesson.topic, 'lesson_vii-ground-handling');
+  assert.equal(fromLesson.mode, 'all');
+  assert.equal(links.pathForRoute(fromLesson), '/lessons/vii-ground-handling/quiz');
+
+  const fromStudy = links.parseAppLocation('/study/lessons?lesson=vii-assembly&filter=all');
+  assert.equal(fromStudy.track, 'lessons');
+  assert.equal(fromStudy.lessonQuizId, 'vii-assembly');
+  assert.equal(fromStudy.lessonQuizOrigin, 'study');
+  assert.equal(fromStudy.mode, 'all');
+  assert.equal(links.pathForRoute(fromStudy), '/study/lessons?filter=all&lesson=vii-assembly');
+
+  const list = links.parseAppLocation('/study/lessons');
+  assert.equal(list.track, 'lessons');
+  assert.equal(list.lessonQuizId, '');
+  assert.equal(links.pathForRoute({ view: 'study', track: 'lessons', mode: 'due', sort: 'schedule', limit: 20 }), '/study/lessons');
+
+  const lesson = links.parseAppLocation('/lessons/vii-assembly');
+  assert.equal(lesson.view, 'lessons');
+  assert.equal(lesson.lessonId, 'vii-assembly');
+  assert.equal(lesson.lessonQuizId, '');
+});

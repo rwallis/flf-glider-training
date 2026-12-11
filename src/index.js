@@ -78,7 +78,10 @@ function logSeedSummary(seeded) {
         ? ` corrections=${seeded.corrections_applied}`
         : '') +
       (seeded.flags_resolved != null ? ` flags_resolved=${seeded.flags_resolved}` : '') +
-      (seeded.content_unchanged ? ' content_unchanged=1' : '')
+      (seeded.content_unchanged ? ' content_unchanged=1' : '') +
+      (seeded.lesson_quizzes?.questions != null
+        ? ` lesson_quizzes=${seeded.lesson_quizzes.lessons}/${seeded.lesson_quizzes.questions}`
+        : '')
   );
 }
 

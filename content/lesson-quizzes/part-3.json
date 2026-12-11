@@ -1,0 +1,837 @@
+{
+  "note": "Lesson quiz questions, part 3: Area VII ground tow, self-launch, pattern, and landing lessons.",
+  "lessons": {
+    "vii-i-ground-tow-normal-and-crosswind-takeoff": [
+      {
+        "q": "On a ground tow, the airspeed is rising toward the maximum. What does the pilot do with the stick?",
+        "choices": [
+          "Ease the nose down slightly, signal for less speed, and release if needed",
+          "Pull the nose up, because raising the nose slows the glider",
+          "Hold the attitude and wait for the winch to notice"
+        ],
+        "answer": "Ease the nose down slightly, signal for less speed, and release if needed",
+        "why": "On a powered ground tow, raising the nose can increase speed and easing the nose forward can reduce it, which is the opposite of free-flight habit. Easing down slightly, signaling for less speed, and releasing if the speed cannot be controlled keeps the launch within the placarded limit."
+      },
+      {
+        "q": "Why is a large pitch-up right after liftoff on a ground launch avoided?",
+        "choices": [
+          "It makes the glider too slow to release",
+          "It can make the glider kite, and a cable break low leaves little height to recover; pitch is increased smoothly after a safe recovery height",
+          "It reduces the load on the weak link too much"
+        ],
+        "answer": "It can make the glider kite, and a cable break low leaves little height to recover; pitch is increased smoothly after a safe recovery height",
+        "why": "Pulling up sharply just after liftoff points the glider steeply upward while it is still low. If the cable breaks or the pull fails, there is little height to lower the nose and regain speed, so the pitch is increased smoothly once a safe recovery height is reached."
+      },
+      {
+        "q": "By what height should the 2-33 have its climb established on a ground launch?",
+        "choices": [
+          "By about 50 feet",
+          "By about 500 feet",
+          "By about 200 feet, with a stall margin and below the maximum ground-launch speed"
+        ],
+        "answer": "By about 200 feet, with a stall margin and below the maximum ground-launch speed",
+        "why": "The climb is established by about 200 feet, fast enough to keep a margin above the stall and slow enough to stay below the maximum ground-launch speed."
+      },
+      {
+        "q": "The glider begins porpoising during the ground-launch climb. What is the correction?",
+        "choices": [
+          "Make larger pitch corrections to stop the motion quickly",
+          "Hold a smaller, steady attitude and let the glider stabilize",
+          "Open the dive brakes fully"
+        ],
+        "answer": "Hold a smaller, steady attitude and let the glider stabilize",
+        "why": "Porpoising is often driven by large pitch corrections that overshoot. Holding a smaller, steady attitude with gentle inputs lets the oscillation die out."
+      },
+      {
+        "q": "How is the release made at the top of a ground launch?",
+        "choices": [
+          "Pull the release once while the cable is still under full tension",
+          "Pull the release once and turn immediately",
+          "Lower the nose to reduce cable tension, pull the release two or three times, and watch the cable fall away"
+        ],
+        "answer": "Lower the nose to reduce cable tension, pull the release two or three times, and watch the cable fall away",
+        "why": "Releasing under high tension can make the cable whip or fail to fall clear. Lowering the nose unloads the cable, repeated pulls make sure it releases, and watching it fall confirms separation."
+      },
+      {
+        "q": "In a crosswind ground launch on the 2-33, why does the glider crab?",
+        "choices": [
+          "So the cable falls back toward the runway after release instead of drifting away",
+          "So the glider climbs faster",
+          "So the winch operator can see the glider better"
+        ],
+        "answer": "So the cable falls back toward the runway after release instead of drifting away",
+        "why": "Crabbing into the crosswind keeps the cable over the launch path, so when it is released it drops back toward the runway rather than onto obstacles or people beside it."
+      },
+      {
+        "q": "What must the ground-launch climb not exceed?",
+        "choices": [
+          "The best glide speed",
+          "The maximum placarded ground-launch airspeed",
+          "The minimum sink speed"
+        ],
+        "answer": "The maximum placarded ground-launch airspeed",
+        "why": "Above the placarded ground-launch speed the cable loads the glider more than it was designed for. The pilot watches the airspeed and corrects or releases before the limit is passed."
+      }
+    ],
+    "vii-j-ground-tow-abnormal-occurrences": [
+      {
+        "q": "The glider overruns the tow cable during a ground launch. What should the pilot do?",
+        "choices": [
+          "Release, rather than settling onto the slack cable",
+          "Pull up to tighten the cable",
+          "Wait for the winch to take up the slack"
+        ],
+        "answer": "Release, rather than settling onto the slack cable",
+        "why": "A glider that catches up with the cable puts slack in it, and the cable can whip up or snag as it tightens again. Releasing separates the glider from the slack cable."
+      },
+      {
+        "q": "The cable breaks at 100 feet during a ground launch. What is the first action?",
+        "choices": [
+          "Turn back toward the launch point",
+          "Pull the release and hold the climb attitude",
+          "Lower the nose to the approach attitude and speed immediately, then land ahead or fly an abbreviated pattern depending on height"
+        ],
+        "answer": "Lower the nose to the approach attitude and speed immediately, then land ahead or fly an abbreviated pattern depending on height",
+        "why": "The glider is climbing steeply when the cable breaks, so speed decays quickly. Lowering the nose at once restores approach speed; then the pilot decides between landing ahead and an abbreviated pattern based on height."
+      },
+      {
+        "q": "The release does not open at the top of the ground launch. What is expected to happen?",
+        "choices": [
+          "The pilot pulls up harder to break the cable",
+          "The CG hook's back-release lets go as the glider overruns the cable; if it fails, the GFM procedure is followed",
+          "The winch cuts the cable automatically"
+        ],
+        "answer": "The CG hook's back-release lets go as the glider overruns the cable; if it fails, the GFM procedure is followed",
+        "why": "A CG hook is designed to release the cable when the pull comes from behind, as happens when the glider flies past the cable end. If that back-release fails, the pilot follows the procedure in the flight manual."
+      },
+      {
+        "q": "Why is landing ahead the default when height and energy are uncertain after a launch failure?",
+        "choices": [
+          "Because turning back is never allowed after a cable break",
+          "Because the cable always falls on the runway",
+          "Because a turn without enough height or speed can stall the glider close to the ground"
+        ],
+        "answer": "Because a turn without enough height or speed can stall the glider close to the ground",
+        "why": "Turning costs height and speed. When the pilot is unsure there is enough of both, landing ahead under control is the safer choice."
+      },
+      {
+        "q": "What is the sequence drilled for a cable break on a ground launch?",
+        "choices": [
+          "Break, pitch the nose down, establish speed, then decide where to land",
+          "Break, decide where to land, then pitch down",
+          "Break, release, turn, then pitch down"
+        ],
+        "answer": "Break, pitch the nose down, establish speed, then decide where to land",
+        "why": "Pitch and speed come before any decision about the landing, because the glider must be flying safely before the pilot can choose a landing path."
+      },
+      {
+        "q": "When is the course of action for a ground-launch emergency agreed?",
+        "choices": [
+          "After the launch, during the debrief",
+          "Before the launch, with the crewmembers",
+          "Only if the cable breaks"
+        ],
+        "answer": "Before the launch, with the crewmembers",
+        "why": "An emergency during launch leaves seconds to act. Agreeing beforehand with the winch or car crew and helpers means each person knows what to do without discussion at the moment."
+      },
+      {
+        "q": "What should the pilot know about releasing the cable in an emergency?",
+        "choices": [
+          "That the cable cannot be released below 200 feet",
+          "That the winch must release the cable for the glider",
+          "The emergency release and cable severance methods available if a normal release does not work"
+        ],
+        "answer": "The emergency release and cable severance methods available if a normal release does not work",
+        "why": "If the glider cannot release normally, there are emergency methods to release or sever the cable. Knowing them in advance lets the pilot act if the normal release fails."
+      }
+    ],
+    "vii-k-self-launch-engine-starting": [
+      {
+        "q": "What is done immediately before starting the engine?",
+        "choices": [
+          "Call \"clear\" and visually check the propeller arc for people and objects",
+          "Advance the throttle fully to confirm it moves",
+          "Release the brakes so the glider can roll"
+        ],
+        "answer": "Call \"clear\" and visually check the propeller arc for people and objects",
+        "why": "A turning propeller is hard to see and can injure anyone in its arc. A verbal warning plus a visual check of the area around the propeller confirms it is safe to start."
+      },
+      {
+        "q": "How is the engine start checklist used?",
+        "choices": [
+          "From memory, to save time",
+          "From the flight manual, following each item in order",
+          "Only for the first start of the day"
+        ],
+        "answer": "From the flight manual, following each item in order",
+        "why": "Starting from memory makes it easy to skip an item. Reading the checklist from the GFM and following each item keeps the start complete."
+      },
+      {
+        "q": "The engine runs at high RPM right after starting. What should the pilot do?",
+        "choices": [
+          "Leave it at high RPM to warm up faster",
+          "Shut the engine down and restart",
+          "Set idle or the GFM start RPM immediately"
+        ],
+        "answer": "Set idle or the GFM start RPM immediately",
+        "why": "High RPM right after start can move the glider and wear the engine before the oil has circulated. Setting idle or the start RPM given in the manual keeps the engine and glider under control."
+      },
+      {
+        "q": "What must be prevented right after the engine starts?",
+        "choices": [
+          "Movement of the glider",
+          "The propeller feathering",
+          "The canopy opening"
+        ],
+        "answer": "Movement of the glider",
+        "why": "Engine thrust can start the glider rolling as soon as it starts. Holding the brakes or otherwise preventing movement keeps the glider from rolling into people or obstacles."
+      },
+      {
+        "q": "Why are atmospheric conditions considered when starting?",
+        "choices": [
+          "Because the engine cannot start below a set altitude",
+          "Because temperature and conditions affect how the engine starts, so the procedure is adjusted as the manual describes",
+          "Because wind direction changes the propeller rotation"
+        ],
+        "answer": "Because temperature and conditions affect how the engine starts, so the procedure is adjusted as the manual describes",
+        "why": "A cold engine, hot weather, or other conditions change how readily the engine starts. The manual describes the adjustments, and the pilot applies them for the conditions."
+      },
+      {
+        "q": "What should happen if an item of the start checklist was skipped?",
+        "choices": [
+          "Continue, since the engine started",
+          "Check the item after taxiing",
+          "Stop and complete the checklist properly before continuing"
+        ],
+        "answer": "Stop and complete the checklist properly before continuing",
+        "why": "A skipped item may leave the engine or glider in an unsafe state, such as the brakes not set. Completing the checklist before continuing corrects that."
+      },
+      {
+        "q": "Which checklist is used to start the engine?",
+        "choices": [
+          "The start checklist in that aircraft's GFM",
+          "A generic checklist for all motorgliders",
+          "The glider's preflight inspection list"
+        ],
+        "answer": "The start checklist in that aircraft's GFM",
+        "why": "Start procedures differ between engines and installations. The checklist in the specific aircraft's flight manual gives the correct steps for that engine."
+      }
+    ],
+    "vii-l-self-launch-taxiing": [
+      {
+        "q": "What is checked at the start of taxi?",
+        "choices": [
+          "The brakes, by checking they slow the glider",
+          "The propeller feathering",
+          "The engine instruments at full power"
+        ],
+        "answer": "The brakes, by checking they slow the glider",
+        "why": "Checking the brakes early, while taxiing slowly, confirms they will stop the glider before speed and obstacles make a failure dangerous."
+      },
+      {
+        "q": "Why is taxi speed kept slow?",
+        "choices": [
+          "Because the engine cannot run at taxi power for long",
+          "Because the long wings need room and time to clear obstacles; a walking-pace judgment suits a glider's wingspan",
+          "Because the brakes only work at low speed"
+        ],
+        "answer": "Because the long wings need room and time to clear obstacles; a walking-pace judgment suits a glider's wingspan",
+        "why": "A glider's wings span far more than an airplane's. Slow taxi gives time to judge clearances and stop before a wingtip reaches an obstacle."
+      },
+      {
+        "q": "Why are the flight controls positioned for the wind while taxiing?",
+        "choices": [
+          "To help the glider taxi faster",
+          "To keep the propeller from windmilling",
+          "To keep the wind from lifting a wing or the tail; the correct position depends on where the wind is coming from"
+        ],
+        "answer": "To keep the wind from lifting a wing or the tail; the correct position depends on where the wind is coming from",
+        "why": "Wind striking the wings and tail can lift them while taxiing. Placing the controls as the manual describes for a quartering headwind or tailwind keeps the wind from lifting the glider."
+      },
+      {
+        "q": "What should the pilot keep calling out while taxiing near taxiway edges?",
+        "choices": [
+          "Wingtip clearance",
+          "The engine RPM",
+          "The radio frequency"
+        ],
+        "answer": "Wingtip clearance",
+        "why": "Attention tends to focus straight ahead. Calling wingtip clearance out loud keeps the pilot watching the wingtips, which are the parts most likely to strike something."
+      },
+      {
+        "q": "What does the pilot follow while taxiing?",
+        "choices": [
+          "The shortest line to the runway",
+          "Taxiway markings and signals",
+          "The path other aircraft took"
+        ],
+        "answer": "Taxiway markings and signals",
+        "why": "Markings and signals keep aircraft separated and clear of obstacles. Following them, with safe spacing, keeps the taxi predictable for everyone on the field."
+      },
+      {
+        "q": "Where does the pilot find the control positions for taxiing in wind?",
+        "choices": [
+          "In the Glider Flying Handbook only",
+          "On the airport diagram",
+          "In the aircraft's GFM, which covers the quartering headwind and tailwind cases"
+        ],
+        "answer": "In the aircraft's GFM, which covers the quartering headwind and tailwind cases",
+        "why": "The correct stick and rudder positions depend on the aircraft. The GFM describes the positions for quartering headwinds and tailwinds, and the pilot briefs them before taxi."
+      },
+      {
+        "q": "What spacing is kept while taxiing?",
+        "choices": [
+          "Enough to stop and keep the wings clear of other aircraft and obstacles",
+          "As close as possible to save taxi time",
+          "None is needed at walking pace"
+        ],
+        "answer": "Enough to stop and keep the wings clear of other aircraft and obstacles",
+        "why": "Safe spacing gives room to stop and keeps the long wings from contacting other aircraft. It is part of the completion standard for taxiing."
+      }
+    ],
+    "vii-m-self-launch-before-takeoff-check": [
+      {
+        "q": "An engine reading is slightly outside the normal range before takeoff. What is the right decision?",
+        "choices": [
+          "Launch and watch the reading during the climb",
+          "Do not launch; a marginal engine reading is a reason to stop",
+          "Launch if the schedule is tight"
+        ],
+        "answer": "Do not launch; a marginal engine reading is a reason to stop",
+        "why": "Engine problems are most dangerous during takeoff and climb. Deciding not to launch with a marginal reading avoids an engine failure at low height."
+      },
+      {
+        "q": "What is reviewed before a self-launch takeoff?",
+        "choices": [
+          "Only the wind direction",
+          "The radio frequencies only",
+          "Takeoff performance and a height-based plan for an engine failure"
+        ],
+        "answer": "Takeoff performance and a height-based plan for an engine failure",
+        "why": "Knowing the expected performance shows whether the runway and conditions suit the takeoff. A height-based engine-failure plan means the response is decided before it is needed."
+      },
+      {
+        "q": "Where is the glider positioned for the before-takeoff check?",
+        "choices": [
+          "Safely, clear of the runway and other traffic",
+          "On the runway, to save time",
+          "At the fuel pump"
+        ],
+        "answer": "Safely, clear of the runway and other traffic",
+        "why": "The check takes time and attention. Doing it in a safe position clear of the runway and other traffic avoids blocking others and keeps the glider out of traffic while the pilot is busy."
+      },
+      {
+        "q": "What must be true of the engine instruments before takeoff?",
+        "choices": [
+          "They may be slightly out of limits if the engine sounds normal",
+          "They are within the limits given by the manual",
+          "They are checked only after liftoff"
+        ],
+        "answer": "They are within the limits given by the manual",
+        "why": "Engine instruments show whether the engine is ready to produce takeoff power. Readings within the manual's limits confirm that before the takeoff begins."
+      },
+      {
+        "q": "What is checked about the area before takeoff?",
+        "choices": [
+          "That the pattern will stay clear for the whole flight",
+          "That the wind sock is visible",
+          "That the takeoff area and approach are clear"
+        ],
+        "answer": "That the takeoff area and approach are clear",
+        "why": "An aircraft landing or on the runway is a conflict for the takeoff. Checking that the area is clear is the last step before starting the takeoff roll."
+      },
+      {
+        "q": "Why is deciding to scrub a launch with a questionable engine reading treated positively?",
+        "choices": [
+          "Because it avoids an engine failure at low altitude, where the options are fewest",
+          "Because it saves engine time",
+          "Because it lets another pilot launch first"
+        ],
+        "answer": "Because it avoids an engine failure at low altitude, where the options are fewest",
+        "why": "An engine failure just after takeoff leaves little height to choose a landing. A no-go decision on the ground avoids that situation, and treating it as good judgment encourages it."
+      },
+      {
+        "q": "Which checklist is completed during the self-launch before-takeoff check?",
+        "choices": [
+          "The engine shutdown checklist",
+          "The before-takeoff checklist, completely",
+          "The postflight checklist"
+        ],
+        "answer": "The before-takeoff checklist, completely",
+        "why": "The before-takeoff checklist confirms the glider, engine, and pilot are ready. Completing it fully is part of the completion standard."
+      }
+    ],
+    "vii-n-self-launch-normal-and-crosswind-takeoff-and-climb": [
+      {
+        "q": "When is the glider rotated on a self-launch takeoff?",
+        "choices": [
+          "As soon as the elevator becomes effective",
+          "At the recommended rotation speed from the GFM",
+          "When the end of the runway is near"
+        ],
+        "answer": "At the recommended rotation speed from the GFM",
+        "why": "Rotating early lifts the glider before it has enough speed, which lengthens the takeoff or causes it to settle back. Waiting for the recommended rotation speed gives a clean liftoff."
+      },
+      {
+        "q": "What tolerance is commonly cited for climb speed on a self-launch?",
+        "choices": [
+          "±10 knots",
+          "+10/−5 knots",
+          "±5 knots, with the GFM speeds for the aircraft used"
+        ],
+        "answer": "±5 knots, with the GFM speeds for the aircraft used",
+        "why": "The commercial standard commonly cited for climb is ±5 knots of the recommended speed. The recommended rotate and climb speeds come from the GFM of the aircraft being flown."
+      },
+      {
+        "q": "The climb speed is low and the pitch attitude is high. What is the correction?",
+        "choices": [
+          "Lower the nose to the target climb speed and trim",
+          "Add more back-pressure",
+          "Reduce power"
+        ],
+        "answer": "Lower the nose to the target climb speed and trim",
+        "why": "A high pitch attitude slows the climb and reduces the margin above the stall. Lowering the nose brings the speed back to the target, and trimming holds it there."
+      },
+      {
+        "q": "The glider drifts off its track during a crosswind climb. What helps?",
+        "choices": [
+          "Banking into the wind",
+          "Picking a ground track reference and correcting with a crab into the wind",
+          "Climbing more steeply"
+        ],
+        "answer": "Picking a ground track reference and correcting with a crab into the wind",
+        "why": "A crosswind pushes the glider sideways. Choosing a ground reference shows the drift, and crabbing into the wind keeps the glider on the intended track."
+      },
+      {
+        "q": "The engine fails at 150 feet after a self-launch takeoff. What is the first pitch target?",
+        "choices": [
+          "Hold the climb attitude to keep height",
+          "Pull up to extend the glide",
+          "Lower the nose to the glide attitude and speed"
+        ],
+        "answer": "Lower the nose to the glide attitude and speed",
+        "why": "With the engine stopped the glider is a glider. Lowering the nose to the glide attitude keeps flying speed so the pilot can land under control."
+      },
+      {
+        "q": "What should the takeoff path look like?",
+        "choices": [
+          "Aligned with the runway, with proper power, liftoff attitude, and speed",
+          "Angled toward the wind regardless of the runway",
+          "Curving to follow the taxiway"
+        ],
+        "answer": "Aligned with the runway, with proper power, liftoff attitude, and speed",
+        "why": "An aligned takeoff path keeps the glider on the runway and clear of its edges. Proper power, liftoff attitude, and speed give a safe climb."
+      }
+    ],
+    "vii-o-self-launch-engine-shutdown-in-flight": [
+      {
+        "q": "Why is the engine run at a cooling power setting before shutdown?",
+        "choices": [
+          "To recharge the battery",
+          "To let engine temperatures stabilize before the engine is stopped",
+          "To increase climb rate"
+        ],
+        "answer": "To let engine temperatures stabilize before the engine is stopped",
+        "why": "An engine stopped while hot can be damaged by uneven cooling. Running briefly at the cooling power setting lets temperatures settle before shutdown."
+      },
+      {
+        "q": "At what airspeed is the propeller feathered or positioned?",
+        "choices": [
+          "At any airspeed, as long as the engine is stopped",
+          "At the maximum airspeed",
+          "At the airspeed specified in the GFM, reached before feathering"
+        ],
+        "answer": "At the airspeed specified in the GFM, reached before feathering",
+        "why": "Feathering or positioning the propeller depends on airspeed and propeller loads. Reaching the manual's airspeed first, without rushing, lets the propeller feather or stop as designed."
+      },
+      {
+        "q": "Why are electrical loads switched off during shutdown?",
+        "choices": [
+          "To reduce the load on the electrical system as the manual specifies",
+          "To make the engine stop faster",
+          "To prevent the propeller from windmilling"
+        ],
+        "answer": "To reduce the load on the electrical system as the manual specifies",
+        "why": "With the engine stopped, the electrical system runs from the battery. Shedding loads as the checklist directs preserves electrical power; if the step is forgotten, the checklist is restarted from that step."
+      },
+      {
+        "q": "What must the pilot keep doing while working through the shutdown checklist?",
+        "choices": [
+          "Watching the engine instruments only",
+          "Flying the glider, scanning attitude and airspeed between checklist items",
+          "Holding the climb attitude"
+        ],
+        "answer": "Flying the glider, scanning attitude and airspeed between checklist items",
+        "why": "Looking down at the checklist takes attention from flying, and the nose can drop or speed can build unnoticed. Working the checklist in chunks and scanning between items keeps the glider under control."
+      },
+      {
+        "q": "What is the goal at the end of the shutdown?",
+        "choices": [
+          "The propeller is secured as the manual requires, such as feathered, positioned, or stowed",
+          "The engine is left windmilling",
+          "The propeller is left turning for a quick restart"
+        ],
+        "answer": "The propeller is secured as the manual requires, such as feathered, positioned, or stowed",
+        "why": "A windmilling propeller adds drag. Securing it as the manual requires, by feathering, positioning, or stowing it, gives the clean glide the soaring flight needs."
+      },
+      {
+        "q": "Why might the static source need attention during shutdown?",
+        "choices": [
+          "The static source controls engine cooling",
+          "The static source is disconnected for soaring",
+          "Some installations require a static source change, as the GFM sequence specifies"
+        ],
+        "answer": "Some installations require a static source change, as the GFM sequence specifies",
+        "why": "Some motorgliders use a different static source with the engine running or stopped, because the propeller affects the pressure. Following the GFM sequence keeps the instruments reading correctly."
+      },
+      {
+        "q": "What is the reference for the shutdown sequence?",
+        "choices": [
+          "The manufacturer's procedure in the GFM",
+          "A general procedure for all motorgliders",
+          "The pilot's memory from previous flights"
+        ],
+        "answer": "The manufacturer's procedure in the GFM",
+        "why": "Shutdown steps and airspeeds differ between installations. The manufacturer's procedure in the flight manual gives the correct sequence, and following it while maintaining control is the completion standard."
+      }
+    ],
+    "vii-p-self-launch-engine-restart-in-flight": [
+      {
+        "q": "The glider is low and the engine has not started after attempts. What takes priority?",
+        "choices": [
+          "Continuing restart attempts until the engine starts",
+          "Landing, because below the briefed minimum height the priority is flying and landing as a glider",
+          "Climbing by using thermals while trying to restart"
+        ],
+        "answer": "Landing, because below the briefed minimum height the priority is flying and landing as a glider",
+        "why": "Restart attempts take attention and height. Below the briefed minimum, continuing risks arriving too low to land safely, so the pilot stops trying and lands."
+      },
+      {
+        "q": "Why is the restart procedure done step by step from the GFM?",
+        "choices": [
+          "Because the GFM procedure is faster than memory",
+          "Because the checklist must be read aloud to the tower",
+          "Because the unfeather and start sequence is easy to misremember, and a wrong sequence can prevent the start"
+        ],
+        "answer": "Because the unfeather and start sequence is easy to misremember, and a wrong sequence can prevent the start",
+        "why": "Restarting involves steps such as unfeathering or positioning the propeller, setting switches, and starting, in a specific order. Reading the procedure from the manual avoids a memory error."
+      },
+      {
+        "q": "What is done after the engine restarts and before applying climb power?",
+        "choices": [
+          "The engine is warmed up as the GFM specifies",
+          "Full power is applied immediately",
+          "The propeller is feathered again"
+        ],
+        "answer": "The engine is warmed up as the GFM specifies",
+        "why": "A cold engine given abrupt power may run roughly or be damaged. Following the manual's warm-up before climb power protects the engine."
+      },
+      {
+        "q": "At 800 feet AGL the engine will not start. What is the priority?",
+        "choices": [
+          "Troubleshooting the engine",
+          "Flying the glider and preparing to land",
+          "Restarting repeatedly while descending"
+        ],
+        "answer": "Flying the glider and preparing to land",
+        "why": "At low height, flying the glider and landing safely come before fixing the engine. The decision to land is made while there is still height to choose a landing area."
+      },
+      {
+        "q": "What must be maintained during a restart?",
+        "choices": [
+          "A steep dive to windmill the propeller, whatever the manual says",
+          "A climb attitude",
+          "Aircraft control, at the airspeed and with the propeller procedure the manual specifies"
+        ],
+        "answer": "Aircraft control, at the airspeed and with the propeller procedure the manual specifies",
+        "why": "Some engines restart by windmilling the propeller at a specified speed, others by starter. In every case the pilot keeps control of the glider while carrying out the procedure."
+      },
+      {
+        "q": "What does the altitude judgment for a restart involve?",
+        "choices": [
+          "Deciding whether there is enough height to complete the restart and still land safely if it fails",
+          "Restarting only above 5,000 feet",
+          "Restarting only when the airport is in sight"
+        ],
+        "answer": "Deciding whether there is enough height to complete the restart and still land safely if it fails",
+        "why": "A restart takes time and height. Judging the altitude means starting only when there is enough height to finish and still have a safe landing option."
+      },
+      {
+        "q": "What can the wish to get home cause during a restart?",
+        "choices": [
+          "A faster and more careful restart",
+          "Attempting restarts too low instead of landing while a safe landing is still possible",
+          "Better control of airspeed"
+        ],
+        "answer": "Attempting restarts too low instead of landing while a safe landing is still possible",
+        "why": "Wanting to continue the flight can lead a pilot to keep trying to restart as height runs out. Keeping to the briefed minimum and landing avoids that trap."
+      }
+    ],
+    "vii-q-self-launch-abnormal-occurrences": [
+      {
+        "q": "Smoke appears in flight after the engine is shut down. What comes first?",
+        "choices": [
+          "Finding the source of the smoke",
+          "Restarting the engine",
+          "Flying the glider and heading toward a landing area, working the checklist as time allows"
+        ],
+        "answer": "Flying the glider and heading toward a landing area, working the checklist as time allows",
+        "why": "Smoke or fire can worsen quickly. Flying toward a place to land gives the best chance, and the checklist is worked at the same time only if there is time."
+      },
+      {
+        "q": "The canopy opens at low altitude. What should the pilot do?",
+        "choices": [
+          "Fly the glider and land as soon as possible, securing the canopy only if it is safe to do so",
+          "Reach for the latch immediately, even at low altitude",
+          "Climb to gain height before dealing with it"
+        ],
+        "answer": "Fly the glider and land as soon as possible, securing the canopy only if it is safe to do so",
+        "why": "An open canopy is startling and noisy, but the glider must keep flying. At low altitude, attention goes to flying and landing; the canopy is secured only when it is safe."
+      },
+      {
+        "q": "An engine problem occurs at low altitude. What is the general response?",
+        "choices": [
+          "Troubleshoot the engine before choosing a landing area",
+          "Land as a glider, treating the aircraft as a glider first",
+          "Climb to gain time"
+        ],
+        "answer": "Land as a glider, treating the aircraft as a glider first",
+        "why": "At low altitude there is little time to fix a problem. Landing as a glider, under control, is the priority for power loss and similar abnormalities."
+      },
+      {
+        "q": "Why is fixing on the checklist a risk during a fire?",
+        "choices": [
+          "The checklist takes too long to read",
+          "The checklist may be out of date",
+          "Task fixation on the checklist can delay flying toward a landing site"
+        ],
+        "answer": "Task fixation on the checklist can delay flying toward a landing site",
+        "why": "Focusing on the checklist can draw attention away from flying and from reaching a landing area. Flying toward a field first keeps the options open."
+      },
+      {
+        "q": "Which abnormalities does the self-launch abnormal occurrences lesson cover?",
+        "choices": [
+          "Power loss or failed restart, smoke or fire, oil or fuel pressure problems, overheating, electrical malfunction, and the canopy opening",
+          "Only engine failure",
+          "Only canopy problems"
+        ],
+        "answer": "Power loss or failed restart, smoke or fire, oil or fuel pressure problems, overheating, electrical malfunction, and the canopy opening",
+        "why": "Each abnormality has a recommended response, and the lesson covers the priority of action for each. The emergency checklist pages of the aircraft's GFM give the specific steps."
+      },
+      {
+        "q": "Where are the specific emergency procedures for the motorglider found?",
+        "choices": [
+          "In the Glider Flying Handbook only",
+          "On the emergency checklist pages of that aircraft's GFM",
+          "In the club newsletter"
+        ],
+        "answer": "On the emergency checklist pages of that aircraft's GFM",
+        "why": "Emergency procedures depend on the engine and installation. The emergency checklist pages in the aircraft's flight manual give the steps for that aircraft."
+      }
+    ],
+    "vii-traffic-pattern": [
+      {
+        "q": "At what height is the initial point of a glider pattern commonly flown?",
+        "choices": [
+          "About 300 to 500 feet AGL",
+          "About 1,500 to 2,000 feet AGL",
+          "About 800 to 1,000 feet AGL, or as the field procedure recommends"
+        ],
+        "answer": "About 800 to 1,000 feet AGL, or as the field procedure recommends",
+        "why": "A known initial point is commonly flown at 800 to 1,000 feet AGL. AC 90-66C notes glider entry points typically from 600 to 1,000 feet AGL. If the initial point is unknown, the landing surface is used as the reference."
+      },
+      {
+        "q": "When airplanes and gliders use the same runway, where is the glider pattern normally flown?",
+        "choices": [
+          "Inside the airplane pattern",
+          "Outside the airplane pattern",
+          "Above the airplane pattern"
+        ],
+        "answer": "Inside the airplane pattern",
+        "why": "Gliders descend continuously, so their pattern is normally flown inside the airplane pattern when both use the same runway. If the glider area is to one side, the glider pattern is normally on that side."
+      },
+      {
+        "q": "What does \"RP\" next to a runway on the sectional chart mean?",
+        "choices": [
+          "The runway is closed to gliders",
+          "Right traffic is used for that runway",
+          "The runway has a published pattern altitude"
+        ],
+        "answer": "Right traffic is used for that runway",
+        "why": "Patterns normally use left turns unless right traffic is published, and right traffic is shown as RP with the runway on the sectional chart. A glider pattern may also be opposite the powered pattern when the field layout requires it."
+      },
+      {
+        "q": "At what height does the glider typically arrive abeam the touchdown point on downwind?",
+        "choices": [
+          "About 1,000 to 1,200 feet AGL",
+          "About 200 to 300 feet AGL",
+          "About 500 to 600 feet AGL"
+        ],
+        "answer": "About 500 to 600 feet AGL",
+        "why": "On downwind the landing area is kept about 30 to 45 degrees below the horizon, roughly 800 to 1,200 feet to the side, and the glider arrives abeam the touchdown point at about 500 to 600 feet AGL."
+      },
+      {
+        "q": "Why is a 360-degree turn on the downwind leg avoided?",
+        "choices": [
+          "It turns the glider back into traffic on the downwind leg; dive brakes or a longer downwind are used instead",
+          "It uses too much height",
+          "It is only allowed for powered aircraft"
+        ],
+        "answer": "It turns the glider back into traffic on the downwind leg; dive brakes or a longer downwind are used instead",
+        "why": "A full turn on downwind points the glider back toward aircraft following behind. Excess height is lost with dive brakes, and spacing is handled by lengthening the downwind."
+      },
+      {
+        "q": "There is a strong tailwind on the downwind leg. When is the turn to base made?",
+        "choices": [
+          "Later than usual, because the glider covers ground more slowly",
+          "Sooner than usual, because the tailwind increases groundspeed",
+          "At the same point as in no wind"
+        ],
+        "answer": "Sooner than usual, because the tailwind increases groundspeed",
+        "why": "A tailwind on downwind increases groundspeed, so the glider moves away from the landing area faster. Turning base sooner keeps the touchdown point within gliding range."
+      },
+      {
+        "q": "What is the maximum bank used for turns in the pattern?",
+        "choices": [
+          "60 degrees",
+          "30 degrees",
+          "45 degrees, with coordinated turns, including the turn to final"
+        ],
+        "answer": "45 degrees, with coordinated turns, including the turn to final",
+        "why": "Steep banks increase stall speed and sink rate. Pattern turns are coordinated and limited to 45 degrees of bank, and starting the turn to final early avoids the need for a steep bank."
+      },
+      {
+        "q": "Which aircraft has the right-of-way over an airplane?",
+        "choices": [
+          "A glider, including while it is being towed with the tow aircraft",
+          "The airplane, because it is faster",
+          "The aircraft that is higher"
+        ],
+        "answer": "A glider, including while it is being towed with the tow aircraft",
+        "why": "Under 14 CFR §91.113 an aircraft in distress has the right-of-way over all other traffic, and a glider has the right-of-way over powered aircraft, including the tow aircraft while towing. An aircraft landing at a lower altitude has the right-of-way but must not cut in front of another on final."
+      },
+      {
+        "q": "In no wind, when is the base leg started?",
+        "choices": [
+          "When the touchdown point is directly behind the wing",
+          "When the touchdown point is no more than about 45 degrees behind the shoulder, adjusted for glide ratio and wind",
+          "When the touchdown point is straight ahead"
+        ],
+        "answer": "When the touchdown point is no more than about 45 degrees behind the shoulder, adjusted for glide ratio and wind",
+        "why": "Starting base with the touchdown point no more than about 45 degrees behind the shoulder keeps it within gliding range. Dive brakes or a slip can remove excess height, but nothing restores height once it is lost."
+      },
+      {
+        "q": "What does the mnemonic FUSTALL stand for on the landing checklist?",
+        "choices": [
+          "Fuel, undercarriage, speed, trim, air brakes, landing area, land",
+          "Flaps, undercarriage, speed, trim, air brakes, landing area, land",
+          "Flaps, upwind, speed, traffic, air brakes, landing area, land"
+        ],
+        "answer": "Flaps, undercarriage, speed, trim, air brakes, landing area, land",
+        "why": "FUSTALL is one common landing checklist mnemonic, completed before the downwind leg, so the glider is configured before the pattern begins."
+      }
+    ],
+    "vii-r-landings-normal-and-crosswind-landing": [
+      {
+        "q": "On the 2-33, what is the normal approach speed?",
+        "choices": [
+          "About 45 mph",
+          "About 70 mph",
+          "55 mph (about 48 knots), increased by about 1 mph for each 1 mph of wind"
+        ],
+        "answer": "55 mph (about 48 knots), increased by about 1 mph for each 1 mph of wind",
+        "why": "The 2-33 normal approach speed is 55 mph, about 48 knots. The GFM wind factor adds about 1 mph of indicated airspeed for each 1 mph of wind. Verify speeds in this ship's GFM."
+      },
+      {
+        "q": "What is the maximum demonstrated crosswind for the 2-33?",
+        "choices": [
+          "17 mph",
+          "10 mph",
+          "25 mph"
+        ],
+        "answer": "17 mph",
+        "why": "The 2-33 maximum demonstrated crosswind is 17 mph. Above that, the pilot may not be able to keep the glider aligned and without drift."
+      },
+      {
+        "q": "The aim point is short and the glider is fast. What is changed?",
+        "choices": [
+          "Pitch is lowered to dive toward the point",
+          "Speed is brought to the target, and the dive brakes are used to hold the aim point",
+          "The dive brakes are closed to glide farther"
+        ],
+        "answer": "Speed is brought to the target, and the dive brakes are used to hold the aim point",
+        "why": "Extra speed makes the glider float past the landing point. Pitch sets the speed, and the dive brakes control the path, so setting the target speed and using the brakes to hold the aim point brings the glider down where planned."
+      },
+      {
+        "q": "On the 2-33, when is the flare made?",
+        "choices": [
+          "At about 10 feet, with the dive brakes closed",
+          "At touchdown, with the dive brakes closed",
+          "With the dive brakes open, at about 2–5 feet and about 43–47 mph"
+        ],
+        "answer": "With the dive brakes open, at about 2–5 feet and about 43–47 mph",
+        "why": "The 2-33 is flared with the dive brakes open at about 2–5 feet, at about 43–47 mph, so it touches down under control."
+      },
+      {
+        "q": "What are the Private pilot tolerances for approach airspeed and stopping point?",
+        "choices": [
+          "Approach speed +10/−5 knots, and stop within 200 feet of the designated point",
+          "Approach speed ±5 knots, and stop within 100 feet of the designated point",
+          "Approach speed ±10 knots, and stop within 300 feet of the designated point"
+        ],
+        "answer": "Approach speed +10/−5 knots, and stop within 200 feet of the designated point",
+        "why": "The Private PTS (FAA-S-8081-22A) calls for the recommended approach airspeed +10/−5 knots and stopping short of and within 200 feet of the designated point. The Commercial PTS calls for ±5 knots and 100 feet."
+      },
+      {
+        "q": "The glider is slow with the dive brakes open and sinking fast. What is restored first?",
+        "choices": [
+          "The path, by closing the dive brakes first",
+          "The approach speed, then the path",
+          "The bank angle"
+        ],
+        "answer": "The approach speed, then the path",
+        "why": "With the brakes open and low airspeed, the glider sinks quickly and can land firmly. Restoring approach speed first gives control, and then the path is corrected."
+      },
+      {
+        "q": "The glider is diving toward the landing point with the dive brakes closed. What is the correction?",
+        "choices": [
+          "Continue the dive and flare late",
+          "Lower the nose further to reach the point",
+          "Raise the nose to regain approach speed, and open the dive brakes to control the path"
+        ],
+        "answer": "Raise the nose to regain approach speed, and open the dive brakes to control the path",
+        "why": "Diving at the point uses pitch to control the path, which builds speed. Raising the nose restores approach speed, and opening the dive brakes controls the descent path."
+      },
+      {
+        "q": "How should braking be planned for the stop?",
+        "choices": [
+          "Plan the stop early and use light-to-medium braking",
+          "Brake hard at the last moment",
+          "Do not brake until the glider stops by itself"
+        ],
+        "answer": "Plan the stop early and use light-to-medium braking",
+        "why": "Late, hard braking risks nosing over. Planning where to stop early lets the pilot use light-to-medium braking and stop within the required distance."
+      },
+      {
+        "q": "When should the wind be read for a crosswind landing?",
+        "choices": [
+          "Only on final approach",
+          "Early, by checking drift and ground track on downwind and base, and planning the base and turn to final for that wind",
+          "After touchdown"
+        ],
+        "answer": "Early, by checking drift and ground track on downwind and base, and planning the base and turn to final for that wind",
+        "why": "Reading the wind early shows how much drift to expect. Planning the base leg and the turn to final for the wind lets the glider roll out aligned; the turn is moved earlier or later for the wind."
+      },
+      {
+        "q": "The glider is too low on final in a headwind. What should have been done?",
+        "choices": [
+          "Flown a faster approach",
+          "Flown a longer final",
+          "Allowed for the slower groundspeed in the headwind by planning the approach angle, and used the dive brakes and pattern height early"
+        ],
+        "answer": "Allowed for the slower groundspeed in the headwind by planning the approach angle, and used the dive brakes and pattern height early",
+        "why": "A headwind slows the groundspeed, so the glider descends more steeply over the ground. Allowing for that in the approach angle, and managing the dive brakes and pattern height early, avoids trying to fix the path with pitch."
+      }
+    ]
+  }
+}

@@ -1,0 +1,683 @@
+{
+  "note": "Lesson quiz questions, part 2: Area VII aerotow and ground tow lessons.",
+  "lessons": {
+    "vii-a-aerotow-before-takeoff-check": [
+      {
+        "q": "A release check was already done on an earlier launch today. What is required before this launch?",
+        "choices": [
+          "Another release check with the towline under tension",
+          "No further check, because the release was checked earlier",
+          "A visual look at the release handle from the cockpit"
+        ],
+        "answer": "Another release check with the towline under tension",
+        "why": "Every launch gets its own release check with the towline under tension, because the hookup and release are what let the glider separate from the towplane. The instructor demonstrates it once, and the student then performs it on each launch."
+      },
+      {
+        "q": "Which hook is used for an aerotow?",
+        "choices": [
+          "The CG hook, the same as for a ground launch",
+          "The nose/aerotow hitch, because a CG hook can let the glider kite on aerotow",
+          "Either hook, as long as the release has been checked"
+        ],
+        "answer": "The nose/aerotow hitch, because a CG hook can let the glider kite on aerotow",
+        "why": "The aerotow rope is attached to the nose hitch. Attaching it at the CG hook, a habit from ground launch, can let the glider pitch up and kite above the towplane. The student should be able to say which hook is used for which launch."
+      },
+      {
+        "q": "What is briefed with the crew before an aerotow launch?",
+        "choices": [
+          "Only the release altitude",
+          "The passenger briefing and the fuel state of the towplane",
+          "Visual signals, tow speed, wind, and takeoff emergencies"
+        ],
+        "answer": "Visual signals, tow speed, wind, and takeoff emergencies",
+        "why": "The glider pilot, wing runner, and tow pilot need the same plan. Agreeing on signals, tow speed, the wind, and what happens in a takeoff emergency means everyone reacts the same way if something goes wrong."
+      },
+      {
+        "q": "On the 2-33, what is the normal aerotow speed?",
+        "choices": [
+          "60–70 mph",
+          "35–40 mph",
+          "90–98 mph"
+        ],
+        "answer": "60–70 mph",
+        "why": "The 2-33 is normally aerotowed at 60–70 mph. The maximum aerotow speed is 98 mph at 1,040 lb. Verify speeds in this ship's GFM."
+      },
+      {
+        "q": "For the 2-33 at 1,040 lb, what weak-link strength band does 14 CFR §91.309 call for on aerotow?",
+        "choices": [
+          "416–1,040 lb",
+          "832–2,080 lb",
+          "1,040–3,120 lb"
+        ],
+        "answer": "832–2,080 lb",
+        "why": "Section 91.309 sets the weak link between 80 percent and 200 percent of the glider's maximum certificated operating weight. At 1,040 lb that is 832–2,080 lb. The club ring color and rating are verified on this ship's GFM and operations procedures."
+      },
+      {
+        "q": "Why is a plan for a rope break below 200 feet agreed before launch?",
+        "choices": [
+          "Because the release cannot be used below 200 feet",
+          "Because the towplane turns back automatically below 200 feet",
+          "Low height leaves little time to decide, so the pilot needs a height-based plan such as landing ahead"
+        ],
+        "answer": "Low height leaves little time to decide, so the pilot needs a height-based plan such as landing ahead",
+        "why": "A completed checklist does not by itself prepare the pilot for a failure. Deciding in advance what to do at each height, such as landing ahead when low, means the response starts immediately if the rope breaks."
+      },
+      {
+        "q": "Which checklist items does the aerotow before-takeoff check confirm?",
+        "choices": [
+          "Canopy closed, dive brakes/spoilers locked, ballast, harnesses, altimeter, and controls free",
+          "Fuel quantity, mixture, and carburetor heat",
+          "Transponder code, radios tuned, and landing light on"
+        ],
+        "answer": "Canopy closed, dive brakes/spoilers locked, ballast, harnesses, altimeter, and controls free",
+        "why": "Each item protects the launch: a closed canopy, locked dive brakes so they cannot open on tow, correct ballast, secured harnesses, a set altimeter, and controls that move freely. The student should be able to explain why each one matters."
+      },
+      {
+        "q": "What must be confirmed about crew signals before takeoff?",
+        "choices": [
+          "That the wing runner knows the radio frequency",
+          "That the wing runner and the student have exchanged the signals, rather than assuming a shared understanding",
+          "That the tow pilot has filed a flight plan"
+        ],
+        "answer": "That the wing runner and the student have exchanged the signals, rather than assuming a shared understanding",
+        "why": "Signals only work if both people mean the same thing by them. Having the wing runner and student exchange signals before takeoff confirms that, instead of assuming it."
+      },
+      {
+        "q": "What is checked about traffic before the launch?",
+        "choices": [
+          "That the pattern is empty for the rest of the day",
+          "That the towplane has priority over all other traffic",
+          "That the area is clear of traffic before the launch begins"
+        ],
+        "answer": "That the area is clear of traffic before the launch begins",
+        "why": "A launch commits the glider and towplane to the runway and climb. Confirming traffic clearance before launch keeps them from starting into another aircraft's path."
+      }
+    ],
+    "vii-introduction-to-flight-controls": [
+      {
+        "q": "What does the elevator control?",
+        "choices": [
+          "Pitch; moving the stick forward and back changes pitch, which controls angle of attack and airspeed",
+          "Roll; moving the stick left and right banks the glider",
+          "Yaw; pressing the pedals swings the nose"
+        ],
+        "answer": "Pitch; moving the stick forward and back changes pitch, which controls angle of attack and airspeed",
+        "why": "The elevator sets the pitch attitude. Changing pitch changes the angle of attack, and angle of attack together with pitch determines airspeed, so the elevator is the primary speed control in a glide."
+      },
+      {
+        "q": "You move the stick left to start a turn and the yaw string swings left. What has happened?",
+        "choices": [
+          "The glider is coordinated, so the yaw string shows the turn direction",
+          "Adverse yaw is swinging the nose toward the rising wing; add left rudder and keep the yaw string centered",
+          "The glider is slipping, so apply right rudder"
+        ],
+        "answer": "Adverse yaw is swinging the nose toward the rising wing; add left rudder and keep the yaw string centered",
+        "why": "Aileron drag yaws the nose toward the rising wing, which is adverse yaw. The long wings of a glider make it stronger than in most airplanes, so rudder is applied in the same direction as the roll to keep the glider coordinated."
+      },
+      {
+        "q": "What does the yaw string show?",
+        "choices": [
+          "The wind speed at the nose",
+          "The angle of bank",
+          "Whether the glider is slipping or skidding, so the pilot can keep it coordinated"
+        ],
+        "answer": "Whether the glider is slipping or skidding, so the pilot can keep it coordinated",
+        "why": "The yaw string streams with the relative airflow. When it lies straight along the nose the glider is coordinated; when it points to one side the glider is slipping or skidding, and rudder is used to center it."
+      },
+      {
+        "q": "What does trim do?",
+        "choices": [
+          "It relieves stick pressure at the chosen speed so the glider holds speed without constant pressure",
+          "It changes the glide path by adding drag",
+          "It changes wing camber for climb or landing"
+        ],
+        "answer": "It relieves stick pressure at the chosen speed so the glider holds speed without constant pressure",
+        "why": "Trim is set before takeoff as the manual specifies and adjusted in flight. Once trimmed, the pilot does not have to hold constant pressure to keep the chosen speed."
+      },
+      {
+        "q": "What do spoilers or dive brakes do in flight?",
+        "choices": [
+          "They increase lift so the glider can fly more slowly",
+          "They add drag and reduce lift, increasing the descent rate and steepening the glide path",
+          "They control yaw during turns"
+        ],
+        "answer": "They add drag and reduce lift, increasing the descent rate and steepening the glide path",
+        "why": "Spoilers and dive brakes are the main path control on approach. Pitch controls speed and the dive brakes control the descent path, so the glider is retrimmed after the configuration changes."
+      },
+      {
+        "q": "How are the 2-33 dive brakes operated?",
+        "choices": [
+          "By a handle on the right side that is pulled straight back",
+          "By a lever between the seats that is raised",
+          "By the handle on the left side; pushing forward and down, then back, opens them"
+        ],
+        "answer": "By the handle on the left side; pushing forward and down, then back, opens them",
+        "why": "The 2-33 dive-brake handle is on the left side of the cockpit. Pushing it forward and down unlocks the brakes, and pulling back opens them. The wheel brake comes in at the extreme aft end of the travel."
+      },
+      {
+        "q": "Why should the dive-brake handle not be pulled to the end of its travel on approach?",
+        "choices": [
+          "At the end of travel the wheel brake applies, which is not wanted in the air; use only the range needed for path control",
+          "At the end of travel the dive brakes close again",
+          "At the end of travel the trim resets to neutral"
+        ],
+        "answer": "At the end of travel the wheel brake applies, which is not wanted in the air; use only the range needed for path control",
+        "why": "On many gliders the wheel brake is applied at the end of spoiler or dive-brake travel. Pulling all the way back in flight applies the brake to the wheel before touchdown, so the pilot feels for the brake and uses only the travel needed to control the path."
+      },
+      {
+        "q": "How does control feel change with airspeed?",
+        "choices": [
+          "Controls become softer and less effective as speed increases",
+          "Controls become firmer and more effective as speed increases, and softer and less effective as it decreases",
+          "Control feel does not change with airspeed"
+        ],
+        "answer": "Controls become firmer and more effective as speed increases, and softer and less effective as it decreases",
+        "why": "Faster airflow makes the surfaces more effective, so smaller movements are needed at higher speed. Above maneuvering speed, control movements must be limited to avoid overstressing the glider."
+      },
+      {
+        "q": "Which statement about flaps on the 2-33 is accurate?",
+        "choices": [
+          "Flaps are set to the landing position before every approach",
+          "Flaps are used instead of dive brakes for path control",
+          "The 2-33 has no flaps; where fitted, flaps change wing camber for climb, cruise, or landing"
+        ],
+        "answer": "The 2-33 has no flaps; where fitted, flaps change wing camber for climb, cruise, or landing",
+        "why": "Flaps are a secondary control on gliders that have them, changing the wing's camber to suit the phase of flight. The 2-33 does not have flaps, so its approach path is controlled with the dive brakes."
+      }
+    ],
+    "vii-b-aerotow-normal-and-crosswind-takeoff": [
+      {
+        "q": "On an aerotow takeoff, the glider starts climbing high before the towplane has lifted off. What is the problem?",
+        "choices": [
+          "The glider can pull the towplane's tail up and keep it from flying; hold the takeoff attitude a few feet up and match the towplane after it lifts",
+          "Nothing, because climbing early gives more height if the rope breaks",
+          "The glider should climb high so the towplane stays in view"
+        ],
+        "answer": "The glider can pull the towplane's tail up and keep it from flying; hold the takeoff attitude a few feet up and match the towplane after it lifts",
+        "why": "A glider that climbs high while the towplane is still on the ground lifts the towplane's tail and delays or prevents its liftoff. The glider holds its takeoff attitude a few feet above the runway and matches the towplane after the towplane flies."
+      },
+      {
+        "q": "During the takeoff roll in a crosswind, how is the upwind wing handled?",
+        "choices": [
+          "The upwind wing is lowered so the glider turns into the wind",
+          "Upwind aileron is used as needed, the wings are kept level, and the track is held",
+          "The wings are banked into the wind to steer along the runway"
+        ],
+        "answer": "Upwind aileron is used as needed, the wings are kept level, and the track is held",
+        "why": "A crosswind tends to lift the upwind wing and drift the glider. Upwind aileron keeps the wings level, and direction is controlled mainly with the rudder rather than by banking, so the glider tracks straight."
+      },
+      {
+        "q": "On the 2-33, at about what speed does the glider fly off on an aerotow takeoff?",
+        "choices": [
+          "About 25–30 mph",
+          "About 55–60 mph",
+          "About 35–40 mph, after the nose is raised to the takeoff attitude"
+        ],
+        "answer": "About 35–40 mph, after the nose is raised to the takeoff attitude",
+        "why": "Once the elevator becomes effective, the skid or nosewheel is lifted and the takeoff attitude is held; the 2-33 flies off at about 35–40 mph. Trim is set before takeoff as the GFM specifies."
+      },
+      {
+        "q": "The glider starts pitching up and down rapidly as tow tension rises on takeoff. What is the response?",
+        "choices": [
+          "Use smaller inputs and hold the attitude; release if the oscillation becomes unsafe",
+          "Pull the stick fully back to stop the motion",
+          "Open the dive brakes fully to slow down"
+        ],
+        "answer": "Use smaller inputs and hold the attitude; release if the oscillation becomes unsafe",
+        "why": "Rapid pitch changes, a pilot-induced oscillation, come from overcontrolling as tension rises. Smaller inputs and holding the attitude let the glider settle; if it cannot be controlled safely, the pilot releases."
+      },
+      {
+        "q": "The wing runner gives a signal that does not match the expected launch signal. What should the pilot do?",
+        "choices": [
+          "Signal to take up slack anyway and sort it out on the roll",
+          "Hold, and redo the signals; slack is not taken up until the ready signal is clear",
+          "Ask the tow pilot by radio and continue"
+        ],
+        "answer": "Hold, and redo the signals; slack is not taken up until the ready signal is clear",
+        "why": "A wrong or missing launch signal means the crew may not share the same plan. Stopping and redoing the signals makes sure the wing runner, pilot, and towplane agree before the tow starts."
+      },
+      {
+        "q": "Why is directional control on the takeoff roll maintained mainly with the rudder?",
+        "choices": [
+          "Because the ailerons do not work on the ground",
+          "Because the rudder also controls the towplane",
+          "Because steering by banking lets a wing drop toward the runway; the wings stay level and the rudder holds the track"
+        ],
+        "answer": "Because steering by banking lets a wing drop toward the runway; the wings stay level and the rudder holds the track",
+        "why": "Banking to steer lowers a wing, which can touch the runway or an edge light. Keeping the wings level and steering with the rudder, with aileron used to hold the wings level, keeps both wingtips clear."
+      },
+      {
+        "q": "What should the glider do with its alignment after liftoff?",
+        "choices": [
+          "Stay aligned behind the towplane through the climb",
+          "Move to the upwind side of the towplane immediately",
+          "Climb above the towplane as soon as it lifts off"
+        ],
+        "answer": "Stay aligned behind the towplane through the climb",
+        "why": "Staying aligned keeps the tow rope straight behind the towplane, so the towplane is not pulled sideways and slack does not develop. Alignment is kept through the climbout."
+      }
+    ],
+    "vii-c-aerotow-maintaining-tow-positions": [
+      {
+        "q": "What is high tow?",
+        "choices": [
+          "A position just below the towplane's wake",
+          "A position just above the towplane's wake, the normal position for climb and tow in the US",
+          "A position level with the towplane's wings"
+        ],
+        "answer": "A position just above the towplane's wake, the normal position for climb and tow in the US",
+        "why": "High tow places the glider just above the wake, clear of the disturbed air. It is the standard position for climb and tow. Low tow, just below the wake, is used when needed, such as for a level or cross-country tow, or as local procedure requires."
+      },
+      {
+        "q": "How does the glider move between high tow and low tow?",
+        "choices": [
+          "With the wings level while passing through the wake",
+          "In a banked turn through the wake",
+          "By diving steeply through the wake"
+        ],
+        "answer": "With the wings level while passing through the wake",
+        "why": "Passing through the wake wings level keeps the glider from being rolled or yawed by the disturbed air and keeps the rope straight. Banking while descending through the wake makes the transition harder to control."
+      },
+      {
+        "q": "You are in low tow and plan to release. What is done first?",
+        "choices": [
+          "Release directly from low tow to save time",
+          "Move to one side, then release",
+          "Transition wings-level through the wake to high tow, stabilize, then release"
+        ],
+        "answer": "Transition wings-level through the wake to high tow, stabilize, then release",
+        "why": "Releasing from low tow risks the rope fouling the glider. Moving wings-level through the wake to high tow and stabilizing there puts the rope where it will fall away cleanly on release."
+      },
+      {
+        "q": "In a turn on tow, where should the glider aim?",
+        "choices": [
+          "Toward the towplane's outside wingtip, matching the towplane's bank",
+          "Toward the towplane's inside wingtip, with less bank than the towplane",
+          "Directly at the towplane's tail, with more bank than the towplane"
+        ],
+        "answer": "Toward the towplane's outside wingtip, matching the towplane's bank",
+        "why": "Aiming toward the outside wingtip and matching the towplane's bank keeps the glider on the same path as the towplane, so the rope stays taut without pulling the towplane."
+      },
+      {
+        "q": "Slack appears in the rope during every turn. What is the likely cause?",
+        "choices": [
+          "The glider is banking less than the towplane",
+          "The glider is banking more steeply or earlier than the towplane",
+          "The glider is flying too low"
+        ],
+        "answer": "The glider is banking more steeply or earlier than the towplane",
+        "why": "A steeper or earlier bank takes the glider inside the towplane's path, which shortens the distance and slackens the rope. Matching the bank and flying the same path keeps tension."
+      },
+      {
+        "q": "In a shallow turn on tow, the glider climbs high above the towplane. What is the likely cause?",
+        "choices": [
+          "The glider is banked more than the towplane",
+          "The glider is flying too fast",
+          "The glider banked less than the towplane or turned late"
+        ],
+        "answer": "The glider banked less than the towplane or turned late",
+        "why": "With too little bank, the glider flies a wider path and the rope pulls it upward relative to the towplane. Matching the bank and lowering the nose slightly as needed brings it back into position."
+      },
+      {
+        "q": "The towplane disappears under the glider's nose. What should the pilot do?",
+        "choices": [
+          "Lower the nose to keep the towplane in sight, and release if it is lost",
+          "Climb higher to see over the nose",
+          "Hold position and wait for the towplane to reappear"
+        ],
+        "answer": "Lower the nose to keep the towplane in sight, and release if it is lost",
+        "why": "Losing sight of the towplane usually means the glider's pitch is too high or the scan has lapsed. Lowering the nose brings the towplane back into view; if it cannot be seen, the pilot releases rather than towing blind."
+      }
+    ],
+    "vii-d-aerotow-slack-line": [
+      {
+        "q": "Which situation can create slack in the towline?",
+        "choices": [
+          "Banking outside the towplane's turn",
+          "Banking inside the towplane's turn, or the towplane speeding up or descending",
+          "Holding high tow with a steady rope"
+        ],
+        "answer": "Banking inside the towplane's turn, or the towplane speeding up or descending",
+        "why": "Slack forms when the glider closes on the towplane: banking inside a turn, the towplane descending or speeding up, diving from high tow, abrupt corners of the wake box, or gusts."
+      },
+      {
+        "q": "Slack develops and the rope bows. What is the first correction?",
+        "choices": [
+          "Make large rudder swings to shake the slack out",
+          "Dive toward the towplane to catch up",
+          "Slip back into alignment, and if needed use a little dive brake to sit back, easing it off as the rope tightens"
+        ],
+        "answer": "Slip back into alignment, and if needed use a little dive brake to sit back, easing it off as the rope tightens",
+        "why": "A coordinated slip moves the glider back into line, and a small amount of dive brake slows it so the rope takes up gently. Easing the brakes off as the rope straightens avoids a sudden snatch."
+      },
+      {
+        "q": "When is an immediate release called for because of slack?",
+        "choices": [
+          "When the bow is severe, the rope could wrap around the glider, or the rope or towplane can no longer be seen",
+          "Whenever any slack appears, however small",
+          "Only when the towplane signals a release"
+        ],
+        "answer": "When the bow is severe, the rope could wrap around the glider, or the rope or towplane can no longer be seen",
+        "why": "A severe bow can snap tight and shock-load the rope or wrap it around the glider. If the rope or towplane cannot be seen, the pilot cannot judge the situation, so an immediate release is the safe choice."
+      },
+      {
+        "q": "Why is action taken at the first sign of a bow in the rope?",
+        "choices": [
+          "Because small slack is already dangerous enough to require a release",
+          "Because a small bow grows quickly, and correcting early avoids a snatch when the rope tightens",
+          "Because the towplane cannot see the rope"
+        ],
+        "answer": "Because a small bow grows quickly, and correcting early avoids a snatch when the rope tightens",
+        "why": "Slack gets worse as the glider keeps closing on the towplane. Acting at the first bow lets a small correction work; waiting means a larger bow and a harder snatch when tension returns."
+      },
+      {
+        "q": "Dive brakes were used to correct slack. When are they eased off?",
+        "choices": [
+          "As soon as the bow disappears, all at once",
+          "After the release",
+          "Gradually as the rope straightens, so the glider does not accelerate suddenly and snatch the rope"
+        ],
+        "answer": "Gradually as the rope straightens, so the glider does not accelerate suddenly and snatch the rope",
+        "why": "Closing the dive brakes lets the glider speed up. Closing them late or all at once makes the glider surge forward and jerk the rope tight; easing them off as the rope straightens keeps the tension smooth."
+      },
+      {
+        "q": "What happens if the glider dives at the towplane from a high position to correct slack?",
+        "choices": [
+          "It closes the distance too quickly; reposition with a shallow change, and release if closing fast",
+          "It safely restores tension",
+          "It moves the glider into low tow, which is the desired result"
+        ],
+        "answer": "It closes the distance too quickly; reposition with a shallow change, and release if closing fast",
+        "why": "A dive builds speed and closes on the towplane rapidly, which makes the slack worse and can lead to overrunning the rope. A shallow reposition is controlled; if the glider is closing fast, the pilot releases."
+      }
+    ],
+    "vii-e-aerotow-boxing-the-wake": [
+      {
+        "q": "Where and how high is boxing the wake normally flown?",
+        "choices": [
+          "Inside the traffic pattern, below 500 feet AGL",
+          "Outside the pattern, typically no lower than about 1,000 feet AGL, after briefing the tow pilot",
+          "Anywhere above 500 feet AGL without telling the tow pilot"
+        ],
+        "answer": "Outside the pattern, typically no lower than about 1,000 feet AGL, after briefing the tow pilot",
+        "why": "The maneuver moves the glider around the towplane's wake, so the tow pilot needs to know it is coming. Flying outside the pattern and no lower than about 1,000 feet AGL keeps it clear of traffic and gives height; local procedure is confirmed."
+      },
+      {
+        "q": "What path does the glider fly when boxing the wake?",
+        "choices": [
+          "A circle around the towplane's wake",
+          "A straight descent through the wake and back",
+          "A rectangle slightly outside the wake, with coordinated controls and a taut towline"
+        ],
+        "answer": "A rectangle slightly outside the wake, with coordinated controls and a taut towline",
+        "why": "The glider flies a modest rectangle around the wake: from high tow through the wake to low, across low to the left, up to high outside the wake, across high, down, across low to the middle, and back through the wake to high tow."
+      },
+      {
+        "q": "Slack forms in the rope as the glider moves between high and low tow during the box. What is the likely cause?",
+        "choices": [
+          "The transition was too aggressive and the glider overran the rope; use smooth, slow pitch changes and spoilers as needed",
+          "The rectangle was too small",
+          "The glider was flown too slowly"
+        ],
+        "answer": "The transition was too aggressive and the glider overran the rope; use smooth, slow pitch changes and spoilers as needed",
+        "why": "A fast pitch change makes the glider gain speed and close on the towplane, which slackens the rope. Slow, smooth pitch changes, with spoilers as needed, keep the rope taut, and any slack is recovered gently."
+      },
+      {
+        "q": "Why should the rectangle be kept modest?",
+        "choices": [
+          "A large box is easier to fly but takes longer",
+          "A large box puts large side loads on the glider and towplane; small inputs keep the box controlled",
+          "A large box keeps the glider inside the wake"
+        ],
+        "answer": "A large box puts large side loads on the glider and towplane; small inputs keep the box controlled",
+        "why": "Moving far to the side angles the rope, which pulls the glider and the towplane sideways. A modest rectangle flown with small inputs limits those loads."
+      },
+      {
+        "q": "How should the descent leg of the box be flown?",
+        "choices": [
+          "With a steep dive toward the towplane",
+          "With a gentle descent, climbing and descending outside the wake on the side legs",
+          "With the dive brakes closed and the nose pointed at the towplane"
+        ],
+        "answer": "With a gentle descent, climbing and descending outside the wake on the side legs",
+        "why": "Diving to get down quickly aims the glider at the towplane and builds speed. A gentle descent, with climbs and descents made outside the wake on the side legs, keeps control and tension."
+      },
+      {
+        "q": "Why are the corners of the box flown smoothly, with a pause to stabilize on each side?",
+        "choices": [
+          "Abrupt corners create slack in the rope",
+          "Abrupt corners make the towplane climb",
+          "Corners must be flown quickly to keep the box small"
+        ],
+        "answer": "Abrupt corners create slack in the rope",
+        "why": "A hurried change of direction changes the glider's speed and path relative to the towplane, which slackens the rope. Smooth rates and a brief pause to stabilize on each side keep the rope taut."
+      },
+      {
+        "q": "The glider is still in the traffic pattern when the box is planned. What should happen?",
+        "choices": [
+          "Fly the box in the pattern so it is done before climbing higher",
+          "Delay the maneuver and move away from the pattern first",
+          "Fly a smaller box inside the pattern"
+        ],
+        "answer": "Delay the maneuver and move away from the pattern first",
+        "why": "The pattern holds arriving and departing traffic. Moving the glider around the wake there creates a conflict, so the maneuver waits until the tow is clear of the pattern."
+      }
+    ],
+    "vii-f-aerotow-tow-release": [
+      {
+        "q": "In which directions does the glider pilot clear before releasing?",
+        "choices": [
+          "Only ahead, toward the towplane",
+          "Only to the right, where the turn will be made",
+          "In the direction the glider will turn and the direction the towplane will turn"
+        ],
+        "answer": "In the direction the glider will turn and the direction the towplane will turn",
+        "why": "After release, the glider turns away and the towplane turns away, often in opposite directions. Checking both directions shows whether other traffic, such as gliders thermaling or in the pattern, is in either path."
+      },
+      {
+        "q": "With what rope tension is a normal release made?",
+        "choices": [
+          "With normal tension, not with a slack rope",
+          "With the rope slack, so it falls away easily",
+          "With the rope under maximum tension"
+        ],
+        "answer": "With normal tension, not with a slack rope",
+        "why": "A taut rope springs clear of the hook when released. A slack rope may not pull free cleanly. The pilot watches the rope leave the hook to confirm separation."
+      },
+      {
+        "q": "After release, which way does the glider normally turn to clear?",
+        "choices": [
+          "Toward the towplane, to stay in sight of it",
+          "Commonly to the right, following local and towplane convention, in a level or climbing turn",
+          "Either way, as long as the turn is steep"
+        ],
+        "answer": "Commonly to the right, following local and towplane convention, in a level or climbing turn",
+        "why": "The towplane normally turns left after release, so the glider turning right separates the two. Local and towplane convention is followed, and the pilot scans for traffic in thermals and the pattern during the turn."
+      },
+      {
+        "q": "After pulling the release, the pilot is not sure the rope left the hook. What should the pilot assume?",
+        "choices": [
+          "That the rope is still attached, until seeing it leave the hook",
+          "That the rope released, because the handle was pulled",
+          "That the towplane will signal if the rope is still attached"
+        ],
+        "answer": "That the rope is still attached, until seeing it leave the hook",
+        "why": "The release can fail or the rope can snag. Looking at the hook and rope confirms separation; until it is confirmed, the pilot treats the glider as still on tow and pulls the release again."
+      },
+      {
+        "q": "Other traffic is close when the planned release point is reached. What should the pilot do?",
+        "choices": [
+          "Release immediately and turn away from the traffic",
+          "Release and continue straight ahead",
+          "Delay the release until clear of the traffic"
+        ],
+        "answer": "Delay the release until clear of the traffic",
+        "why": "Releasing near other traffic puts the glider's clearing turn into their path. Staying on tow briefly until clear is safer, as long as the tow remains safe."
+      },
+      {
+        "q": "When is an immediate release required?",
+        "choices": [
+          "Whenever the glider reaches the planned release altitude",
+          "When the tow becomes unsafe, such as when the towplane is lost from sight",
+          "Only when the tow pilot signals"
+        ],
+        "answer": "When the tow becomes unsafe, such as when the towplane is lost from sight",
+        "why": "A normal release is planned, but some situations call for releasing at once, including an unsafe tow or loss of sight of the towplane, because continuing risks a collision or loss of control."
+      },
+      {
+        "q": "The glider turns toward the towplane after release. What is the risk?",
+        "choices": [
+          "The glider loses airspeed in the turn",
+          "The rope may reattach",
+          "The glider may converge with the towplane, which is turning away; the turn direction is briefed and the pilot looks before turning"
+        ],
+        "answer": "The glider may converge with the towplane, which is turning away; the turn direction is briefed and the pilot looks before turning",
+        "why": "Turning the same way as the towplane can bring the aircraft back together. Briefing the turn direction before the flight and looking in the direction of the turn prevents turning toward the towplane."
+      }
+    ],
+    "vii-g-aerotow-abnormal-occurrences": [
+      {
+        "q": "The tow rope breaks at 80 feet over the runway. What comes first?",
+        "choices": [
+          "Lower the nose to the approach attitude and speed, then land ahead under control",
+          "Turn back to the runway immediately",
+          "Pull up to trade speed for height"
+        ],
+        "answer": "Lower the nose to the approach attitude and speed, then land ahead under control",
+        "why": "After a break, flying the glider comes first: the nose goes down to the approach attitude so speed is kept. At low height there is not enough altitude to turn safely, so the glider lands ahead under control."
+      },
+      {
+        "q": "The rope breaks at about 500 feet. What does the extra height allow?",
+        "choices": [
+          "A steep pull-up to gain more height",
+          "An abbreviated pattern or briefed return, when height and the field allow",
+          "A long glide to another airport"
+        ],
+        "answer": "An abbreviated pattern or briefed return, when height and the field allow",
+        "why": "The response depends on height. When runway remains, or when too low to turn, the glider lands ahead. With more height and a suitable field, an abbreviated pattern or a briefed return may be possible."
+      },
+      {
+        "q": "Why is about 200 feet used as a planning height for a rope break?",
+        "choices": [
+          "It is a regulatory minimum for turning back",
+          "It is the height at which the release must be pulled",
+          "It is a teaching planning number from the Glider Flying Handbook; field procedure and the pilot's proficiency decide the actual choice"
+        ],
+        "answer": "It is a teaching planning number from the Glider Flying Handbook; field procedure and the pilot's proficiency decide the actual choice",
+        "why": "The handbook discusses planning altitudes, often cited around 200 feet, as a way to think about the decision. The choice is judgment based on height, wind, runway, field procedure, and the pilot's skill, not a single fixed number."
+      },
+      {
+        "q": "After a rope break, the pilot pulls up to hold height. What is the danger?",
+        "choices": [
+          "The glider loses airspeed and can stall; the nose goes to the approach attitude first",
+          "The glider gains too much speed",
+          "The release cannot be pulled while climbing"
+        ],
+        "answer": "The glider loses airspeed and can stall; the nose goes to the approach attitude first",
+        "why": "Pulling up after a break trades speed for a little height and can lead to a stall close to the ground. Lowering the nose to the approach attitude keeps flying speed before any turn is made."
+      },
+      {
+        "q": "The towplane loses power at altitude. What should the glider pilot do?",
+        "choices": [
+          "Stay on tow to help the towplane glide",
+          "Release and fly the glider's own landing plan, separating from the towplane",
+          "Follow the towplane down to its landing"
+        ],
+        "answer": "Release and fly the glider's own landing plan, separating from the towplane",
+        "why": "A glider still attached to a towplane with power problems is pulled along its path. Releasing lets the glider fly its own plan and keeps the two aircraft apart."
+      },
+      {
+        "q": "What is taught about a failure of both the glider and towplane releases?",
+        "choices": [
+          "It is practiced in flight on every lesson",
+          "The glider pulls the release until it works",
+          "It is usually taught orally, including the signals such as high tow left of the towplane and wing rocking"
+        ],
+        "answer": "It is usually taught orally, including the signals such as high tow left of the towplane and wing rocking",
+        "why": "A dual release failure cannot be practiced safely in flight, so it is taught as discussion. The glider and towplane use agreed signals to show the problem, and the handbook and signals lesson describe the procedures."
+      },
+      {
+        "q": "Before turning after a rope break, what must the glider have?",
+        "choices": [
+          "The nose down to approach speed first, then the turn if height allows",
+          "Full dive brakes extended",
+          "The release handle pulled again after the turn"
+        ],
+        "answer": "The nose down to approach speed first, then the turn if height allows",
+        "why": "Turning while slow raises the stall risk, and a stall close to the ground leaves no room to recover. Establishing approach speed first keeps the glider controllable through any turn."
+      }
+    ],
+    "vii-h-ground-tow-before-takeoff-check": [
+      {
+        "q": "Which hook is used for a ground launch?",
+        "choices": [
+          "The nose hook, the same as for aerotow",
+          "The CG hook, because a nose hook can pull the nose down and overload the tail on a ground launch",
+          "Either hook, depending on the wind"
+        ],
+        "answer": "The CG hook, because a nose hook can pull the nose down and overload the tail on a ground launch",
+        "why": "On a winch or auto tow the cable pulls from ahead and below. Attaching at the CG lets the glider rotate into the climb; a nose hook pulls the nose down and loads the tail."
+      },
+      {
+        "q": "The launch starts before the pilot has given the ready signal. What should the pilot do?",
+        "choices": [
+          "Continue, since the launch has started",
+          "Signal the winch to slow down",
+          "Release immediately"
+        ],
+        "answer": "Release immediately",
+        "why": "A launch that starts before the pilot and glider are ready can catch the pilot unprepared, for example with the dive brakes open or the wings not level. Releasing immediately stops the launch before it develops."
+      },
+      {
+        "q": "On the 2-33, what is the maximum auto/winch launch speed at 1,040 lb?",
+        "choices": [
+          "69 mph",
+          "98 mph",
+          "55 mph"
+        ],
+        "answer": "69 mph",
+        "why": "The 2-33 maximum ground-launch speed is 69 mph at 1,040 lb, and the normal ground-launch speed is 55–60 mph. The maximum is briefed along with the signal for less speed."
+      },
+      {
+        "q": "Which items are specific to the ground-tow before-takeoff check?",
+        "choices": [
+          "Towplane fuel and propeller condition",
+          "Cable layout, the maximum placarded ground-launch speed, the weak link, the winch or car crew, and flag or paddle signals",
+          "Engine instruments and propeller pitch"
+        ],
+        "answer": "Cable layout, the maximum placarded ground-launch speed, the weak link, the winch or car crew, and flag or paddle signals",
+        "why": "Ground launch uses a cable, a winch or tow car, and signals that must be seen at a distance. Checking the cable layout, speed limits, weak link, crew, and signals prepares for those differences from aerotow."
+      },
+      {
+        "q": "On the 2-33, when is full aft stick used in the ground-launch climb?",
+        "choices": [
+          "Immediately after liftoff",
+          "Only after release",
+          "Not until a safe recovery height, about 75–100 feet according to the GFM"
+        ],
+        "answer": "Not until a safe recovery height, about 75–100 feet according to the GFM",
+        "why": "Pulling full aft early makes the glider climb steeply while low, so a cable break would leave little height to recover. The climb is kept moderate until about 75–100 feet, then the full climb can be established."
+      },
+      {
+        "q": "What must the crew confirm before the cable is taken up?",
+        "choices": [
+          "The stop and release signals",
+          "The towplane's radio call",
+          "The release altitude only"
+        ],
+        "answer": "The stop and release signals",
+        "why": "If something goes wrong during the launch, the crew must be able to stop the tow or the pilot must be able to signal. Confirming the stop and release signals before takeup means they will be understood when needed."
+      },
+      {
+        "q": "What does the 2-33 GFM allow for the release used on ground launch?",
+        "choices": [
+          "Only the nose release",
+          "The CG or forward release, per the GFM for the 2-33/2-33A",
+          "Only a tail release"
+        ],
+        "answer": "The CG or forward release, per the GFM for the 2-33/2-33A",
+        "why": "The 2-33 manual allows the CG or forward release for ground launch on the 2-33 and 2-33A. The forward-release rule is different for the 2-33B, so the rule for the model being flown is checked."
+      }
+    ]
+  }
+}

@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { collectSessionSeedContent } from './classroom/packages.js';
 import { migratePrivateBankCardIds, retireAbsentPrivateBankCards } from './privateBankRemap.js';
+import { seedLessonQuizzes } from './lessonQuizzes.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const SEED_PATH = path.join(__dirname, '..', 'content', 'seed.json');
@@ -756,7 +757,10 @@ export async function seedGliderContent(db, { force = false } = {}) {
       FINGERPRINT_KEY
     ]);
     if (storedFingerprint(stored.rows[0]?.value) === fingerprint) {
-      return emptySeedResult({ content_unchanged: true });
+      // Lesson quizzes are upserted even when the rest of the seed is unchanged,
+      // so an existing database still receives them and later quiz edits land.
+      const quizzes = await seedLessonQuizzes(db);
+      return emptySeedResult({ content_unchanged: true, lesson_quizzes: quizzes });
     }
   }
 
@@ -1028,9 +1032,12 @@ export async function seedGliderContent(db, { force = false } = {}) {
   // Retire absent cards (e.g. #290); scrub quiz JSON + delete card/progress.
   const retireResult = await retireAbsentPrivateBankCards(db, { force: false });
 
+  const lessonQuizzes = await seedLessonQuizzes(db);
+
   await saveFingerprint(db, fingerprint);
 
   return emptySeedResult({
+    lesson_quizzes: lessonQuizzes,
     tracks,
     topics,
     cards,

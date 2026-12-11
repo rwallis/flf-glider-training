@@ -1,0 +1,1115 @@
+{
+  "note": "Lesson quiz questions, part 4: slips, downwind landing, simulated off-airport landing, and Areas VIII through XII.",
+  "lessons": {
+    "vii-s-landings-slips-to-landing": [
+      {
+        "q": "The lesson calls for demonstrating a slip to landing without drag devices. How should the glider be configured for that demonstration?",
+        "choices": [
+          "With the dive brakes fully open together with the slip",
+          "With the dive brakes closed, and combined slip and brakes discussed separately",
+          "With the dive brakes set halfway"
+        ],
+        "answer": "With the dive brakes closed, and combined slip and brakes discussed separately",
+        "why": "The demonstration standard is a slip without drag devices, so the slip itself does the work of steepening the path. On the 2-33 the dive brakes usually make low slips unnecessary; combined use is a separate discussion from the no-drag demonstration."
+      },
+      {
+        "q": "What kind of forward slip is typical on the Schweizer 2-33?",
+        "choices": [
+          "A rudder-limited forward slip, with little bank and full rudder",
+          "A steep bank with opposite rudder held at half deflection",
+          "A wings-level slip with the dive brakes fully open"
+        ],
+        "answer": "A rudder-limited forward slip, with little bank and full rudder",
+        "why": "The 2-33 has limited rudder travel, so a forward slip uses little bank and full rudder. The flight manual recommends the normal approach speed for the slip."
+      },
+      {
+        "q": "Why should the airspeed indicator not be chased during a slip?",
+        "choices": [
+          "Because airspeed is unimportant during a slip",
+          "Because the indicator always reads high in a slip",
+          "Because the indication can be wrong in a slip; hold a known attitude and cross-check after the wings are level"
+        ],
+        "answer": "Because the indication can be wrong in a slip; hold a known attitude and cross-check after the wings are level",
+        "why": "In a slip the airflow meets the pitot and static openings at an angle, so the airspeed indication can be unreliable. Holding a known attitude keeps the approach safe, and the indication is checked again after the wings are level."
+      },
+      {
+        "q": "By what height should recovery from a slip be completed on the 2-33?",
+        "choices": [
+          "With at least 50 feet remaining",
+          "At touchdown",
+          "With at least 200 feet remaining"
+        ],
+        "answer": "With at least 50 feet remaining",
+        "why": "The flight manual calls for recovering with at least 50 feet remaining, so the glider is aligned and wings level before the flare. A late recovery can leave the glider still slipping into the flare."
+      },
+      {
+        "q": "What causes a skid during recovery from a slip?",
+        "choices": [
+          "Closing the dive brakes too early",
+          "Taking the rudder out of sequence with the ailerons; the rudder is unloaded as the bank rolls out so the recovery stays coordinated",
+          "Recovering with too much height remaining"
+        ],
+        "answer": "Taking the rudder out of sequence with the ailerons; the rudder is unloaded as the bank rolls out so the recovery stays coordinated",
+        "why": "A slip uses crossed controls. On recovery, the rudder is released as the bank rolls out so the glider stays coordinated; leaving the rudder in while leveling the wings produces a skid."
+      },
+      {
+        "q": "What must be maintained during a slip to landing?",
+        "choices": [
+          "A nose-high attitude to slow the descent",
+          "A constant heading regardless of drift",
+          "The ground track and the approach attitude, with a smooth recovery and a touchdown in the designated area"
+        ],
+        "answer": "The ground track and the approach attitude, with a smooth recovery and a touchdown in the designated area",
+        "why": "The slip changes the descent without changing where the glider is going. Keeping the ground track and approach attitude, then recovering smoothly, lets the glider touch down in the designated area."
+      },
+      {
+        "q": "Which slips must the student be able to discuss?",
+        "choices": [
+          "Forward, side, and turning slips, with and without drag devices",
+          "Only the forward slip",
+          "Only slips with the dive brakes open"
+        ],
+        "answer": "Forward, side, and turning slips, with and without drag devices",
+        "why": "Each type of slip is used in different situations, and drag devices change how steeply the glider descends. Discussing forward, side, and turning slips both with and without drag devices covers the full set."
+      }
+    ],
+    "vii-t-landings-downwind-landing": [
+      {
+        "q": "What stays the same for a downwind landing, compared with a normal landing?",
+        "choices": [
+          "The groundspeed at touchdown",
+          "The recommended indicated approach airspeed",
+          "The length of the float and the rollout"
+        ],
+        "answer": "The recommended indicated approach airspeed",
+        "why": "The glider flies by indicated airspeed, so the recommended approach speed stays the same. Groundspeed is higher, which lengthens the float and the rollout, and the pilot manages the path with the dive brakes."
+      },
+      {
+        "q": "Why is extra indicated airspeed a poor way to allow for a tailwind?",
+        "choices": [
+          "Extra speed adds to the already higher groundspeed, which lengthens the float and the rollout further",
+          "Extra speed makes the glider sink too steeply",
+          "Extra speed has no effect on a downwind landing"
+        ],
+        "answer": "Extra speed adds to the already higher groundspeed, which lengthens the float and the rollout further",
+        "why": "A tailwind already raises the groundspeed. Adding indicated airspeed raises it further, so the glider floats longer and needs more distance to stop. The recommended indicated speed is held, and the path is managed with the brakes."
+      },
+      {
+        "q": "When is a downwind landing an appropriate choice?",
+        "choices": [
+          "Whenever the runway is long",
+          "Whenever the pilot wants a shorter pattern",
+          "When circumstances such as some rope-break outcomes require it; an into-wind landing is preferred when a long into-wind runway is available"
+        ],
+        "answer": "When circumstances such as some rope-break outcomes require it; an into-wind landing is preferred when a long into-wind runway is available",
+        "why": "A downwind landing has a higher groundspeed and a longer rollout, so it is used when the situation leaves no better option, such as after some rope breaks. When a long runway into the wind is available, landing into the wind is the better decision."
+      },
+      {
+        "q": "What tolerance applies to approach airspeed on a downwind landing?",
+        "choices": [
+          "The recommended approach airspeed, plus or minus 5 knots",
+          "The recommended approach airspeed, plus 10 and minus 5 knots",
+          "The recommended approach airspeed, plus or minus 10 knots"
+        ],
+        "answer": "The recommended approach airspeed, plus or minus 5 knots",
+        "why": "The completion standard for a downwind landing is the recommended approach airspeed within 5 knots, with proper downwind procedures, directional control, and smooth braking."
+      },
+      {
+        "q": "The glider is floating down the runway downwind. What should the pilot do?",
+        "choices": [
+          "Force the glider onto the ground while it is still fast",
+          "Hold the glider off patiently through the roundout and use the brakes as appropriate",
+          "Close the dive brakes to slow the float"
+        ],
+        "answer": "Hold the glider off patiently through the roundout and use the brakes as appropriate",
+        "why": "Higher groundspeed makes the float last longer. Forcing a fast glider onto the ground can bounce it or damage the gear. A patient roundout lets speed decay, and the brakes are used as appropriate."
+      },
+      {
+        "q": "What does the 2-33 flight manual say about a downwind landing in high wind?",
+        "choices": [
+          "Land with the dive brakes closed and apply the wheel brake after touchdown",
+          "Add 10 mph to the approach speed",
+          "Apply the dive brakes fully and keep flying with the controls as long as possible"
+        ],
+        "answer": "Apply the dive brakes fully and keep flying with the controls as long as possible",
+        "why": "Full dive brakes shorten the landing, and the controls stay effective while the glider still has airflow. Keeping the flying controls in use as long as possible maintains directional control during the faster rollout."
+      },
+      {
+        "q": "How is the wind limit for a downwind landing decided?",
+        "choices": [
+          "By judgment and any limit published in the flight manual or field rules, with the risk factors taught when no limit is published",
+          "By a fixed national limit of 5 knots",
+          "By the pilot's preference on the day"
+        ],
+        "answer": "By judgment and any limit published in the flight manual or field rules, with the risk factors taught when no limit is published",
+        "why": "A stronger tailwind lengthens the rollout and reduces stopping margin. Where the manual or the field publishes a limit, that limit is used; otherwise the decision rests on the risk factors, including wind strength, runway length, and obstacles."
+      }
+    ],
+    "vii-simulated-off-airport-landing": [
+      {
+        "q": "By what height should a general landing area be selected for an off-airport landing?",
+        "choices": [
+          "No lower than 1,000 feet AGL",
+          "No lower than 2,000 feet AGL",
+          "No lower than 500 feet AGL"
+        ],
+        "answer": "No lower than 2,000 feet AGL",
+        "why": "The Glider Flying Handbook teaches selecting a general landing area no lower than 2,000 feet AGL, the intended field no lower than 1,500 feet AGL, and committing to the approach and landing at 1,000 feet AGL. Choosing early leaves height to plan."
+      },
+      {
+        "q": "What is the most common planning failure that leads to a poor off-airport landing?",
+        "choices": [
+          "Choosing a field that is too long",
+          "Landing into the wind",
+          "Denial: continuing to search for lift until too little height remains to plan the landing"
+        ],
+        "answer": "Denial: continuing to search for lift until too little height remains to plan the landing",
+        "why": "A pilot who keeps hoping for lift delays the decision. By the time the landing is accepted, there may be too little height to choose a field and plan the approach. Recognizing the need early leaves time to plan."
+      },
+      {
+        "q": "Which field is the better choice for an off-airport landing?",
+        "choices": [
+          "A long, firm, open field, such as one recently cut or grazed, even if the retrieve is harder",
+          "A field of tall crops close to a road",
+          "The closest field, whatever its surface"
+        ],
+        "answer": "A long, firm, open field, such as one recently cut or grazed, even if the retrieve is harder",
+        "why": "Safety comes before an easy retrieve. Recently cut or grazed fields are often suitable. Tall crops can hide ditches and stop the glider abruptly. Fields with livestock are avoided if a better choice exists, and fences are looked for."
+      },
+      {
+        "q": "How should poles, towers, and buildings be treated when planning the approach?",
+        "choices": [
+          "As landmarks only, since wires are usually visible",
+          "Assume wires run between them and plan to fly over the wires, even if the wires are hard to see",
+          "Fly under the wires if the poles are tall"
+        ],
+        "answer": "Assume wires run between them and plan to fly over the wires, even if the wires are hard to see",
+        "why": "Wires are thin and often invisible from the air, but poles, towers, and buildings show where they are likely to run. Looking for poles first and planning to clear the wires by a safe margin avoids striking them."
+      },
+      {
+        "q": "Why is the approach to an unknown field flown by the angle to the aiming point?",
+        "choices": [
+          "Because the airspeed indicator is unreliable near the ground",
+          "Because the angle is easier to judge than the airspeed",
+          "Because the altimeter may not show height above a field whose elevation is unknown"
+        ],
+        "answer": "Because the altimeter may not show height above a field whose elevation is unknown",
+        "why": "The altimeter shows height relative to its pressure setting, not height above an unfamiliar field. Judging the angle to the aiming point, as in a normal approach, works regardless of field elevation. The normal approach speed and configuration are used."
+      },
+      {
+        "q": "Which direction gives the most range when searching for a field?",
+        "choices": [
+          "Downwind, which gives more range and a larger area to search than flying upwind",
+          "Upwind, which keeps the glider closer to the airport",
+          "Crosswind, which keeps the wings level"
+        ],
+        "answer": "Downwind, which gives more range and a larger area to search than flying upwind",
+        "why": "Flying downwind adds the wind to the groundspeed, so the glider covers more ground for the height it loses. That gives a larger area in which to find a suitable field."
+      },
+      {
+        "q": "If a tailwind landing is unavoidable, how is the approach adjusted?",
+        "choices": [
+          "A steeper approach is flown",
+          "A shallower approach is flown",
+          "The approach speed is reduced below normal"
+        ],
+        "answer": "A shallower approach is flown",
+        "why": "A tailwind increases groundspeed and the distance the glider covers while descending. A shallower approach helps the glider touch down nearer the chosen point. Landing into the wind is preferred when the field allows it."
+      },
+      {
+        "q": "When the slope of the field matters, which way is the landing made?",
+        "choices": [
+          "Downhill, to shorten the rollout",
+          "Across the slope, to keep the wings level",
+          "Uphill"
+        ],
+        "answer": "Uphill",
+        "why": "Landing uphill helps slow the glider and shortens the rollout. Landing downhill lets gravity keep the glider rolling."
+      },
+      {
+        "q": "What happens at the agreed decision height during a simulated off-airport landing?",
+        "choices": [
+          "The student recovers as briefed, by climbing or returning, and does not continue below that height",
+          "The student lands and stops the glider",
+          "The student changes to a different field"
+        ],
+        "answer": "The student recovers as briefed, by climbing or returning, and does not continue below that height",
+        "why": "In training the landing is simulated. The instructor names the problem and the decision height, the student selects the field and flies the approach, and the recovery is made when the instructor calls for it. The instructor watches for traffic and terrain throughout."
+      },
+      {
+        "q": "What is done after an actual off-airport landing?",
+        "choices": [
+          "Leave the glider and walk to the nearest road",
+          "Secure the glider, check for injuries, report the location with landmarks or coordinates, and follow the club retrieve procedure",
+          "Take off again as soon as possible"
+        ],
+        "answer": "Secure the glider, check for injuries, report the location with landmarks or coordinates, and follow the club retrieve procedure",
+        "why": "After landing, the glider is secured against wind and the occupants are checked for injuries. Reporting the location with landmarks or coordinates lets the crew find the glider, and the club retrieve procedure is followed. Survival gear is carried on cross-country flights."
+      }
+    ],
+    "viii-a-fundamentals-straight-glides": [
+      {
+        "q": "The airspeed is high during a straight glide. What sets the airspeed?",
+        "choices": [
+          "The dive brakes",
+          "The rudder",
+          "Pitch attitude; the dive brakes control the descent path"
+        ],
+        "answer": "Pitch attitude; the dive brakes control the descent path",
+        "why": "Pitch sets the angle of attack and therefore the airspeed. The dive brakes change drag and the rate of descent, which controls the path. Using the brakes to chase airspeed mixes up the two controls."
+      },
+      {
+        "q": "What are the Private tolerances for a straight glide while tracking a landmark?",
+        "choices": [
+          "Heading within 10 degrees and airspeed within 10 knots",
+          "Heading within 5 degrees and airspeed within 5 knots",
+          "Heading within 10 degrees and airspeed within 5 knots"
+        ],
+        "answer": "Heading within 10 degrees and airspeed within 10 knots",
+        "why": "The Private standard is heading within 10 degrees and airspeed within 10 knots while tracking a landmark, and showing the effect of flaps, spoilers, or dive brakes on pitch and speed. The Commercial standard tightens airspeed to within 5 knots."
+      },
+      {
+        "q": "After setting the glide attitude, what does trimming accomplish?",
+        "choices": [
+          "It changes the airspeed to the target",
+          "It holds the attitude without constant stick pressure",
+          "It replaces the need to watch the landmark"
+        ],
+        "answer": "It holds the attitude without constant stick pressure",
+        "why": "Trim balances the stick forces for the chosen attitude. Once the attitude is set, trimming until the stick is free of pressure lets the pilot hold the speed with less effort."
+      },
+      {
+        "q": "The glider drifts off the landmark while the pilot watches the airspeed indicator. What corrects this?",
+        "choices": [
+          "Watching the airspeed indicator more closely",
+          "Opening the dive brakes slightly",
+          "An outside scan that returns to the landmark, with glances at the airspeed and the yaw string"
+        ],
+        "answer": "An outside scan that returns to the landmark, with glances at the airspeed and the yaw string",
+        "why": "Staring at the instruments lets the glider drift off the track. A scan that keeps returning to the landmark, with brief checks of airspeed and the yaw string, keeps the glide on track."
+      },
+      {
+        "q": "On the 2-33, which pair of teaching speeds is used for dual flight?",
+        "choices": [
+          "Best glide about 50 mph and minimum sink about 42 mph",
+          "Best glide about 42 mph and minimum sink about 50 mph",
+          "Best glide about 60 mph and minimum sink about 55 mph"
+        ],
+        "answer": "Best glide about 50 mph and minimum sink about 42 mph",
+        "why": "For dual flight the 2-33 best glide is about 50 mph and minimum sink about 42 mph. A clear target speed is chosen for the lesson. Verify speeds in this ship's flight manual."
+      },
+      {
+        "q": "When the dive brakes are opened halfway in a straight glide, what happens if the pitch is not adjusted?",
+        "choices": [
+          "The airspeed increases and the glide steepens",
+          "The airspeed tends to decrease and the descent steepens; pitch is adjusted to hold the target speed",
+          "Nothing changes if the trim is set"
+        ],
+        "answer": "The airspeed tends to decrease and the descent steepens; pitch is adjusted to hold the target speed",
+        "why": "Opening the dive brakes adds drag, so the glider slows and descends more steeply. The pitch is adjusted to hold the target airspeed, which shows the effect of the brakes on pitch and speed."
+      }
+    ],
+    "viii-b-fundamentals-turns-to-headings": [
+      {
+        "q": "The yaw string moves outward as a turn is started. What does that show?",
+        "choices": [
+          "The rudder is lagging the aileron, so the entry is skidding; rudder is applied together with the aileron",
+          "The turn is coordinated",
+          "The bank is too shallow"
+        ],
+        "answer": "The rudder is lagging the aileron, so the entry is skidding; rudder is applied together with the aileron",
+        "why": "Aileron deflection yaws the glider opposite the turn, which is adverse yaw. Applying rudder at the same time as the aileron keeps the entry coordinated, and a centered yaw string shows it."
+      },
+      {
+        "q": "Why is the rollout from a turn started before the assigned heading?",
+        "choices": [
+          "Because the compass always reads ahead of the heading",
+          "Because the glider keeps turning while the bank is being rolled out, and the compass lags",
+          "Because the rollout should take several seconds"
+        ],
+        "answer": "Because the glider keeps turning while the bank is being rolled out, and the compass lags",
+        "why": "Rolling the wings level takes time, and the heading keeps changing during the rollout. Leading the rollout, then checking it against an outside reference, puts the glider on the assigned heading instead of past it."
+      },
+      {
+        "q": "What are the Private tolerances for turns to headings?",
+        "choices": [
+          "Airspeed within 5 knots and rollout within 10 degrees",
+          "Airspeed within 10 knots and rollout within 20 degrees",
+          "Airspeed within 10 knots and rollout within 10 degrees"
+        ],
+        "answer": "Airspeed within 10 knots and rollout within 10 degrees",
+        "why": "The Private standard is airspeed within 10 knots and rollout within 10 degrees of the assigned heading. The Commercial standard tightens airspeed to within 5 knots, with the same 10-degree rollout."
+      },
+      {
+        "q": "The bank wanders during the turn. What helps hold it steady?",
+        "choices": [
+          "Choosing a bank picture against the horizon and holding it",
+          "Watching the airspeed indicator",
+          "Increasing the bank until the turn feels right"
+        ],
+        "answer": "Choosing a bank picture against the horizon and holding it",
+        "why": "Bank is judged by the angle between the wing or the glareshield and the horizon. Choosing that picture and holding it keeps the bank steady."
+      },
+      {
+        "q": "What happens to the load on the glider as the bank increases in a level turn?",
+        "choices": [
+          "The load decreases because the lift is tilted",
+          "The load factor increases, so back-pressure is needed to hold the turn",
+          "The load stays the same at every bank angle"
+        ],
+        "answer": "The load factor increases, so back-pressure is needed to hold the turn",
+        "why": "In a level turn, part of the lift is tilted sideways, so the wings must produce more lift to support the weight. The load factor rises with bank, and back-pressure holds the turn and the airspeed."
+      },
+      {
+        "q": "How should the roll into and out of a turn be made?",
+        "choices": [
+          "Quickly, to reach the heading sooner",
+          "With rudder only",
+          "Smoothly, with coordinated aileron and rudder"
+        ],
+        "answer": "Smoothly, with coordinated aileron and rudder",
+        "why": "Smooth, coordinated roll-in and roll-out keep the yaw string centered and the airspeed stable, which makes the heading easier to reach accurately."
+      }
+    ],
+    "ix-a-performance-airspeeds-minimum-sink": [
+      {
+        "q": "How does minimum-sink speed compare with best glide speed?",
+        "choices": [
+          "Minimum-sink speed is slower than best glide speed",
+          "Minimum-sink speed is faster than best glide speed",
+          "The two speeds are the same"
+        ],
+        "answer": "Minimum-sink speed is slower than best glide speed",
+        "why": "Minimum sink is the speed at which the glider loses height most slowly, and it is slower than the best glide speed, which covers the most distance per unit of height. Minimum sink is used while climbing in lift."
+      },
+      {
+        "q": "What are the 2-33 minimum-sink speeds given in the flight manual?",
+        "choices": [
+          "Solo about 42 mph and dual about 38 mph",
+          "Solo about 38 mph, dual about 42 mph, and about 44 mph at 1,080 pounds",
+          "About 50 mph for every loading"
+        ],
+        "answer": "Solo about 38 mph, dual about 42 mph, and about 44 mph at 1,080 pounds",
+        "why": "Minimum sink depends on weight. The 2-33 manual gives about 38 mph solo, about 42 mph dual, and about 44 mph at 1,080 pounds. Verify the speeds in this ship's flight manual."
+      },
+      {
+        "q": "Why is a speed slightly above minimum sink used while circling in a thermal?",
+        "choices": [
+          "Because banking lowers the stall speed",
+          "Because the airspeed indicator reads low in a turn",
+          "Because bank increases the load, which raises the minimum-sink and stall speeds; the 2-33 uses about 39 mph solo and 43 mph dual"
+        ],
+        "answer": "Because bank increases the load, which raises the minimum-sink and stall speeds; the 2-33 uses about 39 mph solo and 43 mph dual",
+        "why": "In a banked turn the wings carry more load, so the speeds for minimum sink and stall rise. The 2-33 thermal spiraling speeds are slightly above minimum sink, about 39 mph solo and 43 mph dual."
+      },
+      {
+        "q": "What tolerance applies to holding minimum-sink speed?",
+        "choices": [
+          "Within 5 knots",
+          "Within 10 knots",
+          "Plus 10 and minus 5 knots"
+        ],
+        "answer": "Within 5 knots",
+        "why": "Both the Private and Commercial standards call for determining the minimum-sink speed for the situation and holding it within 5 knots."
+      },
+      {
+        "q": "A pilot flies best glide speed in weak lift and calls it minimum sink. What is the correction?",
+        "choices": [
+          "Fly faster still, to stay in the lift longer",
+          "Return to the polar and mark both the minimum-sink point and the best glide point",
+          "Open the dive brakes to slow down"
+        ],
+        "answer": "Return to the polar and mark both the minimum-sink point and the best glide point",
+        "why": "Best glide and minimum sink are different points on the polar curve of speed against sink rate. Marking both points shows which speed gives the slowest descent and which gives the best glide."
+      },
+      {
+        "q": "The speed wanders while the pilot watches the variometer. What helps hold the speed?",
+        "choices": [
+          "Making large pitch changes to follow the variometer",
+          "Flying by the airspeed indicator only",
+          "Trimming to the speed, glancing at the variometer, and using small pitch changes"
+        ],
+        "answer": "Trimming to the speed, glancing at the variometer, and using small pitch changes",
+        "why": "Chasing the variometer with large pitch changes makes the speed wander. Trimming to the target speed, glancing at the variometer, and correcting with small pitch changes keeps the speed steady."
+      },
+      {
+        "q": "How do weight and ballast affect minimum-sink speed?",
+        "choices": [
+          "More weight or ballast shifts the polar, and the speed increases",
+          "More weight lowers the minimum-sink speed",
+          "Weight has no effect on minimum-sink speed"
+        ],
+        "answer": "More weight or ballast shifts the polar, and the speed increases",
+        "why": "A heavier glider must fly faster to produce the same lift. Weight and ballast shift the polar curve, so the minimum-sink speed is selected for the actual loading."
+      }
+    ],
+    "ix-b-performance-airspeeds-speed-to-fly": [
+      {
+        "q": "The glider is flying through sink between thermals. How should the speed compare with best glide?",
+        "choices": [
+          "Slower than best glide, to spend less time in the sink",
+          "Faster than best glide",
+          "The same as best glide"
+        ],
+        "answer": "Faster than best glide",
+        "why": "Flying faster through sink means the glider spends less time losing height in it. The stronger the expected sink, and the stronger the next climb, the faster the speed to fly."
+      },
+      {
+        "q": "How does a headwind change the speed to fly for distance?",
+        "choices": [
+          "The speed is increased",
+          "The speed is decreased toward minimum sink",
+          "The speed is unchanged"
+        ],
+        "answer": "The speed is increased",
+        "why": "A headwind reduces groundspeed, so the glider spends more time covering each mile. Flying faster improves the distance made good. The 2-33 manual's headwind example adds the wind to the best glide speed."
+      },
+      {
+        "q": "What limits how slowly the glider should fly with a tailwind?",
+        "choices": [
+          "The best glide speed",
+          "The minimum-sink speed; the speed is reduced but kept at or above minimum sink",
+          "The stall speed plus 20 knots"
+        ],
+        "answer": "The minimum-sink speed; the speed is reduced but kept at or above minimum sink",
+        "why": "A tailwind lets the glider fly more slowly and still cover the ground. Slowing below minimum sink increases the sink rate without improving the glide, so the speed stays at or above minimum sink."
+      },
+      {
+        "q": "What tolerance applies to holding the speed to fly?",
+        "choices": [
+          "Within 10 knots",
+          "Plus 10 and minus 5 knots",
+          "Within 5 knots"
+        ],
+        "answer": "Within 5 knots",
+        "why": "Both the Private and Commercial standards call for determining an appropriate speed to fly for the situation and holding it within 5 knots."
+      },
+      {
+        "q": "A MacCready ring is set for a climb stronger than the glider is actually achieving, and the glider arrives low. What should the setting be?",
+        "choices": [
+          "Set to the climb rate the pilot can actually achieve, with a margin",
+          "Set as high as possible to fly faster",
+          "Set to zero for every flight"
+        ],
+        "answer": "Set to the climb rate the pilot can actually achieve, with a margin",
+        "why": "The MacCready setting chooses a speed to fly based on the expected climb in the next thermal. Setting it too high calls for a speed that assumes a climb the pilot may not get, so the glider loses more height than planned."
+      },
+      {
+        "q": "What speeds does the 2-33 use for speed to fly, since it has no MacCready ring?",
+        "choices": [
+          "Best glide in lift and minimum sink in still air",
+          "Minimum sink in lift, and best glide in still air, about 45 mph solo and 50 mph dual",
+          "One speed for every condition"
+        ],
+        "answer": "Minimum sink in lift, and best glide in still air, about 45 mph solo and 50 mph dual",
+        "why": "The 2-33 flight manual does not include a MacCready ring. Minimum sink is used in lift, and best glide, about 45 mph solo and 50 mph dual for the published 23 to 1 glide, is used in still air. The manual adds headwind to best glide for penetration."
+      },
+      {
+        "q": "How should pitch be used when adjusting speed to the air mass?",
+        "choices": [
+          "With small pitch changes, averaging the air mass rather than chasing each variometer reading",
+          "With large pitch changes for each variometer movement",
+          "By holding one pitch regardless of sink"
+        ],
+        "answer": "With small pitch changes, averaging the air mass rather than chasing each variometer reading",
+        "why": "The variometer responds to gusts and short-lived changes. Small pitch changes that follow the average of the air mass keep the speed close to the target without overcontrolling."
+      }
+    ],
+    "x-a-soaring-thermal-soaring": [
+      {
+        "q": "On entering a thermal, the left wing rises. Which way is the first turn made?",
+        "choices": [
+          "To the left, toward the rising wing",
+          "To the right, away from the rising wing",
+          "Straight ahead until the variometer peaks"
+        ],
+        "answer": "To the left, toward the rising wing",
+        "why": "A wing rises when it meets stronger lift than the other wing, so the rising wing is toward the stronger part of the thermal. Turning toward the rising wing moves the glider into the stronger lift."
+      },
+      {
+        "q": "What speed is flown while circling in a thermal?",
+        "choices": [
+          "Best glide speed",
+          "Minimum-sink speed, adjusted for the bank",
+          "Speed to fly for the expected sink"
+        ],
+        "answer": "Minimum-sink speed, adjusted for the bank",
+        "why": "In lift, the slowest descent gives the best climb, so minimum sink is used. Bank raises that speed, so the circling speed is slightly above the wings-level minimum sink. Between thermals, speed to fly is used."
+      },
+      {
+        "q": "A glider is already circling in a thermal when another glider joins. Which way does the joining glider turn?",
+        "choices": [
+          "In whichever direction gives the best climb",
+          "In the opposite direction from the glider already circling",
+          "In the same direction as the glider already circling"
+        ],
+        "answer": "In the same direction as the glider already circling",
+        "why": "Gliders circling in the same direction can see each other and keep separation. A glider turning the opposite way meets the others head-on."
+      },
+      {
+        "q": "The climb varies around the circle. How is the thermal centered?",
+        "choices": [
+          "By holding a fixed 30-degree bank and waiting",
+          "By tightening the turn whenever the climb weakens",
+          "By shifting the circle toward the strongest lift, and changing the bank to match the size of the core"
+        ],
+        "answer": "By shifting the circle toward the strongest lift, and changing the bank to match the size of the core",
+        "why": "A thermal's strongest lift is rarely at the center of the first circle. Shifting the circle toward the surges and adjusting the bank to the core keeps the glider in the best lift."
+      },
+      {
+        "q": "The glider falls out of the thermal on the downwind side. How is it re-entered?",
+        "choices": [
+          "Return toward the thermal, which has drifted downwind, and search on the downwind side",
+          "Continue downwind until lift is found again",
+          "Turn upwind and search behind the original position"
+        ],
+        "answer": "Return toward the thermal, which has drifted downwind, and search on the downwind side",
+        "why": "Wind carries a thermal downwind as it rises. After falling out on the downwind side, the glider returns toward where the thermal has drifted."
+      },
+      {
+        "q": "What prevents climbing in a thermal until the glider can no longer glide to a landing?",
+        "choices": [
+          "Climbing only in weak thermals",
+          "Setting a floor altitude and leaving the thermal while still able to reach a landing field",
+          "Staying within sight of the airport at all times"
+        ],
+        "answer": "Setting a floor altitude and leaving the thermal while still able to reach a landing field",
+        "why": "A strong climb can tempt a pilot to stay with it. Setting a minimum altitude before entering, and leaving while a landing field is still within reach, keeps a landing option open."
+      },
+      {
+        "q": "Why is the traffic scan continued while circling?",
+        "choices": [
+          "Because other gliders may join the same thermal, and attention to the variometer can hide them",
+          "Because the variometer needs checking against the horizon",
+          "Because circling gliders always have the right-of-way"
+        ],
+        "answer": "Because other gliders may join the same thermal, and attention to the variometer can hide them",
+        "why": "Thermals attract other gliders. Scanning between glances at the variometer, and calling out traffic, keeps other aircraft in sight."
+      }
+    ],
+    "x-b-soaring-ridge-and-slope-soaring": [
+      {
+        "q": "Which way does a glider turn when it meets other traffic near a ridge?",
+        "choices": [
+          "Toward the ridge, to stay in the lift",
+          "In whichever direction is shorter",
+          "Away from the ridge, yielding early"
+        ],
+        "answer": "Away from the ridge, yielding early",
+        "why": "Turning toward the ridge brings the glider closer to terrain. Turning away keeps clearance from the slope, and yielding early avoids a last-moment maneuver."
+      },
+      {
+        "q": "Why is flying on the downwind side of a ridge, below the crest, dangerous?",
+        "choices": [
+          "The lee side has sink and turbulent rotor air; the glider exits to the safe windward side",
+          "The lift is strongest there",
+          "The wind is calm there"
+        ],
+        "answer": "The lee side has sink and turbulent rotor air; the glider exits to the safe windward side",
+        "why": "Air flowing over a ridge sinks and tumbles on the downwind side. A glider below the crest on the lee side can be caught in sink and turbulence, so it leaves for the windward side."
+      },
+      {
+        "q": "Why is approaching a ridge at about 90 degrees, or from the downwind side, a common fatal pattern?",
+        "choices": [
+          "It gives the best view of the ridge",
+          "It can leave too little room or energy to turn away from the terrain",
+          "It is required for crossing a ridge"
+        ],
+        "answer": "It can leave too little room or energy to turn away from the terrain",
+        "why": "Approaching straight at the ridge, or from the lee side, leaves little space to turn. A turn toward the terrain at that point can lead to a collision, so the approach is planned with room to turn away."
+      },
+      {
+        "q": "What is decided before entering ridge lift?",
+        "choices": [
+          "The maximum height to climb",
+          "Which radio frequency to use",
+          "An escape altitude and a landing field, since the lift may stop"
+        ],
+        "answer": "An escape altitude and a landing field, since the lift may stop",
+        "why": "Ridge lift depends on the wind and can weaken. Deciding beforehand on an escape altitude and a landing field keeps the glider within glide of a landing area."
+      },
+      {
+        "q": "What speed is carried near a ridge in turbulence?",
+        "choices": [
+          "A margin above minimum sink, with awareness of maneuvering speed",
+          "Minimum sink, to climb faster",
+          "The maximum speed, to cross quickly"
+        ],
+        "answer": "A margin above minimum sink, with awareness of maneuvering speed",
+        "why": "Turbulence and gusts can slow the glider or increase the load. Carrying extra speed gives a margin above the stall, and staying within maneuvering speed protects the structure."
+      },
+      {
+        "q": "How is a ridge crossed?",
+        "choices": [
+          "At the crest height, to use the lift",
+          "With enough height and speed to clear the crest and the turbulence above it",
+          "From the lee side, climbing into the lift"
+        ],
+        "answer": "With enough height and speed to clear the crest and the turbulence above it",
+        "why": "Air over the crest can be turbulent and sinking on the far side. Crossing with height and speed keeps the glider clear of the terrain and able to fly through the disturbed air."
+      },
+      {
+        "q": "What produces the lift used in ridge soaring?",
+        "choices": [
+          "Heated ground on the sunny side of the ridge",
+          "Wind deflected upward by the slope facing the wind",
+          "Air sinking on the lee side"
+        ],
+        "answer": "Wind deflected upward by the slope facing the wind",
+        "why": "When wind meets a slope, it is forced upward along the windward face. That rising air is the lift used for ridge and slope soaring, and it weakens when the wind drops or changes direction."
+      }
+    ],
+    "x-c-soaring-wave-soaring": [
+      {
+        "q": "Where does the smooth lift of a mountain wave form?",
+        "choices": [
+          "In the rising part of the wave, often marked by smooth lens-shaped lenticular clouds",
+          "Inside the rotor, below the wave",
+          "Only on the windward slope of the mountain"
+        ],
+        "answer": "In the rising part of the wave, often marked by smooth lens-shaped lenticular clouds",
+        "why": "A mountain wave forms downwind of a ridge when stable air flows over it. The rising part of the wave gives smooth lift, and lenticular clouds often mark it."
+      },
+      {
+        "q": "What is the rotor, and how is it recognized?",
+        "choices": [
+          "The smooth part of the wave above the lenticular clouds",
+          "The windward slope of the mountain",
+          "Turbulent, rolling air below and downwind of the wave crest, often marked by ragged rotor clouds"
+        ],
+        "answer": "Turbulent, rolling air below and downwind of the wave crest, often marked by ragged rotor clouds",
+        "why": "Rotor is the turbulent circulation beneath the wave. It can cause large, sudden changes in airspeed and attitude, and ragged rotor clouds often show where it is."
+      },
+      {
+        "q": "The glider enters rotor turbulence. How is it flown?",
+        "choices": [
+          "By holding attitude and speed, and leaving toward a safe area",
+          "By chasing the airspeed with large control movements",
+          "By slowing to minimum sink"
+        ],
+        "answer": "By holding attitude and speed, and leaving toward a safe area",
+        "why": "In strong turbulence, chasing the airspeed with large control inputs can overstress the glider. Holding attitude and speed, and flying out toward smoother, safe air, keeps the glider under control."
+      },
+      {
+        "q": "Why is the airspace checked before a wave climb?",
+        "choices": [
+          "Because wave lift is only allowed below 5,000 feet",
+          "Because a wave climb can reach airspace that needs an ATC clearance, so the clearance is planned before climbing",
+          "Because the radio does not work at wave altitudes"
+        ],
+        "answer": "Because a wave climb can reach airspace that needs an ATC clearance, so the clearance is planned before climbing",
+        "why": "Wave climbs can carry a glider into controlled or restricted airspace. Planning the clearance with ATC before the climb avoids entering airspace without authorization."
+      },
+      {
+        "q": "Why is an oxygen plan needed for wave flight?",
+        "choices": [
+          "Because oxygen improves climb performance",
+          "Because the engine needs oxygen at altitude",
+          "Because wave climbs reach altitudes where oxygen is required, so altitude limits are set unless oxygen equipment and training are available"
+        ],
+        "answer": "Because wave climbs reach altitudes where oxygen is required, so altitude limits are set unless oxygen equipment and training are available",
+        "why": "At high altitude the air has less oxygen, which affects judgment and performance. Without oxygen equipment and training, a firm maximum altitude is set. Supplemental oxygen requirements are in 14 CFR §91.211."
+      },
+      {
+        "q": "What prevents a late descent from a wave climb?",
+        "choices": [
+          "Setting a turnaround time and altitude before the climb",
+          "Descending only when lift stops",
+          "Climbing until the oxygen runs out"
+        ],
+        "answer": "Setting a turnaround time and altitude before the climb",
+        "why": "A strong climb can encourage staying longer than planned. Deciding the turnaround time and altitude in advance leaves time and daylight to descend and land."
+      },
+      {
+        "q": "Which conditions favor mountain waves?",
+        "choices": [
+          "Light, shifting winds and unstable air",
+          "Strong wind blowing across a ridge, with stable air above",
+          "Calm air with strong surface heating"
+        ],
+        "answer": "Strong wind blowing across a ridge, with stable air above",
+        "why": "Waves form when wind of sufficient strength blows roughly perpendicular to a ridge and the air is stable, so the disturbed air oscillates downwind instead of mixing out."
+      }
+    ],
+    "xi-a-performance-maneuvers-steep-turns": [
+      {
+        "q": "What is the load factor in a level 45-degree banked turn?",
+        "choices": [
+          "About 1.0 g",
+          "About 2.0 g",
+          "About 1.4 g"
+        ],
+        "answer": "About 1.4 g",
+        "why": "In a level turn the load factor is 1 divided by the cosine of the bank angle. At 45 degrees that is about 1.4 g."
+      },
+      {
+        "q": "By about how much does stall speed increase in a level 45-degree turn?",
+        "choices": [
+          "About 19 percent",
+          "About 40 percent",
+          "About 5 percent"
+        ],
+        "answer": "About 19 percent",
+        "why": "Stall speed rises with the square root of the load factor. At about 1.4 g, the square root is about 1.19, so the stall speed is about 19 percent higher than in level flight."
+      },
+      {
+        "q": "What bank is flown in a steep turn, and within what tolerance?",
+        "choices": [
+          "60 degrees, plus or minus 10 degrees",
+          "45 degrees, plus or minus 5 degrees",
+          "30 degrees, plus or minus 5 degrees"
+        ],
+        "answer": "45 degrees, plus or minus 5 degrees",
+        "why": "Both the Private and Commercial standards use 45 degrees of bank, held within 5 degrees. The Private standard is airspeed within 10 knots and recovery within 10 degrees of the desired heading; the Commercial standard is a 720-degree turn with airspeed within 5 knots and rollout on the entry heading within 10 degrees."
+      },
+      {
+        "q": "Why is back-pressure added as the bank increases?",
+        "choices": [
+          "To hold the nose up and keep the airspeed from bleeding off as the load increases",
+          "To increase the bank",
+          "To slow the glider to minimum sink"
+        ],
+        "answer": "To hold the nose up and keep the airspeed from bleeding off as the load increases",
+        "why": "As bank increases, the wings must produce more lift. Back-pressure increases the angle of attack to provide it and keeps the nose from dropping, which would let the speed build."
+      },
+      {
+        "q": "The airspeed starts rising quickly during a steep turn. What is the first correction?",
+        "choices": [
+          "Pull back harder to stop the descent",
+          "Open the dive brakes fully",
+          "Reduce the bank, then adjust the pitch"
+        ],
+        "answer": "Reduce the bank, then adjust the pitch",
+        "why": "A rising airspeed with steep bank is the start of a spiral. Pulling back while banked tightens the spiral and increases the load. Reducing the bank first, then adjusting pitch, brings the glider back under control."
+      },
+      {
+        "q": "Why does the bank tend to steepen in a steep turn?",
+        "choices": [
+          "The outer wing travels faster and produces more lift, which is the overbanking tendency",
+          "The inner wing produces more lift",
+          "The rudder pushes the bank steeper"
+        ],
+        "answer": "The outer wing travels faster and produces more lift, which is the overbanking tendency",
+        "why": "In a turn, the wing on the outside of the turn moves faster than the inner wing and produces more lift, so the bank tends to increase. Holding the bank against that tendency keeps it steady."
+      },
+      {
+        "q": "What is the 2-33 maneuvering speed?",
+        "choices": [
+          "98 mph",
+          "65 mph",
+          "45 mph"
+        ],
+        "answer": "65 mph",
+        "why": "The 2-33 maneuvering speed, Va, is 65 mph. Full or abrupt control deflection above that speed can overstress the glider. Verify the value in this ship's flight manual."
+      },
+      {
+        "q": "The bank wanders between about 35 and 60 degrees. What steadies it?",
+        "choices": [
+          "Watching the airspeed indicator",
+          "Increasing back-pressure",
+          "Choosing the wing-to-horizon picture for 45 degrees and holding it"
+        ],
+        "answer": "Choosing the wing-to-horizon picture for 45 degrees and holding it",
+        "why": "Bank is judged by the relationship of the wing or glareshield to the horizon. Fixing that picture for 45 degrees and holding it keeps the bank within tolerance."
+      }
+    ],
+    "xi-b-performance-maneuvers-recovery-from-a-spiral-dive": [
+      {
+        "q": "What indicates that a steep turn has become a spiral dive?",
+        "choices": [
+          "High bank, rapidly increasing airspeed, a high sink rate, and increasing load",
+          "Low airspeed, buffet, and a nose drop",
+          "A steady airspeed and a constant bank"
+        ],
+        "answer": "High bank, rapidly increasing airspeed, a high sink rate, and increasing load",
+        "why": "In a spiral dive the glider is descending in a steep bank while the speed builds quickly and the load increases. A stall or spin, by contrast, happens at low airspeed."
+      },
+      {
+        "q": "What is the first control action in recovering from a spiral dive?",
+        "choices": [
+          "Pull back firmly to raise the nose",
+          "Reduce the bank with coordinated aileron and rudder",
+          "Open the dive brakes fully while pulling back"
+        ],
+        "answer": "Reduce the bank with coordinated aileron and rudder",
+        "why": "Pulling back while the glider is banked tightens the spiral and increases the load. Leveling the wings first removes the bank, and then the dive can be eased out."
+      },
+      {
+        "q": "After the wings are nearer level, how is the dive eased out?",
+        "choices": [
+          "With an abrupt pull to stop the descent quickly",
+          "By pushing forward to gain speed",
+          "With smooth back-pressure, avoiding an abrupt pull-up"
+        ],
+        "answer": "With smooth back-pressure, avoiding an abrupt pull-up",
+        "why": "An abrupt pull-up at high speed can overstress the glider or cause an accelerated stall. Smooth back-pressure raises the nose within the speed and load limits, and the glider returns to a stable glide."
+      },
+      {
+        "q": "Why should recovery from a spiral dive not be delayed?",
+        "choices": [
+          "Because speed and load build quickly, and the 2-33 has limits on both",
+          "Because the glider will recover by itself",
+          "Because the dive brakes must be opened first"
+        ],
+        "answer": "Because speed and load build quickly, and the 2-33 has limits on both",
+        "why": "A spiral can reach dangerous speed and load in a short time. The 2-33 never-exceed speed is 98 mph, maneuvering speed is 65 mph, and the limit load is +4.67 g, so recovery begins as soon as the spiral is recognized."
+      },
+      {
+        "q": "How is a spiral dive distinguished from a spin?",
+        "choices": [
+          "By the direction of rotation",
+          "By the airspeed: a spiral has high and rising airspeed, while a spin happens at low airspeed",
+          "By the bank angle alone"
+        ],
+        "answer": "By the airspeed: a spiral has high and rising airspeed, while a spin happens at low airspeed",
+        "why": "A spin is a stalled condition at low airspeed. A spiral dive is unstalled, with high and increasing airspeed. The recovery for each is different, so the airspeed is checked."
+      },
+      {
+        "q": "What commonly leads into a spiral dive?",
+        "choices": [
+          "Flying too slowly in a thermal",
+          "Opening the dive brakes in a glide",
+          "A steep turn that goes wrong, disorientation, or pulling back with the elevator while banked"
+        ],
+        "answer": "A steep turn that goes wrong, disorientation, or pulling back with the elevator while banked",
+        "why": "A steep turn in which the nose drops and the pilot pulls back while still banked tightens into a spiral. Disorientation can hide the developing bank until the speed has built."
+      }
+    ],
+    "xii-a-slow-flight-maneuvering-at-minimum-control-airspeed": [
+      {
+        "q": "What is minimum controllable airspeed?",
+        "choices": [
+          "The speed at which any further increase in angle of attack, or change in configuration or load, would cause a stall",
+          "The speed for best glide",
+          "The slowest speed at which the glider can be towed"
+        ],
+        "answer": "The speed at which any further increase in angle of attack, or change in configuration or load, would cause a stall",
+        "why": "Minimum controllable airspeed is flown just above the stall, where the controls are still effective but a further increase in angle of attack would stall the wing. It shows how the glider behaves near the stall."
+      },
+      {
+        "q": "At minimum controllable airspeed, the right wing drops. What is the first control to raise it?",
+        "choices": [
+          "Right aileron",
+          "Left rudder, with the ailerons kept neutral or used cautiously",
+          "Left aileron, applied fully"
+        ],
+        "answer": "Left rudder, with the ailerons kept neutral or used cautiously",
+        "why": "Near the stall, lowering an aileron increases the angle of attack of that wing and can stall it further. Rudder yaws the glider so the dropped wing speeds up, which raises it without adding angle of attack."
+      },
+      {
+        "q": "What are the Private tolerances for maneuvering at minimum controllable airspeed?",
+        "choices": [
+          "Heading within 5 degrees straight, and bank within 5 degrees in turns",
+          "Heading within 10 degrees straight, and bank within 5 degrees in turns",
+          "Heading within 10 degrees straight, and bank within 10 degrees in turns"
+        ],
+        "answer": "Heading within 10 degrees straight, and bank within 10 degrees in turns",
+        "why": "The Private standard is heading within 10 degrees in straight flight and bank within 10 degrees in turns. The Commercial standard keeps heading within 10 degrees and tightens bank to within 5 degrees in turns."
+      },
+      {
+        "q": "Why is more speed added in turbulence or as the bank increases?",
+        "choices": [
+          "Because turbulence and bank increase the load and the stall speed, reducing the margin",
+          "Because the airspeed indicator reads low in turns",
+          "Because the controls become too sensitive at low speed"
+        ],
+        "answer": "Because turbulence and bank increase the load and the stall speed, reducing the margin",
+        "why": "Bank and gusts raise the load on the wings, which raises the stall speed. Adding speed keeps the margin above the stall."
+      },
+      {
+        "q": "The glider stalls during minimum controllable airspeed practice. What is done?",
+        "choices": [
+          "Hold the attitude until the stall recovers",
+          "Apply aileron toward the low wing",
+          "Lower the nose slightly, reduce the bank, and reset the maneuver"
+        ],
+        "answer": "Lower the nose slightly, reduce the bank, and reset the maneuver",
+        "why": "A stall means the angle of attack is too high. Lowering the nose reduces it, reducing the bank lowers the load, and the maneuver can then be set up again."
+      },
+      {
+        "q": "On the 2-33 flown dual, where does minimum controllable airspeed sit relative to the stall?",
+        "choices": [
+          "Just above the buffet, which begins around 39 to 42 mph, with the stall near 38 mph with the brakes closed",
+          "At about 50 mph, the best glide speed",
+          "Below the stall speed"
+        ],
+        "answer": "Just above the buffet, which begins around 39 to 42 mph, with the stall near 38 mph with the brakes closed",
+        "why": "The dual 2-33 stalls near 38 mph with the brakes closed, and buffet begins around 39 to 42 mph. Minimum controllable airspeed is flown just above the buffet, with a margin that keeps the glider controllable. Verify the speeds in this ship's flight manual."
+      },
+      {
+        "q": "How are the controls handled at minimum controllable airspeed?",
+        "choices": [
+          "With firm, large movements to overcome the sluggish response",
+          "With smooth, light pressures, using the trim",
+          "With rudder only"
+        ],
+        "answer": "With smooth, light pressures, using the trim",
+        "why": "Controls are less effective at low speed, but large movements can stall the wing or start a yaw. Smooth, light pressures and trim keep the glider steady."
+      }
+    ],
+    "xii-b-stalls-recognition-and-recovery": [
+      {
+        "q": "At what minimum height must stall recovery be completed?",
+        "choices": [
+          "500 feet AGL",
+          "1,000 feet AGL",
+          "1,500 feet AGL"
+        ],
+        "answer": "1,500 feet AGL",
+        "why": "Both the Private and Commercial standards require the stall recovery to be completed no lower than 1,500 feet AGL, which leaves room to recover."
+      },
+      {
+        "q": "When does the Commercial standard call for recovery from a stall?",
+        "choices": [
+          "Promptly at the first buffet or the first rapid decay of control effectiveness",
+          "After the nose has dropped fully",
+          "After the airspeed reaches minimum"
+        ],
+        "answer": "Promptly at the first buffet or the first rapid decay of control effectiveness",
+        "why": "The Commercial standard is to recover promptly at the first indication of the stall. The Private standard calls for recovery at the stall. For teaching primary students, early recovery at the first indication is the best practice."
+      },
+      {
+        "q": "What bank is used for turning stalls in the Commercial standard?",
+        "choices": [
+          "30 degrees, plus or minus 5 degrees",
+          "15 degrees, plus or minus 5 degrees",
+          "45 degrees, plus or minus 10 degrees"
+        ],
+        "answer": "15 degrees, plus or minus 5 degrees",
+        "why": "The Commercial standard uses 15 degrees of bank within 5 degrees. The Private standard uses turning stalls up to 15 degrees of bank within 10 degrees."
+      },
+      {
+        "q": "A wing drops at the stall. What is the recovery?",
+        "choices": [
+          "Apply aileron toward the dropped wing, then lower the nose",
+          "Hold the stick back until the wing rises",
+          "Reduce the angle of attack, use rudder to stop the yaw, then level the wings"
+        ],
+        "answer": "Reduce the angle of attack, use rudder to stop the yaw, then level the wings",
+        "why": "A dropped wing is stalled. Reducing the angle of attack unstalls it, and rudder stops the yaw toward it. Aileron toward the dropped wing can stall it further, so the wings are leveled after the wing is flying again."
+      },
+      {
+        "q": "What causes a secondary stall during recovery?",
+        "choices": [
+          "Raising the nose abruptly before flying speed has returned",
+          "Lowering the nose too far",
+          "Using too much rudder"
+        ],
+        "answer": "Raising the nose abruptly before flying speed has returned",
+        "why": "If the nose is raised sharply while the glider is still slow, the angle of attack increases again and the wing stalls a second time. Flying speed is regained smoothly before the nose is raised."
+      },
+      {
+        "q": "Why must a stall entry be coordinated?",
+        "choices": [
+          "Because coordination keeps the airspeed steady",
+          "Because an uncoordinated stall can develop into a spin",
+          "Because the stall speed is higher when coordinated"
+        ],
+        "answer": "Because an uncoordinated stall can develop into a spin",
+        "why": "A skidding or slipping stall makes one wing stall before the other, and the glider can yaw and roll into a spin. Keeping the yaw string centered and avoiding bottom rudder reduces that risk, which matters in the traffic pattern."
+      },
+      {
+        "q": "How do open dive brakes affect the 2-33 stall speed?",
+        "choices": [
+          "They lower the stall speed",
+          "They have no effect on the stall speed",
+          "They raise the stall speed; the dual stall speed with brakes open is about 40 mph"
+        ],
+        "answer": "They raise the stall speed; the dual stall speed with brakes open is about 40 mph",
+        "why": "Open dive brakes disturb the airflow over the wing, so the wing stalls at a higher speed. The dual stall speed with brakes open is about 40 mph. Verify the speeds in this ship's flight manual."
+      },
+      {
+        "q": "Which factors change the stall speed?",
+        "choices": [
+          "Weight, center of gravity, load factor, dive brakes, and bank",
+          "Only the airspeed",
+          "Only the wind direction"
+        ],
+        "answer": "Weight, center of gravity, load factor, dive brakes, and bank",
+        "why": "A heavier glider, a forward center of gravity, higher load factor, open dive brakes, and bank all raise the speed at which the wing reaches the stalling angle of attack."
+      }
+    ],
+    "xii-c-spins-entry-recognition-and-recovery": [
+      {
+        "q": "Is the Schweizer 2-33 approved for spins?",
+        "choices": [
+          "No; spins are prohibited in utility category gliders",
+          "Yes; in the utility category, aerobatic maneuvers except spins are prohibited, so spins are an approved maneuver, subject to the flight manual",
+          "Only spins to the left are approved"
+        ],
+        "answer": "Yes; in the utility category, aerobatic maneuvers except spins are prohibited, so spins are an approved maneuver, subject to the flight manual",
+        "why": "The 2-33 is certificated in the utility category, where aerobatic maneuvers except spins are prohibited. That means spins are an approved maneuver. The recovery and limitations in the flight manual for that serial number still apply, and approval is confirmed before any spin."
+      },
+      {
+        "q": "What must be checked before demonstrating a spin in any glider?",
+        "choices": [
+          "That the type certificate data sheet and flight manual approve spins for that glider",
+          "That the glider is below maximum weight",
+          "That the wind is calm"
+        ],
+        "answer": "That the type certificate data sheet and flight manual approve spins for that glider",
+        "why": "Not every glider is approved for spins. Demonstrating a spin in a glider that is not approved is outside its limitations, so the approval is confirmed first."
+      },
+      {
+        "q": "What combination produces a spin?",
+        "choices": [
+          "High airspeed and steep bank",
+          "A stall combined with yaw, so that one wing is more deeply stalled than the other",
+          "A coordinated turn at low speed"
+        ],
+        "answer": "A stall combined with yaw, so that one wing is more deeply stalled than the other",
+        "why": "A spin begins when the wing stalls while the glider is yawing. The wing that drops is more deeply stalled, and the glider autorotates downward. Keeping the glider coordinated near the stall prevents the yaw."
+      },
+      {
+        "q": "What is the typical recovery sequence taught for a spin?",
+        "choices": [
+          "Aileron against the spin, stick back, then opposite rudder",
+          "Full rudder in the direction of the spin, then pull back",
+          "Ailerons neutral, full opposite rudder, stick forward to break the stall, neutralize the rudder when rotation stops, then a smooth pull-out"
+        ],
+        "answer": "Ailerons neutral, full opposite rudder, stick forward to break the stall, neutralize the rudder when rotation stops, then a smooth pull-out",
+        "why": "Neutral ailerons avoid deepening the stall of the inner wing. Opposite rudder stops the rotation, and moving the stick forward reduces the angle of attack so the wing flies again. The rudder is centered when rotation stops, and the pull-out is smooth and within the speed limits. The flight manual recovery for the glider is confirmed."
+      },
+      {
+        "q": "Why are the ailerons kept neutral during a spin recovery?",
+        "choices": [
+          "Because aileron deflection can increase the angle of attack of the stalled wing and delay recovery",
+          "Because the ailerons are ineffective in a spin",
+          "Because aileron input stops the rotation"
+        ],
+        "answer": "Because aileron deflection can increase the angle of attack of the stalled wing and delay recovery",
+        "why": "In a spin both wings are stalled. Deflecting an aileron changes the angle of attack and can make the stalled condition worse, so the ailerons stay neutral until the glider has recovered."
+      },
+      {
+        "q": "During a rotating descent, the airspeed is high and rising. What does that indicate?",
+        "choices": [
+          "A spin, and the spin recovery is used",
+          "A spiral dive, and the spiral recovery is used",
+          "A normal steep turn"
+        ],
+        "answer": "A spiral dive, and the spiral recovery is used",
+        "why": "A spin occurs at low airspeed because the wing is stalled. High and rising airspeed means the wing is flying and the glider is in a spiral, which is recovered by leveling the wings and easing out of the dive."
+      },
+      {
+        "q": "Why is the pull-out from a spin dive kept smooth?",
+        "choices": [
+          "Because a smooth pull-out looks better",
+          "Because the rudder is still deflected",
+          "Because an abrupt pull-out at high speed can overstress the glider or cause a secondary stall"
+        ],
+        "answer": "Because an abrupt pull-out at high speed can overstress the glider or cause a secondary stall",
+        "why": "After the spin stops, the glider is diving and gaining speed. A smooth pull-out keeps the load and speed within limits and avoids stalling the wing again."
+      },
+      {
+        "q": "What may an evaluator accept instead of a spin flight demonstration on the CFI glider practical test?",
+        "choices": [
+          "A logbook record attesting instructional competency in spin entries, spins, and recoveries, certified by the instructing CFI",
+          "A written statement from the applicant",
+          "A video of a spin"
+        ],
+        "answer": "A logbook record attesting instructional competency in spin entries, spins, and recoveries, certified by the instructing CFI",
+        "why": "The CFI glider practical test standard allows the evaluator to accept, instead of the flight task, a logbook record of instructional spin competency certified by the CFI who gave the instruction."
+      }
+    ]
+  }
+}

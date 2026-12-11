@@ -1,0 +1,557 @@
+{
+  "note": "Lesson quiz questions, part 1: Area VII ground lessons and aerotow. Each question has three choices, the answer text, and an instructional explanation shown as the card's Details.",
+  "lessons": {
+    "vii-assembly": [
+      {
+        "q": "Assembly is interrupted when a helper calls you away. What should happen when you return?",
+        "choices": [
+          "Go back to the last completed checklist item, verify it, and continue from there",
+          "Continue from the next step, since the completed steps were already checked",
+          "Finish the assembly and rely on the preflight inspection to catch anything missed"
+        ],
+        "answer": "Go back to the last completed checklist item, verify it, and continue from there",
+        "why": "An interruption breaks the sequence, and a step may have been left half done, such as a pin not yet safetied. Returning to the last confirmed item restores the checklist as the record of what is actually complete. A preflight inspection is done after assembly and is not a substitute for confirming the assembly steps."
+      },
+      {
+        "q": "A wing attach bolt will not slide in by hand. What does that usually mean, and what should you do?",
+        "choices": [
+          "The bolt is slightly tight, so drive it in gently with a soft mallet",
+          "The wing or fitting is misaligned; remove the bolt, realign, and inspect the spar and fittings if it still will not fit",
+          "The bolt needs grease, so lubricate it and push harder"
+        ],
+        "answer": "The wing or fitting is misaligned; remove the bolt, realign, and inspect the spar and fittings if it still will not fit",
+        "why": "Attach bolts and pins are fitted by hand. Forcing or hammering a bolt can damage the spar bore or the fitting, and the real problem, misalignment, stays uncorrected. If the bolt still will not go in after realignment, the spar and fittings need inspection before flight."
+      },
+      {
+        "q": "During the positive control check, your helper holds the right aileron and it moves freely when you move the stick. What does that tell you?",
+        "choices": [
+          "The aileron is properly connected, because free movement shows it is not binding",
+          "The control cables are loose, which is normal until the glider is rigged",
+          "The aileron pushrod is not connected to the control; find and correct the connection, then repeat the full check"
+        ],
+        "answer": "The aileron pushrod is not connected to the control; find and correct the connection, then repeat the full check",
+        "why": "In a positive control check, a helper holds each surface while the pilot moves the cockpit control. A surface that moves freely, or moves the wrong way, means its linkage is not connected or is connected incorrectly. The glider is not flown until the connection is corrected and the full check is repeated on every surface."
+      },
+      {
+        "q": "When is the critical assembly checklist (CAC) required?",
+        "choices": [
+          "Only after the glider has been trailered",
+          "Only when the assembly was done without the GFM present",
+          "Whenever the manufacturer provides one; it is followed by the positive control check"
+        ],
+        "answer": "Whenever the manufacturer provides one; it is followed by the positive control check",
+        "why": "A critical assembly checklist supplied by the manufacturer is part of the assembly procedure and must be completed. The positive control check comes after it and confirms that each control surface actually moves with its cockpit control, which a visual checklist alone cannot prove."
+      },
+      {
+        "q": "After assembling the 2-33, the left wing is attached with which hardware?",
+        "choices": [
+          "A 7/16 inch bolt in the front fitting and a 3/8 inch bolt in the rear fitting, each safetied with a number 2 commercial safety pin, then the strut",
+          "A 3/8 inch bolt in the front fitting and a 7/16 inch bolt in the rear fitting, each held with a cotter pin, then the strut",
+          "Two identical 7/16 inch bolts, each held by the strut fitting, with no separate safety pins"
+        ],
+        "answer": "A 7/16 inch bolt in the front fitting and a 3/8 inch bolt in the rear fitting, each safetied with a number 2 commercial safety pin, then the strut",
+        "why": "The 2-33 manual calls for the larger bolt in the front fitting and the smaller one in the rear fitting of the left wing, each safetied with a number 2 commercial safety pin, before the strut is attached to the wing. Verify the procedure in this ship's GFM."
+      },
+      {
+        "q": "When the right wing of the 2-33 is installed, what must happen with the dive brakes?",
+        "choices": [
+          "The dive brakes stay open so the torque tubes can be inspected",
+          "The dive-brake torque tubes must mesh, with the dive brakes closed on both wings",
+          "The dive-brake push tube is connected before the wing is lifted into place"
+        ],
+        "answer": "The dive-brake torque tubes must mesh, with the dive brakes closed on both wings",
+        "why": "As the right wing goes on, its dive-brake torque tube must mesh with the drive from the left wing, and both sides stay closed so the tubes line up. Afterward the fuselage dive-brake push tube is connected to the left-wing bellcrank with the dive-brake handle unlocked so the bellcrank lines up."
+      },
+      {
+        "q": "Why are hardware and tools laid out in a known place and inventoried after assembly?",
+        "choices": [
+          "So a missing safety pin or leftover tool is noticed before anything loose can jam a flight control",
+          "So the assembly can be done faster by picking up parts in order",
+          "So the inventory can replace the inspection of the attach points"
+        ],
+        "answer": "So a missing safety pin or leftover tool is noticed before anything loose can jam a flight control",
+        "why": "A tool or spare pin left inside a wing root or under the seat can move in flight and jam a control. Counting hardware and tools against the layout shows what is missing from an attach point and what is left over, and anything left over is removed before panels are closed."
+      },
+      {
+        "q": "Which documents must be confirmed on board during assembly?",
+        "choices": [
+          "The pilot's logbook, medical certificate, and photo identification",
+          "The airworthiness certificate displayed, the registration, the required placards, and the GFM/POH",
+          "The tow pilot's certificate, the club membership card, and the weather briefing"
+        ],
+        "answer": "The airworthiness certificate displayed, the registration, the required placards, and the GFM/POH",
+        "why": "The required aircraft documents are checked during assembly, before the preflight inspection: the airworthiness certificate displayed in the aircraft, the registration, the required placards, and the flight manual. The pilot's personal documents are a separate preflight item."
+      },
+      {
+        "q": "Tape on the wing roots, control gaps, and turtle deck is poorly stuck down. Why does that matter?",
+        "choices": [
+          "Loose tape mainly affects appearance and can be fixed after the flight",
+          "Tape is only needed in rain, so loose tape can be ignored on a dry day",
+          "Loose tape can disturb airflow or jam a control, so it is reapplied smoothly and securely or left off if the manual does not call for it"
+        ],
+        "answer": "Loose tape can disturb airflow or jam a control, so it is reapplied smoothly and securely or left off if the manual does not call for it",
+        "why": "Tape seals gaps so air flows smoothly over the joints. A loose edge can lift in flight and change the airflow, or work into a control gap and restrict movement. Tape that the manual does not require is better left off than applied loosely."
+      }
+    ],
+    "vii-ground-handling": [
+      {
+        "q": "You have moved the glider to the line and need to leave it for a moment in a gusty wind. How is it parked?",
+        "choices": [
+          "Facing into the wind, spoilers/dive brakes open so the wheel brake holds it, upwind wing lowered, canopy latched",
+          "Tail into the wind, spoilers closed, both wings level, and tied down at the wingtips",
+          "Across the wind with the spoilers closed and a chock in front of the wheel"
+        ],
+        "answer": "Facing into the wind, spoilers/dive brakes open so the wheel brake holds it, upwind wing lowered, canopy latched",
+        "why": "Facing the wind reduces the chance that a gust lifts a wing. On these gliders, including the 2-33, the spoilers actuate the wheel brake at the end of their travel, so opening them fully holds the glider; open spoilers also reduce the lift the wing can produce. Lowering the upwind wing keeps a gust from getting under it."
+      },
+      {
+        "q": "What do the spoilers do when the glider is parked?",
+        "choices": [
+          "They add weight to the wings so the glider sits more firmly",
+          "Opened fully, they actuate the wheel brake and reduce the lifting force on the wing",
+          "They lock the ailerons so the controls cannot move in the wind"
+        ],
+        "answer": "Opened fully, they actuate the wheel brake and reduce the lifting force on the wing",
+        "why": "At the end of spoiler/dive-brake travel the wheel brake is applied, so fully open spoilers hold the glider through the wheel brake. Spoilers also spoil lift, so an open wing produces less lifting force if a gust strikes it."
+      },
+      {
+        "q": "Where do you push when moving the glider by hand?",
+        "choices": [
+          "On the trailing edge of the wing, which is easiest to reach",
+          "On the ailerons, because they are close to the wingtip",
+          "On strong points the manual allows, such as wing roots or strut fittings, never on control surfaces or the trailing edge"
+        ],
+        "answer": "On strong points the manual allows, such as wing roots or strut fittings, never on control surfaces or the trailing edge",
+        "why": "Control surfaces, gap seals, and the trailing edge are light structures that bend or crack under hand loads. The manual identifies strong points meant to carry pushing loads, and the student should be able to point them out before moving the glider."
+      },
+      {
+        "q": "When towing the glider with a vehicle, how long should the tow line be?",
+        "choices": [
+          "Longer than half the wingspan, so the glider cannot swing into the vehicle if a wingtip stops",
+          "Shorter than half the wingspan, so the driver can see the glider closely",
+          "Exactly the length of the fuselage, so the glider follows the vehicle's track"
+        ],
+        "answer": "Longer than half the wingspan, so the glider cannot swing into the vehicle if a wingtip stops",
+        "why": "If a wingtip catches or is stopped, the glider swings around that tip. A line longer than half the wingspan keeps the swinging nose from reaching the vehicle. Slack is taken up slowly, towing is no faster than a brisk walk, and at least one wing walker is used while the driver watches the wing walker for signals."
+      },
+      {
+        "q": "Why is the canopy closed and latched while the glider is moved?",
+        "choices": [
+          "An open canopy improves visibility for the person moving the glider",
+          "Wind or prop wash can slam an open canopy and damage the frame or glazing",
+          "The canopy latch locks the controls, which is needed while moving"
+        ],
+        "answer": "Wind or prop wash can slam an open canopy and damage the frame or glazing",
+        "why": "An open canopy acts like a sail. A gust or prop wash can slam it shut or open, cracking the glazing or bending the frame. Latching it before moving prevents that damage, even over a short distance."
+      },
+      {
+        "q": "The glider must be moved in a strong wind. Who is needed?",
+        "choices": [
+          "One person pushing quickly before the wind increases",
+          "Two people at the tail, with the wings left free",
+          "Two or more helpers on the wingtips and a pilot at the controls; in a high wind the glider is moved backward by hand"
+        ],
+        "answer": "Two or more helpers on the wingtips and a pilot at the controls; in a high wind the glider is moved backward by hand",
+        "why": "A light glider can be lifted or turned by a strong wind. Helpers on the wingtips hold the wings, and a pilot at the controls holds them appropriately for the wind and uses the spoilers as needed. Moving backward by hand keeps the wind from getting under the tail or wing."
+      },
+      {
+        "q": "Before moving the glider with helpers, what is briefed?",
+        "choices": [
+          "The route, obstacles, helper positions, and the signals for stop, slow, turn, and raising or lowering a wing",
+          "Only the destination, since experienced helpers know the rest",
+          "The launch schedule, so the crew knows how fast to move"
+        ],
+        "answer": "The route, obstacles, helper positions, and the signals for stop, slow, turn, and raising or lowering a wing",
+        "why": "One person leads and gives commands. Briefing the route, the obstacles, who stands where, and the signals gives everyone the same plan, so a helper can stop the move immediately if a wingtip or the tail could strike anything."
+      },
+      {
+        "q": "How does the empty 2-33 sit compared with one that has a pilot in the seat?",
+        "choices": [
+          "Empty it sits nose-down; with a pilot it sits tail-down",
+          "Empty it sits tail-down; with a pilot in the seat it sits nose-down",
+          "It sits level either way because of the nose wheel"
+        ],
+        "answer": "Empty it sits tail-down; with a pilot in the seat it sits nose-down",
+        "why": "The pilot's weight forward of the main wheel changes the balance. Knowing which end rests on the ground tells the crew where to stand and where the tail or nose will move when someone climbs in or out. Verify the ground-handling notes in this ship's GFM."
+      },
+      {
+        "q": "Gusts are expected and the glider will be left on the line. What extra precaution applies?",
+        "choices": [
+          "Park across the wind so neither wing is upwind",
+          "Keep a wing runner or wingtip holder with the glider until it is parked facing the wind with the spoilers open",
+          "Leave a helper in the cockpit with the spoilers closed"
+        ],
+        "answer": "Keep a wing runner or wingtip holder with the glider until it is parked facing the wind with the spoilers open",
+        "why": "A gust can lift or roll a light glider before anyone returns. A wing runner or wingtip holder stays with the glider, or returns before the wind can move it, and the glider is never left free to roll or with the upwind wing able to rise."
+      }
+    ],
+    "vii-cockpit-resource-management": [
+      {
+        "q": "The front-seat pilot weighs less than the 2-33 Flight Limits placard minimum. What is required before launch?",
+        "choices": [
+          "Seat ballast is added, or removable ballast is installed and secured as the placard requires",
+          "Nothing, because a thick cushion makes up the difference",
+          "The rear seat is left empty so the glider stays light"
+        ],
+        "answer": "Seat ballast is added, or removable ballast is installed and secured as the placard requires",
+        "why": "The placard gives the minimum and maximum pilot weights that keep the center of gravity within limits. A pilot below the minimum needs ballast sized from the pilot's actual weight, not a guess. Verify placard weights and ballast for this ship in its GFM."
+      },
+      {
+        "q": "On the 2-33, how is removable nose ballast held in place?",
+        "choices": [
+          "With a strap buckled to the seat frame",
+          "It rests in a tray under the front seat",
+          "It is a steel bar held by a snap-in pin, and it has its own placard"
+        ],
+        "answer": "It is a steel bar held by a snap-in pin, and it has its own placard",
+        "why": "Removable ballast is an installation, not cargo. The snap-in pin keeps the steel bar from shifting, and the placard that matches the ballast installed is the one used for limits. A missing pin leaves the ballast unsecured."
+      },
+      {
+        "q": "A nylon parachute is carried for emergency use. How recently must it have been packed?",
+        "choices": [
+          "Within the preceding 60 days, by any certificated mechanic",
+          "Within the preceding 180 days, by a certificated and appropriately rated rigger",
+          "Within the preceding 12 months, by the pilot who will wear it"
+        ],
+        "answer": "Within the preceding 180 days, by a certificated and appropriately rated rigger",
+        "why": "Under 14 CFR §91.307, a parachute made of nylon or a similar synthetic fiber must have been packed within the preceding 180 days by a certificated and appropriately rated rigger; the interval is 60 days if any part is silk or another natural fiber. A parachute past its date is replaced with one packed within the interval."
+      },
+      {
+        "q": "What is the bailout sequence briefed with a parachute?",
+        "choices": [
+          "Release the belts, pull the ripcord, then jettison the canopy",
+          "Pull the ripcord, release the belts, then jettison the canopy",
+          "Jettison the canopy, release the belts, clear the glider, then pull the ripcord"
+        ],
+        "answer": "Jettison the canopy, release the belts, clear the glider, then pull the ripcord",
+        "why": "The canopy must be gone before the occupants can leave. The belts hold the pilot in while the canopy is jettisoned, then are released so the pilot can clear the glider; the ripcord is pulled after clearing so the canopy does not open into the glider."
+      },
+      {
+        "q": "Who briefs each occupant on fastening and unfastening the belt and shoulder harness?",
+        "choices": [
+          "The pilot in command, who also ensures each person is notified to fasten them (14 CFR §91.107)",
+          "The ground crew, after the canopy is closed",
+          "The passenger, who reads the placard before boarding"
+        ],
+        "answer": "The pilot in command, who also ensures each person is notified to fasten them (14 CFR §91.107)",
+        "why": "Under §91.107 the pilot in command briefs each person on how to fasten and unfasten the belt and, if installed, the shoulder harness, and ensures each person is notified to fasten them. Each occupant uses an approved seat with the belt and harness secured during surface movement, takeoff, and landing."
+      },
+      {
+        "q": "When and how are the seat, cushions, and rudder pedals adjusted?",
+        "choices": [
+          "In flight, once the glider is off tow",
+          "On the ground before launch, so full rudder and control travel can be reached and the pedal adjustment is locked",
+          "Only when the pilot cannot see the instruments"
+        ],
+        "answer": "On the ground before launch, so full rudder and control travel can be reached and the pedal adjustment is locked",
+        "why": "Full control travel, a view of the instruments, and a view outside all depend on seating position. Adjusting on the ground avoids reaching for controls during launch, and locking the pedal adjustment keeps the pedals from moving under load."
+      },
+      {
+        "q": "Why is a seat cushion treated as part of weight and balance?",
+        "choices": [
+          "Cushions are light enough that they do not affect balance",
+          "A cushion replaces the need for ballast",
+          "A cushion is payload at its seat; it changes the seating position and the weight and balance"
+        ],
+        "answer": "A cushion is payload at its seat; it changes the seating position and the weight and balance",
+        "why": "A cushion that raises or moves the pilot changes where the pilot's weight acts, and the cushion itself adds weight at that seat. A parachute is also payload. Counting these items keeps the glider within its limits."
+      },
+      {
+        "q": "A water bottle and a chart are left loose on the rear seat. What can happen?",
+        "choices": [
+          "They can shift in turbulence, low-G flight, or a hard landing and jam the stick, pedals, release, or dive-brake handle",
+          "They stay on the seat because the rear seat is away from the controls",
+          "They only matter if the glider flies aerobatics"
+        ],
+        "answer": "They can shift in turbulence, low-G flight, or a hard landing and jam the stick, pedals, release, or dive-brake handle",
+        "why": "Loose items move when the load changes. An object that reaches a control can block it at a critical moment. Every item in both seats is stowed or secured before launch, and the rear seat is checked as well as the front."
+      },
+      {
+        "q": "How is the canopy latch checked before launch?",
+        "choices": [
+          "By feel only, since a latched canopy feels firm",
+          "Visually and by the checklist callout, and the glider is not launched until the latch is secure",
+          "After takeoff, once the airflow presses the canopy closed"
+        ],
+        "answer": "Visually and by the checklist callout, and the glider is not launched until the latch is secure",
+        "why": "A latch that feels closed may not be fully engaged. Looking at the latch and confirming it with the checklist callout catches that. The pilot should also know how the canopy opens and how it is jettisoned."
+      }
+    ],
+    "vii-emergency-equipment-survival-gear": [
+      {
+        "q": "What are the essentials a survival kit must provide?",
+        "choices": [
+          "Reliable food and water, and the means to keep a safe body temperature in extreme cold or heat",
+          "A spare radio battery and a tow rope",
+          "Tools for repairing the glider in the field"
+        ],
+        "answer": "Reliable food and water, and the means to keep a safe body temperature in extreme cold or heat",
+        "why": "Survival depends first on hydration, energy, and body temperature. The kit is built on a written survival-gear checklist around those essentials, then matched to the season, the length of the flight, and the terrain."
+      },
+      {
+        "q": "In a glider that carries water ballast, when may ballast water be drunk in a survival situation?",
+        "choices": [
+          "Never, because ballast water is not drinking water",
+          "Only after it has been boiled for at least ten minutes",
+          "If it is accessible and free of contaminants such as antifreeze"
+        ],
+        "answer": "If it is accessible and free of contaminants such as antifreeze",
+        "why": "Ballast water can be an emergency water source when survival requires it, provided the pilot can reach it and it has not been treated with anything harmful, such as antifreeze. The 2-33 carries no water ballast, so it is not a source in that glider."
+      },
+      {
+        "q": "Which statement about an emergency locator transmitter in a glider is accurate?",
+        "choices": [
+          "An ELT is not required equipment in a glider under 14 CFR §91.207, which applies to airplanes, but carrying a locator is good practice away from the field",
+          "An ELT is required in every glider flown more than 25 miles from its base",
+          "An ELT is required in a glider whenever a parachute is carried"
+        ],
+        "answer": "An ELT is not required equipment in a glider under 14 CFR §91.207, which applies to airplanes, but carrying a locator is good practice away from the field",
+        "why": "Section 91.207 applies to airplanes. A 406 MHz ELT or personal locator beacon sends a digital identity, and position when GPS is available, through the search-and-rescue system, which helps a crew find a pilot who lands away from the field."
+      },
+      {
+        "q": "What must be done with a personal locator beacon before relying on it?",
+        "choices": [
+          "It must be tested by activating it for one minute before each flight",
+          "It must be registered, and the registration and contact information kept current",
+          "It must be stored in the baggage compartment away from the pilot"
+        ],
+        "answer": "It must be registered, and the registration and contact information kept current",
+        "why": "A beacon's digital identity is matched to its registration so rescuers know who is in trouble and whom to contact. An unregistered beacon, or one with outdated contacts, delays that identification."
+      },
+      {
+        "q": "You land in a field and your phone has no signal. Which frequency can an aviation transceiver use to call for help?",
+        "choices": [
+          "118.0 MHz, the ground control frequency",
+          "122.8 MHz only, since it is the only glider frequency",
+          "121.5 MHz, the towplane frequency, the glider-to-glider frequency, or another frequency that gets a response"
+        ],
+        "answer": "121.5 MHz, the towplane frequency, the glider-to-glider frequency, or another frequency that gets a response",
+        "why": "121.5 MHz is the emergency frequency monitored by many aircraft. Calls on the towplane or glider-to-glider frequencies may also reach someone who can relay for help, so the pilot tries the frequency most likely to get a response."
+      },
+      {
+        "q": "Which daytime signals can attract attention after an off-airport landing?",
+        "choices": [
+          "A signal mirror, smoke, or a spread parachute canopy",
+          "A flashlight pointed at the sky",
+          "The glider's navigation lights"
+        ],
+        "answer": "A signal mirror, smoke, or a spread parachute canopy",
+        "why": "By day, reflected light, smoke, and a large bright surface such as a parachute canopy are visible from a distance. A flashlight or beacon works better at night, and a whistle carries farther than shouting, although all sound signals have limited range."
+      },
+      {
+        "q": "How should the survival kit be stowed?",
+        "choices": [
+          "Loose behind the seat, so it can be pulled out quickly",
+          "Secured so it cannot shift in turbulence, low-G flight, or a hard landing, injure an occupant, or jam a control, yet reachable after landing",
+          "Under the instrument panel, where it is easy to see"
+        ],
+        "answer": "Secured so it cannot shift in turbulence, low-G flight, or a hard landing, injure an occupant, or jam a control, yet reachable after landing",
+        "why": "Survival gear is heavy and moves when the load changes. Securing it protects the occupants and the controls, and placing it where it can be reached after an off-airport landing keeps it useful when it is needed."
+      },
+      {
+        "q": "What helps you report the location of an off-airport landing?",
+        "choices": [
+          "The compass heading flown before landing",
+          "The tow release altitude",
+          "A sectional chart and GPS coordinates"
+        ],
+        "answer": "A sectional chart and GPS coordinates",
+        "why": "A retrieve crew needs to find the field. A sectional chart shows roads, towns, and landmarks, and GPS coordinates give an exact position to report, which is more reliable than familiar landmarks alone."
+      },
+      {
+        "q": "Why is a hat, layers, walking shoes, and a space blanket packed even on a warm day?",
+        "choices": [
+          "The wait after an off-airport landing may be long, and desert terrain can be very hot by day and very cold at night",
+          "They are needed only for winter flights",
+          "They replace the need to dress for the cockpit"
+        ],
+        "answer": "The wait after an off-airport landing may be long, and desert terrain can be very hot by day and very cold at night",
+        "why": "Clothing suited to the cockpit may not protect a pilot waiting outdoors for hours. Layers can be added or removed to regulate temperature, sunglasses protect the eyes, and a parachute canopy can serve as a layer against cold or sun."
+      }
+    ],
+    "vii-visual-signals": [
+      {
+        "q": "On aerotow, the towplane rocks its wings. What does that signal mean?",
+        "choices": [
+          "Increase tow airspeed",
+          "Glider, release immediately",
+          "Check that the dive brakes are closed"
+        ],
+        "answer": "Glider, release immediately",
+        "why": "The towplane rocks its wings to tell the glider to release at once. The glider pilot releases immediately and follows the briefed plan. The signal is distinct from the glider's own wing-rocking, which asks the towplane to increase speed."
+      },
+      {
+        "q": "The towplane fans its rudder while you are on tow. What should you do?",
+        "choices": [
+          "Check that the dive brakes are closed and locked; this means something is wrong with the glider",
+          "Release immediately and fly the briefed plan",
+          "Rock the wings to acknowledge and continue the tow"
+        ],
+        "answer": "Check that the dive brakes are closed and locked; this means something is wrong with the glider",
+        "why": "A rudder fanned by the towplane tells the glider pilot that something on the glider needs attention, commonly open dive brakes. The response is to check the dive brakes and the glider's configuration; releasing is not automatic just because the signal is seen."
+      },
+      {
+        "q": "How does the glider ask the towplane to turn left?",
+        "choices": [
+          "The glider pulls the towplane's tail to the left",
+          "The glider yaws repeatedly",
+          "The glider pulls the towplane's tail to the right, at or above 1,000 feet AGL"
+        ],
+        "answer": "The glider pulls the towplane's tail to the right, at or above 1,000 feet AGL",
+        "why": "Moving out to one side pulls the towplane's tail the opposite way, so pulling the tail right asks for a left turn, and pulling it left asks for a right turn. These signals are used only at or above 1,000 feet AGL because a large offset can interfere with towplane control."
+      },
+      {
+        "q": "Which in-flight signals ask the towplane to change speed?",
+        "choices": [
+          "Rocking the wings repeatedly asks for more speed; yawing repeatedly asks for less, at or above 1,000 feet AGL",
+          "Yawing repeatedly asks for more speed; rocking the wings repeatedly asks for less",
+          "Raising the nose asks for more speed; lowering it asks for less"
+        ],
+        "answer": "Rocking the wings repeatedly asks for more speed; yawing repeatedly asks for less, at or above 1,000 feet AGL",
+        "why": "Repeated wing rocking signals the towplane to increase speed, and repeated yawing signals it to decrease speed. Like the turn signals, these are used at or above 1,000 feet AGL."
+      },
+      {
+        "q": "During the prelaunch signals, how is \"begin takeoff\" given?",
+        "choices": [
+          "Arm moved slowly back and forth through an arc",
+          "Arm makes rapid circles, after the pilot signals ready",
+          "Arms straight out and held steady"
+        ],
+        "answer": "Arm makes rapid circles, after the pilot signals ready",
+        "why": "Rapid circles signal begin takeoff, and they come only after the pilot has signaled ready by raising the wingtip to level. A slow arc means take up slack, and arms held straight out mean hold."
+      },
+      {
+        "q": "What does a wing resting on the ground tell the launch crew?",
+        "choices": [
+          "The pilot is ready and wants the wing leveled",
+          "The towline should be released now",
+          "The glider is not ready"
+        ],
+        "answer": "The glider is not ready",
+        "why": "A wing on the ground shows the glider is not ready to launch. The wing runner waits for the pilot's ready signal before raising the wingtip to level, so the launch does not start early."
+      },
+      {
+        "q": "Which signal tells the crew to release or cut the towline now?",
+        "choices": [
+          "Arm drawn across the throat",
+          "Arms waved overhead",
+          "Arm pointed at the tow hook"
+        ],
+        "answer": "Arm drawn across the throat",
+        "why": "Drawing the arm across the throat is the signal to release or cut the towline now. Waving the arms means stop the operation immediately."
+      },
+      {
+        "q": "A signal during the launch is not understood. What happens next?",
+        "choices": [
+          "The crew continues and sorts it out after takeoff",
+          "The launch stops, the signal is repeated, and it continues only when acknowledged",
+          "The pilot uses the radio to replace the signal"
+        ],
+        "answer": "The launch stops, the signal is repeated, and it continues only when acknowledged",
+        "why": "Signals must be large, distinct, and acknowledged. Continuing after a missed signal leaves the crew with different ideas of what happens next, so the launch stops until the repeated signal is understood. Radio calls supplement signals near the ground and do not replace them."
+      },
+      {
+        "q": "Why does a ground launch use flags or paddles as well as arm signals?",
+        "choices": [
+          "Flags are required by regulation at every glider field",
+          "Arm signals cannot be seen by the glider pilot",
+          "The winch or tow vehicle may be far from the glider"
+        ],
+        "answer": "The winch or tow vehicle may be far from the glider",
+        "why": "A winch or tow car can be a long way from the launch point, where small arm movements are hard to see. Flags or paddles make the signals visible at that distance. Local ground-launch procedure is followed."
+      }
+    ],
+    "vii-radio-atc-light-signals": [
+      {
+        "q": "You are on final at a towered field, the radio has failed, and the tower shines a steady red light. What does it mean?",
+        "choices": [
+          "Give way to other aircraft and continue circling",
+          "Cleared to land",
+          "Airport unsafe, do not land"
+        ],
+        "answer": "Give way to other aircraft and continue circling",
+        "why": "In flight, a steady red light means give way to other aircraft and continue circling. A flashing red light in flight means the airport is unsafe and not to land, and a steady green in flight means cleared to land."
+      },
+      {
+        "q": "On the ground at a towered airport, what does a flashing green light mean?",
+        "choices": [
+          "Cleared for takeoff",
+          "Cleared to taxi",
+          "Return to the starting point on the airport"
+        ],
+        "answer": "Cleared to taxi",
+        "why": "On the ground, flashing green means cleared to taxi, while steady green means cleared for takeoff. In flight, flashing green means return for landing, followed by steady green at the proper time."
+      },
+      {
+        "q": "What does a flashing white light from the tower mean?",
+        "choices": [
+          "In flight, return for landing",
+          "On the ground, taxi clear of the runway in use",
+          "On the ground, return to the starting point on the airport; in flight it is not used"
+        ],
+        "answer": "On the ground, return to the starting point on the airport; in flight it is not used",
+        "why": "Flashing white applies on the ground and directs the aircraft to return to its starting point on the airport. It has no meaning in flight."
+      },
+      {
+        "q": "What does an alternating red and green light signal mean?",
+        "choices": [
+          "Exercise extreme caution, on the ground and in flight",
+          "Cleared to land after the next aircraft",
+          "Stop and wait for a radio call"
+        ],
+        "answer": "Exercise extreme caution, on the ground and in flight",
+        "why": "Alternating red and green is a general warning to exercise extreme caution, whether the aircraft is on the ground or in flight."
+      },
+      {
+        "q": "How does a pilot acknowledge a light signal in daylight?",
+        "choices": [
+          "By keying the microphone twice",
+          "By moving the ailerons or rudder",
+          "By flashing the landing light"
+        ],
+        "answer": "By moving the ailerons or rudder",
+        "why": "Moving the ailerons or rudder shows the tower that the signal was seen. A glider that has already landed acknowledges by moving the controls; it does not taxi."
+      },
+      {
+        "q": "What should a position call on the radio include?",
+        "choices": [
+          "Only the aircraft identification and the runway",
+          "The full weather report and the intended landing time",
+          "Who you are calling, who you are, where you are, and what you intend, including the word \"glider\""
+        ],
+        "answer": "Who you are calling, who you are, where you are, and what you intend, including the word \"glider\"",
+        "why": "A complete call lets everyone on the frequency know who is speaking, where, and what will happen next. The word \"glider\" tells other pilots the aircraft category. The airport name is used at the start and, at a non-towered field, at the end."
+      },
+      {
+        "q": "How does a distress call begin, and on what frequency?",
+        "choices": [
+          "MAYDAY on 121.5 MHz, the emergency frequency; an urgency call begins with PAN-PAN",
+          "PAN-PAN on 121.5 MHz; an urgency call begins with MAYDAY",
+          "MAYDAY on the CTAF; an urgency call begins with SECURITE"
+        ],
+        "answer": "MAYDAY on 121.5 MHz, the emergency frequency; an urgency call begins with PAN-PAN",
+        "why": "MAYDAY marks distress and PAN-PAN marks urgency. Either call gives the aircraft identification, position, nature of the emergency, and intentions, normally on 121.5 MHz."
+      },
+      {
+        "q": "At a non-towered airport, which frequency is monitored for traffic calls?",
+        "choices": [
+          "The ground control frequency",
+          "The CTAF, the common traffic advisory frequency",
+          "121.5 MHz"
+        ],
+        "answer": "The CTAF, the common traffic advisory frequency",
+        "why": "At a non-towered airport pilots monitor and announce on the CTAF. Pattern calls are made early so the pilot can then concentrate on flying, and they announce the pattern direction and the runway."
+      },
+      {
+        "q": "A pilot transmits without listening to the frequency first. What can result?",
+        "choices": [
+          "The call is recorded automatically by the tower",
+          "Nothing, because the radio filters overlapping calls",
+          "The call can cut off another pilot's transmission, so listen first and transmit when the frequency is clear"
+        ],
+        "answer": "The call can cut off another pilot's transmission, so listen first and transmit when the frequency is clear",
+        "why": "Only one transmission at a time is heard on a frequency. Listening first avoids blocking another call, such as a traffic or emergency call. Calls are kept short, and the pilot keeps looking outside while communicating."
+      }
+    ]
+  }
+}

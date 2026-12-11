@@ -3,7 +3,7 @@
  * Loaded as a classic script (window.FlfDeepLinks) and imported by Node tests.
  */
 (function (root) {
-  const TRACK_IDS = ['commercial', 'common', 'aircraft_233', 'foi', 'cfi_g', 'private', 'private_ground'];
+  const TRACK_IDS = ['commercial', 'common', 'aircraft_233', 'foi', 'cfi_g', 'private', 'private_ground', 'lessons'];
   const TRACK_ALIASES = {
     commercial: 'commercial',
     common: 'common',
@@ -20,7 +20,9 @@
     private: 'private',
     private_ground: 'private_ground',
     'private-ground': 'private_ground',
-    ground: 'private_ground'
+    ground: 'private_ground',
+    lessons: 'lessons',
+    lesson: 'lessons'
   };
   const TRACK_SLUG = {
     commercial: 'commercial',
@@ -29,7 +31,8 @@
     foi: 'foi',
     cfi_g: 'cfi-g',
     private: 'private',
-    private_ground: 'ground'
+    private_ground: 'ground',
+    lessons: 'lessons'
   };
   const MODES = ['due', 'new', 'all', 'weak', 'difficult', 'missed'];
   const SORTS = ['schedule', 'number'];
@@ -171,7 +174,9 @@
       classId: '',
       classLive: false,
       leagueUser: '',
-      unknownCourse: false
+      unknownCourse: false,
+      lessonQuizId: '',
+      lessonQuizOrigin: ''
     };
   }
 
@@ -268,6 +273,17 @@
         const fromQuery = resolveTrack(q.get('course') || q.get('track'));
         if (fromQuery) route.track = fromQuery;
       }
+      if (route.track === 'lessons') {
+        const lesson = String(q.get('lesson') || '').trim();
+        if (lesson) {
+          route.lessonQuizId = lesson;
+          route.lessonQuizOrigin = 'study';
+          route.topic = 'lesson_' + lesson;
+          if (!q.get('filter') && !q.get('mode') && !(parts[2] && MODES.includes(parts[2]))) {
+            route.mode = 'all';
+          }
+        }
+      }
       return route;
     }
 
@@ -275,6 +291,15 @@
       const route = emptyRoute('lessons');
       route.lessonId = parts[1] || '';
       route.lessonFilter = String(q.get('q') || '').trim();
+      if (parts[2] === 'quiz') {
+        route.lessonQuizId = route.lessonId;
+        route.lessonQuizOrigin = 'lesson';
+        route.view = 'study';
+        route.track = 'lessons';
+        route.topic = route.lessonId ? 'lesson_' + route.lessonId : '';
+        route.mode = 'all';
+        return route;
+      }
       route.section = hashSection || querySection || resolveSection(parts[2] || '');
       if (parts[2] && !resolveSection(parts[2])) {
         route.fallback = true;
@@ -356,10 +381,11 @@
     const q = new URLSearchParams();
     if (route.mode && route.mode !== 'due') q.set('filter', route.mode);
     if (route.sort && route.sort !== 'schedule') q.set('order', route.sort);
-    if (route.topic) q.set('topic', route.topic);
+    if (route.topic && !(route.lessonQuizId && route.lessonQuizOrigin === 'study')) q.set('topic', route.topic);
     if (route.limit && Number(route.limit) !== 20) q.set('limit', String(route.limit));
     if (route.grades && route.grades.length) q.set('grades', route.grades.join(','));
     if (cardInQuery && route.cardId) q.set('card', route.cardId);
+    if (route.lessonQuizId && route.lessonQuizOrigin === 'study') q.set('lesson', route.lessonQuizId);
     const s = q.toString();
     return s ? '?' + s : '';
   }
@@ -368,7 +394,15 @@
     const r = route || emptyRoute('home');
     const view = r.view || 'home';
     if (view === 'home') return '/';
+    if (view === 'study' && r.lessonQuizId && r.lessonQuizOrigin === 'lesson') {
+      return '/lessons/' + encodeURIComponent(r.lessonQuizId) + '/quiz';
+    }
     if (view === 'study') {
+      if (r.lessonQuizId && r.lessonQuizOrigin === 'study') {
+        const copy = { ...r, lessonQuizOrigin: 'study', cardId: '' };
+        const slug = TRACK_SLUG.lessons;
+        return '/study/' + slug + studyParams(copy);
+      }
       if (r.cardId) {
         let path = '/cards/' + encodeURIComponent(r.cardId);
         if (r.panel === 'figure') path += '/figure';

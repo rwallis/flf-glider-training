@@ -7,6 +7,7 @@ import {
   isValidUserKey
 } from './lessonProgress.js';
 import { getLessonPlan, listLessonPlanSummaries } from './lessonPlans.js';
+import { loadLessonQuizContent } from './lessonQuizzes.js';
 import {
   nextProgress,
   parseImportPayload,
@@ -89,6 +90,20 @@ export function registerGliderApi(app, { store, config }) {
       })
     );
   }
+
+  app.get('/api/lesson-quizzes', async (_req, res) => {
+    try {
+      const content = await loadLessonQuizContent();
+      res.json({
+        track: content.track.id,
+        lessons: content.catalog,
+        lesson_count: content.lessonCount,
+        question_count: content.questionCount
+      });
+    } catch (error) {
+      res.status(500).json({ error: error.message || String(error) });
+    }
+  });
 
   app.get('/api/lesson-plans', async (_req, res) => {
     try {
@@ -399,7 +414,10 @@ export function registerGliderApi(app, { store, config }) {
       deck = deck.filter((c) => want.has(String(c.progress?.last_result || '').toLowerCase()));
     }
 
-    if (sort === 'number') {
+    if (String(trackId || '') === 'lessons' && topicId) {
+      // A single lesson quiz stays in question order.
+      deck.sort((a, b) => String(a.id || '').localeCompare(String(b.id || '')));
+    } else if (sort === 'number') {
       // Admin QA: walk the bank in source/question-number order.
       deck.sort((a, b) => {
         const an = cardQuestionNumber(a);

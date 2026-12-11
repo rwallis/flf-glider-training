@@ -11,6 +11,7 @@ import {
   normalizeCardDetails,
   normalizeCardFigure
 } from './seed.js';
+import { loadLessonQuizContent } from './lessonQuizzes.js';
 
 const ACTIVITY_TZ = 'America/Chicago';
 
@@ -2622,6 +2623,23 @@ export async function createStore(db) {
   for (const card of seed.cards || []) {
     if (byId.has(card.id)) card.details = byId.get(card.id);
     if (figureById.has(card.id)) card.figure = figureById.get(card.id);
+  }
+  try {
+    const quizzes = await loadLessonQuizContent();
+    seed.tracks = seed.tracks || [];
+    seed.topics = seed.topics || [];
+    seed.cards = seed.cards || [];
+    if (!seed.tracks.some((track) => track.id === quizzes.track.id)) seed.tracks.push(quizzes.track);
+    const topicIdsNow = new Set(seed.topics.map((topic) => topic.id));
+    for (const topic of quizzes.topics) {
+      if (!topicIdsNow.has(topic.id)) seed.topics.push(topic);
+    }
+    const cardIdsNow = new Set(seed.cards.map((card) => card.id));
+    for (const card of quizzes.cards) {
+      if (!cardIdsNow.has(card.id)) seed.cards.push({ ...card });
+    }
+  } catch (error) {
+    console.warn('[glider-training] lesson quizzes not loaded:', error?.message || error);
   }
   console.warn('[glider-training] using in-memory seed store (no DATABASE_URL)');
   return createMemoryStore(seed);

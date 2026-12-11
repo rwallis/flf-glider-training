@@ -1178,6 +1178,9 @@
       text-align: center;
       line-height: 1.15;
     }
+    .lesson-row-wrap { display: flex; align-items: stretch; gap: 6px; }
+    .lesson-row-wrap .lesson-row { flex: 1 1 auto; }
+    .lesson-row-quiz { flex: 0 0 auto; align-self: center; padding: 8px 10px; }
     .lesson-row .lesson-title {
       flex: 1 1 auto;
       font-weight: 700;
@@ -1189,6 +1192,91 @@
       gap: 8px;
       align-items: center;
       margin-bottom: 10px;
+    }
+    .lesson-quiz-btn {
+      background: #7C3AED;
+      color: #fff;
+      border: 0;
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-weight: 800;
+      font-size: 0.85rem;
+    }
+    .lessons-menu {
+      position: relative;
+      display: inline-flex;
+    }
+    .lessons-menu-panel {
+      position: absolute;
+      z-index: 30;
+      top: calc(100% + 6px);
+      left: 0;
+      width: min(360px, calc(100vw - 32px));
+      max-height: min(420px, 70vh);
+      overflow: auto;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      box-shadow: 0 10px 28px rgba(15, 40, 60, 0.16);
+      padding: 8px;
+    }
+    .lessons-menu-panel input {
+      width: 100%;
+      margin: 0 0 8px;
+      padding: 8px 10px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      font: inherit;
+    }
+    .lessons-menu-group {
+      margin: 6px 4px 4px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .lessons-menu-item {
+      display: block;
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      color: inherit;
+      border: 0;
+      border-radius: 10px;
+      padding: 8px 8px;
+      font-weight: 700;
+      font-size: 0.84rem;
+      white-space: normal;
+    }
+    .lessons-menu-item:hover, .lessons-menu-item:focus { background: #F3EEFF; }
+    .lessons-menu-item .code { color: #7C3AED; margin-right: 6px; }
+    .lesson-quiz-feedback {
+      margin: 10px 0 4px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: #F6F1FF;
+      border: 1px solid #E4D7FF;
+      font-size: 0.9rem;
+      line-height: 1.4;
+    }
+    .lesson-quiz-banner {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin: 0 0 10px;
+    }
+    @media (max-width: 640px) {
+      .lessons-menu { display: flex; width: 100%; }
+      .lessons-menu-panel {
+        position: static;
+        width: 100%;
+        max-height: 50vh;
+        margin-top: 6px;
+        box-shadow: none;
+      }
+      .lessons-menu { flex-direction: column; align-items: stretch; }
     }
     .lesson-affirm {
       background: #E8F2F8;
@@ -2438,6 +2526,13 @@
         figureOpen: false,
         figureRotation: 0,
         calcOpen: false,
+        lessonQuizId: '',
+        lessonQuizOrigin: '',
+        lessonQuizTitle: '',
+        lessonQuizResults: {},
+        lessonsMenuOpen: false,
+        lessonsMenuQuery: '',
+        lessonQuizCatalog: null,
         calc: {
           display: '0',
           acc: null,
@@ -2939,7 +3034,8 @@
         commercial: 'Commercial',
         cfi_g: 'CFI-G',
         foi: 'FOI',
-        aircraft_233: '2-33'
+        aircraft_233: '2-33',
+        lessons: 'Lessons'
       })[id] || id;
     }
 
@@ -2951,7 +3047,8 @@
         cfi_g: '#CE82FF',
         foi: '#2F7D32',
         private: '#FF4B4B',
-        private_ground: '#0D9488'
+        private_ground: '#0D9488',
+        lessons: '#7C3AED'
       })[id] || '#2B8FCC';
     }
 
@@ -2981,7 +3078,7 @@
         }
       }
       for (const t of tracks || []) {
-        if (!VOCAB_COURSE_IDS.includes(t.id)) ordered.push(t);
+        if (!VOCAB_COURSE_IDS.includes(t.id) && t.id !== 'lessons') ordered.push(t);
       }
       return ordered;
     }
@@ -3563,6 +3660,7 @@
       return `
         <div class="lesson-toolbar">
           <button type="button" class="secondary" data-lesson-back>← All lessons</button>
+          <button type="button" class="lesson-quiz-btn" data-lesson-quiz="${escapeHtml(lesson.id)}">Quiz</button>
           <button type="button" class="secondary copy-link-btn" data-copy-link>Copy link</button>
         </div>
         <p class="hint" style="margin:0 0 4px">${lesson.display_code ? `Area ${escapeHtml(lesson.area)} · ${escapeHtml(lesson.display_code)}` : `Area ${escapeHtml(lesson.area)} Task ${escapeHtml(lesson.task)}`} · ${escapeHtml(lesson.area_title || '')}</p>
@@ -3721,12 +3819,15 @@
                         ? '<span class="lesson-aged-flag">Aged</span>'
                         : '';
                     return `
+                    <div class="lesson-row-wrap">
                     <button type="button" class="lesson-row ${lessonStatusClass(status)}${aged ? ' is-aged' : ''}" data-lesson-open="${escapeHtml(l.id)}">
                       <span class="lesson-check" aria-hidden="true">${lessonCheckMarkup(status)}</span>
                       <span class="lesson-code">${escapeHtml(l.area)}.${escapeHtml(l.display_code || l.task)}</span>
                       <span class="lesson-title">${escapeHtml(l.title)}</span>
                       ${statusExtra}
-                    </button>`;
+                    </button>
+                    <button type="button" class="lesson-quiz-btn lesson-row-quiz" data-lesson-quiz="${escapeHtml(l.id)}" aria-label="Quiz for ${escapeHtml(l.title)}">Quiz</button>
+                    </div>`;
                   })
                   .join('')}
               </div>
@@ -4029,6 +4130,10 @@
       // Keep graded cards in the session list so Back can return to them.
       if (!state.study.doneIds) state.study.doneIds = new Set();
       state.study.doneIds.add(card.id);
+      if (state.study.lessonQuizId) {
+        if (!state.study.lessonQuizResults) state.study.lessonQuizResults = {};
+        state.study.lessonQuizResults[card.id] = Boolean(correct);
+      }
       state.study.revealed = false;
       state.study.quizChoice = null;
       state.study.editing = false;
@@ -4760,6 +4865,96 @@
       return String(card.topic_id).replace(/^[^_]+_/, '').replace(/_/g, ' ');
     }
 
+    function lessonQuizScoreText() {
+      const results = state.study.lessonQuizResults || {};
+      const ids = (state.study.cards || []).map((card) => card.id);
+      const answered = ids.filter((id) => results[id] != null).length;
+      const right = ids.filter((id) => results[id] === true).length;
+      return `${right} of ${answered || ids.length} answered correctly` + (answered ? ` (${right} of ${ids.length} questions)` : '');
+    }
+
+    function renderLessonsMenu() {
+      const open = Boolean(state.study.lessonsMenuOpen);
+      const query = String(state.study.lessonsMenuQuery || '').trim().toLowerCase();
+      const catalog = state.study.lessonQuizCatalog || [];
+      const active = state.study.track === 'lessons';
+      const groups = [];
+      const byArea = new Map();
+      for (const lesson of catalog) {
+        const hay = `${lesson.code || ''} ${lesson.title || ''} ${lesson.area || ''} ${lesson.area_title || ''}`.toLowerCase();
+        if (query && !hay.includes(query)) continue;
+        const key = String(lesson.area || '');
+        if (!byArea.has(key)) {
+          const group = { area: key, title: lesson.area_title || '', items: [] };
+          byArea.set(key, group);
+          groups.push(group);
+        }
+        byArea.get(key).items.push(lesson);
+      }
+      const body = groups.map((group) => `
+        <div class="lessons-menu-group">Area ${escapeHtml(group.area)}${group.title ? ' · ' + escapeHtml(group.title) : ''}</div>
+        ${group.items.map((lesson) => `
+          <button type="button" class="lessons-menu-item" data-lesson-quiz-study="${escapeHtml(lesson.id)}">
+            <span class="code">${escapeHtml(lesson.code || '')}</span>${escapeHtml(lesson.title || lesson.id)}
+          </button>
+        `).join('')}
+      `).join('') || `<p class="hint" style="margin:6px">${catalog.length ? 'No lessons match that search.' : 'Loading lessons…'}</p>`;
+      return `
+        <div class="lessons-menu">
+          <button type="button" class="chip ${active ? 'active' : ''}" data-lessons-menu aria-expanded="${open ? 'true' : 'false'}" aria-haspopup="listbox">Lessons ▾</button>
+          ${open ? `
+            <div class="lessons-menu-panel" role="listbox" aria-label="Lesson quizzes">
+              <input type="search" id="lessonsMenuSearch" placeholder="Search lessons" value="${escapeHtml(state.study.lessonsMenuQuery || '')}" />
+              ${body}
+            </div>
+          ` : ''}
+        </div>`;
+    }
+
+    async function ensureLessonQuizCatalog() {
+      if (state.study.lessonQuizCatalog) return state.study.lessonQuizCatalog;
+      try {
+        const data = await api('/api/lesson-quizzes');
+        state.study.lessonQuizCatalog = data.lessons || [];
+      } catch {
+        state.study.lessonQuizCatalog = [];
+      }
+      return state.study.lessonQuizCatalog;
+    }
+
+    async function startLessonQuiz(lessonId, origin) {
+      const id = String(lessonId || '').trim();
+      if (!id) return;
+      await ensureLessonQuizCatalog();
+      const known = (state.study.lessonQuizCatalog || []).find((lesson) => lesson.id === id);
+      if (!known) {
+        toast('That lesson quiz is not available');
+        state.view = 'study';
+        state.study.track = 'lessons';
+        state.study.lessonQuizId = '';
+        state.study.lessonQuizOrigin = '';
+        state.study.lessonsMenuOpen = true;
+        state.topics = (await api('/api/topics?track=lessons')).topics;
+        await loadStudyDeck();
+        return;
+      }
+      state.view = 'study';
+      state.study.track = 'lessons';
+      state.study.topic = known.topic_id || ('lesson_' + id);
+      state.study.mode = 'all';
+      state.study.grades = [];
+      state.study.limit = Math.max(20, Number(known.count) || 10);
+      if (state.study.limit > 80 && !isAdminUser()) state.study.limit = 80;
+      if (![10, 20, 40, 80, 200, 500].includes(state.study.limit)) state.study.limit = 20;
+      state.study.lessonQuizId = id;
+      state.study.lessonQuizOrigin = origin === 'study' ? 'study' : 'lesson';
+      state.study.lessonQuizTitle = `${known.code ? known.code + ' · ' : ''}${known.title || id}`;
+      state.study.lessonQuizResults = {};
+      state.study.lessonsMenuOpen = false;
+      state.topics = (await api('/api/topics?track=lessons')).topics;
+      await loadStudyDeck();
+    }
+
     function renderStudy() {
       const card = currentCard();
       const topics = state.topics.filter((t) => t.track_id === state.study.track);
@@ -4775,7 +4970,15 @@
           ${['commercial','common','aircraft_233','foi','cfi_g','private','private_ground'].map((id) => `
             <button type="button" class="chip ${state.study.track === id ? 'active' : ''}" data-set-track="${id}">${trackLabel(id)}</button>
           `).join('')}
+          ${renderLessonsMenu()}
         </div>
+        ${state.study.lessonQuizId ? `
+          <div class="lesson-quiz-banner">
+            <strong>${escapeHtml(state.study.lessonQuizTitle || 'Lesson quiz')}</strong>
+            <button type="button" class="secondary" data-lesson-quiz-back="${escapeHtml(state.study.lessonQuizId)}">Back to lesson</button>
+            <button type="button" class="secondary" data-lesson-quiz-again="${escapeHtml(state.study.lessonQuizId)}">Restart quiz</button>
+          </div>
+        ` : ''}
         <div class="chip-row">
           <button type="button" class="chip ${state.study.mode === 'due' ? 'active' : ''}" data-set-mode="due">Due</button>
           <button type="button" class="chip ${state.study.mode === 'new' ? 'active' : ''}" data-set-mode="new">New</button>
@@ -4833,8 +5036,9 @@
           : (state.study.sessionComplete && remaining === 0) ? `
           <div class="flash">
             <div class="empty" style="padding:28px 16px">
-              <p style="margin:0 0 8px;font-size:1.05rem;font-weight:800">No more questions left in this session.</p>
-              <p class="hint" style="margin:0">You finished all ${state.study.cards.length} card${state.study.cards.length === 1 ? '' : 's'}. Change Due / New / All / Missed, topic, or session size to continue.</p>
+              <p style="margin:0 0 8px;font-size:1.05rem;font-weight:800">${state.study.lessonQuizId ? 'Quiz complete.' : 'No more questions left in this session.'}</p>
+              ${state.study.lessonQuizId ? `<p class="hint" style="margin:0 0 8px">${lessonQuizScoreText()}</p>` : ''}
+              <p class="hint" style="margin:0">${state.study.lessonQuizId ? 'Review a question with Back, or restart the quiz.' : `You finished all ${state.study.cards.length} card${state.study.cards.length === 1 ? '' : 's'}. Change Due / New / All / Missed, topic, or session size to continue.`}</p>
             </div>
             <div class="study-nav-row">
               <button type="button" class="study-nav-back" id="studyBackBtn">← Review last card</button>
@@ -4879,6 +5083,9 @@
                 ` : ''}
                 <button type="button" class="calc-pill" id="cardCalcBtn">Calculator</button>
               </div>
+              ${state.study.revealed && state.study.lessonQuizId && card.details?.summary ? `
+                <div class="lesson-quiz-feedback">${escapeHtml(card.details.summary)}</div>
+              ` : ''}
               ${state.study.revealed ? `
                 ${!(Array.isArray(card.choices) && card.choices.length) ? `<div class="a">${escapeHtml(card.answer)}</div>` : ''}
                 <div class="grade-row">
@@ -6539,6 +6746,7 @@
     function routeFromState() {
       if (state.view === 'study') {
         const card = currentCard();
+        const lessonQuiz = Boolean(state.study.lessonQuizId);
         return {
           view: 'study',
           track: state.study.track,
@@ -6547,8 +6755,10 @@
           topic: state.study.topic || '',
           limit: state.study.limit,
           grades: state.study.grades || [],
-          cardId: card?.id || '',
-          panel: state.study.figureOpen ? 'figure' : state.study.detailsOpen ? 'details' : state.study.calcOpen ? 'calc' : ''
+          cardId: lessonQuiz ? '' : (card?.id || ''),
+          panel: state.study.figureOpen ? 'figure' : state.study.detailsOpen ? 'details' : state.study.calcOpen ? 'calc' : '',
+          lessonQuizId: state.study.lessonQuizId || '',
+          lessonQuizOrigin: state.study.lessonQuizOrigin || ''
         };
       }
       if (state.view === 'lessons') {
@@ -6695,6 +6905,14 @@
       }
 
       if (route.view === 'study') {
+        if (route.lessonQuizId) {
+          await startLessonQuiz(route.lessonQuizId, route.lessonQuizOrigin || 'study');
+          if (route.mode) state.study.mode = route.mode;
+          return;
+        }
+        state.study.lessonQuizId = '';
+        state.study.lessonQuizOrigin = '';
+        state.study.lessonQuizTitle = '';
         if (route.cardId) {
           await openLinkedCard(route);
           return;
@@ -6942,6 +7160,54 @@
           }
         });
       }
+      app.querySelectorAll('[data-lesson-quiz]').forEach((btn) => {
+        btn.addEventListener('click', async (event) => {
+          event.preventDefault();
+          event.stopPropagation();
+          await startLessonQuiz(btn.dataset.lessonQuiz, 'lesson');
+        });
+      });
+      const lessonsMenuBtn = app.querySelector('[data-lessons-menu]');
+      if (lessonsMenuBtn) {
+        lessonsMenuBtn.addEventListener('click', async () => {
+          state.study.lessonsMenuOpen = !state.study.lessonsMenuOpen;
+          if (state.study.lessonsMenuOpen) await ensureLessonQuizCatalog();
+          render();
+          const search = document.getElementById('lessonsMenuSearch');
+          if (search) search.focus();
+        });
+      }
+      const lessonsMenuSearch = app.querySelector('#lessonsMenuSearch');
+      if (lessonsMenuSearch) {
+        lessonsMenuSearch.addEventListener('input', () => {
+          state.study.lessonsMenuQuery = lessonsMenuSearch.value;
+          const keep = lessonsMenuSearch.selectionStart;
+          render();
+          const again = document.getElementById('lessonsMenuSearch');
+          if (again) {
+            again.focus();
+            try { again.setSelectionRange(keep, keep); } catch { /* ignore */ }
+          }
+        });
+      }
+      app.querySelectorAll('[data-lesson-quiz-study]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          await startLessonQuiz(btn.dataset.lessonQuizStudy, 'study');
+        });
+      });
+      app.querySelectorAll('[data-lesson-quiz-back]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const id = btn.dataset.lessonQuizBack;
+          state.view = 'lessons';
+          state.study.lessonQuizId = '';
+          await openLessonDetail(id);
+        });
+      });
+      app.querySelectorAll('[data-lesson-quiz-again]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          await startLessonQuiz(btn.dataset.lessonQuizAgain, state.study.lessonQuizOrigin || 'lesson');
+        });
+      });
       app.querySelectorAll('[data-lesson-open]').forEach((btn) => {
         btn.addEventListener('click', () => {
           state.lessons.pendingSection = '';
@@ -7130,6 +7396,8 @@
       app.querySelectorAll('[data-open-study]').forEach((btn) => {
         btn.addEventListener('click', async () => {
           if (isViewingOtherProgress()) return;
+          state.study.lessonQuizId = '';
+          state.study.lessonQuizOrigin = '';
           await openStudy({
             track: btn.dataset.openStudy,
             topic: btn.dataset.studyTopic || '',
@@ -7572,6 +7840,9 @@
         btn.addEventListener('click', async () => {
           state.study.track = btn.dataset.setTrack;
           state.study.topic = '';
+          state.study.lessonQuizId = '';
+          state.study.lessonQuizOrigin = '';
+          state.study.lessonsMenuOpen = false;
           state.topics = (await api('/api/topics?track=' + encodeURIComponent(state.study.track))).topics;
           await loadStudyDeck();
         });
