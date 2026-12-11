@@ -260,6 +260,14 @@ export function registerGliderApi(app, { store, config }) {
     res.json({ topics });
   });
 
+  app.get('/api/cards/:cardId', async (req, res) => {
+    const card = await store.getCard(req.params.cardId);
+    if (!card || (card.hidden && !resolveIsAdmin(req, config))) {
+      return res.status(404).json({ error: 'card not found' });
+    }
+    res.json({ card });
+  });
+
   app.get('/api/cards', async (req, res) => {
     const hasFigureRaw = String(req.query.has_figure || '').trim().toLowerCase();
     let hasFigure;

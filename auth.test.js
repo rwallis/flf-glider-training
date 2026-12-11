@@ -60,6 +60,12 @@ test('login page shows weekly quiz instructions for quiz return', () => {
   assert.doesNotMatch(html, /New here\? Start with this/);
 });
 
+test('login page keeps a section hash on the sign-in return link', () => {
+  const html = renderLoginPage({ returnUrl: '/lessons/vii-assembly' });
+  assert.match(html, /location\.hash/);
+  assert.match(html, /return/);
+});
+
 test('resolveIsAdmin is true when auth is off', () => {
   const req = { session: {} };
   assert.equal(resolveIsAdmin(req, { auth: { enabled: false } }), true);

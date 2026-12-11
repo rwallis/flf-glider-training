@@ -12,7 +12,9 @@ npm install
 npm start
 ```
 
-Open http://localhost:3400  
+Open http://localhost:3400
+
+Deep links use path URLs, for example `/study/private?filter=missed&order=number`, `/cards/private_written_444`, `/cards/private_written_444/figure`, `/lessons/vii-assembly#objective`, and `/vocab/common/term/angle-of-attack`. Refresh and Back keep that place. Card detail and lesson views have a Copy link button.
 
 Without `DATABASE_URL`, uses in-memory seed (progress resets on restart).  
 Without `AUTH_ENABLED`, local mock user (`GLIDER_DEFAULT_USER`, default `ron`) can open/join live class sessions.

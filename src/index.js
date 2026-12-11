@@ -180,7 +180,17 @@ async function main() {
     res.sendFile(path.join(PUBLIC_DIR, 'weekly-quiz.html'));
   });
 
-  app.get('*', (_req, res) => {
+  // SPA path routes (deep links). Static files and API handlers run first.
+  // Missing files with an extension stay 404 so a script URL never receives HTML.
+  app.get('*', (req, res) => {
+    if (req.path.startsWith('/api/')) {
+      res.status(404).json({ error: 'not found' });
+      return;
+    }
+    if (/\.[a-zA-Z0-9]+$/.test(req.path)) {
+      res.status(404).type('text').send('Not found');
+      return;
+    }
     res.setHeader('Cache-Control', 'no-store');
     res.type('html').send(indexHtml);
   });

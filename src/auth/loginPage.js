@@ -164,6 +164,20 @@ export function renderLoginPage({ error = '', returnUrl = '/' } = {}) {
     </div>
     <p class="footer">${escapeHtml(footer)}</p>
   </div>
+  <script>
+    (function () {
+      if (!location.hash) return;
+      var a = document.querySelector('a.btn');
+      if (!a) return;
+      try {
+        var href = a.getAttribute('href') || '';
+        var u = new URL(href, location.origin);
+        var ret = u.searchParams.get('return') || '/';
+        if (ret.indexOf('#') === -1) u.searchParams.set('return', ret + location.hash);
+        a.setAttribute('href', u.pathname + u.search);
+      } catch (e) {}
+    })();
+  </script>
 </body>
 </html>`;
 }

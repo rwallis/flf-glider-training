@@ -2355,6 +2355,24 @@
       padding-right: 8px;
       border-radius: 10px;
     }
+    .copy-link-btn {
+      padding: 6px 10px;
+      font-size: 0.78rem;
+      border-radius: 999px;
+    }
+    .lesson-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .lesson-section { scroll-margin-top: 84px; }
+    .vocab-term.is-target {
+      outline: 2px solid var(--sky);
+      outline-offset: 2px;
+      border-radius: 12px;
+    }
+    .vocab-term { cursor: pointer; }
   </style>
 </head>
 <body>
@@ -2386,6 +2404,7 @@
   </nav>
   <div class="toast" id="toast"></div>
   <script src="/aircraft/polar-233.js"></script>
+  <script src="/deep-links.js"></script>
   <script>
     const state = {
       view: 'home',
@@ -2428,6 +2447,7 @@
       },
       vocabulary: {
         courseId: null,
+        selectedTerm: '',
         filter: '',
         loading: false,
         error: null,
@@ -2448,6 +2468,7 @@
         filter: '',
         index: null,
         selectedId: null,
+        pendingSection: '',
         detail: null,
         progress: {},
         areas: [],
@@ -2549,7 +2570,8 @@
         ...opts
       });
       if (res.status === 401 && !String(path).startsWith('/auth/me')) {
-        window.location.href = '/login?return=' + encodeURIComponent(window.location.pathname || '/');
+        const returnTo = (window.location.pathname || '/') + (window.location.search || '') + (window.location.hash || '');
+        window.location.href = '/login?return=' + encodeURIComponent(returnTo);
         throw new Error('Authentication required');
       }
       const data = await res.json().catch(() => ({}));
@@ -2773,6 +2795,13 @@
       try {
         const me = await api('/auth/me');
         if (!me.authenticated || !me.user) {
+          const health = await fetch('/healthz').then((r) => r.json()).catch(() => null);
+          if (health && !health.auth_enabled) {
+            state.isAdmin = true;
+            state.canSeeClasses = true;
+            setNav();
+            return;
+          }
           el.classList.add('hidden');
           if (logoutEl) logoutEl.classList.add('hidden');
           state.isAdmin = false;
@@ -3064,6 +3093,7 @@
 
     async function openVocabularyCourse(courseId, { mode = 'list' } = {}) {
       state.vocabulary.courseId = courseId;
+      state.vocabulary.selectedTerm = '';
       state.vocabulary.filter = '';
       state.vocabulary.error = null;
       state.vocabulary.loading = true;
@@ -3246,12 +3276,16 @@
           <button type="button" class="secondary" data-vocab-mode="list">Term list</button>
         </div>
         <div class="vocab-list">
-          ${terms.map((row) => `
-            <article class="vocab-term">
+          ${terms.map((row) => {
+            const selected = state.vocabulary.selectedTerm
+              && (row.term === state.vocabulary.selectedTerm
+                || (window.FlfDeepLinks && window.FlfDeepLinks.slugTerm(row.term) === window.FlfDeepLinks.slugTerm(state.vocabulary.selectedTerm)));
+            return `
+            <article class="vocab-term ${selected ? 'is-target' : ''}" data-vocab-term="${escapeHtml(row.term)}" id="vocab-term-${escapeHtml(window.FlfDeepLinks ? window.FlfDeepLinks.slugTerm(row.term) : '')}">
               <h3>${escapeHtml(row.term)}</h3>
               <p>${escapeHtml(row.definition)}</p>
-            </article>
-          `).join('') || '<div class="empty">No terms match that search.</div>'}
+            </article>`;
+          }).join('') || '<div class="empty">No terms match that search.</div>'}
         </div>
       `;
     }
@@ -3275,6 +3309,7 @@
     async function openLessonPlansView() {
       state.view = 'lessons';
       state.lessons.selectedId = null;
+      state.lessons.pendingSection = '';
       state.lessons.detail = null;
       state.lessons.detailBundle = null;
       state.lessons.filter = state.lessons.filter || '';
@@ -3300,6 +3335,9 @@
       state.lessons.error = null;
       render();
       try {
+        if (!state.lessons.index) {
+          loadLessonPlansIndex().catch(() => {});
+        }
         const data = await api('/api/lesson-plans/' + encodeURIComponent(id));
         state.lessons.detail = data.lesson;
         await loadLessonProgressDetail(id);
@@ -3525,6 +3563,7 @@
       return `
         <div class="lesson-toolbar">
           <button type="button" class="secondary" data-lesson-back>← All lessons</button>
+          <button type="button" class="secondary copy-link-btn" data-copy-link>Copy link</button>
         </div>
         <p class="hint" style="margin:0 0 4px">${lesson.display_code ? `Area ${escapeHtml(lesson.area)} · ${escapeHtml(lesson.display_code)}` : `Area ${escapeHtml(lesson.area)} Task ${escapeHtml(lesson.task)}`} · ${escapeHtml(lesson.area_title || '')}</p>
         <h2 style="margin:0 0 10px;font-size:1.15rem">${escapeHtml(lesson.title)}</h2>
@@ -3534,41 +3573,41 @@
         </div>
         ${statusPills}
         ${doneMeta}
-        <section class="lesson-section lesson-section-affirm">
+        <section class="lesson-section lesson-section-affirm" id="lesson-affirmation">
           <h3>1. Affirmation</h3>
           <div class="lesson-affirm">
             <span class="kicker">Affirmation</span>
             ${escapeHtml(lesson.affirmation || lesson.instructor_affirmation || '')}
           </div>
         </section>
-        <section class="lesson-section">
+        <section class="lesson-section" id="lesson-objective">
           <h3>2. Objective</h3>
           ${lesson.objective
             ? `<div class="lesson-body">${formatLessonText(lesson.objective)}</div>`
             : `<p class="lesson-objective">${escapeHtml(lesson.student_objective || '')}</p>
           <div class="lesson-body">${formatLessonText(lesson.objective_and_completion_standard)}</div>`}
         </section>
-        <section class="lesson-section">
+        <section class="lesson-section" id="lesson-schedule">
           <h3>3. Schedule</h3>
           ${renderLessonSchedule(lesson)}
         </section>
-        <section class="lesson-section">
+        <section class="lesson-section" id="lesson-equipment">
           <h3>4. Equipment, Setup and Safety</h3>
           <div class="lesson-body">${formatLessonText(lesson.equipment_setup_safety || lesson.setup_and_safety)}</div>
         </section>
-        <section class="lesson-section">
+        <section class="lesson-section" id="lesson-instructor-actions">
           <h3>5. Instructor Actions</h3>
           <div class="lesson-body">${formatLessonText(lesson.instructor_actions || lesson.teaching_sequence)}</div>
         </section>
-        <section class="lesson-section">
+        <section class="lesson-section" id="lesson-student-actions">
           <h3>6. Student Actions</h3>
           <div class="lesson-body">${lesson.student_actions ? formatLessonText(lesson.student_actions) : '<div class="empty">No student actions listed.</div>'}</div>
         </section>
-        <section class="lesson-section">
+        <section class="lesson-section" id="lesson-completion">
           <h3>7. Completion Standards</h3>
           <div class="lesson-body">${lesson.completion_standards ? formatLessonText(lesson.completion_standards) : '<div class="empty">No completion standards listed.</div>'}</div>
         </section>
-        <section class="lesson-section">
+        <section class="lesson-section" id="lesson-common-errors">
           <h3>8. Common Errors</h3>
           <div class="lesson-errors">${errorCards || '<div class="empty">No common errors listed.</div>'}</div>
           <table class="lesson-errors-table">
@@ -3576,18 +3615,18 @@
             <tbody>${errorRows || '<tr><td colspan="3">No common errors listed.</td></tr>'}</tbody>
           </table>
         </section>
-        <section class="lesson-section">
+        <section class="lesson-section" id="lesson-teaching-aid">
           <h3>9. Teaching Aid and Understanding Check</h3>
           <div class="lesson-body">
             ${lesson.teaching_aid ? `<p><strong>Aid:</strong> ${escapeHtml(lesson.teaching_aid)}</p>` : ''}
             ${lesson.understanding_check ? `<p><strong>Check:</strong> ${escapeHtml(lesson.understanding_check)}</p>` : ''}
           </div>
         </section>
-        <section class="lesson-section">
+        <section class="lesson-section" id="lesson-references">
           <h3>10. References</h3>
           <div class="lesson-body"><ul>${refs}</ul></div>
         </section>
-        <section class="lesson-section lesson-section-notes" id="lessonNotesLog">
+        <section class="lesson-section lesson-section-notes" id="lesson-notes">
           <h3>11. Notes Log</h3>
           <p class="hint">${escapeHtml(lesson.notes_log || 'Notes for this lesson are saved below.')}</p>
           ${renderLessonNotesBlock(lesson.id)}
@@ -4814,6 +4853,7 @@
               <div class="card-toolbar-actions">
                 ${isAdminUser() ? `<button type="button" class="linkish" id="toggleEditBtn">${state.study.editing ? 'Editing…' : 'Edit'}</button>` : ''}
                 <button type="button" class="linkish" id="flagCardBtn" data-card-id="${escapeHtml(card.id)}">Flag error</button>
+                <button type="button" class="linkish" data-copy-link>Copy link</button>
               </div>
             </div>
             ${state.study.editing ? renderEditCard(card) : `
@@ -4959,6 +4999,7 @@
               <h3>Question details</h3>
               <div class="details-header-actions">
                 ${editing || !isAdminUser() ? '' : `<button type="button" class="details-edit-btn" id="editDetailsBtn">${details ? 'Edit' : 'Add'}</button>`}
+                <button type="button" class="details-edit-btn" data-copy-link>Copy link</button>
                 <button type="button" class="close-details" id="closeDetailsBtn" aria-label="Close">×</button>
               </div>
             </header>
@@ -5031,6 +5072,7 @@
               <h3>${escapeHtml(title)}</h3>
               <div class="details-header-actions">
                 <button type="button" class="details-edit-btn" id="rotateFigureBtn" aria-label="Rotate figure 90 degrees clockwise">${escapeHtml(rotateLabel)}</button>
+                <button type="button" class="details-edit-btn" data-copy-link>Copy link</button>
                 <button type="button" class="close-details" id="closeFigureBtn" aria-label="Close">×</button>
               </div>
             </header>
@@ -6485,6 +6527,336 @@
       render();
     }
 
+    let applyingRoute = false;
+    let urlSyncReady = false;
+    let lastSyncedUrl = '';
+    let applySeq = 0;
+
+    function currentAppUrl() {
+      return location.pathname + location.search + location.hash;
+    }
+
+    function routeFromState() {
+      if (state.view === 'study') {
+        const card = currentCard();
+        return {
+          view: 'study',
+          track: state.study.track,
+          mode: state.study.mode,
+          sort: state.study.sort,
+          topic: state.study.topic || '',
+          limit: state.study.limit,
+          grades: state.study.grades || [],
+          cardId: card?.id || '',
+          panel: state.study.figureOpen ? 'figure' : state.study.detailsOpen ? 'details' : state.study.calcOpen ? 'calc' : ''
+        };
+      }
+      if (state.view === 'lessons') {
+        return {
+          view: 'lessons',
+          lessonId: state.lessons.selectedId || '',
+          section: state.lessons.selectedId ? (state.lessons.pendingSection || '') : '',
+          lessonFilter: state.lessons.selectedId ? '' : (state.lessons.filter || '')
+        };
+      }
+      if (state.view === 'vocabulary') {
+        return {
+          view: 'vocabulary',
+          vocabCourse: state.vocabulary.courseId || '',
+          vocabMode: state.vocabulary.mode || 'list',
+          vocabTerm: state.vocabulary.mode === 'list' ? (state.vocabulary.selectedTerm || '') : ''
+        };
+      }
+      if (state.view === 'aircraft') {
+        return { view: 'aircraft', aircraftPage: state.aircraft.page === 'sgs233' ? 'sgs233' : 'hub' };
+      }
+      if (state.view === 'progress') {
+        const other = state.leagueFocus && state.leagueFocus.isYou === false && state.leagueFocus.userKey;
+        return { view: 'progress', leagueUser: other ? state.leagueFocus.userKey : '' };
+      }
+      if (state.view === 'classes' || state.view === 'adminClass') {
+        const live = Boolean(state.class.session?.id && state.class.session.status !== 'closed');
+        const classId = state.class.selectedId || state.class.session?.scheduled_class_id || '';
+        return { view: state.view, classId, classLive: live && Boolean(classId) };
+      }
+      return { view: state.view || 'home' };
+    }
+
+    function syncUrlFromState() {
+      if (!urlSyncReady || applyingRoute || !window.FlfDeepLinks) return;
+      const next = window.FlfDeepLinks.pathForRoute(routeFromState());
+      const now = currentAppUrl();
+      if (next === now) {
+        lastSyncedUrl = next;
+        return;
+      }
+      const replace = !lastSyncedUrl || window.FlfDeepLinks.differsOnlyBySearchText(now, next);
+      history[replace ? 'replaceState' : 'pushState']({ flf: 1 }, '', next);
+      lastSyncedUrl = next;
+    }
+
+    function scrollDeepLinkTargets() {
+      if (state.view === 'lessons' && state.lessons.pendingSection) {
+        const el = document.getElementById('lesson-' + state.lessons.pendingSection);
+        if (el) el.scrollIntoView({ block: 'start' });
+      }
+      if (state.view === 'vocabulary' && state.vocabulary.selectedTerm && window.FlfDeepLinks) {
+        const slug = window.FlfDeepLinks.slugTerm(state.vocabulary.selectedTerm);
+        const el = document.getElementById('vocab-term-' + slug);
+        if (el) el.scrollIntoView({ block: 'center' });
+      }
+    }
+
+    async function copyCurrentLink() {
+      const url = location.origin + currentAppUrl();
+      let copied = false;
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(url);
+          copied = true;
+        }
+      } catch {
+        copied = false;
+      }
+      if (!copied) {
+        const ta = document.createElement('textarea');
+        ta.value = url;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { copied = document.execCommand('copy'); } catch { copied = false; }
+        ta.remove();
+      }
+      toast(copied ? 'Link copied' : 'Could not copy link');
+    }
+
+    async function openLinkedCard(route) {
+      let card = null;
+      try {
+        const data = await api('/api/cards/' + encodeURIComponent(route.cardId));
+        card = data.card;
+      } catch {
+        toast('That card is not available');
+        const track = route.track && route.track !== 'commercial' ? route.track : 'private';
+        await openStudy({ track: route.cardId?.startsWith('private') ? 'private' : (route.track || 'commercial'), mode: 'all' });
+        return;
+      }
+      await openStudyCard(card);
+      if (route.mode) state.study.mode = route.mode;
+      if (route.sort) state.study.sort = route.sort;
+      if (route.panel === 'figure' && card.figure) {
+        state.study.figureOpen = true;
+        state.study.detailsOpen = false;
+        state.study.calcOpen = false;
+      } else if (route.panel === 'details') {
+        state.study.detailsOpen = true;
+        state.study.figureOpen = false;
+        state.study.calcOpen = false;
+      } else if (route.panel === 'calc') {
+        state.study.calcOpen = true;
+        state.study.figureOpen = false;
+        state.study.detailsOpen = false;
+      }
+      render();
+    }
+
+    async function focusStudyCard(cardId) {
+      if (!cardId) return;
+      const idx = (state.study.cards || []).findIndex((c) => c.id === cardId);
+      if (idx >= 0) {
+        state.study.index = idx;
+        return;
+      }
+      try {
+        const data = await api('/api/cards/' + encodeURIComponent(cardId));
+        if (data.card) {
+          state.study.cards = [data.card, ...(state.study.cards || [])];
+          state.study.index = 0;
+        }
+      } catch {
+        /* keep the loaded deck */
+      }
+    }
+
+    async function showAppRoute(rawRoute) {
+      const route = window.FlfDeepLinks.authorizeRoute(rawRoute, {
+        isAdmin: isAdminUser(),
+        canSeeClasses: canSeeClassesFeature()
+      });
+      if (route.denied === 'admin') toast('Admin access required');
+      if (route.denied === 'classes') toast('Classes are not available for this account');
+
+      if (route.view === 'home') {
+        state.view = 'home';
+        await loadHome();
+        return;
+      }
+
+      if (route.view === 'study') {
+        if (route.cardId) {
+          await openLinkedCard(route);
+          return;
+        }
+        if (route.fallback && route.unknownCourse) toast('That course link is not available');
+        state.study.track = route.track || 'commercial';
+        state.study.mode = route.mode || 'due';
+        state.study.sort = route.sort || 'schedule';
+        state.study.topic = route.topic || '';
+        state.study.limit = route.limit || 20;
+        state.study.grades = route.grades || [];
+        await openStudy({});
+        return;
+      }
+
+      if (route.view === 'lessons') {
+        state.view = 'lessons';
+        state.lessons.filter = route.lessonFilter || '';
+        state.lessons.pendingSection = route.section || '';
+        if (!route.lessonId) {
+          await openLessonPlansView();
+          state.lessons.filter = route.lessonFilter || '';
+          render();
+          return;
+        }
+        state.lessons.selectedId = route.lessonId;
+        await openLessonDetail(route.lessonId);
+        if (!state.lessons.detail) {
+          toast('That lesson is not available');
+          state.lessons.selectedId = null;
+          state.lessons.detail = null;
+          state.lessons.error = null;
+          await openLessonPlansView();
+        }
+        return;
+      }
+
+      if (route.view === 'vocabulary') {
+        state.view = 'vocabulary';
+        if (!state.tracks?.length) {
+          try {
+            const tracks = await api('/api/courses').catch(() => api('/api/tracks'));
+            state.tracks = tracks.courses || tracks.tracks || [];
+          } catch {
+            state.tracks = state.tracks || [];
+          }
+        }
+        if (!route.vocabCourse) {
+          state.vocabulary.courseId = null;
+          state.vocabulary.selectedTerm = '';
+          state.vocabulary.filter = '';
+          state.vocabulary.mode = 'list';
+          render();
+          return;
+        }
+        if (route.fallback && !route.vocabCourse) {
+          state.vocabulary.courseId = null;
+          render();
+          return;
+        }
+        await openVocabularyCourse(route.vocabCourse, { mode: route.vocabMode === 'flash' && !route.vocabTerm ? 'flash' : 'list' });
+        if (route.vocabTerm) {
+          const pack = state.vocabulary.cache[route.vocabCourse];
+          const want = window.FlfDeepLinks.slugTerm(route.vocabTerm);
+          const match = (pack?.terms || []).find((row) => window.FlfDeepLinks.slugTerm(row.term) === want || row.term === route.vocabTerm);
+          if (!match) {
+            toast('That vocabulary term is not available');
+            state.vocabulary.selectedTerm = '';
+          } else {
+            state.vocabulary.selectedTerm = match.term;
+            state.vocabulary.mode = 'list';
+          }
+          render();
+        }
+        return;
+      }
+
+      if (route.view === 'aircraft') {
+        state.view = 'aircraft';
+        state.aircraft.page = route.aircraftPage === 'sgs233' ? 'sgs233' : 'hub';
+        if (route.fallback) toast('That aircraft page is not available');
+        render();
+        return;
+      }
+
+      if (route.view === 'progress') {
+        state.view = 'progress';
+        if (route.leagueUser) {
+          state.leagueFocus = { userKey: route.leagueUser, displayName: 'Learner', isYou: false };
+        } else {
+          state.leagueFocus = { userKey: null, displayName: 'You', isYou: true };
+        }
+        await loadProgress();
+        return;
+      }
+
+      if (route.view === 'classes' || route.view === 'adminClass') {
+        if (route.view === 'classes') await openClassesView();
+        else await openAdminClassView();
+        if (route.classId) {
+          state.class.selectedId = route.classId;
+          try {
+            await refreshSelectedClass();
+            if (!state.class.selected) {
+              state.class.selectedId = null;
+              toast('That class is not available');
+            }
+          } catch {
+            state.class.selectedId = null;
+            state.class.selected = null;
+            toast('That class is not available');
+          }
+          if (route.classLive && state.class.selectedId) {
+            try {
+              const data = await api('/api/live-sessions/enter', {
+                method: 'POST',
+                body: JSON.stringify({ class_id: route.classId, remote: state.class.remote })
+              });
+              state.class.session = data.session;
+              state.class.quizIndex = 0;
+            } catch (err) {
+              toast(err.message || 'Live class is not open');
+            }
+          }
+          render();
+        }
+        return;
+      }
+
+      if (route.view === 'admin') {
+        state.view = 'admin';
+        await loadAdmin();
+        return;
+      }
+
+      state.view = 'home';
+      await loadHome();
+    }
+
+    async function applyAppRoute(href) {
+      const seq = ++applySeq;
+      applyingRoute = true;
+      try {
+        const parsed = window.FlfDeepLinks.parseAppLocation(href || currentAppUrl());
+        await showAppRoute(parsed);
+        if (seq !== applySeq) return;
+        const canonical = window.FlfDeepLinks.pathForRoute(routeFromState());
+        if (canonical !== currentAppUrl()) {
+          history.replaceState({ flf: 1 }, '', canonical);
+        }
+        lastSyncedUrl = currentAppUrl();
+      } catch (err) {
+        state.view = 'home';
+        try { await loadHome(); } catch { /* ignore */ }
+        history.replaceState({ flf: 1 }, '', '/');
+        lastSyncedUrl = '/';
+        console.warn('deep link', err);
+      } finally {
+        if (seq === applySeq) applyingRoute = false;
+      }
+    }
+
     function render() {
       setNav();
       const sub = document.getElementById('subtitle');
@@ -6539,9 +6911,24 @@
       if ((state.view === 'classes' || state.view === 'adminClass') && state.class.session?.id) {
         startClassPoll();
       }
+      syncUrlFromState();
+      scrollDeepLinkTargets();
     }
 
     function bind() {
+      app.querySelectorAll('[data-copy-link]').forEach((btn) => {
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          copyCurrentLink();
+        });
+      });
+      app.querySelectorAll('[data-vocab-term]').forEach((el) => {
+        el.addEventListener('click', () => {
+          state.vocabulary.selectedTerm = el.dataset.vocabTerm || '';
+          render();
+        });
+      });
       const lessonFilter = app.querySelector('#lessonFilter');
       if (lessonFilter) {
         lessonFilter.addEventListener('input', () => {
@@ -6557,6 +6944,7 @@
       }
       app.querySelectorAll('[data-lesson-open]').forEach((btn) => {
         btn.addEventListener('click', () => {
+          state.lessons.pendingSection = '';
           openLessonDetail(btn.dataset.lessonOpen);
         });
       });
@@ -6567,6 +6955,11 @@
           state.lessons.detail = null;
           state.lessons.detailBundle = null;
           state.lessons.error = null;
+          state.lessons.pendingSection = '';
+          if (!state.lessons.index) {
+            openLessonPlansView();
+            return;
+          }
           render();
         });
       }
@@ -7116,11 +7509,22 @@
           }
           if (list) {
             list.innerHTML = terms.map((row) => `
-              <article class="vocab-term">
+              <article class="vocab-term" data-vocab-term="${escapeHtml(row.term)}">
                 <h3>${escapeHtml(row.term)}</h3>
                 <p>${escapeHtml(row.definition)}</p>
               </article>
             `).join('') || '<div class="empty">No terms match that search.</div>';
+            if (window.FlfDeepLinks && state.vocabulary.courseId) {
+              const next = window.FlfDeepLinks.pathForRoute({
+                view: 'vocabulary',
+                vocabCourse: state.vocabulary.courseId,
+                vocabMode: 'list',
+                vocabTerm: state.vocabulary.selectedTerm || ''
+              });
+              if (next !== location.pathname + location.search + location.hash) {
+                history.replaceState({ flf: 1 }, '', next);
+              }
+            }
           }
         });
       }
@@ -7828,8 +8232,21 @@
       });
     })();
 
+    window.addEventListener('popstate', () => {
+      applyAppRoute(currentAppUrl());
+    });
+    window.addEventListener('hashchange', () => {
+      if (state.view !== 'lessons' || !state.lessons.selectedId) return;
+      const section = window.FlfDeepLinks ? window.FlfDeepLinks.resolveSection(location.hash) : '';
+      state.lessons.pendingSection = section;
+      scrollDeepLinkTargets();
+    });
+
     loadAuthUser()
-      .then(() => loadHome())
+      .then(async () => {
+        urlSyncReady = true;
+        await applyAppRoute(currentAppUrl());
+      })
       .catch((err) => {
         app.innerHTML = `<div class="empty">Failed to load: ${escapeHtml(err.message)}</div>`;
       });
