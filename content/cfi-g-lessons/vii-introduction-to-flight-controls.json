@@ -1,0 +1,116 @@
+{
+  "id": "vii-introduction-to-flight-controls",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "FC",
+  "display_code": "FC",
+  "pts_task": "Area VII ground lesson",
+  "title": "Introduction to Flight Controls",
+  "instructor_affirmation": "I move the stick and rudder pedals to make the glider pitch, roll, and yaw, I coordinate aileron with rudder, and I use trim and the dive brakes for what they do best.",
+  "student_objective": "Identify the flight controls, explain the effect of each, and use them correctly and smoothly on the ground and in flight.",
+  "setup_and_safety": "- Cockpit introduction on the ground with the glider secured; controls moved gently through full travel.\n- Check that controls move freely and in the correct sense during preflight (positive control check).\n- Keep hands and feet clear while another person moves the controls.\n- In flight, clear the area before any demonstration; keep maneuvers within normal speeds and away from stalls for this lesson.\n- Instructor follows through on the controls and takes over if the student overcontrols or the glider approaches a stall or unusual attitude.",
+  "teaching_sequence": "1. **Explain:** The three axes (longitudinal, lateral, vertical) and pitch, roll, and yaw; which control produces each motion.\n2. **Demonstrate (ground):** In the cockpit, move each control and have the student watch the matching surface; show trim, dive brakes, and the wheel brake at the end of travel.\n3. **Explain:** Adverse yaw and coordination; how the yaw string shows slip or skid; how control feel changes with airspeed.\n4. **Flight Lesson:** Demonstrate the effect of each primary control, coordinated versus uncoordinated aileron input, trim changes, and opening and closing the dive brakes; then have the student repeat each and describe the response.\n5. **Review:** Ask the student to teach the controls back using the model glider.",
+  "common_errors": [
+    {
+      "cue": "Uses aileron alone to roll into a turn",
+      "cause": "Unfamiliar with adverse yaw",
+      "correction": "Add rudder in the same direction as the roll and keep the yaw string centered"
+    },
+    {
+      "cue": "Moves controls abruptly or too far",
+      "cause": "Tension or airplane habit",
+      "correction": "Relax grip; use small, smooth pressures and wait for the glider to respond"
+    },
+    {
+      "cue": "Confuses dive brakes with pitch control",
+      "cause": "Treats the dive brakes as a speed control",
+      "correction": "Use pitch for speed and dive brakes for descent path; retrim after changing configuration"
+    },
+    {
+      "cue": "Applies wheel brake unintentionally on the approach",
+      "cause": "Pulls the dive-brake handle to the end of travel",
+      "correction": "Feel for the brake at the end of travel; use only the range needed for path control in the air"
+    },
+    {
+      "cue": "Fights constant stick pressure instead of trimming",
+      "cause": "Forgets trim or trims in the wrong direction",
+      "correction": "Set the attitude and speed, then trim until the pressure is gone"
+    },
+    {
+      "cue": "Rudder used in the wrong direction",
+      "cause": "Looks at the wrong pedal or reverses the sight picture",
+      "correction": "Press the pedal on the same side as the yaw string deflection; confirm with the yaw string"
+    },
+    {
+      "cue": "Overcontrols at higher airspeed",
+      "cause": "Does not account for firmer, more effective controls",
+      "correction": "Reduce the size of control movements as speed increases"
+    }
+  ],
+  "teaching_aid": "Model glider with movable surfaces; three-axis diagram; cockpit of the training glider; yaw string.",
+  "understanding_check": "“You move the stick to the left to start a turn and the yaw string swings left—what happened, and what do you do with your feet?”",
+  "references": [
+    "GFH (FAA-H-8083-13B) Ch. 2 Glider Components — flight controls, spoilers/dive brakes, flaps, trim",
+    "GFH Ch. 3 Aerodynamics of Flight — axes of rotation, adverse yaw, control effects",
+    "GFH Ch. 7 Flight Maneuvers — effects of controls",
+    "Schweizer 2-33 GFM — dive brakes, trim systems by serial number; FLF 2-33 supplement",
+    "FAA-S-8081-8C Area VIII Fundamentals of Flight (related flight tasks)"
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I move the stick and rudder pedals to make the glider pitch, roll, and yaw, I coordinate aileron with rudder, and I use trim and the dive brakes for what they do best.",
+  "objective": "Identify the flight controls, explain the effect of each, and use them correctly and smoothly on the ground and in flight.\n\n**Primary controls**\n- **Elevator** (stick forward and back) controls pitch, which controls angle of attack and airspeed.\n- **Ailerons** (stick left and right) control roll. Aileron drag yaws the nose toward the rising wing (adverse yaw); the long wings of a glider make adverse yaw stronger than in most airplanes, so rudder is used with aileron.\n- **Rudder** (pedals) controls yaw and keeps the glider coordinated; the yaw string shows slip or skid.\n\n**Secondary controls**\n- **Trim** relieves stick pressure at the chosen speed; set it before takeoff as the manual specifies and adjust it in flight so the glider holds speed without constant pressure.\n- **Spoilers or dive brakes** add drag and reduce lift, increasing the descent rate and steepening the glide path; they are the main path control on approach. On many gliders the wheel brake is applied at the end of the spoiler/dive-brake travel.\n- **Flaps**, where fitted, change wing camber for climb, cruise, or landing; the 2-33 has no flaps.\n\n**Control feel:** Controls become firmer and more effective as airspeed increases, and softer and less effective as it decreases. Above maneuvering speed, control movements must be limited to avoid overstress.\n\n**2-33:** Dive brakes are operated by the handle on the left side; pushing forward and down, then back, opens them, and the wheel brake comes in at the extreme aft end of travel. Trim type depends on serial number: bungee trim on earlier ships (full forward before takeoff) or ratchet-lock trim on later 2-33A ships (set to the neutral arrow before takeoff). **Which trim this serial number has: verify in this ship’s GFM.**",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Introduction to Flight Controls."
+    },
+    {
+      "item": "Explain the three axes and the primary controls",
+      "minutes": 5
+    },
+    {
+      "item": "Demonstrate each control in the cockpit and the matching surface movement",
+      "minutes": 5
+    },
+    {
+      "item": "Secondary controls: trim, dive brakes, and the wheel brake",
+      "minutes": 4
+    },
+    {
+      "item": "Student names each control, moves it, and predicts the glider’s response",
+      "minutes": 4
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 25,
+      "detail": "Instructor demonstrates each control’s effect in flight; the student then moves each control and describes the response, with the instructor coaching."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Compare the flight with the completion standards, review coordination and control-feel observations, and set the next practice."
+    }
+  ],
+  "schedule_total_minutes": 58,
+  "planned_flight_minutes": 25,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with its GFM, checklist, and placards\n- Model glider with movable surfaces; yaw string visible from both seats\n- Teaching aid: Model glider and a three-axis diagram.\n\n**Setup and safety:**\n- Cockpit introduction on the ground with the glider secured; controls moved gently through full travel.\n- Check that controls move freely and in the correct sense during preflight (positive control check).\n- Keep hands and feet clear while another person moves the controls.\n- In flight, clear the area before any demonstration; keep maneuvers within normal speeds and away from stalls for this lesson.\n- Instructor follows through on the controls and takes over if the student overcontrols or the glider approaches a stall or unusual attitude.",
+  "instructor_actions": "1. **Explain:** The three axes (longitudinal, lateral, vertical) and pitch, roll, and yaw; which control produces each motion.\n2. **Demonstrate (ground):** In the cockpit, move each control and have the student watch the matching surface; show trim, dive brakes, and the wheel brake at the end of travel.\n3. **Explain:** Adverse yaw and coordination; how the yaw string shows slip or skid; how control feel changes with airspeed.\n4. **Flight Lesson:** Demonstrate the effect of each primary control, coordinated versus uncoordinated aileron input, trim changes, and opening and closing the dive brakes; then have the student repeat each and describe the response.\n5. **Review:** Ask the student to teach the controls back using the model glider.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Sit in the cockpit on the ground and move each control through its range while naming the surface and the motion.\n- Identify trim, dive brakes, and the wheel brake, and state what each does.\n- In flight, watch the instructor’s demonstration, then move each control and describe the glider’s response.\n- Use rudder with aileron and keep the yaw string centered.\n- Adjust trim to relieve stick pressure and notice the change in control feel with airspeed.\n- Teach the controls back with the model glider and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "- Student names each primary and secondary control, the axis or effect it controls, and the cockpit control that moves it.\n- Controls moved smoothly and in the correct direction on the ground and in flight.\n- Aileron and rudder used together; yaw string kept near center during turns.\n- Trim used to relieve pressure; dive brakes used to control descent path, with awareness of the wheel brake at the end of travel.\n- Student explains how control feel changes with airspeed and why large control movements are limited at high speed.",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+}

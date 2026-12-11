@@ -7,10 +7,13 @@
 
 **FLF / Schweizer 2-33.** Speeds in mph are from the FLF 2-33 supplement / K&L flight manual (nose static, zero instrument error assumed). Knots are conversions for PTS wording. Fly the mph figure on an mph ASI. Dual column = 1,040 lb unless this ship is placarded 1,080 lb.
 
-**Area VII note:** Covers aerotow, ground tow, self-launch, and landings subgroups. Teach the launch kinds relevant to the aircraft and local ops.
+**Area VII note:** Covers aerotow, ground tow, self-launch, and landings subgroups. Teach the launch kinds relevant to the aircraft and local ops. Ground lessons that come before the launches — Assembly and Ground Handling — open this area, and Introduction to Flight Controls follows the Aerotow Before Takeoff Check.
 
 ## Lessons in this file
+- [Assembly](#assembly)
+- [Ground Handling](#ground-handling)
 - [Aerotow — Before Takeoff Check](#aerotow-before-takeoff-check)
+- [Introduction to Flight Controls](#introduction-to-flight-controls)
 - [Aerotow — Normal and Crosswind Takeoff](#aerotow-normal-and-crosswind-takeoff)
 - [Aerotow — Maintaining Tow Positions](#aerotow-maintaining-tow-positions)
 - [Aerotow — Slack Line](#aerotow-slack-line)
@@ -32,6 +35,244 @@
 - [Landings — Downwind Landing](#landings-downwind-landing)
 
 ---
+## Assembly
+
+> **Affirmation:** I assemble the glider by the checklist, without rushing or distractions, and I prove every connection with the critical assembly check and a positive control check before I fly.
+
+**Student objective:** Assemble the glider using the manufacturer’s checklist, account for all hardware and tools, and verify every critical connection before flight.
+
+### 1. Affirmation
+
+I assemble the glider by the checklist, without rushing or distractions, and I prove every connection with the critical assembly check and a positive control check before I fly.
+
+### 2. Objective
+
+Assemble the glider using the manufacturer’s checklist, account for all hardware and tools, and verify every critical connection before flight.
+
+- Choose a suitable location and gather enough helpers, the correct tools and hardware, and the GFM/POH assembly checklist. If the manual has none, use a written checklist that accurately reproduces the manufacturer’s procedure.
+- Avoid distractions and interruptions during assembly; stop and restart the checklist after any interruption.
+- Confirm the required documents are on board: airworthiness certificate (displayed), registration, required placards, and the GFM/POH.
+- Lay out hardware so each part has a place; inventory hardware and tools after assembly so nothing is left where it could jam a flight control.
+- Fit bolts and pins by hand and safety them as the manual specifies. Never hammer a wing bolt or fitting into place; if it will not go in, have the alignment checked, because the spar or fitting may be damaged.
+- Inspect every attach point for correct installation and security.
+- Complete the critical assembly checklist (CAC) when the manufacturer provides one; it is then required. Follow it with a positive control check (PCC): a helper holds each surface (ailerons, elevator, rudder, dive brakes/spoilers, flaps if fitted) while the pilot moves the control; free movement means a connection is not made.
+- Tape on wing roots, control gaps, and the turtle deck must be secure; loose tape can disturb airflow or jam a control.
+- Know how the glider is disassembled, stored, and trailered, and how folding or removing wings lets it fit a normal hangar.
+
+**2-33 assembly notes (verify in this ship’s GFM):** The left wing attaches with the 7/16 inch bolt in the front fitting and the 3/8 inch bolt in the rear fitting, each safetied with a number 2 commercial safety pin, then the strut to the wing. The aileron pushrod connects to the bellcrank with its clevis pin and safety pin. The right wing goes on the same way; as it does, the dive-brake torque tubes must mesh, with the dive brakes closed on both wings. The fuselage dive-brake push tube connects to the left-wing bellcrank, with the dive-brake handle unlocked so the bellcrank lines up. Check both wings for installation and safetying. Hardware for a removed stabilizer, elevator, or rudder is safetied as the manual lists.
+
+### 3. Schedule
+
+- Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Assembly.
+- Explain the assembly sequence, documents, and hardware control 5 minutes
+- Demonstrate wing, strut, and control connections on the glider 8 minutes
+- Student assembles under supervision, then completes the CAC and positive control check 12 minutes
+- Student teaches the assembly back and explains each safety pin and check 5 minutes
+- Flight Lesson 0 minutes — Not applicable — Assembly is a ground/hangar lesson; the positive control check replaces the flight block. The assembled glider is flown on the next scheduled flight lesson.
+- Postflight discussion 5 minutes — Review the assembly against the completion standards, note any missed steps, and plan the preflight inspection.
+
+**Total:** 45 minutes (flight lesson 0 minutes).
+
+### 4. Equipment, Setup and Safety
+
+**Equipment:**
+- Glider to be assembled, its trailer or storage stands, and wing stands or dollies if available
+- GFM/POH with the assembly checklist and critical assembly checklist, if provided
+- Correct bolts, pins, safety pins or cotter pins, and the tools the manual calls for; a mat or tray to lay out hardware
+- Tape as specified for wing roots and gaps, if used on this glider
+
+**Setup and safety:**
+- Assemble on level ground, sheltered from strong wind; keep bystanders clear of wings and tail.
+- Brief each helper on their job and on the signals for lifting and holding wings.
+- Support wings and tail so they cannot fall while bolts are fitted; lift with legs, keep hands clear of pin holes.
+- Stop assembly in strong or gusty wind that could lift a wing panel.
+- A second person, preferably an instructor or experienced pilot who did not do the assembly, takes part in the positive control check.
+- Do not fly until the assembly checklist, critical assembly checklist, positive control check, and preflight inspection are complete.
+
+### 5. Instructor Actions
+
+1. **Explain:** Why assembly errors are dangerous; the role of the written checklist; documents required on board; hardware and tool control.
+2. **Demonstrate:** Walk through the GFM assembly sequence on the glider, naming each bolt, pin, and safety device and showing correct safetying.
+3. **Student does:** Student leads the assembly with helpers while reading the checklist aloud; instructor watches each connection and stops the process for any skipped step or interruption.
+4. **Verify:** Instructor has the student complete the critical assembly checklist and perform the positive control check with a helper, checking each surface for correct direction and firm connection.
+5. **Teach back:** Student explains each connection and what a failed positive control check would look like, and describes disassembly and storage.
+
+### 6. Student Actions
+
+- Review the affirmation, objective, and completion standards before the discussion.
+- Read the GFM assembly section before the lesson and bring any questions.
+- Lay out tools and hardware, and confirm the documents on board.
+- Lead the assembly from the checklist, calling out each step, and stop and recheck after any interruption.
+- Install and safety each bolt and pin as the manual specifies; never force or hammer a fitting.
+- Complete the critical assembly checklist and the positive control check with a helper.
+- Inventory hardware and tools after assembly and inspect tape and fairings.
+- Teach the assembly sequence back, then answer the understanding check.
+- Add questions or reflections to the Notes Log.
+
+### 7. Completion Standards
+
+- Assembly completed in the manual’s sequence using the written checklist, with no skipped steps.
+- All bolts, pins, and safety devices installed and secured as the manual specifies; all attach points inspected.
+- Critical assembly checklist completed when the manufacturer provides one.
+- Positive control check completed on every control surface, with correct movement and no free play; any discrepancy found and corrected before flight.
+- Hardware and tools inventoried; required documents confirmed on board.
+- Student can explain each connection and the reason for each check.
+
+### 8. Common Errors
+
+| Cue you notice | Likely cause | Correction you coach |
+| --- | --- | --- |
+| Skips checklist steps or assembles from memory | Overconfidence or hurrying to fly | Stop; return to the written checklist and repeat from the last confirmed step |
+| Continues after an interruption without rechecking | Distraction during assembly | Go back to the last completed checklist item and verify it before continuing |
+| Forces or hammers a bolt into place | Wing or fitting misaligned | Remove the bolt, realign the wing or fitting, and have the spar and fittings inspected if it still will not fit |
+| Safety pin or cotter pin missing or not secured | Rushed final check | Inspect every attach point against the checklist; fit and secure the missing safety device |
+| Omits the positive control check | Assumes the assembly checklist is enough | Perform the positive control check on every surface with a helper before the preflight inspection |
+| Control moves the wrong way or surface does not move during the check | Control connected incorrectly or not connected | Do not fly; find the incorrect connection, correct it, and repeat the full check |
+| Tools or loose hardware left in the glider | No hardware inventory | Count tools and hardware against the layout after assembly; remove anything left over before closing panels |
+| Loose or poorly applied tape | Tape applied in a hurry or reused | Remove and reapply tape smoothly and securely, or leave it off if the manual does not call for it |
+
+### 9. Teaching Aid and Understanding Check
+
+**Aid:** GFM assembly checklist and critical assembly checklist; hardware laid out on a mat; the glider itself with access panels open.
+
+**Check:** “During the positive control check the right aileron moves freely when your helper holds it—what does that tell you, and what do you do before flight?”
+
+### 10. References
+
+- GFH (FAA-H-8083-13B) Ch. 6 Preflight and Ground Operations — Assembly & Storage (~6-1); Trailering (~6-2); Glider Preflight Inspection, critical assembly checklist and positive control check
+- GFH Ch. 2 Glider Components — wings, empennage, spoilers/dive brakes, trim
+- Schweizer 2-33 GFM assembly procedure; FLF 2-33 supplement, Preflight and assembly section
+- FAA-S-8081-22A Preflight Preparation — assembly procedures (oral when assembly is not practical)
+- FAA-S-8081-8C Area IV Preflight Lesson on a Maneuver to be Performed in Flight (lesson presentation)
+
+### 11. Notes Log
+
+Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+
+---
+*Ground lesson: Area VII, Assembly*
+*Lesson id: vii-assembly*
+*Display code: AS*
+
+
+## Ground Handling
+
+> **Affirmation:** I move the glider slowly and deliberately—crew briefed, canopy latched, wingtips watched—and I tie it down facing the wind before I walk away.
+
+**Student objective:** Move, position, park, and tie down the glider safely by hand or with a tow vehicle, including in wind, with a briefed crew.
+
+### 1. Affirmation
+
+I move the glider slowly and deliberately—crew briefed, canopy latched, wingtips watched—and I tie it down facing the wind before I walk away.
+
+### 2. Objective
+
+Move, position, park, and tie down the glider safely by hand or with a tow vehicle, including in wind, with a briefed crew.
+
+- Brief everyone helping on the procedure, the route, obstacles, and the signals (stop, slow, turn, raise or lower a wing).
+- Move by hand by pushing on strong points the manual allows (for example wing roots or strut fittings), never on control surfaces or the trailing edge.
+- When towing with a vehicle, use a tow line longer than half the wingspan so the glider cannot swing into the vehicle if a wingtip stops; take up slack slowly; tow no faster than a brisk walk; use at least one wing walker; the driver watches the wing walker for signals.
+- A tow bar for the trailer or a similar towing rig makes guiding the glider easier and lets wing walkers focus on tip clearance.
+- Keep the canopy closed and latched while moving; wind or prop wash can slam an open canopy and damage the frame or glazing.
+- In strong wind, two or more helpers hold the wingtips and a pilot sits at the controls, holds them appropriately for the wind, and uses the spoilers/dive brakes as needed.
+- Park facing into the wind where possible; tie down with the canopy closed and latched before leaving the glider unattended; carry a tie-down kit for cross-country landings. If strong winds are expected, spoilers may be secured open and a padded stand placed under the tail to reduce lift.
+- Position the glider on the launch line without blocking other launches, and keep the tail or nose oriented as the club procedure requires while waiting.
+
+**2-33 ground handling (verify in this ship’s GFM and club procedure):** Tow the glider by the nose hook, with at least the upwind wing walked; downhill, add a person at the nose or on the other wing. In a high wind, put a person on each tip and a pilot in the seat to hold the nose down and run the dive brakes, and move the glider backward by hand if the wind is strong. Empty, the 2-33 sits tail-down; with a pilot in the seat it sits nose-down. When climbing out, keep weight on the cockpit side until the tail can be lowered gently. Tie-down points are at each wing where the main struts attach and at the tailwheel bracket. Do not leave it untied in a strong or gusty wind. Leaving the dive brakes open reduces the lifting force on the wing. Fit the pitot cover when the glider is tied down.
+
+### 3. Schedule
+
+- Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Ground Handling.
+- Explain moving by hand, towing with a vehicle, signals, and wind precautions 5 minutes
+- Demonstrate hand signals, wing walking, and tie-down points 5 minutes
+- Student briefs a helper and moves the glider by hand to the line 6 minutes
+- Tie-down, parking, and post-flight securing practice 4 minutes
+- Flight Lesson 15 minutes — Ground-handling practice period on the flight line: student moves, positions, and secures the glider under instructor supervision between launches. No flight is required.
+- Postflight discussion 5 minutes — Review the ground handling against the completion standards, note any clearance or signal problems, and set the next practice.
+
+**Total:** 50 minutes (flight lesson 15 minutes).
+
+### 4. Equipment, Setup and Safety
+
+**Equipment:**
+- Glider and its GFM; tow vehicle, tow line longer than half the wingspan, or tow bar if used
+- Wing-tip covers or gloves for wing walkers if the club uses them; tie-down ropes, stakes or anchors, and the pitot cover
+- Tail stand or padded support if used for tiedown in strong wind
+
+**Setup and safety:**
+- Walk the route first and note obstacles, slopes, soft ground, aircraft, and people.
+- Brief helpers on positions and signals; one person leads and gives commands.
+- Canopy closed and latched; dive brakes set as the procedure requires; controls secured if the glider will be left.
+- Keep hands off control surfaces, gap seals, and the trailing edge.
+- Stop immediately on any signal or if a wingtip or tail could strike anything.
+- In strong or gusty wind, add helpers on the wingtips and a pilot at the controls; do not move the glider alone.
+
+### 5. Instructor Actions
+
+1. **Explain:** Why ground damage happens; strong points for pushing; canopy latch; tow-line length and speed; signals; tiedown and wind precautions.
+2. **Demonstrate:** Signals and wing-walker positions; correct push points on the glider; tie-down points and knots; how the glider sits empty and with a pilot aboard.
+3. **Student does:** Student briefs a helper, moves the glider by hand along a planned route, positions it on the line, then parks and ties it down; instructor supervises clearances and signals.
+4. **Wind scenario:** Discuss or, if conditions allow, practice moving with helpers on the wingtips and a pilot at the controls; cover vehicle towing roles.
+5. **Teach back:** Student briefs the procedure to a new helper, then answers the understanding check.
+
+### 6. Student Actions
+
+- Review the affirmation, objective, and completion standards before the discussion.
+- Walk the route, identify obstacles, and brief the helper on positions and signals.
+- Close and latch the canopy before moving.
+- Move the glider by pushing only on approved strong points, watching both wingtips and the tail.
+- Give and respond to signals; stop if anything is unclear.
+- Position the glider on the launch line as the club procedure requires.
+- Park into the wind where possible and tie the glider down with the canopy latched, fitting the pitot cover.
+- During the ground-handling practice period, move and secure the glider between launches under supervision.
+- Teach the procedure back to a helper and answer the understanding check.
+- Add questions or reflections to the Notes Log.
+
+### 7. Completion Standards
+
+- Helpers briefed on procedure and signals before moving.
+- Glider moved without striking obstacles, with clearances maintained at both wingtips and the tail.
+- Canopy closed and latched while moving; control surfaces and trailing edges not used for pushing.
+- Vehicle towing, when used, follows the tow-line length, slow slack take-up, brisk-walk speed, and wing-walker rules.
+- Wind precautions applied when conditions require them.
+- Glider parked and tied down correctly, canopy latched, and secured before being left unattended.
+
+### 8. Common Errors
+
+| Cue you notice | Likely cause | Correction you coach |
+| --- | --- | --- |
+| Pushes on ailerons, flaps, or trailing edge | Does not know the approved push points | Show the strong points in the manual; have the student point them out before moving |
+| Moves the glider with the canopy open | Habit or short distance | Stop and latch the canopy before moving; explain the damage a slammed canopy causes |
+| Moves too fast or without watching the wingtips | Rushing between launches | Slow to walking pace; assign a wing walker and keep eyes on the tip nearest obstacles |
+| Starts moving before briefing helpers | Assumes everyone knows the plan | Stop; brief the route, positions, and signals, then start again |
+| Tow line too short or vehicle too fast | Convenience or wrong equipment | Use a line longer than half the wingspan; tow no faster than a brisk walk with a wing walker |
+| Moves alone in strong wind | Underestimates wind effect on a light glider | Get helpers on the wingtips and a pilot at the controls; move backward by hand if the wind is strong |
+| Leaves the glider untied or canopy unlatched | Intends to return soon | Tie down and latch the canopy whenever the glider is left unattended |
+| Tail or nose swings into another aircraft on the line | No one watching the tail during turns | Turn slowly with a helper watching the tail; keep spacing on the line |
+
+### 9. Teaching Aid and Understanding Check
+
+**Aid:** Glider on the line; tie-down kit; sketch of the route with obstacles and wingtip clearances; signal card.
+
+**Check:** “You need to tow the glider behind a vehicle across the field in a gusty crosswind—what line, speed, helpers, and control positions do you use, and why?”
+
+### 10. References
+
+- GFH (FAA-H-8083-13B) Ch. 6 Preflight and Ground Operations — Ground Handling (~6-3); Tiedown & Securing (~6-2); Launch Equipment Inspection (~6-4)
+- Schweizer 2-33 GFM ground handling and tie-down notes; FLF 2-33 supplement, On the ground
+- FLF field procedures for moving, launching line, and tie-down (club SOP)
+- FAA-S-8081-8C Area IV Preflight Lesson on a Maneuver to be Performed in Flight (lesson presentation)
+
+### 11. Notes Log
+
+Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+
+---
+*Ground lesson: Area VII, Ground Handling*
+*Lesson id: vii-ground-handling*
+*Display code: GH*
+
+
 ## Aerotow — Before Takeoff Check
 
 > **Affirmation:** I brief the launch before the rope tightens—checklist, hook, signals, and the low-altitude plan I will fly.
@@ -132,6 +373,123 @@ Record what was covered, what the student did well, and what to repeat next time
 
 ---
 *PTS task: FAA-S-8081-8C Area VII Task A*
+
+
+## Introduction to Flight Controls
+
+> **Affirmation:** I move the stick and rudder pedals to make the glider pitch, roll, and yaw, I coordinate aileron with rudder, and I use trim and the dive brakes for what they do best.
+
+**Student objective:** Identify the flight controls, explain the effect of each, and use them correctly and smoothly on the ground and in flight.
+
+### 1. Affirmation
+
+I move the stick and rudder pedals to make the glider pitch, roll, and yaw, I coordinate aileron with rudder, and I use trim and the dive brakes for what they do best.
+
+### 2. Objective
+
+Identify the flight controls, explain the effect of each, and use them correctly and smoothly on the ground and in flight.
+
+**Primary controls**
+- **Elevator** (stick forward and back) controls pitch, which controls angle of attack and airspeed.
+- **Ailerons** (stick left and right) control roll. Aileron drag yaws the nose toward the rising wing (adverse yaw); the long wings of a glider make adverse yaw stronger than in most airplanes, so rudder is used with aileron.
+- **Rudder** (pedals) controls yaw and keeps the glider coordinated; the yaw string shows slip or skid.
+
+**Secondary controls**
+- **Trim** relieves stick pressure at the chosen speed; set it before takeoff as the manual specifies and adjust it in flight so the glider holds speed without constant pressure.
+- **Spoilers or dive brakes** add drag and reduce lift, increasing the descent rate and steepening the glide path; they are the main path control on approach. On many gliders the wheel brake is applied at the end of the spoiler/dive-brake travel.
+- **Flaps**, where fitted, change wing camber for climb, cruise, or landing; the 2-33 has no flaps.
+
+**Control feel:** Controls become firmer and more effective as airspeed increases, and softer and less effective as it decreases. Above maneuvering speed, control movements must be limited to avoid overstress.
+
+**2-33:** Dive brakes are operated by the handle on the left side; pushing forward and down, then back, opens them, and the wheel brake comes in at the extreme aft end of travel. Trim type depends on serial number: bungee trim on earlier ships (full forward before takeoff) or ratchet-lock trim on later 2-33A ships (set to the neutral arrow before takeoff). **Which trim this serial number has: verify in this ship’s GFM.**
+
+### 3. Schedule
+
+- Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Introduction to Flight Controls.
+- Explain the three axes and the primary controls 5 minutes
+- Demonstrate each control in the cockpit and the matching surface movement 5 minutes
+- Secondary controls: trim, dive brakes, and the wheel brake 4 minutes
+- Student names each control, moves it, and predicts the glider’s response 4 minutes
+- Flight Lesson 25 minutes — Instructor demonstrates each control’s effect in flight; the student then moves each control and describes the response, with the instructor coaching.
+- Postflight discussion 5 minutes — Compare the flight with the completion standards, review coordination and control-feel observations, and set the next practice.
+
+**Total:** 58 minutes (flight lesson 25 minutes).
+
+### 4. Equipment, Setup and Safety
+
+**Equipment:**
+- Training glider with its GFM, checklist, and placards
+- Model glider with movable surfaces; yaw string visible from both seats
+- Teaching aid: Model glider and a three-axis diagram.
+
+**Setup and safety:**
+- Cockpit introduction on the ground with the glider secured; controls moved gently through full travel.
+- Check that controls move freely and in the correct sense during preflight (positive control check).
+- Keep hands and feet clear while another person moves the controls.
+- In flight, clear the area before any demonstration; keep maneuvers within normal speeds and away from stalls for this lesson.
+- Instructor follows through on the controls and takes over if the student overcontrols or the glider approaches a stall or unusual attitude.
+
+### 5. Instructor Actions
+
+1. **Explain:** The three axes (longitudinal, lateral, vertical) and pitch, roll, and yaw; which control produces each motion.
+2. **Demonstrate (ground):** In the cockpit, move each control and have the student watch the matching surface; show trim, dive brakes, and the wheel brake at the end of travel.
+3. **Explain:** Adverse yaw and coordination; how the yaw string shows slip or skid; how control feel changes with airspeed.
+4. **Flight Lesson:** Demonstrate the effect of each primary control, coordinated versus uncoordinated aileron input, trim changes, and opening and closing the dive brakes; then have the student repeat each and describe the response.
+5. **Review:** Ask the student to teach the controls back using the model glider.
+
+### 6. Student Actions
+
+- Review the affirmation, objective, and completion standards before the discussion.
+- Sit in the cockpit on the ground and move each control through its range while naming the surface and the motion.
+- Identify trim, dive brakes, and the wheel brake, and state what each does.
+- In flight, watch the instructor’s demonstration, then move each control and describe the glider’s response.
+- Use rudder with aileron and keep the yaw string centered.
+- Adjust trim to relieve stick pressure and notice the change in control feel with airspeed.
+- Teach the controls back with the model glider and answer the understanding check.
+- Add questions or reflections to the Notes Log.
+
+### 7. Completion Standards
+
+- Student names each primary and secondary control, the axis or effect it controls, and the cockpit control that moves it.
+- Controls moved smoothly and in the correct direction on the ground and in flight.
+- Aileron and rudder used together; yaw string kept near center during turns.
+- Trim used to relieve pressure; dive brakes used to control descent path, with awareness of the wheel brake at the end of travel.
+- Student explains how control feel changes with airspeed and why large control movements are limited at high speed.
+
+### 8. Common Errors
+
+| Cue you notice | Likely cause | Correction you coach |
+| --- | --- | --- |
+| Uses aileron alone to roll into a turn | Unfamiliar with adverse yaw | Add rudder in the same direction as the roll and keep the yaw string centered |
+| Moves controls abruptly or too far | Tension or airplane habit | Relax grip; use small, smooth pressures and wait for the glider to respond |
+| Confuses dive brakes with pitch control | Treats the dive brakes as a speed control | Use pitch for speed and dive brakes for descent path; retrim after changing configuration |
+| Applies wheel brake unintentionally on the approach | Pulls the dive-brake handle to the end of travel | Feel for the brake at the end of travel; use only the range needed for path control in the air |
+| Fights constant stick pressure instead of trimming | Forgets trim or trims in the wrong direction | Set the attitude and speed, then trim until the pressure is gone |
+| Rudder used in the wrong direction | Looks at the wrong pedal or reverses the sight picture | Press the pedal on the same side as the yaw string deflection; confirm with the yaw string |
+| Overcontrols at higher airspeed | Does not account for firmer, more effective controls | Reduce the size of control movements as speed increases |
+
+### 9. Teaching Aid and Understanding Check
+
+**Aid:** Model glider with movable surfaces; three-axis diagram; cockpit of the training glider; yaw string.
+
+**Check:** “You move the stick to the left to start a turn and the yaw string swings left—what happened, and what do you do with your feet?”
+
+### 10. References
+
+- GFH (FAA-H-8083-13B) Ch. 2 Glider Components — flight controls, spoilers/dive brakes, flaps, trim
+- GFH Ch. 3 Aerodynamics of Flight — axes of rotation, adverse yaw, control effects
+- GFH Ch. 7 Flight Maneuvers — effects of controls
+- Schweizer 2-33 GFM — dive brakes, trim systems by serial number; FLF 2-33 supplement
+- FAA-S-8081-8C Area VIII Fundamentals of Flight (related flight tasks)
+
+### 11. Notes Log
+
+Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+
+---
+*Ground lesson: Area VII, Introduction to Flight Controls*
+*Lesson id: vii-introduction-to-flight-controls*
+*Display code: FC*
 
 
 ## Aerotow — Normal and Crosswind Takeoff

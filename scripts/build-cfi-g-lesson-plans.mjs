@@ -141,6 +141,23 @@ function escapeRe(text) {
   return text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 }
 
+/**
+ * Lessons without a PTS task letter (ground lessons added to an area) declare
+ * their identity in the footer:
+ *   *Ground lesson: Area VII, Assembly*
+ *   *Lesson id: vii-assembly*
+ *   *Display code: AS*
+ * The id is explicit so it stays stable if the title changes.
+ */
+function parseGroundFooter(text) {
+  const areaMatch = text.match(/\*Ground lesson:\s*Area\s+([IVX]+)\s*,/i);
+  if (!areaMatch) return null;
+  const idMatch = text.match(/\*Lesson id:\s*([a-z0-9][a-z0-9_-]{0,120})\s*\*/i);
+  const codeMatch = text.match(/\*Display code:\s*([A-Z0-9]{1,4})\s*\*/i);
+  if (!idMatch || !codeMatch) throw new Error('Ground lesson footer needs a lesson id and a display code');
+  return { area: areaMatch[1].toUpperCase(), id: idMatch[1], code: codeMatch[1].toUpperCase() };
+}
+
 function lessonHeader(block) {
   const titleMatch = block.match(/^##\s+(.+)$/m);
   const title = titleMatch ? titleMatch[1].trim() : 'Untitled';
@@ -149,17 +166,19 @@ function lessonHeader(block) {
   );
   const objectiveMatch = block.match(/\*\*Student objective:\*\*\s*([\s\S]*?)(?=\n###|\n---)/i);
   const ptsTask = parsePtsFooter(block);
-  const { area, task } = parseAreaTask(ptsTask);
+  const ground = ptsTask ? null : parseGroundFooter(block);
+  const { area, task } = ground ? { area: ground.area, task: ground.code } : parseAreaTask(ptsTask);
   const areaMeta = AREA_META[area] || { roman: area, title: '', order: 99 };
   return {
     title,
     affirmation: affirmationMatch ? affirmationMatch[1].replace(/\n>\s*/g, ' ').trim() : '',
     studentObjective: objectiveMatch ? objectiveMatch[1].trim() : '',
-    ptsTask,
+    ptsTask: ground ? `Area ${ground.area} ground lesson` : ptsTask,
     area,
     task,
     areaMeta,
-    id: `${area.toLowerCase()}-${task.toLowerCase()}-${slugify(title)}`
+    displayCode: ground ? ground.code : '',
+    id: ground ? ground.id : `${area.toLowerCase()}-${task.toLowerCase()}-${slugify(title)}`
   };
 }
 
@@ -229,7 +248,7 @@ function parseLegacyLesson(block) {
 function parseStructuredLesson(block) {
   const head = lessonHeader(block);
   const keys = LESSON_SECTION_ORDER.map((s) => [`${s.number}. ${s.title}`, s.key]);
-  const sections = sectionBodies(block, keys, /\n---\s*\n\*PTS task:/);
+  const sections = sectionBodies(block, keys, /\n---\s*\n\*(?:PTS task|Ground lesson):/);
   for (const [heading, key] of keys) {
     if (!sections[key] && key !== 'notes_log') {
       throw new Error(`${head.title}: missing section "${heading}"`);
@@ -258,6 +277,7 @@ function parseStructuredLesson(block) {
     area_order: head.areaMeta.order,
     area_title: head.areaMeta.title,
     task: head.task,
+    ...(head.displayCode ? { display_code: head.displayCode } : {}),
     pts_task: head.ptsTask,
     title: head.title,
     // Legacy fields kept for older consumers and search.
@@ -311,6 +331,7 @@ function lessonJson(lesson, previous) {
     'area_order',
     'area_title',
     'task',
+    'display_code',
     'pts_task',
     'title',
     'instructor_affirmation',
@@ -404,9 +425,10 @@ async function main() {
       area: l.area,
       area_title: l.area_title,
       area_order: l.area_order,
-      task: l.task,
-      pts_task: l.pts_task,
-      title: l.title
+    task: l.task,
+    ...(l.display_code ? { display_code: l.display_code } : {}),
+    pts_task: l.pts_task,
+    title: l.title
     })),
     count: lessons.length
   };
@@ -431,8 +453,8 @@ async function main() {
   );
 
   console.log(`Wrote ${lessons.length} lessons + index to ${OUT_DIR}`);
-  if (lessons.length !== 32) {
-    console.warn(`Expected 32 lessons, got ${lessons.length}`);
+  if (lessons.length !== 35) {
+    console.warn(`Expected 35 lessons, got ${lessons.length}`);
     process.exitCode = 1;
   }
 }

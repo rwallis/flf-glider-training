@@ -3398,7 +3398,7 @@
           l.area,
           l.area_title,
           `area ${l.area}`,
-          `${l.area}.${l.task}`
+          `${l.area}.${l.display_code || l.task}`
         ]
           .join(' ')
           .toLowerCase();
@@ -3480,7 +3480,7 @@
       const total = Number(lesson.schedule_total_minutes) || items.reduce((sum, s) => sum + (Number(s.minutes) || 0), 0);
       const flight = Number(lesson.planned_flight_minutes) || 0;
       return `<ol class="lesson-schedule">${rows}</ol>
-        <p class="lesson-schedule-total"><strong>Total:</strong> ${total} minutes${flight ? ` (flight lesson ${flight} minutes)` : ''}</p>`;
+        <p class="lesson-schedule-total"><strong>Total:</strong> ${total} minutes${flight ? ` (flight lesson ${flight} minutes)` : ' (flight lesson not applicable)'}</p>`;
     }
 
     function renderLessonDetail(lesson) {
@@ -3526,7 +3526,7 @@
         <div class="lesson-toolbar">
           <button type="button" class="secondary" data-lesson-back>← All lessons</button>
         </div>
-        <p class="hint" style="margin:0 0 4px">Area ${escapeHtml(lesson.area)} Task ${escapeHtml(lesson.task)} · ${escapeHtml(lesson.area_title || '')}</p>
+        <p class="hint" style="margin:0 0 4px">${lesson.display_code ? `Area ${escapeHtml(lesson.area)} · ${escapeHtml(lesson.display_code)}` : `Area ${escapeHtml(lesson.area)} Task ${escapeHtml(lesson.task)}`} · ${escapeHtml(lesson.area_title || '')}</p>
         <h2 style="margin:0 0 10px;font-size:1.15rem">${escapeHtml(lesson.title)}</h2>
         <div class="lesson-progress-badge ${lessonStatusClass(status)}">
           <span class="lesson-check" aria-hidden="true">${lessonCheckMarkup(status)}</span>
@@ -3684,7 +3684,7 @@
                     return `
                     <button type="button" class="lesson-row ${lessonStatusClass(status)}${aged ? ' is-aged' : ''}" data-lesson-open="${escapeHtml(l.id)}">
                       <span class="lesson-check" aria-hidden="true">${lessonCheckMarkup(status)}</span>
-                      <span class="lesson-code">${escapeHtml(l.area)}.${escapeHtml(l.task)}</span>
+                      <span class="lesson-code">${escapeHtml(l.area)}.${escapeHtml(l.display_code || l.task)}</span>
                       <span class="lesson-title">${escapeHtml(l.title)}</span>
                       ${statusExtra}
                     </button>`;

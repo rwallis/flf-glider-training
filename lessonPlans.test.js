@@ -40,10 +40,10 @@ async function allLessons() {
   return out;
 }
 
-test('lesson plan index lists 32 Area VII–XII lessons', async () => {
+test('lesson plan index lists 35 Area VII–XII lessons', async () => {
   const index = await loadLessonPlanIndex({ force: true });
-  assert.equal(index.count, 32);
-  assert.equal(index.lessons.length, 32);
+  assert.equal(index.count, 35);
+  assert.equal(index.lessons.length, 35);
   assert.equal(index.areas.length, 6);
   assert.ok(index.verification_notes.length >= 8);
   assert.match(index.description || '', /teaching/i);
@@ -53,10 +53,10 @@ test('lesson plan index lists 32 Area VII–XII lessons', async () => {
 
 test('listLessonPlanSummaries groups by area and exposes task codes', async () => {
   const payload = await listLessonPlanSummaries({ force: true });
-  assert.equal(payload.count, 32);
+  assert.equal(payload.count, 35);
   const vii = payload.areas.find((a) => a.area === 'VII');
   assert.ok(vii);
-  assert.equal(vii.lesson_ids.length, 20);
+  assert.equal(vii.lesson_ids.length, 23);
   const first = payload.lessons.find((l) => l.id === 'vii-a-aerotow-before-takeoff-check');
   assert.ok(first);
   assert.equal(first.task, 'A');
@@ -73,7 +73,7 @@ test('section titles follow the requested order and naming', () => {
 
 test('every lesson is stored in the eleven-section structure', async () => {
   const lessons = await allLessons();
-  assert.equal(lessons.length, 32);
+  assert.equal(lessons.length, 35);
   for (const lesson of lessons) {
     assert.ok(isRestructuredLesson(lesson), `${lesson.id} not restructured`);
     assert.deepEqual(lesson.section_order, [
@@ -112,13 +112,25 @@ test('every schedule is timed, sums to its total, and ends with flight and postf
     assert.equal(s[s.length - 2].item, 'Flight Lesson', `${lesson.id} flight lesson`);
     assert.equal(s[s.length - 1].item, 'Postflight discussion', `${lesson.id} ends with postflight`);
     for (const item of s) {
-      assert.ok(Number.isInteger(item.minutes) && item.minutes > 0, `${lesson.id} minutes`);
+      const groundBlock = lesson.id === 'vii-assembly' && item.item === 'Flight Lesson';
+      assert.ok(
+        Number.isInteger(item.minutes) && (item.minutes > 0 || (groundBlock && item.minutes === 0)),
+        `${lesson.id} minutes`
+      );
       assert.ok(item.item.length > 2, `${lesson.id} label`);
     }
     const sum = s.reduce((acc, item) => acc + item.minutes, 0);
     assert.equal(sum, lesson.schedule_total_minutes, `${lesson.id} total`);
     assert.equal(s[s.length - 2].minutes, lesson.planned_flight_minutes, `${lesson.id} flight time`);
-    assert.ok(lesson.planned_flight_minutes >= 20 && lesson.planned_flight_minutes <= 45);
+    if (lesson.id === 'vii-assembly') {
+      assert.equal(lesson.planned_flight_minutes, 0);
+      assert.match(s[s.length - 2].detail || '', /Not applicable/);
+    } else if (lesson.id === 'vii-ground-handling') {
+      assert.equal(lesson.planned_flight_minutes, 15);
+      assert.match(s[s.length - 2].detail || '', /Ground-handling practice/);
+    } else {
+      assert.ok(lesson.planned_flight_minutes >= 20 && lesson.planned_flight_minutes <= 45);
+    }
     assert.ok(sum >= 40 && sum <= 80, `${lesson.id} total ${sum} sensible`);
   }
 });
@@ -226,7 +238,7 @@ test('lesson sources use the new headings in order', async () => {
       assert.ok(isRestructuredLesson(lesson));
     }
   }
-  assert.equal(blocks, 32);
+  assert.equal(blocks, 35);
 });
 
 test('legacy six-section lessons are mapped onto the new structure on read', () => {
@@ -340,5 +352,63 @@ test('content directory has index plus one file per lesson', async () => {
   const files = await listLessonPlanFiles();
   assert.ok(files.includes('index.json'));
   const lessonFiles = files.filter((f) => f !== 'index.json' && f !== 'area-intros.json');
-  assert.equal(lessonFiles.length, 32);
+  assert.equal(lessonFiles.length, 35);
+});
+
+test('new ground lessons sit in Area VII in teaching order and keep existing ids', async () => {
+  const payload = await listLessonPlanSummaries({ force: true });
+  const vii = payload.areas.find((a) => a.area === 'VII');
+  assert.deepEqual(vii.lesson_ids.slice(0, 5), [
+    'vii-assembly',
+    'vii-ground-handling',
+    'vii-a-aerotow-before-takeoff-check',
+    'vii-introduction-to-flight-controls',
+    'vii-b-aerotow-normal-and-crosswind-takeoff'
+  ]);
+  const ids = payload.lessons.map((l) => l.id);
+  assert.equal(new Set(ids).size, ids.length);
+  for (const id of [
+    'vii-a-aerotow-before-takeoff-check',
+    'vii-h-ground-tow-before-takeoff-check',
+    'vii-m-self-launch-before-takeoff-check'
+  ]) {
+    assert.ok(ids.includes(id), `${id} still present`);
+  }
+  const expected = {
+    'vii-assembly': 'AS',
+    'vii-ground-handling': 'GH',
+    'vii-introduction-to-flight-controls': 'FC'
+  };
+  for (const [id, code] of Object.entries(expected)) {
+    const summary = payload.lessons.find((l) => l.id === id);
+    assert.equal(summary.display_code, code);
+    assert.equal(summary.task, code);
+    const lesson = await getLessonPlan(id, { force: true });
+    assert.equal(lesson.display_code, code);
+    assert.equal(lesson.area, 'VII');
+    assert.match(lesson.affirmation, /^I /);
+    assert.doesNotMatch(lesson.objective, /student objective/i);
+    assert.equal(lesson.schedule[0].item, 'Discussion');
+    assert.equal(lesson.schedule.at(-2).item, 'Flight Lesson');
+    assert.equal(lesson.schedule.at(-1).item, 'Postflight discussion');
+    assert.ok(lesson.common_errors.length >= 5);
+    assert.ok(lesson.references.some((r) => /GFH/.test(r)));
+    assert.match(lesson.notes_log, /^Record what was covered/);
+    assert.doesNotMatch(lesson.notes_log, /Ground lesson|Lesson id/);
+  }
+  const assembly = await getLessonPlan('vii-assembly', { force: true });
+  assert.match(assembly.objective, /positive control check/i);
+  assert.match(assembly.objective, /critical assembly checklist/i);
+  const handling = await getLessonPlan('vii-ground-handling', { force: true });
+  assert.match(handling.objective, /half the wingspan/);
+  assert.match(handling.objective, /brisk walk/);
+  const controls = await getLessonPlan('vii-introduction-to-flight-controls', { force: true });
+  assert.match(controls.objective, /adverse yaw/i);
+  assert.match(controls.objective, /Ailerons/);
+  const before = await getLessonPlan('vii-a-aerotow-before-takeoff-check', { force: true });
+  assert.equal(before.task, 'A');
+  assert.equal(before.display_code, undefined);
+  const html = await readFile(new URL('./public/index.html', import.meta.url), 'utf8');
+  assert.match(html, /l\.display_code \|\| l\.task/);
+  assert.match(html, /flight lesson not applicable/);
 });

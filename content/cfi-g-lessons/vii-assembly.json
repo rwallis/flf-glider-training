@@ -1,0 +1,121 @@
+{
+  "id": "vii-assembly",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "AS",
+  "display_code": "AS",
+  "pts_task": "Area VII ground lesson",
+  "title": "Assembly",
+  "instructor_affirmation": "I assemble the glider by the checklist, without rushing or distractions, and I prove every connection with the critical assembly check and a positive control check before I fly.",
+  "student_objective": "Assemble the glider using the manufacturer’s checklist, account for all hardware and tools, and verify every critical connection before flight.",
+  "setup_and_safety": "- Assemble on level ground, sheltered from strong wind; keep bystanders clear of wings and tail.\n- Brief each helper on their job and on the signals for lifting and holding wings.\n- Support wings and tail so they cannot fall while bolts are fitted; lift with legs, keep hands clear of pin holes.\n- Stop assembly in strong or gusty wind that could lift a wing panel.\n- A second person, preferably an instructor or experienced pilot who did not do the assembly, takes part in the positive control check.\n- Do not fly until the assembly checklist, critical assembly checklist, positive control check, and preflight inspection are complete.",
+  "teaching_sequence": "1. **Explain:** Why assembly errors are dangerous; the role of the written checklist; documents required on board; hardware and tool control.\n2. **Demonstrate:** Walk through the GFM assembly sequence on the glider, naming each bolt, pin, and safety device and showing correct safetying.\n3. **Student does:** Student leads the assembly with helpers while reading the checklist aloud; instructor watches each connection and stops the process for any skipped step or interruption.\n4. **Verify:** Instructor has the student complete the critical assembly checklist and perform the positive control check with a helper, checking each surface for correct direction and firm connection.\n5. **Teach back:** Student explains each connection and what a failed positive control check would look like, and describes disassembly and storage.",
+  "common_errors": [
+    {
+      "cue": "Skips checklist steps or assembles from memory",
+      "cause": "Overconfidence or hurrying to fly",
+      "correction": "Stop; return to the written checklist and repeat from the last confirmed step"
+    },
+    {
+      "cue": "Continues after an interruption without rechecking",
+      "cause": "Distraction during assembly",
+      "correction": "Go back to the last completed checklist item and verify it before continuing"
+    },
+    {
+      "cue": "Forces or hammers a bolt into place",
+      "cause": "Wing or fitting misaligned",
+      "correction": "Remove the bolt, realign the wing or fitting, and have the spar and fittings inspected if it still will not fit"
+    },
+    {
+      "cue": "Safety pin or cotter pin missing or not secured",
+      "cause": "Rushed final check",
+      "correction": "Inspect every attach point against the checklist; fit and secure the missing safety device"
+    },
+    {
+      "cue": "Omits the positive control check",
+      "cause": "Assumes the assembly checklist is enough",
+      "correction": "Perform the positive control check on every surface with a helper before the preflight inspection"
+    },
+    {
+      "cue": "Control moves the wrong way or surface does not move during the check",
+      "cause": "Control connected incorrectly or not connected",
+      "correction": "Do not fly; find the incorrect connection, correct it, and repeat the full check"
+    },
+    {
+      "cue": "Tools or loose hardware left in the glider",
+      "cause": "No hardware inventory",
+      "correction": "Count tools and hardware against the layout after assembly; remove anything left over before closing panels"
+    },
+    {
+      "cue": "Loose or poorly applied tape",
+      "cause": "Tape applied in a hurry or reused",
+      "correction": "Remove and reapply tape smoothly and securely, or leave it off if the manual does not call for it"
+    }
+  ],
+  "teaching_aid": "GFM assembly checklist and critical assembly checklist; hardware laid out on a mat; the glider itself with access panels open.",
+  "understanding_check": "“During the positive control check the right aileron moves freely when your helper holds it—what does that tell you, and what do you do before flight?”",
+  "references": [
+    "GFH (FAA-H-8083-13B) Ch. 6 Preflight and Ground Operations — Assembly & Storage (~6-1); Trailering (~6-2); Glider Preflight Inspection, critical assembly checklist and positive control check",
+    "GFH Ch. 2 Glider Components — wings, empennage, spoilers/dive brakes, trim",
+    "Schweizer 2-33 GFM assembly procedure; FLF 2-33 supplement, Preflight and assembly section",
+    "FAA-S-8081-22A Preflight Preparation — assembly procedures (oral when assembly is not practical)",
+    "FAA-S-8081-8C Area IV Preflight Lesson on a Maneuver to be Performed in Flight (lesson presentation)"
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I assemble the glider by the checklist, without rushing or distractions, and I prove every connection with the critical assembly check and a positive control check before I fly.",
+  "objective": "Assemble the glider using the manufacturer’s checklist, account for all hardware and tools, and verify every critical connection before flight.\n\n- Choose a suitable location and gather enough helpers, the correct tools and hardware, and the GFM/POH assembly checklist. If the manual has none, use a written checklist that accurately reproduces the manufacturer’s procedure.\n- Avoid distractions and interruptions during assembly; stop and restart the checklist after any interruption.\n- Confirm the required documents are on board: airworthiness certificate (displayed), registration, required placards, and the GFM/POH.\n- Lay out hardware so each part has a place; inventory hardware and tools after assembly so nothing is left where it could jam a flight control.\n- Fit bolts and pins by hand and safety them as the manual specifies. Never hammer a wing bolt or fitting into place; if it will not go in, have the alignment checked, because the spar or fitting may be damaged.\n- Inspect every attach point for correct installation and security.\n- Complete the critical assembly checklist (CAC) when the manufacturer provides one; it is then required. Follow it with a positive control check (PCC): a helper holds each surface (ailerons, elevator, rudder, dive brakes/spoilers, flaps if fitted) while the pilot moves the control; free movement means a connection is not made.\n- Tape on wing roots, control gaps, and the turtle deck must be secure; loose tape can disturb airflow or jam a control.\n- Know how the glider is disassembled, stored, and trailered, and how folding or removing wings lets it fit a normal hangar.\n\n**2-33 assembly notes (verify in this ship’s GFM):** The left wing attaches with the 7/16 inch bolt in the front fitting and the 3/8 inch bolt in the rear fitting, each safetied with a number 2 commercial safety pin, then the strut to the wing. The aileron pushrod connects to the bellcrank with its clevis pin and safety pin. The right wing goes on the same way; as it does, the dive-brake torque tubes must mesh, with the dive brakes closed on both wings. The fuselage dive-brake push tube connects to the left-wing bellcrank, with the dive-brake handle unlocked so the bellcrank lines up. Check both wings for installation and safetying. Hardware for a removed stabilizer, elevator, or rudder is safetied as the manual lists.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Assembly."
+    },
+    {
+      "item": "Explain the assembly sequence, documents, and hardware control",
+      "minutes": 5
+    },
+    {
+      "item": "Demonstrate wing, strut, and control connections on the glider",
+      "minutes": 8
+    },
+    {
+      "item": "Student assembles under supervision, then completes the CAC and positive control check",
+      "minutes": 12
+    },
+    {
+      "item": "Student teaches the assembly back and explains each safety pin and check",
+      "minutes": 5
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 0,
+      "detail": "Not applicable — Assembly is a ground/hangar lesson; the positive control check replaces the flight block. The assembled glider is flown on the next scheduled flight lesson."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Review the assembly against the completion standards, note any missed steps, and plan the preflight inspection."
+    }
+  ],
+  "schedule_total_minutes": 45,
+  "planned_flight_minutes": 0,
+  "equipment_setup_safety": "**Equipment:**\n- Glider to be assembled, its trailer or storage stands, and wing stands or dollies if available\n- GFM/POH with the assembly checklist and critical assembly checklist, if provided\n- Correct bolts, pins, safety pins or cotter pins, and the tools the manual calls for; a mat or tray to lay out hardware\n- Tape as specified for wing roots and gaps, if used on this glider\n\n**Setup and safety:**\n- Assemble on level ground, sheltered from strong wind; keep bystanders clear of wings and tail.\n- Brief each helper on their job and on the signals for lifting and holding wings.\n- Support wings and tail so they cannot fall while bolts are fitted; lift with legs, keep hands clear of pin holes.\n- Stop assembly in strong or gusty wind that could lift a wing panel.\n- A second person, preferably an instructor or experienced pilot who did not do the assembly, takes part in the positive control check.\n- Do not fly until the assembly checklist, critical assembly checklist, positive control check, and preflight inspection are complete.",
+  "instructor_actions": "1. **Explain:** Why assembly errors are dangerous; the role of the written checklist; documents required on board; hardware and tool control.\n2. **Demonstrate:** Walk through the GFM assembly sequence on the glider, naming each bolt, pin, and safety device and showing correct safetying.\n3. **Student does:** Student leads the assembly with helpers while reading the checklist aloud; instructor watches each connection and stops the process for any skipped step or interruption.\n4. **Verify:** Instructor has the student complete the critical assembly checklist and perform the positive control check with a helper, checking each surface for correct direction and firm connection.\n5. **Teach back:** Student explains each connection and what a failed positive control check would look like, and describes disassembly and storage.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Read the GFM assembly section before the lesson and bring any questions.\n- Lay out tools and hardware, and confirm the documents on board.\n- Lead the assembly from the checklist, calling out each step, and stop and recheck after any interruption.\n- Install and safety each bolt and pin as the manual specifies; never force or hammer a fitting.\n- Complete the critical assembly checklist and the positive control check with a helper.\n- Inventory hardware and tools after assembly and inspect tape and fairings.\n- Teach the assembly sequence back, then answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "- Assembly completed in the manual’s sequence using the written checklist, with no skipped steps.\n- All bolts, pins, and safety devices installed and secured as the manual specifies; all attach points inspected.\n- Critical assembly checklist completed when the manufacturer provides one.\n- Positive control check completed on every control surface, with correct movement and no free play; any discrepancy found and corrected before flight.\n- Hardware and tools inventoried; required documents confirmed on board.\n- Student can explain each connection and the reason for each check.",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+}

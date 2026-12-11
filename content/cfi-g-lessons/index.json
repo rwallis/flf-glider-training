@@ -67,7 +67,10 @@
       "area_title": "Launches and Landings",
       "area_order": 7,
       "lesson_ids": [
+        "vii-assembly",
+        "vii-ground-handling",
         "vii-a-aerotow-before-takeoff-check",
+        "vii-introduction-to-flight-controls",
         "vii-b-aerotow-normal-and-crosswind-takeoff",
         "vii-c-aerotow-maintaining-tow-positions",
         "vii-d-aerotow-slack-line",
@@ -148,6 +151,16 @@
       "title": "Aerotow — Before Takeoff Check"
     },
     {
+      "id": "vii-assembly",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "AS",
+      "display_code": "AS",
+      "pts_task": "Area VII ground lesson",
+      "title": "Assembly"
+    },
+    {
       "id": "vii-b-aerotow-normal-and-crosswind-takeoff",
       "area": "VII",
       "area_title": "Launches and Landings",
@@ -193,6 +206,16 @@
       "title": "Aerotow — Tow Release"
     },
     {
+      "id": "vii-introduction-to-flight-controls",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "FC",
+      "display_code": "FC",
+      "pts_task": "Area VII ground lesson",
+      "title": "Introduction to Flight Controls"
+    },
+    {
       "id": "vii-g-aerotow-abnormal-occurrences",
       "area": "VII",
       "area_title": "Launches and Landings",
@@ -200,6 +223,16 @@
       "task": "G",
       "pts_task": "FAA-S-8081-8C Area VII Task G",
       "title": "Aerotow — Abnormal Occurrences"
+    },
+    {
+      "id": "vii-ground-handling",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "GH",
+      "display_code": "GH",
+      "pts_task": "Area VII ground lesson",
+      "title": "Ground Handling"
     },
     {
       "id": "vii-h-ground-tow-before-takeoff-check",
@@ -427,5 +460,5 @@
       "title": "Spins — Entry, Recognition, and Recovery"
     }
   ],
-  "count": 32
+  "count": 35
 }
