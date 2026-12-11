@@ -1,0 +1,121 @@
+{
+  "id": "vii-emergency-equipment-survival-gear",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "EE",
+  "display_code": "EE",
+  "pts_task": "Area VII ground lesson",
+  "title": "Emergency Equipment & Survival Gear",
+  "instructor_affirmation": "I carry what I would need if I land away from the field—water, food, clothing, a way to signal and communicate, and a first-aid kit—stowed where it cannot hurt anyone or jam a control.",
+  "student_objective": "Select, inspect, and stow emergency equipment and survival gear suited to the flight, the weather, and the terrain.",
+  "setup_and_safety": "- Inspect gear on the ground; check expiry dates on food, water, batteries, and medical items.\n- Stow the kit so it cannot move forward into the occupants or controls in a sudden stop.\n- Keep batteries and signaling devices secured and switched off until needed.\n- Do not pack flares or other hazardous items unless the club procedure allows them and they are stored safely.\n- Match the kit to the season and terrain of the planned flight.",
+  "teaching_sequence": "1. **Explain:** Why survival gear is carried; the checklist categories in the Glider Flying Handbook; what changes with season and terrain.\n2. **Demonstrate:** Pack a kit, show each signaling method, and stow the kit in the glider where it stays secure and reachable.\n3. **Student does:** Student packs a kit for a stated season and route, checks dates, and stows it while the instructor checks security and access.\n4. **Scenario:** Give an off-airport landing location and have the student describe signaling, communication, and the information to report.\n5. **Teach back:** Student explains the kit to another pilot and answers the understanding check.",
+  "common_errors": [
+    {
+      "cue": "Carries no water or food on a cross-country flight",
+      "cause": "Expects to stay near the airport",
+      "correction": "Pack water and high-energy food for the planned duration plus a delay"
+    },
+    {
+      "cue": "Dresses for the cockpit, not for the ground after landing",
+      "cause": "Does not consider a wait outdoors",
+      "correction": "Add layers, walking shoes, a hat, and a space blanket suited to the season"
+    },
+    {
+      "cue": "Kit stowed loose behind the seat",
+      "cause": "Stowage not considered part of the packing",
+      "correction": "Secure the kit so it cannot move forward or reach the controls"
+    },
+    {
+      "cue": "First-aid kit has expired or missing items",
+      "cause": "Kit never inspected",
+      "correction": "Check the kit before the flight and replace used or expired items"
+    },
+    {
+      "cue": "Locator beacon not registered or registration out of date",
+      "cause": "Registration treated as optional",
+      "correction": "Register the beacon and update the contact information before relying on it"
+    },
+    {
+      "cue": "Phone battery low or phone unreachable in the baggage",
+      "cause": "No preflight check of communication gear",
+      "correction": "Charge the phone and stow it where it can be reached after landing"
+    },
+    {
+      "cue": "No chart or way to report position",
+      "cause": "Relies only on familiar landmarks",
+      "correction": "Carry a sectional chart and note GPS coordinates when reporting the landing site"
+    },
+    {
+      "cue": "Kit packed for summer on a cold-weather flight",
+      "cause": "Kit not matched to the conditions",
+      "correction": "Review the route and season and repack before launch"
+    }
+  ],
+  "teaching_aid": "Sample survival kit; survival-gear checklist; training glider for stowage practice; sectional chart of the local area.",
+  "understanding_check": "“You land in a field in late autumn, the retrieve will take hours, and your phone has no signal—what do you use from the kit, and in what order?”",
+  "references": [
+    "GFH (FAA-H-8083-13B) Ch. 8 Abnormal and Emergency Procedures — Emergency Equipment & Survival Gear (~8-25): Survival Gear Checklists, Food & Water, Clothing, Communication, Navigation Equipment, Medical Equipment, Stowage, Parachute",
+    "14 CFR §91.207 Emergency locator transmitters (applies to airplanes)",
+    "14 CFR §91.307 Parachutes and parachuting",
+    "AIM emergency procedures and 121.5 MHz distress frequency",
+    "Club procedures for off-airport retrieves and emergency notification"
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I carry what I would need if I land away from the field—water, food, clothing, a way to signal and communicate, and a first-aid kit—stowed where it cannot hurt anyone or jam a control.",
+  "objective": "Select, inspect, and stow emergency equipment and survival gear suited to the flight, the weather, and the terrain.\n\nThe kit should fit the season and the terrain, so an off-airport landing or an emergency can be survived and help can be summoned.\n\n- **Checklists.** Use a written survival-gear checklist so equipment is assembled in an orderly way. The essentials are reliable food and water and the means to keep a safe body temperature in extreme cold or heat.\n- **Food and water.** Carry an adequate supply of water and high-energy food such as energy bars, granola, and dried fruit on cross-country flights. If survival requires it, water from ballast tanks may be drunk if it is accessible and free of contaminants such as antifreeze. The 2-33 carries no water ballast.\n- **Clothing.** Dress for the local environment: hat or cap, layers, walking shoes, gloves or mittens, and a space blanket. Layers can be added or removed to regulate temperature. A parachute canopy can serve as a layer against cold or sun, and sunglasses protect the eyes. Desert terrain can be very hot by day and very cold at night.\n- **Communication.** A radio, telephone, or cell phone can summon help. An aviation transceiver can call on 121.5 MHz, the towplane frequency, the glider-to-glider frequency, or another frequency that gets a response. A 406 MHz ELT or personal locator beacon sends a digital identity, and position when GPS is available, through the search-and-rescue system; register the beacon and keep the registration current. An ELT is not required equipment in a glider under 14 CFR §91.207, which applies to airplanes, but carrying a locator is good practice away from the field.\n- **Signaling.** A signal mirror, smoke, or a spread parachute canopy can attract attention by day; a flashlight or beacon works at night; a whistle carries farther than shouting, though all sound signals have limited range.\n- **Navigation.** A sectional chart and GPS coordinates let the pilot report an off-airport landing location and help the crew find it.\n- **Medical kit.** Bandages, medical tape, disinfectant, a tourniquet, matches, a knife or scissors, and insect and snake repellent as the environment requires. Replace used or expired items, and keep the kit reachable after an emergency landing.\n- **Emergency equipment in the glider.** Parachute when carried, first-aid kit, and any ELT or locator. Know how each is used.\n- **Stowage.** Secure every item so it cannot shift in turbulence, low-G flight, or a hard landing, cannot injure an occupant, and cannot jam a flight control. Keep survival items reachable after landing.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Emergency Equipment & Survival Gear."
+    },
+    {
+      "item": "Explain survival needs: water, food, shelter, signaling, communication, and first aid",
+      "minutes": 6
+    },
+    {
+      "item": "Demonstrate packing and stowing a survival kit in the glider",
+      "minutes": 6
+    },
+    {
+      "item": "Student builds a kit for a stated season and route and stows it",
+      "minutes": 8
+    },
+    {
+      "item": "Student explains how to signal and call for help after an off-airport landing",
+      "minutes": 5
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 0,
+      "detail": "Not applicable — this is a ground/equipment lesson; the packed kit is carried on later cross-country flights."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Review the kit against the completion standards and list anything missing or poorly stowed."
+    }
+  ],
+  "schedule_total_minutes": 40,
+  "planned_flight_minutes": 0,
+  "equipment_setup_safety": "**Equipment:**\n- Sample survival kit: water, high-energy food, space blanket, layered clothing, signal mirror, whistle, flashlight, first-aid kit\n- Cell phone or portable radio; personal locator beacon or ELT if the club has one, with its registration information\n- Sectional chart; stowage bag that can be secured in the glider\n- Parachute, if used, for the discussion of canopy signaling and storage\n- Written survival-gear checklist\n\n**Setup and safety:**\n- Inspect gear on the ground; check expiry dates on food, water, batteries, and medical items.\n- Stow the kit so it cannot move forward into the occupants or controls in a sudden stop.\n- Keep batteries and signaling devices secured and switched off until needed.\n- Do not pack flares or other hazardous items unless the club procedure allows them and they are stored safely.\n- Match the kit to the season and terrain of the planned flight.",
+  "instructor_actions": "1. **Explain:** Why survival gear is carried; the checklist categories in the Glider Flying Handbook; what changes with season and terrain.\n2. **Demonstrate:** Pack a kit, show each signaling method, and stow the kit in the glider where it stays secure and reachable.\n3. **Student does:** Student packs a kit for a stated season and route, checks dates, and stows it while the instructor checks security and access.\n4. **Scenario:** Give an off-airport landing location and have the student describe signaling, communication, and the information to report.\n5. **Teach back:** Student explains the kit to another pilot and answers the understanding check.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Read the survival-gear checklist and list what the season and route require.\n- Inspect food, water, batteries, and medical items for condition and dates.\n- Pack and stow the kit so it cannot shift or block a control, and can be reached after landing.\n- Demonstrate or describe a signal mirror, whistle, and ground marker.\n- State how to call for help by radio or phone and what location information to give.\n- Teach the kit contents back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "- Kit matches the season, duration, and terrain of the flight and follows the checklist.\n- Water, food, clothing, signaling, communication, navigation, and first-aid items included and serviceable.\n- Items inspected; expired or used items replaced.\n- Kit stowed securely and reachable after an off-airport landing.\n- Student can explain how to signal, communicate, and report position.",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+}

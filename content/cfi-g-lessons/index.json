@@ -69,6 +69,10 @@
       "lesson_ids": [
         "vii-assembly",
         "vii-ground-handling",
+        "vii-cockpit-resource-management",
+        "vii-emergency-equipment-survival-gear",
+        "vii-visual-signals",
+        "vii-radio-atc-light-signals",
         "vii-a-aerotow-before-takeoff-check",
         "vii-introduction-to-flight-controls",
         "vii-b-aerotow-normal-and-crosswind-takeoff",
@@ -87,9 +91,11 @@
         "vii-o-self-launch-engine-shutdown-in-flight",
         "vii-p-self-launch-engine-restart-in-flight",
         "vii-q-self-launch-abnormal-occurrences",
+        "vii-traffic-pattern",
         "vii-r-landings-normal-and-crosswind-landing",
         "vii-s-landings-slips-to-landing",
-        "vii-t-landings-downwind-landing"
+        "vii-t-landings-downwind-landing",
+        "vii-simulated-off-airport-landing"
       ]
     },
     {
@@ -179,6 +185,16 @@
       "title": "Aerotow — Maintaining Tow Positions"
     },
     {
+      "id": "vii-cockpit-resource-management",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "CR",
+      "display_code": "CR",
+      "pts_task": "Area VII ground lesson",
+      "title": "Cockpit Resource Management"
+    },
+    {
       "id": "vii-d-aerotow-slack-line",
       "area": "VII",
       "area_title": "Launches and Landings",
@@ -195,6 +211,16 @@
       "task": "E",
       "pts_task": "FAA-S-8081-8C Area VII Task E",
       "title": "Aerotow — Boxing the Wake"
+    },
+    {
+      "id": "vii-emergency-equipment-survival-gear",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "EE",
+      "display_code": "EE",
+      "pts_task": "Area VII ground lesson",
+      "title": "Emergency Equipment & Survival Gear"
     },
     {
       "id": "vii-f-aerotow-tow-release",
@@ -307,6 +333,16 @@
       "title": "Self-Launch — Engine Shutdown In Flight"
     },
     {
+      "id": "vii-simulated-off-airport-landing",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "OA",
+      "display_code": "OA",
+      "pts_task": "Area VII ground lesson",
+      "title": "Simulated Off-Airport Landing"
+    },
+    {
       "id": "vii-p-self-launch-engine-restart-in-flight",
       "area": "VII",
       "area_title": "Launches and Landings",
@@ -334,6 +370,16 @@
       "title": "Landings — Normal and Crosswind Landing"
     },
     {
+      "id": "vii-radio-atc-light-signals",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "RA",
+      "display_code": "RA",
+      "pts_task": "Area VII ground lesson",
+      "title": "Radio & ATC Light Signals"
+    },
+    {
       "id": "vii-s-landings-slips-to-landing",
       "area": "VII",
       "area_title": "Launches and Landings",
@@ -350,6 +396,26 @@
       "task": "T",
       "pts_task": "FAA-S-8081-8C Area VII Task T",
       "title": "Landings — Downwind Landing"
+    },
+    {
+      "id": "vii-traffic-pattern",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "TP",
+      "display_code": "TP",
+      "pts_task": "Area VII ground lesson",
+      "title": "Traffic Pattern"
+    },
+    {
+      "id": "vii-visual-signals",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "VS",
+      "display_code": "VS",
+      "pts_task": "Area VII ground lesson",
+      "title": "Visual Signals"
     },
     {
       "id": "viii-a-fundamentals-straight-glides",
@@ -460,5 +526,5 @@
       "title": "Spins — Entry, Recognition, and Recovery"
     }
   ],
-  "count": 35
+  "count": 41
 }

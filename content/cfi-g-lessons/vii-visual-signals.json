@@ -1,0 +1,120 @@
+{
+  "id": "vii-visual-signals",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "VS",
+  "display_code": "VS",
+  "pts_task": "Area VII ground lesson",
+  "title": "Visual Signals",
+  "instructor_affirmation": "I use the standard signals with the wing runner, the tow pilot, and the ground crew, and I stop the launch whenever a signal is unclear.",
+  "student_objective": "Give, recognize, and respond to the standard visual signals used for ground handling, launch, and aerotow.",
+  "setup_and_safety": "- Practice signals on the ground before any launch.\n- Brief the crew on any local signal that differs from the standard.\n- Keep the wing runner clear of the rope and the towplane path.\n- Stop the launch if any signal is missed or misunderstood.\n- Do not practice in-flight turn or speed signals below 1,000 feet AGL.",
+  "teaching_sequence": "1. **Explain:** Why standard signals are used; each prelaunch signal; each in-flight signal and the correct response; ground-launch flags and paddles.\n2. **Demonstrate:** Give each prelaunch signal with the wing runner and have the student watch from the cockpit.\n3. **Student does:** Student acts as pilot, then as wing runner, through a full launch sequence including hold, stop, and release.\n4. **In-flight signals:** Use a model or a diagram for each signal; if a flight is flown, point out any signal the tow pilot gives.\n5. **Teach back:** Student teaches the signals to a new wing runner and answers the understanding check.",
+  "common_errors": [
+    {
+      "cue": "Raises the wing before the pilot signals ready",
+      "cause": "Wing runner anticipates the launch",
+      "correction": "Wait for the pilot’s ready signal before leveling the wing"
+    },
+    {
+      "cue": "Signals are small or hurried",
+      "cause": "Signal given from habit",
+      "correction": "Make each signal large, distinct, and held long enough to be seen"
+    },
+    {
+      "cue": "Continues after a missed signal",
+      "cause": "Assumes the other person understood",
+      "correction": "Stop, repeat the signal, and continue only when it is acknowledged"
+    },
+    {
+      "cue": "Confuses the rudder fan with release immediately",
+      "cause": "Signals learned only from a diagram",
+      "correction": "Check the dive brakes when the towplane fans its rudder; release when the towplane rocks its wings"
+    },
+    {
+      "cue": "Gives a turn signal low on tow",
+      "cause": "Wants the towplane to turn sooner",
+      "correction": "Wait until at or above 1,000 feet AGL before signaling a turn or a speed change"
+    },
+    {
+      "cue": "Releases when told something is wrong with the glider",
+      "cause": "Treats every towplane signal as a release order",
+      "correction": "Check the dive brakes and the glider configuration first, and release only if the situation requires it"
+    },
+    {
+      "cue": "Uses a local signal without briefing it",
+      "cause": "Crew from different fields",
+      "correction": "Brief local signals before launch and use the standard signals unless briefed otherwise"
+    },
+    {
+      "cue": "Relies on the radio near the ground",
+      "cause": "Radio seems faster",
+      "correction": "Use the standard visual signals near the ground; use the radio as a supplement"
+    }
+  ],
+  "teaching_aid": "Glider Flying Handbook signal figures or the club signal card; glider on the line with a wing runner; model glider and towplane for in-flight signals.",
+  "understanding_check": "“On tow, the towplane’s rudder starts swinging quickly from side to side—what does that mean, and what do you do?”",
+  "references": [
+    "GFH (FAA-H-8083-13B) Ch. 7 Launch and Recovery Procedures — Aerotow prelaunch signals (Figure 7-1); Inflight aerotow visual signals (Figure 7-2); Winch and automobile prelaunch signals; Inflight signals for ground launch",
+    "SSA Standard American Soaring Signals",
+    "Club launch procedures and any local signals",
+    "FAA-S-8081-22A Launch and Recovery — aerotow signals"
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I use the standard signals with the wing runner, the tow pilot, and the ground crew, and I stop the launch whenever a signal is unclear.",
+  "objective": "Give, recognize, and respond to the standard visual signals used for ground handling, launch, and aerotow.\n\nThose signals pass between the glider pilot, the wing runner, the tow pilot, and the ground crew.\n\n**Aerotow prelaunch signals (Glider Flying Handbook, Chapter 7).** Confirm any local variation during the launch briefing.\n- Check controls: the pilot moves the controls; the wing runner watches the surfaces.\n- Open tow hook and close tow hook: signals between the pilot and the person attaching the rope.\n- Raise wingtip to level position: given by the pilot when ready.\n- Take up slack: arm moved slowly back and forth through an arc.\n- Hold: arms straight out and held steady.\n- Begin takeoff: arm makes rapid circles, after the pilot signals ready.\n- Stop operation immediately: waves arms.\n- Stop: a distinct stop signal from the crew.\n- Release towline or cut towline now: arm drawn across the throat.\n- A wing on the ground tells the crew the glider is not ready.\n\n**In-flight aerotow signals.**\n- Towplane please turn left: the glider pulls the towplane tail to the right. Towplane please turn right: the glider pulls the towplane tail to the left. Use these only at or above 1,000 feet AGL, because a large offset can interfere with towplane control.\n- Increase tow airspeed: the glider rocks its wings repeatedly. Decrease tow airspeed: the glider yaws repeatedly. Use these at or above 1,000 feet AGL.\n- Glider, release immediately: the towplane rocks its wings. Release at once and follow the briefed plan.\n- Something is wrong with the glider, check the dive brakes: the towplane fans its rudder. Check that the dive brakes are closed and locked, and do not release just because this signal is seen.\n\n**Ground launch signals.** Because the winch or tow vehicle may be far from the glider, the crew uses flags or paddles as well as arm signals. In flight, the glider signals the winch operator to increase or decrease speed by the motions shown in the handbook. Follow the local ground-launch procedure.\n\n**Ground handling and airport signals.** Wing-walker and marshalling signals (stop, slow, turn, raise or lower a wing) are agreed in the briefing. At a towered airport, ATC light signals apply when radio contact is not available; those are covered in Radio & ATC Light Signals.\n\n**Practice.** Signals must be large, distinct, and acknowledged. If a signal is not understood, stop and repeat it. Radio calls supplement signals; they do not replace them near the ground.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Visual Signals."
+    },
+    {
+      "item": "Explain prelaunch, in-flight aerotow, and ground-launch signals",
+      "minutes": 6
+    },
+    {
+      "item": "Demonstrate each prelaunch signal with a wing runner",
+      "minutes": 8
+    },
+    {
+      "item": "Student gives and answers the signals in a launch sequence",
+      "minutes": 8
+    },
+    {
+      "item": "Student explains each in-flight signal and the correct response",
+      "minutes": 5
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 15,
+      "detail": "Ground practice period: student acts as wing runner and as pilot during a launch sequence, and the instructor points out in-flight signals on a flight if one is flown. A flight is not required."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Review the signals against the completion standards and repeat any that were unclear."
+    }
+  ],
+  "schedule_total_minutes": 57,
+  "planned_flight_minutes": 15,
+  "equipment_setup_safety": "**Equipment:**\n- Glider and towplane, or a mock launch line, with a wing runner\n- Signal chart from the Glider Flying Handbook or the club signal card\n- Flags or paddles if ground launch is taught\n- Radio, if installed, to show how calls supplement signals\n\n**Setup and safety:**\n- Practice signals on the ground before any launch.\n- Brief the crew on any local signal that differs from the standard.\n- Keep the wing runner clear of the rope and the towplane path.\n- Stop the launch if any signal is missed or misunderstood.\n- Do not practice in-flight turn or speed signals below 1,000 feet AGL.",
+  "instructor_actions": "1. **Explain:** Why standard signals are used; each prelaunch signal; each in-flight signal and the correct response; ground-launch flags and paddles.\n2. **Demonstrate:** Give each prelaunch signal with the wing runner and have the student watch from the cockpit.\n3. **Student does:** Student acts as pilot, then as wing runner, through a full launch sequence including hold, stop, and release.\n4. **In-flight signals:** Use a model or a diagram for each signal; if a flight is flown, point out any signal the tow pilot gives.\n5. **Teach back:** Student teaches the signals to a new wing runner and answers the understanding check.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Study the signal chart and name each signal before practicing it.\n- Give each prelaunch signal clearly and watch for the crew’s response.\n- Act as wing runner and relay take up slack, hold, begin takeoff, and stop.\n- State the response to “release immediately” and to the rudder-fan signal.\n- Stop and repeat any signal that is not understood.\n- During the practice period, take part in a launch sequence under supervision.\n- Teach the signals back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "- Each prelaunch signal given and recognized correctly.\n- In-flight signals identified, with the correct response to release immediately and to check the dive brakes.\n- Turn and speed signals used only at or above 1,000 feet AGL.\n- Launch stopped when a signal is unclear.\n- Local signal differences identified from the briefing.",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+}

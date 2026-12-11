@@ -1,0 +1,121 @@
+{
+  "id": "vii-traffic-pattern",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "TP",
+  "display_code": "TP",
+  "pts_task": "Area VII ground lesson",
+  "title": "Traffic Pattern",
+  "instructor_affirmation": "I plan the pattern before I enter it, arrive at the initial point with height to spare, and fly downwind, base, and final so I can land where I intend with traffic in sight.",
+  "student_objective": "Plan and fly a glider traffic pattern that accounts for wind, traffic, terrain, and glider performance, and land as intended.",
+  "setup_and_safety": "- Brief the pattern direction, initial point, and landing area before flight.\n- Enter at the planned height; if low, modify the pattern early rather than stretching the glide.\n- Keep turns coordinated and within 45 degrees of bank.\n- Watch for traffic on downwind, base, and final, including aircraft on a long final.\n- Do not make a 360-degree turn on the downwind leg.\n- Instructor takes control if the pattern becomes unsafe or the glider is too low to reach the landing area.",
+  "teaching_sequence": "1. **Explain:** Field pattern, initial point, leg heights, wind effects, and right-of-way.\n2. **Demonstrate:** Fly a pattern and call out the initial point, the downwind sight picture, the turn to base, and the final approach.\n3. **Student does:** Student plans and flies the pattern; instructor coaches height, spacing, and traffic scan.\n4. **Variations:** Show how wind, sink, and traffic change the downwind length and the base turn.\n5. **Review:** Compare the flown pattern with the plan and the completion standards.",
+  "common_errors": [
+    {
+      "cue": "Enters the pattern too low",
+      "cause": "Late decision to land or unexpected sink",
+      "correction": "Adjust the pattern early, shorten the downwind, and do not stretch the glide"
+    },
+    {
+      "cue": "Flies the downwind too far from the landing area",
+      "cause": "Copies a wider powered-aircraft pattern",
+      "correction": "Move closer so the landing area stays within easy gliding range"
+    },
+    {
+      "cue": "Turns base too late in a tailwind",
+      "cause": "Uses a fixed ground reference",
+      "correction": "Turn earlier when the tailwind increases groundspeed, keeping the touchdown point in reach"
+    },
+    {
+      "cue": "Makes a 360-degree turn on downwind",
+      "cause": "Too high or spacing behind traffic",
+      "correction": "Use dive brakes or lengthen the downwind instead of turning back into traffic"
+    },
+    {
+      "cue": "Banks steeply from base to final",
+      "cause": "Overshoots the final course",
+      "correction": "Start the turn earlier and keep the bank within 45 degrees"
+    },
+    {
+      "cue": "Focuses on the radio call during the turn",
+      "cause": "Call made late",
+      "correction": "Make radio calls early and keep attention on flying and scanning"
+    },
+    {
+      "cue": "Cuts in front of an aircraft on final",
+      "cause": "Traffic not seen",
+      "correction": "Scan before turning base and final, and extend or adjust the pattern to follow the traffic"
+    },
+    {
+      "cue": "Stretches the glide on final when low",
+      "cause": "Reluctance to use the available landing area",
+      "correction": "Hold the approach speed and land in the available area rather than stretching"
+    }
+  ],
+  "teaching_aid": "Pattern diagram with initial point, legs, and heights; airport sketch; model glider.",
+  "understanding_check": "“You reach the initial point lower than planned, with a strong tailwind on downwind—how do you change the pattern?”",
+  "references": [
+    "GFH (FAA-H-8083-13B) Ch. 7 — Gliderport/Airport Traffic Patterns & Operations; Normal Approach & Landing",
+    "AC 90-66C Non-Towered Airport Flight Operations — traffic pattern direction and glider operations",
+    "AIM 4-3-3 Traffic Patterns",
+    "14 CFR §91.113 Right-of-way rules; §91.126 operating on or in the vicinity of an airport in Class G airspace",
+    "FAA-S-8081-22A Approach and Landing — traffic pattern"
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I plan the pattern before I enter it, arrive at the initial point with height to spare, and fly downwind, base, and final so I can land where I intend with traffic in sight.",
+  "objective": "Plan and fly a glider traffic pattern that accounts for wind, traffic, terrain, and glider performance, and land as intended.\n\nThe pattern should bring the glider to the landing area with a safe margin, clear of other traffic.\n\n- **Field procedure.** Airport managers and glider operators set the pattern for the field. Get a briefing or checkout before flying at a new field, including the initial point, pattern direction, and landing area.\n- **Direction.** At an airport without an operating control tower, traffic patterns use left turns unless right traffic is published (14 CFR §91.126 applies this left-turn rule to powered fixed-wing aircraft; glider fields publish their own pattern). Right traffic is shown as “RP” with the runway on the sectional chart. A glider pattern may be opposite the powered pattern when the field layout requires it.\n- **Glider pattern.** When airplanes and gliders use the same runway, the glider pattern is normally flown inside the airplane pattern. If the glider area is to one side of the runway, the glider pattern is normally on that side, which can mean the same direction as powered traffic in some winds and the opposite direction in others (AC 90-66C).\n- **Initial point.** A known initial point is commonly flown at 800 to 1,000 feet AGL, or as the field procedure recommends. AC 90-66C notes glider entry points typically from 600 to 1,000 feet AGL. If the initial point is unknown, use the landing surface as the reference and set up a pattern with the same margin.\n- **Sequence.** Initial point, downwind leg, base leg, final approach, flare, touchdown, rollout, and stop. A rectangular pattern is preferred, but a pattern that lands as intended takes precedence over the rectangle.\n- **Downwind.** Fly the downwind leg so the landing area is seen at about 30 to 45 degrees below the horizon, roughly 800 to 1,200 feet to the side. Arrive abeam the touchdown point at about 500 to 600 feet AGL. Correct for drift, and shorten or lengthen the downwind for wind. Do not make a 360-degree turn on downwind.\n- **Base.** In no wind, start the base leg with the touchdown point no more than about 45 degrees behind the shoulder, adjusted for glide ratio and wind. Keep the touchdown point within gliding range. Use dive brakes or a slip for excess height; nothing restores height that is gone.\n- **Final.** Turn final with no more than 45 degrees of bank, line up with the landing area, and stabilize at the recommended approach speed. Turns in the pattern are coordinated and limited to no more than 45 degrees of bank.\n- **Checklist.** Complete the landing checklist before the downwind leg. One common mnemonic is FUSTALL: flaps, undercarriage, speed, trim, air brakes, landing area, land.\n- **Traffic and right-of-way.** See and avoid (14 CFR §91.113). An aircraft in distress has the right-of-way over all other traffic. A glider has the right-of-way over powered aircraft, including the tow aircraft while towing. When landing, the aircraft at the lower altitude has the right-of-way, but it must not cut in front of another aircraft on final. Make radio calls early in the pattern.\n- **Wind.** A tailwind on downwind increases groundspeed, so the turn to base comes sooner. A strong headwind on final steepens the approach angle over the ground.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Traffic Pattern."
+    },
+    {
+      "item": "Explain the initial point, legs, heights, and right-of-way",
+      "minutes": 6
+    },
+    {
+      "item": "Diagram the local pattern, including wind and the powered-aircraft pattern",
+      "minutes": 5
+    },
+    {
+      "item": "Student plans a pattern for the current wind and briefs it",
+      "minutes": 5
+    },
+    {
+      "item": "Student explains how to adjust the pattern for traffic and sink",
+      "minutes": 4
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 30,
+      "detail": "Fly the pattern with the instructor: entry at the initial point, downwind, base, and final, with the student flying and the instructor coaching."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 6,
+      "detail": "Compare the pattern with the completion standards, review spacing and height, and set the next practice."
+    }
+  ],
+  "schedule_total_minutes": 66,
+  "planned_flight_minutes": 30,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider, GFM approach speed, and landing checklist\n- Airport diagram or sketch of the local pattern, windsock, and sectional chart\n- Radio, if installed\n\n**Setup and safety:**\n- Brief the pattern direction, initial point, and landing area before flight.\n- Enter at the planned height; if low, modify the pattern early rather than stretching the glide.\n- Keep turns coordinated and within 45 degrees of bank.\n- Watch for traffic on downwind, base, and final, including aircraft on a long final.\n- Do not make a 360-degree turn on the downwind leg.\n- Instructor takes control if the pattern becomes unsafe or the glider is too low to reach the landing area.",
+  "instructor_actions": "1. **Explain:** Field pattern, initial point, leg heights, wind effects, and right-of-way.\n2. **Demonstrate:** Fly a pattern and call out the initial point, the downwind sight picture, the turn to base, and the final approach.\n3. **Student does:** Student plans and flies the pattern; instructor coaches height, spacing, and traffic scan.\n4. **Variations:** Show how wind, sink, and traffic change the downwind length and the base turn.\n5. **Review:** Compare the flown pattern with the plan and the completion standards.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Sketch the local pattern and mark the initial point, direction, and landing area.\n- Plan the pattern for the current wind and brief it.\n- Complete the landing checklist before downwind.\n- Fly the initial point, downwind, base, and final, calling out traffic.\n- Adjust the downwind and base for wind, sink, and traffic.\n- Teach the pattern back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "- Pattern planned for the field, wind, and traffic before entry.\n- Initial point reached at the planned height, or the pattern adjusted early if lower.\n- Downwind, base, and final flown with the landing area in reach and traffic in sight.\n- Turns coordinated and within 45 degrees of bank; no 360-degree turn on downwind.\n- Approach stabilized at the recommended speed, leading to a landing in the intended area.",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+}

@@ -1,0 +1,121 @@
+{
+  "id": "vii-radio-atc-light-signals",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "RA",
+  "display_code": "RA",
+  "pts_task": "Area VII ground lesson",
+  "title": "Radio & ATC Light Signals",
+  "instructor_affirmation": "I make short, clear radio calls with who I am calling, who I am, where I am, and what I intend, and if the radio fails I know the ATC light signals and how to acknowledge them.",
+  "student_objective": "Use correct radio technique and phraseology for glider operations, and recognize and respond to ATC light signals.",
+  "setup_and_safety": "- Practice calls on the ground before transmitting on an active frequency; do not transmit practice calls on the CTAF or tower frequency.\n- Keep the volume set so calls can be heard, and keep the microphone away from the airflow.\n- Flying the glider comes before any radio call.\n- At a towered airport, do not move onto a runway or launch without the required clearance.",
+  "teaching_sequence": "1. **Explain:** Radio technique; the parts of a call; CTAF use; tower communications; emergency calls; the limits of light signals.\n2. **Demonstrate:** Make a position call, a pattern call, and a readback, then show each light signal on the card.\n3. **Student does:** Student makes the calls for a launch and a pattern, then responds to light-signal scenarios for a glider on the ground and in flight.\n4. **Practice period:** Student makes real calls if a flight is flown and the radio is available; otherwise repeats the sequence on the ground.\n5. **Teach back:** Student explains the light signals and answers the understanding check.",
+  "common_errors": [
+    {
+      "cue": "Transmits without listening first",
+      "cause": "Hurrying the call",
+      "correction": "Listen, then transmit when the frequency is clear"
+    },
+    {
+      "cue": "Omits the word “glider” or the airport name",
+      "cause": "Shortened call",
+      "correction": "Include “glider,” the identification, and the airport name"
+    },
+    {
+      "cue": "Long call that blocks the frequency",
+      "cause": "Unplanned message",
+      "correction": "Plan the call and keep it to position and intention"
+    },
+    {
+      "cue": "Looks at the radio instead of outside",
+      "cause": "Attention drawn into the cockpit",
+      "correction": "Set the radio before the maneuver and keep the scan outside"
+    },
+    {
+      "cue": "Treats steady red in flight as a clearance to land",
+      "cause": "Signal meanings mixed up",
+      "correction": "Give way to other aircraft and continue circling until cleared"
+    },
+    {
+      "cue": "Lands after a flashing red signal",
+      "cause": "Assumes any red signal means land",
+      "correction": "Treat flashing red in flight as airport unsafe, do not land"
+    },
+    {
+      "cue": "Does not acknowledge a light signal",
+      "cause": "Acknowledgment not taught",
+      "correction": "Move the ailerons or rudder in daylight to acknowledge"
+    },
+    {
+      "cue": "Moves onto the runway without a tower clearance",
+      "cause": "Treats a non-towered habit as enough",
+      "correction": "Hold short and wait for the tower clearance or the proper light signal"
+    }
+  ],
+  "teaching_aid": "Radio or handheld transceiver; light-signal card; airport diagram; phonetic alphabet card.",
+  "understanding_check": "“You are on final at a towered field, the radio has failed, and the tower shines a steady red light—what does it mean, and what do you do?”",
+  "references": [
+    "AIM 4-2 Radio Communications Phraseology and Techniques; AIM 4-3-13 Traffic Control Light Signals",
+    "14 CFR §91.125 ATC light signals",
+    "14 CFR §91.126 Operating on or in the vicinity of an airport in Class G airspace; §91.129 operations in Class D airspace",
+    "AC 90-66C Non-Towered Airport Flight Operations — communications",
+    "GFH (FAA-H-8083-13B) Ch. 7 — radio calls in the traffic pattern; Ch. 8 — ATC light signals after a radio failure"
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I make short, clear radio calls with who I am calling, who I am, where I am, and what I intend, and if the radio fails I know the ATC light signals and how to acknowledge them.",
+  "objective": "Use correct radio technique and phraseology for glider operations, and recognize and respond to ATC light signals.\n\nWhen the radio is unavailable, the light signals are the remaining way for the tower to direct the aircraft.\n\n**Radio technique.**\n- Listen before transmitting so you do not cut off another call. Hold the microphone close, speak clearly and at a normal pace, and keep calls short.\n- A position call names who you are calling, who you are, where you are, and what you intend. Include the word “glider” so other pilots know the aircraft category. Use the airport name at the start and, at a non-towered field, at the end.\n- Use the phonetic alphabet and pronounce numbers as the AIM describes. Read back clearances and hold-short instructions at a towered airport.\n- At a non-towered airport, monitor and announce on the CTAF (common traffic advisory frequency). Make pattern calls early, then concentrate on flying the pattern. Announce the pattern direction and the runway.\n- Common calls: launch, leaving the pattern, entering the pattern, downwind, base, final, and clear of the runway. Towplane and glider crews agree on the launch frequency and calls during the briefing.\n- Emergency: 121.5 MHz is the emergency frequency. A distress call begins with MAYDAY; an urgency call begins with PAN-PAN. Give the aircraft identification, position, nature of the emergency, and intentions.\n- Radio use is not required at every glider field, but when a radio is installed, use it and still look outside. At an airport with an operating control tower, two-way radio communication is required unless otherwise authorized (14 CFR §91.126 and the Class D rules); if the radio fails, watch the tower for light signals.\n\n**ATC light signals (14 CFR §91.125 and AIM 4-3-13).** Used for aircraft without radio, and for aircraft with radio when contact cannot be established.\n\n- **Steady green.** On the ground: cleared for takeoff. In flight: cleared to land.\n- **Flashing green.** On the ground: cleared to taxi. In flight: return for landing, followed by steady green at the proper time.\n- **Steady red.** On the ground: stop. In flight: give way to other aircraft and continue circling.\n- **Flashing red.** On the ground: taxi clear of the runway in use. In flight: airport unsafe, do not land.\n- **Flashing white.** On the ground: return to starting point on the airport. In flight: not applicable.\n- **Alternating red and green.** On the ground and in flight: exercise extreme caution.\n\n- Acknowledge light signals in daylight by moving the ailerons or rudder. A glider already landed acknowledges by moving the controls; it does not taxi.\n- Light signals can only approve or disapprove an action; they cannot explain. If a signal is missed, the tower may repeat it.\n- If the radio fails after leaving the parking area, watch the tower for light signals or monitor the tower frequency.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Radio & ATC Light Signals."
+    },
+    {
+      "item": "Explain radio technique, CTAF calls, and emergency phraseology",
+      "minutes": 6
+    },
+    {
+      "item": "Practice position calls, pattern calls, and a distress call",
+      "minutes": 8
+    },
+    {
+      "item": "Learn each ATC light signal and the acknowledgment",
+      "minutes": 6
+    },
+    {
+      "item": "Student responds to light-signal scenarios on the ground and in the pattern",
+      "minutes": 5
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 15,
+      "detail": "Practice period: student makes the radio calls on a flight if the glider has a radio and traffic permits; otherwise the calls and light-signal responses are practiced on the ground."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Review the calls and signal responses against the completion standards."
+    }
+  ],
+  "schedule_total_minutes": 55,
+  "planned_flight_minutes": 15,
+  "equipment_setup_safety": "**Equipment:**\n- Glider radio, or a handheld aviation radio, set to the local frequency\n- Airport diagram, Chart Supplement entry, and the CTAF or tower frequency\n- Light-signal card showing the §91.125 meanings\n- Phonetic alphabet card\n\n**Setup and safety:**\n- Practice calls on the ground before transmitting on an active frequency; do not transmit practice calls on the CTAF or tower frequency.\n- Keep the volume set so calls can be heard, and keep the microphone away from the airflow.\n- Flying the glider comes before any radio call.\n- At a towered airport, do not move onto a runway or launch without the required clearance.",
+  "instructor_actions": "1. **Explain:** Radio technique; the parts of a call; CTAF use; tower communications; emergency calls; the limits of light signals.\n2. **Demonstrate:** Make a position call, a pattern call, and a readback, then show each light signal on the card.\n3. **Student does:** Student makes the calls for a launch and a pattern, then responds to light-signal scenarios for a glider on the ground and in flight.\n4. **Practice period:** Student makes real calls if a flight is flown and the radio is available; otherwise repeats the sequence on the ground.\n5. **Teach back:** Student explains the light signals and answers the understanding check.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Find the CTAF or tower frequency for the field.\n- Make a position call that includes the airport, “glider,” the identification, position, and intention.\n- Make pattern calls for downwind, base, and final, and a call when clear of the runway.\n- Make a practice distress call on the ground, including position and intentions.\n- State the meaning of each light signal for an aircraft on the ground and in flight.\n- Acknowledge a light signal by moving the ailerons or rudder.\n- Teach the signals back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "- Radio calls are clear, brief, and include who is called, who is calling, position, and intention.\n- CTAF and tower procedures used correctly for the field.\n- Distress and urgency calls stated with the required information.\n- Each light signal identified with the correct meaning and response, including acknowledgment.\n- Student continues to fly the glider while communicating.",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+}

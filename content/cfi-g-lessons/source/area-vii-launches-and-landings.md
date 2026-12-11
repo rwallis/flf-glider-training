@@ -7,11 +7,15 @@
 
 **FLF / Schweizer 2-33.** Speeds in mph are from the FLF 2-33 supplement / K&L flight manual (nose static, zero instrument error assumed). Knots are conversions for PTS wording. Fly the mph figure on an mph ASI. Dual column = 1,040 lb unless this ship is placarded 1,080 lb.
 
-**Area VII note:** Covers aerotow, ground tow, self-launch, and landings subgroups. Teach the launch kinds relevant to the aircraft and local ops. Ground lessons that come before the launches — Assembly and Ground Handling — open this area, and Introduction to Flight Controls follows the Aerotow Before Takeoff Check.
+**Area VII note:** Covers aerotow, ground tow, self-launch, and landings subgroups. Teach the launch kinds relevant to the aircraft and local ops. Ground lessons that come before the launches — Assembly and Ground Handling — open this area, and Introduction to Flight Controls follows the Aerotow Before Takeoff Check. Cockpit Resource Management, Emergency Equipment & Survival Gear, Visual Signals, and Radio & ATC Light Signals follow Ground Handling and come before the Aerotow Before Takeoff Check. Traffic Pattern comes immediately before the landing lessons, and Simulated Off-Airport Landing follows them.
 
 ## Lessons in this file
 - [Assembly](#assembly)
 - [Ground Handling](#ground-handling)
+- [Cockpit Resource Management](#cockpit-resource-management)
+- [Emergency Equipment & Survival Gear](#emergency-equipment-survival-gear)
+- [Visual Signals](#visual-signals)
+- [Radio & ATC Light Signals](#radio-atc-light-signals)
 - [Aerotow — Before Takeoff Check](#aerotow-before-takeoff-check)
 - [Introduction to Flight Controls](#introduction-to-flight-controls)
 - [Aerotow — Normal and Crosswind Takeoff](#aerotow-normal-and-crosswind-takeoff)
@@ -30,9 +34,11 @@
 - [Self-Launch — Engine Shutdown In Flight](#self-launch-engine-shutdown-in-flight)
 - [Self-Launch — Engine Restart In Flight](#self-launch-engine-restart-in-flight)
 - [Self-Launch — Abnormal Occurrences](#self-launch-abnormal-occurrences)
+- [Traffic Pattern](#traffic-pattern)
 - [Landings — Normal and Crosswind Landing](#landings-normal-and-crosswind-landing)
 - [Landings — Slips to Landing](#landings-slips-to-landing)
 - [Landings — Downwind Landing](#landings-downwind-landing)
+- [Simulated Off-Airport Landing](#simulated-off-airport-landing)
 
 ---
 ## Assembly
@@ -271,6 +277,508 @@ Record what was covered, what the student did well, and what to repeat next time
 *Ground lesson: Area VII, Ground Handling*
 *Lesson id: vii-ground-handling*
 *Display code: GH*
+
+
+## Cockpit Resource Management
+
+> **Affirmation:** I set up the cockpit before I launch—seat and pedals adjusted, belts and harness fastened, canopy closed and latched, ballast as the placard requires, and every loose item stowed—so nothing in the cockpit can distract me or jam a control.
+
+**Student objective:** Prepare the cockpit and its occupants for flight: belts, harnesses, canopy, seating and pedal adjustment, ballast, parachutes, and stowage of loose items.
+
+### 1. Affirmation
+
+I set up the cockpit before I launch—seat and pedals adjusted, belts and harness fastened, canopy closed and latched, ballast as the placard requires, and every loose item stowed—so nothing in the cockpit can distract me or jam a control.
+
+### 2. Objective
+
+Prepare the cockpit and its occupants for flight: belts, harnesses, canopy, seating and pedal adjustment, ballast, parachutes, and stowage of loose items.
+
+The glider is then safe to launch, and nothing in the cockpit can interfere with the controls or the occupants.
+
+- **Safety belts and shoulder harnesses.** The pilot in command briefs each person on how to fasten and unfasten the belt and, if installed, the shoulder harness, and ensures each person is notified to fasten them (14 CFR §91.107). Each occupant occupies an approved seat with the belt and harness secured during surface movement, takeoff, and landing. Check that the belts attach to the structure, are not frayed, and release freely.
+- **Canopy.** Close and latch the canopy before launch and confirm the latch with the checklist. Know how the canopy opens, how it is jettisoned, and that the canopy must be closed and latched while the glider is moved on the ground. Clean the canopy so the view is clear; do not use solvents the manual does not allow.
+- **Seat and pedal adjustments.** Adjust the seat, cushions, and rudder pedals so the pilot can reach full rudder travel and full control travel, see the instruments, and look outside. Adjust them on the ground, before launch, and check that the pedal adjustment is locked. Cushions that raise or move the pilot change the seating position and the weight and balance.
+- **Ballast.** Keep the glider within its weight and center-of-gravity limits. On the 2-33 the Flight Limits placard gives minimum and maximum pilot weights; seat ballast is added if the pilot weighs less than the placard minimum, and removable nose ballast, when installed, is a steel bar held by a snap-in pin with its own placard. A cushion or a parachute is payload. The 2-33 has no water ballast. **Placard weights and ballast for this ship: verify in this ship’s GFM.**
+- **Parachutes.** A parachute carried for emergency use must be an approved type, packed by a certificated and appropriately rated rigger within the preceding 180 days when made of nylon or similar synthetic fiber, or 60 days if any part is silk or other natural fiber (14 CFR §91.307). Fit the harness, know the ripcord location, and brief the bailout: canopy jettison, release the belts, clear the glider, then pull. Parachutes are worn for aerobatic and spin training as the regulations and the instructor require.
+- **Water bottle and personal items.** Carry drinking water for longer flights, secured so it cannot spill onto instruments or move the controls. Sunglasses, charts, and a hat belong where they cannot fall into the controls.
+- **Stowage.** Loose items can shift in turbulence, in low-G flight, or in a hard landing, and can jam the stick, rudder pedals, release, or dive-brake handle. Stow or secure every item, including the rear seat, before launch.
+- **Cockpit resources.** Use the checklist, the other pilot or instructor, the radio, and the crew as resources; brief who does what, and speak up if something is not right.
+
+**2-33 cockpit, before takeoff, in the manual’s order (verify in this ship’s GFM):** altimeter and instruments, seating adjusted; belts and harnesses on and secured; cable and tow release checked; controls checked and trim set; canopy closed and latched; dive brakes closed and locked; wind and the emergency plan for this runway. Solo flight is from the front seat only.
+
+### 3. Schedule
+
+- Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Cockpit Resource Management.
+- Explain belts, canopy, seat and pedal adjustment, ballast, parachutes, and stowage 6 minutes
+- Demonstrate cockpit setup in the front and rear seats 6 minutes
+- Student sets up the cockpit, computes ballast from the placard, and stows loose items 8 minutes
+- Student briefs a passenger on belts, canopy, and bailout 5 minutes
+- Flight Lesson 0 minutes — Not applicable — cockpit setup is completed on the ground before launch and is checked again on the next scheduled flight lesson.
+- Postflight discussion 5 minutes — Review the cockpit setup against the completion standards and note anything left unsecured.
+
+**Total:** 40 minutes (flight lesson 0 minutes).
+
+### 4. Equipment, Setup and Safety
+
+**Equipment:**
+- Training glider, its GFM/POH, Flight Limits placard, and weight-and-balance data
+- Safety belts and shoulder harnesses in both seats; seat cushions; rudder pedal adjustment
+- Canopy latch and jettison handle; canopy cleaning materials approved by the manual
+- Seat ballast or removable ballast as this ship uses; a scale or the pilot’s known weight
+- Approved parachute with a current packing date, if parachutes are used; a practice parachute for fitting
+- Water bottle, charts, and a stowage bag or pocket; the items a student might otherwise leave loose
+
+**Setup and safety:**
+- Set up the cockpit with the glider parked and secured, canopy supported when open.
+- Keep hands clear of the canopy frame and latch; lower the canopy, do not drop it.
+- Do not place loose objects on the glare shield, seat, or floor.
+- Confirm full control movement with the belts fastened and the seat and pedals adjusted.
+- Check the parachute packing date and condition before it is worn.
+- Treat ballast as part of the preflight: the wrong ballast, or a missing pin, can put the glider outside its limits.
+
+### 5. Instructor Actions
+
+1. **Explain:** Why cockpit setup matters; §91.107 belt briefing; canopy latch and jettison; seat and pedal adjustment; ballast and the placard; parachute requirements; stowage.
+2. **Demonstrate:** Adjust the seat and pedals, fasten and release the belts, close and latch the canopy, show the jettison handle, fit a parachute, and show where loose items can jam controls.
+3. **Ballast:** Work the placard with the student’s weight and show when seat ballast or removable ballast is required and how it is secured.
+4. **Student does:** Student sets up both seats, briefs a passenger, and completes the cockpit portion of the before-takeoff checklist while the instructor checks each item.
+5. **Teach back:** Student explains the setup to a new student and answers the understanding check.
+
+### 6. Student Actions
+
+- Review the affirmation, objective, and completion standards before the discussion.
+- Read the Flight Limits placard and identify the minimum and maximum weights for each seat.
+- Adjust the seat, cushions, and pedals, then confirm full control and rudder travel with the belts fastened.
+- Fasten the belts and harness and brief the passenger on fastening and releasing them.
+- Close and latch the canopy and point out the jettison handle.
+- Determine whether ballast is required, and secure it as the manual describes.
+- Fit a parachute if one is used, check its packing date, and state the bailout sequence.
+- Stow the water bottle, charts, and any other loose item in both seats.
+- Teach the cockpit setup back and answer the understanding check.
+- Add questions or reflections to the Notes Log.
+
+### 7. Completion Standards
+
+- Belts and harnesses inspected, fastened, and briefed to the passenger.
+- Seat, cushions, and pedals adjusted so full control travel is available and the adjustment is secure.
+- Canopy closed, latched, and checked; jettison handle identified.
+- Ballast determined from the placard and the pilot’s weight, and secured correctly when required.
+- Parachute, when used, is approved, within its packing interval, and fitted; bailout sequence stated.
+- Loose items stowed in both seats; cockpit checklist completed in order.
+
+### 8. Common Errors
+
+| Cue you notice | Likely cause | Correction you coach |
+| --- | --- | --- |
+| Launches with the belt or harness loose or twisted | Hurrying the checklist | Stop; refasten and tighten the belts, and brief the passenger before launch |
+| Cannot reach full rudder or the pedals move in flight | Seat or pedals not adjusted, or the pedal lock not set | Readjust on the ground and confirm the pedal adjustment is locked before launch |
+| Canopy not fully latched | Latch checked by feel only | Check the latch visually and by the checklist callout; do not launch until it is secure |
+| Flies below the placard minimum weight without ballast | Placard not read or pilot weight guessed | Use the pilot’s actual weight and add seat ballast or install removable ballast as the placard requires |
+| Removable ballast installed but the pin left out | Ballast treated as cargo, not as a secured installation | Insert and check the snap-in pin, and use the placard that matches the ballast installed |
+| Parachute past its packing date | Packing date not checked | Do not wear it; replace it with a parachute packed within the required interval |
+| Water bottle, chart, or phone left loose | Convenience | Stow every item before launch and check the rear seat as well as the front |
+| Cushion added without considering weight and balance | Cushion treated as comfort only | Count the cushion as payload at its seat and confirm the glider stays within limits |
+
+### 9. Teaching Aid and Understanding Check
+
+**Aid:** Training glider cockpit; Flight Limits placard; seat ballast or removable ballast; practice parachute; checklist.
+
+**Check:** “The front-seat pilot weighs less than the placard minimum and wants a thick cushion and a water bottle on the seat—what do you check, and what do you change before launch?”
+
+### 10. References
+
+- GFH (FAA-H-8083-13B) Ch. 5 Preflight and Ground Operations context and Ch. 6 Preflight — cockpit checks; Ch. 8 Emergency Equipment & Survival Gear — Stowage; Parachute
+- 14 CFR §91.107 Use of safety belts, shoulder harnesses, and child restraint systems
+- 14 CFR §91.307 Parachutes and parachuting
+- Schweizer 2-33 GFM — cockpit checks, Flight Limits placard, seat and removable ballast; FLF 2-33 supplement
+- FAA-S-8081-22A Preflight Preparation — cockpit management, weight and balance
+
+### 11. Notes Log
+
+Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+
+---
+*Ground lesson: Area VII, Cockpit Resource Management*
+*Lesson id: vii-cockpit-resource-management*
+*Display code: CR*
+
+
+## Emergency Equipment & Survival Gear
+
+> **Affirmation:** I carry what I would need if I land away from the field—water, food, clothing, a way to signal and communicate, and a first-aid kit—stowed where it cannot hurt anyone or jam a control.
+
+**Student objective:** Select, inspect, and stow emergency equipment and survival gear suited to the flight, the weather, and the terrain.
+
+### 1. Affirmation
+
+I carry what I would need if I land away from the field—water, food, clothing, a way to signal and communicate, and a first-aid kit—stowed where it cannot hurt anyone or jam a control.
+
+### 2. Objective
+
+Select, inspect, and stow emergency equipment and survival gear suited to the flight, the weather, and the terrain.
+
+The kit should fit the season and the terrain, so an off-airport landing or an emergency can be survived and help can be summoned.
+
+- **Checklists.** Use a written survival-gear checklist so equipment is assembled in an orderly way. The essentials are reliable food and water and the means to keep a safe body temperature in extreme cold or heat.
+- **Food and water.** Carry an adequate supply of water and high-energy food such as energy bars, granola, and dried fruit on cross-country flights. If survival requires it, water from ballast tanks may be drunk if it is accessible and free of contaminants such as antifreeze. The 2-33 carries no water ballast.
+- **Clothing.** Dress for the local environment: hat or cap, layers, walking shoes, gloves or mittens, and a space blanket. Layers can be added or removed to regulate temperature. A parachute canopy can serve as a layer against cold or sun, and sunglasses protect the eyes. Desert terrain can be very hot by day and very cold at night.
+- **Communication.** A radio, telephone, or cell phone can summon help. An aviation transceiver can call on 121.5 MHz, the towplane frequency, the glider-to-glider frequency, or another frequency that gets a response. A 406 MHz ELT or personal locator beacon sends a digital identity, and position when GPS is available, through the search-and-rescue system; register the beacon and keep the registration current. An ELT is not required equipment in a glider under 14 CFR §91.207, which applies to airplanes, but carrying a locator is good practice away from the field.
+- **Signaling.** A signal mirror, smoke, or a spread parachute canopy can attract attention by day; a flashlight or beacon works at night; a whistle carries farther than shouting, though all sound signals have limited range.
+- **Navigation.** A sectional chart and GPS coordinates let the pilot report an off-airport landing location and help the crew find it.
+- **Medical kit.** Bandages, medical tape, disinfectant, a tourniquet, matches, a knife or scissors, and insect and snake repellent as the environment requires. Replace used or expired items, and keep the kit reachable after an emergency landing.
+- **Emergency equipment in the glider.** Parachute when carried, first-aid kit, and any ELT or locator. Know how each is used.
+- **Stowage.** Secure every item so it cannot shift in turbulence, low-G flight, or a hard landing, cannot injure an occupant, and cannot jam a flight control. Keep survival items reachable after landing.
+
+### 3. Schedule
+
+- Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Emergency Equipment & Survival Gear.
+- Explain survival needs: water, food, shelter, signaling, communication, and first aid 6 minutes
+- Demonstrate packing and stowing a survival kit in the glider 6 minutes
+- Student builds a kit for a stated season and route and stows it 8 minutes
+- Student explains how to signal and call for help after an off-airport landing 5 minutes
+- Flight Lesson 0 minutes — Not applicable — this is a ground/equipment lesson; the packed kit is carried on later cross-country flights.
+- Postflight discussion 5 minutes — Review the kit against the completion standards and list anything missing or poorly stowed.
+
+**Total:** 40 minutes (flight lesson 0 minutes).
+
+### 4. Equipment, Setup and Safety
+
+**Equipment:**
+- Sample survival kit: water, high-energy food, space blanket, layered clothing, signal mirror, whistle, flashlight, first-aid kit
+- Cell phone or portable radio; personal locator beacon or ELT if the club has one, with its registration information
+- Sectional chart; stowage bag that can be secured in the glider
+- Parachute, if used, for the discussion of canopy signaling and storage
+- Written survival-gear checklist
+
+**Setup and safety:**
+- Inspect gear on the ground; check expiry dates on food, water, batteries, and medical items.
+- Stow the kit so it cannot move forward into the occupants or controls in a sudden stop.
+- Keep batteries and signaling devices secured and switched off until needed.
+- Do not pack flares or other hazardous items unless the club procedure allows them and they are stored safely.
+- Match the kit to the season and terrain of the planned flight.
+
+### 5. Instructor Actions
+
+1. **Explain:** Why survival gear is carried; the checklist categories in the Glider Flying Handbook; what changes with season and terrain.
+2. **Demonstrate:** Pack a kit, show each signaling method, and stow the kit in the glider where it stays secure and reachable.
+3. **Student does:** Student packs a kit for a stated season and route, checks dates, and stows it while the instructor checks security and access.
+4. **Scenario:** Give an off-airport landing location and have the student describe signaling, communication, and the information to report.
+5. **Teach back:** Student explains the kit to another pilot and answers the understanding check.
+
+### 6. Student Actions
+
+- Review the affirmation, objective, and completion standards before the discussion.
+- Read the survival-gear checklist and list what the season and route require.
+- Inspect food, water, batteries, and medical items for condition and dates.
+- Pack and stow the kit so it cannot shift or block a control, and can be reached after landing.
+- Demonstrate or describe a signal mirror, whistle, and ground marker.
+- State how to call for help by radio or phone and what location information to give.
+- Teach the kit contents back and answer the understanding check.
+- Add questions or reflections to the Notes Log.
+
+### 7. Completion Standards
+
+- Kit matches the season, duration, and terrain of the flight and follows the checklist.
+- Water, food, clothing, signaling, communication, navigation, and first-aid items included and serviceable.
+- Items inspected; expired or used items replaced.
+- Kit stowed securely and reachable after an off-airport landing.
+- Student can explain how to signal, communicate, and report position.
+
+### 8. Common Errors
+
+| Cue you notice | Likely cause | Correction you coach |
+| --- | --- | --- |
+| Carries no water or food on a cross-country flight | Expects to stay near the airport | Pack water and high-energy food for the planned duration plus a delay |
+| Dresses for the cockpit, not for the ground after landing | Does not consider a wait outdoors | Add layers, walking shoes, a hat, and a space blanket suited to the season |
+| Kit stowed loose behind the seat | Stowage not considered part of the packing | Secure the kit so it cannot move forward or reach the controls |
+| First-aid kit has expired or missing items | Kit never inspected | Check the kit before the flight and replace used or expired items |
+| Locator beacon not registered or registration out of date | Registration treated as optional | Register the beacon and update the contact information before relying on it |
+| Phone battery low or phone unreachable in the baggage | No preflight check of communication gear | Charge the phone and stow it where it can be reached after landing |
+| No chart or way to report position | Relies only on familiar landmarks | Carry a sectional chart and note GPS coordinates when reporting the landing site |
+| Kit packed for summer on a cold-weather flight | Kit not matched to the conditions | Review the route and season and repack before launch |
+
+### 9. Teaching Aid and Understanding Check
+
+**Aid:** Sample survival kit; survival-gear checklist; training glider for stowage practice; sectional chart of the local area.
+
+**Check:** “You land in a field in late autumn, the retrieve will take hours, and your phone has no signal—what do you use from the kit, and in what order?”
+
+### 10. References
+
+- GFH (FAA-H-8083-13B) Ch. 8 Abnormal and Emergency Procedures — Emergency Equipment & Survival Gear (~8-25): Survival Gear Checklists, Food & Water, Clothing, Communication, Navigation Equipment, Medical Equipment, Stowage, Parachute
+- 14 CFR §91.207 Emergency locator transmitters (applies to airplanes)
+- 14 CFR §91.307 Parachutes and parachuting
+- AIM emergency procedures and 121.5 MHz distress frequency
+- Club procedures for off-airport retrieves and emergency notification
+
+### 11. Notes Log
+
+Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+
+---
+*Ground lesson: Area VII, Emergency Equipment & Survival Gear*
+*Lesson id: vii-emergency-equipment-survival-gear*
+*Display code: EE*
+
+
+## Visual Signals
+
+> **Affirmation:** I use the standard signals with the wing runner, the tow pilot, and the ground crew, and I stop the launch whenever a signal is unclear.
+
+**Student objective:** Give, recognize, and respond to the standard visual signals used for ground handling, launch, and aerotow.
+
+### 1. Affirmation
+
+I use the standard signals with the wing runner, the tow pilot, and the ground crew, and I stop the launch whenever a signal is unclear.
+
+### 2. Objective
+
+Give, recognize, and respond to the standard visual signals used for ground handling, launch, and aerotow.
+
+Those signals pass between the glider pilot, the wing runner, the tow pilot, and the ground crew.
+
+**Aerotow prelaunch signals (Glider Flying Handbook, Chapter 7).** Confirm any local variation during the launch briefing.
+- Check controls: the pilot moves the controls; the wing runner watches the surfaces.
+- Open tow hook and close tow hook: signals between the pilot and the person attaching the rope.
+- Raise wingtip to level position: given by the pilot when ready.
+- Take up slack: arm moved slowly back and forth through an arc.
+- Hold: arms straight out and held steady.
+- Begin takeoff: arm makes rapid circles, after the pilot signals ready.
+- Stop operation immediately: waves arms.
+- Stop: a distinct stop signal from the crew.
+- Release towline or cut towline now: arm drawn across the throat.
+- A wing on the ground tells the crew the glider is not ready.
+
+**In-flight aerotow signals.**
+- Towplane please turn left: the glider pulls the towplane tail to the right. Towplane please turn right: the glider pulls the towplane tail to the left. Use these only at or above 1,000 feet AGL, because a large offset can interfere with towplane control.
+- Increase tow airspeed: the glider rocks its wings repeatedly. Decrease tow airspeed: the glider yaws repeatedly. Use these at or above 1,000 feet AGL.
+- Glider, release immediately: the towplane rocks its wings. Release at once and follow the briefed plan.
+- Something is wrong with the glider, check the dive brakes: the towplane fans its rudder. Check that the dive brakes are closed and locked, and do not release just because this signal is seen.
+
+**Ground launch signals.** Because the winch or tow vehicle may be far from the glider, the crew uses flags or paddles as well as arm signals. In flight, the glider signals the winch operator to increase or decrease speed by the motions shown in the handbook. Follow the local ground-launch procedure.
+
+**Ground handling and airport signals.** Wing-walker and marshalling signals (stop, slow, turn, raise or lower a wing) are agreed in the briefing. At a towered airport, ATC light signals apply when radio contact is not available; those are covered in Radio & ATC Light Signals.
+
+**Practice.** Signals must be large, distinct, and acknowledged. If a signal is not understood, stop and repeat it. Radio calls supplement signals; they do not replace them near the ground.
+
+### 3. Schedule
+
+- Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Visual Signals.
+- Explain prelaunch, in-flight aerotow, and ground-launch signals 6 minutes
+- Demonstrate each prelaunch signal with a wing runner 8 minutes
+- Student gives and answers the signals in a launch sequence 8 minutes
+- Student explains each in-flight signal and the correct response 5 minutes
+- Flight Lesson 15 minutes — Ground practice period: student acts as wing runner and as pilot during a launch sequence, and the instructor points out in-flight signals on a flight if one is flown. A flight is not required.
+- Postflight discussion 5 minutes — Review the signals against the completion standards and repeat any that were unclear.
+
+**Total:** 57 minutes (flight lesson 15 minutes).
+
+### 4. Equipment, Setup and Safety
+
+**Equipment:**
+- Glider and towplane, or a mock launch line, with a wing runner
+- Signal chart from the Glider Flying Handbook or the club signal card
+- Flags or paddles if ground launch is taught
+- Radio, if installed, to show how calls supplement signals
+
+**Setup and safety:**
+- Practice signals on the ground before any launch.
+- Brief the crew on any local signal that differs from the standard.
+- Keep the wing runner clear of the rope and the towplane path.
+- Stop the launch if any signal is missed or misunderstood.
+- Do not practice in-flight turn or speed signals below 1,000 feet AGL.
+
+### 5. Instructor Actions
+
+1. **Explain:** Why standard signals are used; each prelaunch signal; each in-flight signal and the correct response; ground-launch flags and paddles.
+2. **Demonstrate:** Give each prelaunch signal with the wing runner and have the student watch from the cockpit.
+3. **Student does:** Student acts as pilot, then as wing runner, through a full launch sequence including hold, stop, and release.
+4. **In-flight signals:** Use a model or a diagram for each signal; if a flight is flown, point out any signal the tow pilot gives.
+5. **Teach back:** Student teaches the signals to a new wing runner and answers the understanding check.
+
+### 6. Student Actions
+
+- Review the affirmation, objective, and completion standards before the discussion.
+- Study the signal chart and name each signal before practicing it.
+- Give each prelaunch signal clearly and watch for the crew’s response.
+- Act as wing runner and relay take up slack, hold, begin takeoff, and stop.
+- State the response to “release immediately” and to the rudder-fan signal.
+- Stop and repeat any signal that is not understood.
+- During the practice period, take part in a launch sequence under supervision.
+- Teach the signals back and answer the understanding check.
+- Add questions or reflections to the Notes Log.
+
+### 7. Completion Standards
+
+- Each prelaunch signal given and recognized correctly.
+- In-flight signals identified, with the correct response to release immediately and to check the dive brakes.
+- Turn and speed signals used only at or above 1,000 feet AGL.
+- Launch stopped when a signal is unclear.
+- Local signal differences identified from the briefing.
+
+### 8. Common Errors
+
+| Cue you notice | Likely cause | Correction you coach |
+| --- | --- | --- |
+| Raises the wing before the pilot signals ready | Wing runner anticipates the launch | Wait for the pilot’s ready signal before leveling the wing |
+| Signals are small or hurried | Signal given from habit | Make each signal large, distinct, and held long enough to be seen |
+| Continues after a missed signal | Assumes the other person understood | Stop, repeat the signal, and continue only when it is acknowledged |
+| Confuses the rudder fan with release immediately | Signals learned only from a diagram | Check the dive brakes when the towplane fans its rudder; release when the towplane rocks its wings |
+| Gives a turn signal low on tow | Wants the towplane to turn sooner | Wait until at or above 1,000 feet AGL before signaling a turn or a speed change |
+| Releases when told something is wrong with the glider | Treats every towplane signal as a release order | Check the dive brakes and the glider configuration first, and release only if the situation requires it |
+| Uses a local signal without briefing it | Crew from different fields | Brief local signals before launch and use the standard signals unless briefed otherwise |
+| Relies on the radio near the ground | Radio seems faster | Use the standard visual signals near the ground; use the radio as a supplement |
+
+### 9. Teaching Aid and Understanding Check
+
+**Aid:** Glider Flying Handbook signal figures or the club signal card; glider on the line with a wing runner; model glider and towplane for in-flight signals.
+
+**Check:** “On tow, the towplane’s rudder starts swinging quickly from side to side—what does that mean, and what do you do?”
+
+### 10. References
+
+- GFH (FAA-H-8083-13B) Ch. 7 Launch and Recovery Procedures — Aerotow prelaunch signals (Figure 7-1); Inflight aerotow visual signals (Figure 7-2); Winch and automobile prelaunch signals; Inflight signals for ground launch
+- SSA Standard American Soaring Signals
+- Club launch procedures and any local signals
+- FAA-S-8081-22A Launch and Recovery — aerotow signals
+
+### 11. Notes Log
+
+Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+
+---
+*Ground lesson: Area VII, Visual Signals*
+*Lesson id: vii-visual-signals*
+*Display code: VS*
+
+
+## Radio & ATC Light Signals
+
+> **Affirmation:** I make short, clear radio calls with who I am calling, who I am, where I am, and what I intend, and if the radio fails I know the ATC light signals and how to acknowledge them.
+
+**Student objective:** Use correct radio technique and phraseology for glider operations, and recognize and respond to ATC light signals.
+
+### 1. Affirmation
+
+I make short, clear radio calls with who I am calling, who I am, where I am, and what I intend, and if the radio fails I know the ATC light signals and how to acknowledge them.
+
+### 2. Objective
+
+Use correct radio technique and phraseology for glider operations, and recognize and respond to ATC light signals.
+
+When the radio is unavailable, the light signals are the remaining way for the tower to direct the aircraft.
+
+**Radio technique.**
+- Listen before transmitting so you do not cut off another call. Hold the microphone close, speak clearly and at a normal pace, and keep calls short.
+- A position call names who you are calling, who you are, where you are, and what you intend. Include the word “glider” so other pilots know the aircraft category. Use the airport name at the start and, at a non-towered field, at the end.
+- Use the phonetic alphabet and pronounce numbers as the AIM describes. Read back clearances and hold-short instructions at a towered airport.
+- At a non-towered airport, monitor and announce on the CTAF (common traffic advisory frequency). Make pattern calls early, then concentrate on flying the pattern. Announce the pattern direction and the runway.
+- Common calls: launch, leaving the pattern, entering the pattern, downwind, base, final, and clear of the runway. Towplane and glider crews agree on the launch frequency and calls during the briefing.
+- Emergency: 121.5 MHz is the emergency frequency. A distress call begins with MAYDAY; an urgency call begins with PAN-PAN. Give the aircraft identification, position, nature of the emergency, and intentions.
+- Radio use is not required at every glider field, but when a radio is installed, use it and still look outside. At an airport with an operating control tower, two-way radio communication is required unless otherwise authorized (14 CFR §91.126 and the Class D rules); if the radio fails, watch the tower for light signals.
+
+**ATC light signals (14 CFR §91.125 and AIM 4-3-13).** Used for aircraft without radio, and for aircraft with radio when contact cannot be established.
+
+- **Steady green.** On the ground: cleared for takeoff. In flight: cleared to land.
+- **Flashing green.** On the ground: cleared to taxi. In flight: return for landing, followed by steady green at the proper time.
+- **Steady red.** On the ground: stop. In flight: give way to other aircraft and continue circling.
+- **Flashing red.** On the ground: taxi clear of the runway in use. In flight: airport unsafe, do not land.
+- **Flashing white.** On the ground: return to starting point on the airport. In flight: not applicable.
+- **Alternating red and green.** On the ground and in flight: exercise extreme caution.
+
+- Acknowledge light signals in daylight by moving the ailerons or rudder. A glider already landed acknowledges by moving the controls; it does not taxi.
+- Light signals can only approve or disapprove an action; they cannot explain. If a signal is missed, the tower may repeat it.
+- If the radio fails after leaving the parking area, watch the tower for light signals or monitor the tower frequency.
+
+### 3. Schedule
+
+- Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Radio & ATC Light Signals.
+- Explain radio technique, CTAF calls, and emergency phraseology 6 minutes
+- Practice position calls, pattern calls, and a distress call 8 minutes
+- Learn each ATC light signal and the acknowledgment 6 minutes
+- Student responds to light-signal scenarios on the ground and in the pattern 5 minutes
+- Flight Lesson 15 minutes — Practice period: student makes the radio calls on a flight if the glider has a radio and traffic permits; otherwise the calls and light-signal responses are practiced on the ground.
+- Postflight discussion 5 minutes — Review the calls and signal responses against the completion standards.
+
+**Total:** 55 minutes (flight lesson 15 minutes).
+
+### 4. Equipment, Setup and Safety
+
+**Equipment:**
+- Glider radio, or a handheld aviation radio, set to the local frequency
+- Airport diagram, Chart Supplement entry, and the CTAF or tower frequency
+- Light-signal card showing the §91.125 meanings
+- Phonetic alphabet card
+
+**Setup and safety:**
+- Practice calls on the ground before transmitting on an active frequency; do not transmit practice calls on the CTAF or tower frequency.
+- Keep the volume set so calls can be heard, and keep the microphone away from the airflow.
+- Flying the glider comes before any radio call.
+- At a towered airport, do not move onto a runway or launch without the required clearance.
+
+### 5. Instructor Actions
+
+1. **Explain:** Radio technique; the parts of a call; CTAF use; tower communications; emergency calls; the limits of light signals.
+2. **Demonstrate:** Make a position call, a pattern call, and a readback, then show each light signal on the card.
+3. **Student does:** Student makes the calls for a launch and a pattern, then responds to light-signal scenarios for a glider on the ground and in flight.
+4. **Practice period:** Student makes real calls if a flight is flown and the radio is available; otherwise repeats the sequence on the ground.
+5. **Teach back:** Student explains the light signals and answers the understanding check.
+
+### 6. Student Actions
+
+- Review the affirmation, objective, and completion standards before the discussion.
+- Find the CTAF or tower frequency for the field.
+- Make a position call that includes the airport, “glider,” the identification, position, and intention.
+- Make pattern calls for downwind, base, and final, and a call when clear of the runway.
+- Make a practice distress call on the ground, including position and intentions.
+- State the meaning of each light signal for an aircraft on the ground and in flight.
+- Acknowledge a light signal by moving the ailerons or rudder.
+- Teach the signals back and answer the understanding check.
+- Add questions or reflections to the Notes Log.
+
+### 7. Completion Standards
+
+- Radio calls are clear, brief, and include who is called, who is calling, position, and intention.
+- CTAF and tower procedures used correctly for the field.
+- Distress and urgency calls stated with the required information.
+- Each light signal identified with the correct meaning and response, including acknowledgment.
+- Student continues to fly the glider while communicating.
+
+### 8. Common Errors
+
+| Cue you notice | Likely cause | Correction you coach |
+| --- | --- | --- |
+| Transmits without listening first | Hurrying the call | Listen, then transmit when the frequency is clear |
+| Omits the word “glider” or the airport name | Shortened call | Include “glider,” the identification, and the airport name |
+| Long call that blocks the frequency | Unplanned message | Plan the call and keep it to position and intention |
+| Looks at the radio instead of outside | Attention drawn into the cockpit | Set the radio before the maneuver and keep the scan outside |
+| Treats steady red in flight as a clearance to land | Signal meanings mixed up | Give way to other aircraft and continue circling until cleared |
+| Lands after a flashing red signal | Assumes any red signal means land | Treat flashing red in flight as airport unsafe, do not land |
+| Does not acknowledge a light signal | Acknowledgment not taught | Move the ailerons or rudder in daylight to acknowledge |
+| Moves onto the runway without a tower clearance | Treats a non-towered habit as enough | Hold short and wait for the tower clearance or the proper light signal |
+
+### 9. Teaching Aid and Understanding Check
+
+**Aid:** Radio or handheld transceiver; light-signal card; airport diagram; phonetic alphabet card.
+
+**Check:** “You are on final at a towered field, the radio has failed, and the tower shines a steady red light—what does it mean, and what do you do?”
+
+### 10. References
+
+- AIM 4-2 Radio Communications Phraseology and Techniques; AIM 4-3-13 Traffic Control Light Signals
+- 14 CFR §91.125 ATC light signals
+- 14 CFR §91.126 Operating on or in the vicinity of an airport in Class G airspace; §91.129 operations in Class D airspace
+- AC 90-66C Non-Towered Airport Flight Operations — communications
+- GFH (FAA-H-8083-13B) Ch. 7 — radio calls in the traffic pattern; Ch. 8 — ATC light signals after a radio failure
+
+### 11. Notes Log
+
+Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+
+---
+*Ground lesson: Area VII, Radio & ATC Light Signals*
+*Lesson id: vii-radio-atc-light-signals*
+*Display code: RA*
 
 
 ## Aerotow — Before Takeoff Check
@@ -1918,6 +2426,125 @@ Record what was covered, what the student did well, and what to repeat next time
 *PTS task: FAA-S-8081-8C Area VII Task Q*
 
 
+## Traffic Pattern
+
+> **Affirmation:** I plan the pattern before I enter it, arrive at the initial point with height to spare, and fly downwind, base, and final so I can land where I intend with traffic in sight.
+
+**Student objective:** Plan and fly a glider traffic pattern that accounts for wind, traffic, terrain, and glider performance, and land as intended.
+
+### 1. Affirmation
+
+I plan the pattern before I enter it, arrive at the initial point with height to spare, and fly downwind, base, and final so I can land where I intend with traffic in sight.
+
+### 2. Objective
+
+Plan and fly a glider traffic pattern that accounts for wind, traffic, terrain, and glider performance, and land as intended.
+
+The pattern should bring the glider to the landing area with a safe margin, clear of other traffic.
+
+- **Field procedure.** Airport managers and glider operators set the pattern for the field. Get a briefing or checkout before flying at a new field, including the initial point, pattern direction, and landing area.
+- **Direction.** At an airport without an operating control tower, traffic patterns use left turns unless right traffic is published (14 CFR §91.126 applies this left-turn rule to powered fixed-wing aircraft; glider fields publish their own pattern). Right traffic is shown as “RP” with the runway on the sectional chart. A glider pattern may be opposite the powered pattern when the field layout requires it.
+- **Glider pattern.** When airplanes and gliders use the same runway, the glider pattern is normally flown inside the airplane pattern. If the glider area is to one side of the runway, the glider pattern is normally on that side, which can mean the same direction as powered traffic in some winds and the opposite direction in others (AC 90-66C).
+- **Initial point.** A known initial point is commonly flown at 800 to 1,000 feet AGL, or as the field procedure recommends. AC 90-66C notes glider entry points typically from 600 to 1,000 feet AGL. If the initial point is unknown, use the landing surface as the reference and set up a pattern with the same margin.
+- **Sequence.** Initial point, downwind leg, base leg, final approach, flare, touchdown, rollout, and stop. A rectangular pattern is preferred, but a pattern that lands as intended takes precedence over the rectangle.
+- **Downwind.** Fly the downwind leg so the landing area is seen at about 30 to 45 degrees below the horizon, roughly 800 to 1,200 feet to the side. Arrive abeam the touchdown point at about 500 to 600 feet AGL. Correct for drift, and shorten or lengthen the downwind for wind. Do not make a 360-degree turn on downwind.
+- **Base.** In no wind, start the base leg with the touchdown point no more than about 45 degrees behind the shoulder, adjusted for glide ratio and wind. Keep the touchdown point within gliding range. Use dive brakes or a slip for excess height; nothing restores height that is gone.
+- **Final.** Turn final with no more than 45 degrees of bank, line up with the landing area, and stabilize at the recommended approach speed. Turns in the pattern are coordinated and limited to no more than 45 degrees of bank.
+- **Checklist.** Complete the landing checklist before the downwind leg. One common mnemonic is FUSTALL: flaps, undercarriage, speed, trim, air brakes, landing area, land.
+- **Traffic and right-of-way.** See and avoid (14 CFR §91.113). An aircraft in distress has the right-of-way over all other traffic. A glider has the right-of-way over powered aircraft, including the tow aircraft while towing. When landing, the aircraft at the lower altitude has the right-of-way, but it must not cut in front of another aircraft on final. Make radio calls early in the pattern.
+- **Wind.** A tailwind on downwind increases groundspeed, so the turn to base comes sooner. A strong headwind on final steepens the approach angle over the ground.
+
+### 3. Schedule
+
+- Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Traffic Pattern.
+- Explain the initial point, legs, heights, and right-of-way 6 minutes
+- Diagram the local pattern, including wind and the powered-aircraft pattern 5 minutes
+- Student plans a pattern for the current wind and briefs it 5 minutes
+- Student explains how to adjust the pattern for traffic and sink 4 minutes
+- Flight Lesson 30 minutes — Fly the pattern with the instructor: entry at the initial point, downwind, base, and final, with the student flying and the instructor coaching.
+- Postflight discussion 6 minutes — Compare the pattern with the completion standards, review spacing and height, and set the next practice.
+
+**Total:** 66 minutes (flight lesson 30 minutes).
+
+### 4. Equipment, Setup and Safety
+
+**Equipment:**
+- Training glider, GFM approach speed, and landing checklist
+- Airport diagram or sketch of the local pattern, windsock, and sectional chart
+- Radio, if installed
+
+**Setup and safety:**
+- Brief the pattern direction, initial point, and landing area before flight.
+- Enter at the planned height; if low, modify the pattern early rather than stretching the glide.
+- Keep turns coordinated and within 45 degrees of bank.
+- Watch for traffic on downwind, base, and final, including aircraft on a long final.
+- Do not make a 360-degree turn on the downwind leg.
+- Instructor takes control if the pattern becomes unsafe or the glider is too low to reach the landing area.
+
+### 5. Instructor Actions
+
+1. **Explain:** Field pattern, initial point, leg heights, wind effects, and right-of-way.
+2. **Demonstrate:** Fly a pattern and call out the initial point, the downwind sight picture, the turn to base, and the final approach.
+3. **Student does:** Student plans and flies the pattern; instructor coaches height, spacing, and traffic scan.
+4. **Variations:** Show how wind, sink, and traffic change the downwind length and the base turn.
+5. **Review:** Compare the flown pattern with the plan and the completion standards.
+
+### 6. Student Actions
+
+- Review the affirmation, objective, and completion standards before the discussion.
+- Sketch the local pattern and mark the initial point, direction, and landing area.
+- Plan the pattern for the current wind and brief it.
+- Complete the landing checklist before downwind.
+- Fly the initial point, downwind, base, and final, calling out traffic.
+- Adjust the downwind and base for wind, sink, and traffic.
+- Teach the pattern back and answer the understanding check.
+- Add questions or reflections to the Notes Log.
+
+### 7. Completion Standards
+
+- Pattern planned for the field, wind, and traffic before entry.
+- Initial point reached at the planned height, or the pattern adjusted early if lower.
+- Downwind, base, and final flown with the landing area in reach and traffic in sight.
+- Turns coordinated and within 45 degrees of bank; no 360-degree turn on downwind.
+- Approach stabilized at the recommended speed, leading to a landing in the intended area.
+
+### 8. Common Errors
+
+| Cue you notice | Likely cause | Correction you coach |
+| --- | --- | --- |
+| Enters the pattern too low | Late decision to land or unexpected sink | Adjust the pattern early, shorten the downwind, and do not stretch the glide |
+| Flies the downwind too far from the landing area | Copies a wider powered-aircraft pattern | Move closer so the landing area stays within easy gliding range |
+| Turns base too late in a tailwind | Uses a fixed ground reference | Turn earlier when the tailwind increases groundspeed, keeping the touchdown point in reach |
+| Makes a 360-degree turn on downwind | Too high or spacing behind traffic | Use dive brakes or lengthen the downwind instead of turning back into traffic |
+| Banks steeply from base to final | Overshoots the final course | Start the turn earlier and keep the bank within 45 degrees |
+| Focuses on the radio call during the turn | Call made late | Make radio calls early and keep attention on flying and scanning |
+| Cuts in front of an aircraft on final | Traffic not seen | Scan before turning base and final, and extend or adjust the pattern to follow the traffic |
+| Stretches the glide on final when low | Reluctance to use the available landing area | Hold the approach speed and land in the available area rather than stretching |
+
+### 9. Teaching Aid and Understanding Check
+
+**Aid:** Pattern diagram with initial point, legs, and heights; airport sketch; model glider.
+
+**Check:** “You reach the initial point lower than planned, with a strong tailwind on downwind—how do you change the pattern?”
+
+### 10. References
+
+- GFH (FAA-H-8083-13B) Ch. 7 — Gliderport/Airport Traffic Patterns & Operations; Normal Approach & Landing
+- AC 90-66C Non-Towered Airport Flight Operations — traffic pattern direction and glider operations
+- AIM 4-3-3 Traffic Patterns
+- 14 CFR §91.113 Right-of-way rules; §91.126 operating on or in the vicinity of an airport in Class G airspace
+- FAA-S-8081-22A Approach and Landing — traffic pattern
+
+### 11. Notes Log
+
+Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+
+---
+*Ground lesson: Area VII, Traffic Pattern*
+*Lesson id: vii-traffic-pattern*
+*Display code: TP*
+
+
 ## Landings — Normal and Crosswind Landing
 
 > **Affirmation:** I make the aim point honest—speed with pitch, path with dive brakes, and the stop point before I turn final.
@@ -2194,3 +2821,122 @@ Record what was covered, what the student did well, and what to repeat next time
 
 ---
 *PTS task: FAA-S-8081-8C Area VII Task T*
+
+## Simulated Off-Airport Landing
+
+> **Affirmation:** I watch the ground below and ahead, choose a landing area while I still have height, and commit to the approach early enough to land safely.
+
+**Student objective:** Recognize when an off-airport landing is needed, select a suitable field, and plan and fly the approach to a safe simulated landing.
+
+### 1. Affirmation
+
+I watch the ground below and ahead, choose a landing area while I still have height, and commit to the approach early enough to land safely.
+
+### 2. Objective
+
+Recognize when an off-airport landing is needed, select a suitable field, and plan and fly the approach to a safe simulated landing.
+
+In training the landing is simulated: the approach is flown to a decision height agreed with the instructor, then a climb or a return is made. An actual landing away from the airport is not required.
+
+- **When it happens.** Off-airport landings can follow unexpected weather, a wind change, unexpected sink, disorientation, a tow failure, or other emergencies. A precautionary landing can be safer than trying to reach the airport. Self-launching gliders can also lose engine power.
+- **Denial** is the most common planning failure: the pilot keeps searching for lift and leaves too little height to plan the landing.
+- **Decision heights taught in the Glider Flying Handbook.** Select a general landing area no lower than 2,000 feet AGL. Select the intended field no lower than 1,500 feet AGL. At 1,000 feet AGL, commit to the approach and landing.
+- **Field selection.** Choose safety over an easy retrieve. Prefer a long, firm, open field. Judge the surface from color and texture: recently cut or grazed fields are often suitable; tall crops can hide ditches and can be dangerous. Avoid fields with livestock if a better choice exists, and look for fences.
+- **Wind and slope.** Land into the wind when possible. Wind indicators include smoke, flags, drift, ripples on water, and crop movement. Land uphill when the slope matters. If a tailwind landing is unavoidable, use a shallower approach.
+- **Obstacles.** Clear each obstacle by a safe margin. Assume wires run between poles, towers, and buildings, and plan to fly over them even if the wires themselves are hard to see. Look for poles first.
+- **Approach.** The altimeter may not show height above an unknown field, so fly the approach by the angle to the aiming point, as in a normal approach. Use the normal approach speed and configuration, and plan to stop the glider as soon as possible after touchdown.
+- **Search direction.** When looking for a field, flying downwind gives more range and a larger area to search than flying upwind.
+- **After landing.** Secure the glider, check for injuries, report the location with landmarks or coordinates, and follow the club retrieve procedure. Carry survival gear on cross-country flights.
+- **Simulation.** The instructor names the simulated problem and the decision height. The student selects the field, plans the pattern, and flies the approach until the instructor calls for the recovery. The instructor watches for traffic and terrain throughout.
+
+### 3. Schedule
+
+- Discussion 12 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Simulated Off-Airport Landing.
+- Explain decision heights, field selection, wind, slope, and obstacles 6 minutes
+- Select fields from the chart and discuss wires, crops, and slope 5 minutes
+- Student briefs the simulated plan and the recovery height 4 minutes
+- Student describes the approach and the after-landing actions 3 minutes
+- Flight Lesson 30 minutes — Simulated off-airport approach: the instructor sets the scenario, the student selects a field and flies the approach to the agreed height, then recovers as briefed. No off-airport landing is made.
+- Postflight discussion 6 minutes — Compare the field choice and approach with the completion standards and set the next practice.
+
+**Total:** 66 minutes (flight lesson 30 minutes).
+
+### 4. Equipment, Setup and Safety
+
+**Equipment:**
+- Training glider with normal approach speed and configuration
+- Sectional chart of the practice area
+- Survival kit if the flight goes away from the field
+- Radio, if installed, for the recovery
+
+**Setup and safety:**
+- Brief the scenario, the decision height, and the recovery before the flight.
+- Simulate only over suitable terrain, with a clear recovery path and enough height to return or climb.
+- The instructor keeps responsibility for traffic, terrain, and the decision to end the simulation.
+- Do not descend below the agreed height during the simulation.
+- Do not practice actual off-airport landings except as the club and the instructor authorize.
+- Watch for other aircraft, especially towplanes and gliders returning to the field.
+
+### 5. Instructor Actions
+
+1. **Explain:** Causes of off-airport landings; denial; decision heights; field selection; wind, slope, wires, and crops.
+2. **Demonstrate:** From altitude, select a field, name the wind, and plan the approach, pointing out obstacles.
+3. **Student does:** Student selects a field and flies the simulated approach to the agreed height, then recovers as briefed.
+4. **Vary the scenario:** Change the wind, the height, or the available fields so the student must choose again.
+5. **Review:** Compare the choice and the approach with the completion standards.
+
+### 6. Student Actions
+
+- Review the affirmation, objective, and completion standards before the discussion.
+- Study the practice area on the chart and note typical fields and obstacles.
+- On the flight, recognize the simulated problem and select a landing area while height remains.
+- Choose a field, note the wind, slope, and obstacles, and plan the approach.
+- Fly the approach at the normal approach speed to the agreed height, then recover as briefed.
+- Describe what you would do after an actual landing, including reporting the location.
+- Teach the procedure back and answer the understanding check.
+- Add questions or reflections to the Notes Log.
+
+### 7. Completion Standards
+
+- Need for an off-airport landing recognized early enough to plan.
+- Landing area and field selected by the taught decision heights.
+- Field choice considers surface, length, slope, wind, obstacles, and wires.
+- Approach planned into the wind where possible and flown at the normal approach speed to the agreed height.
+- Recovery made as briefed, and after-landing actions described.
+
+### 8. Common Errors
+
+| Cue you notice | Likely cause | Correction you coach |
+| --- | --- | --- |
+| Keeps searching for lift after a landing is likely | Denial | Choose a landing area by 2,000 feet AGL and stop trying to climb once the field is selected |
+| Chooses a field because it is close to a road | Retrieve convenience | Choose the safest field, then consider the retrieve |
+| Selects a field of tall crops | Surface looks smooth from above | Prefer cut, grazed, or bare fields; tall crops can hide ditches and stop the glider abruptly |
+| Lands downwind without adjusting | Wind not checked | Use smoke, drift, or surface signs to find the wind and land into it when the field allows |
+| Misses wires on the approach | Looks only for poles late | Assume wires between poles and buildings and plan the approach to clear them |
+| Relies on the altimeter over an unknown field | Field elevation unknown | Fly the approach by the angle to the aiming point |
+| Changes the chosen field at low height | Second thoughts late in the approach | Commit to the chosen field by 1,000 feet AGL unless it becomes unusable |
+| Continues the simulation below the agreed height | Focus on the landing | Recover at the briefed height and let the instructor end the simulation |
+
+### 9. Teaching Aid and Understanding Check
+
+**Aid:** Sectional chart; photographs or sketches of suitable and unsuitable fields; decision-height card.
+
+**Check:** “At 1,600 feet AGL you must land away from the field. One field is cut grass with a slight upslope into the wind; another is closer but has tall crops and poles along the near edge—which do you choose, and how do you fly the approach?”
+
+### 10. References
+
+- GFH (FAA-H-8083-13B) Ch. 8 Abnormal and Emergency Procedures — Off-Field Landing Procedures
+- GFH Ch. 8 — Emergency Equipment & Survival Gear
+- FAA-S-8081-22A Area X Off-Airport Landing (simulated)
+- Club procedures for simulated off-airport landings and retrieves
+- 14 CFR §91.119 minimum safe altitudes, as they apply to the recovery
+
+### 11. Notes Log
+
+Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+
+---
+*Ground lesson: Area VII, Simulated Off-Airport Landing*
+*Lesson id: vii-simulated-off-airport-landing*
+*Display code: OA*
+

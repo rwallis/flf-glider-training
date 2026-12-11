@@ -1,0 +1,121 @@
+{
+  "id": "vii-simulated-off-airport-landing",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "OA",
+  "display_code": "OA",
+  "pts_task": "Area VII ground lesson",
+  "title": "Simulated Off-Airport Landing",
+  "instructor_affirmation": "I watch the ground below and ahead, choose a landing area while I still have height, and commit to the approach early enough to land safely.",
+  "student_objective": "Recognize when an off-airport landing is needed, select a suitable field, and plan and fly the approach to a safe simulated landing.",
+  "setup_and_safety": "- Brief the scenario, the decision height, and the recovery before the flight.\n- Simulate only over suitable terrain, with a clear recovery path and enough height to return or climb.\n- The instructor keeps responsibility for traffic, terrain, and the decision to end the simulation.\n- Do not descend below the agreed height during the simulation.\n- Do not practice actual off-airport landings except as the club and the instructor authorize.\n- Watch for other aircraft, especially towplanes and gliders returning to the field.",
+  "teaching_sequence": "1. **Explain:** Causes of off-airport landings; denial; decision heights; field selection; wind, slope, wires, and crops.\n2. **Demonstrate:** From altitude, select a field, name the wind, and plan the approach, pointing out obstacles.\n3. **Student does:** Student selects a field and flies the simulated approach to the agreed height, then recovers as briefed.\n4. **Vary the scenario:** Change the wind, the height, or the available fields so the student must choose again.\n5. **Review:** Compare the choice and the approach with the completion standards.",
+  "common_errors": [
+    {
+      "cue": "Keeps searching for lift after a landing is likely",
+      "cause": "Denial",
+      "correction": "Choose a landing area by 2,000 feet AGL and stop trying to climb once the field is selected"
+    },
+    {
+      "cue": "Chooses a field because it is close to a road",
+      "cause": "Retrieve convenience",
+      "correction": "Choose the safest field, then consider the retrieve"
+    },
+    {
+      "cue": "Selects a field of tall crops",
+      "cause": "Surface looks smooth from above",
+      "correction": "Prefer cut, grazed, or bare fields; tall crops can hide ditches and stop the glider abruptly"
+    },
+    {
+      "cue": "Lands downwind without adjusting",
+      "cause": "Wind not checked",
+      "correction": "Use smoke, drift, or surface signs to find the wind and land into it when the field allows"
+    },
+    {
+      "cue": "Misses wires on the approach",
+      "cause": "Looks only for poles late",
+      "correction": "Assume wires between poles and buildings and plan the approach to clear them"
+    },
+    {
+      "cue": "Relies on the altimeter over an unknown field",
+      "cause": "Field elevation unknown",
+      "correction": "Fly the approach by the angle to the aiming point"
+    },
+    {
+      "cue": "Changes the chosen field at low height",
+      "cause": "Second thoughts late in the approach",
+      "correction": "Commit to the chosen field by 1,000 feet AGL unless it becomes unusable"
+    },
+    {
+      "cue": "Continues the simulation below the agreed height",
+      "cause": "Focus on the landing",
+      "correction": "Recover at the briefed height and let the instructor end the simulation"
+    }
+  ],
+  "teaching_aid": "Sectional chart; photographs or sketches of suitable and unsuitable fields; decision-height card.",
+  "understanding_check": "“At 1,600 feet AGL you must land away from the field. One field is cut grass with a slight upslope into the wind; another is closer but has tall crops and poles along the near edge—which do you choose, and how do you fly the approach?”",
+  "references": [
+    "GFH (FAA-H-8083-13B) Ch. 8 Abnormal and Emergency Procedures — Off-Field Landing Procedures",
+    "GFH Ch. 8 — Emergency Equipment & Survival Gear",
+    "FAA-S-8081-22A Area X Off-Airport Landing (simulated)",
+    "Club procedures for simulated off-airport landings and retrieves",
+    "14 CFR §91.119 minimum safe altitudes, as they apply to the recovery"
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I watch the ground below and ahead, choose a landing area while I still have height, and commit to the approach early enough to land safely.",
+  "objective": "Recognize when an off-airport landing is needed, select a suitable field, and plan and fly the approach to a safe simulated landing.\n\nIn training the landing is simulated: the approach is flown to a decision height agreed with the instructor, then a climb or a return is made. An actual landing away from the airport is not required.\n\n- **When it happens.** Off-airport landings can follow unexpected weather, a wind change, unexpected sink, disorientation, a tow failure, or other emergencies. A precautionary landing can be safer than trying to reach the airport. Self-launching gliders can also lose engine power.\n- **Denial** is the most common planning failure: the pilot keeps searching for lift and leaves too little height to plan the landing.\n- **Decision heights taught in the Glider Flying Handbook.** Select a general landing area no lower than 2,000 feet AGL. Select the intended field no lower than 1,500 feet AGL. At 1,000 feet AGL, commit to the approach and landing.\n- **Field selection.** Choose safety over an easy retrieve. Prefer a long, firm, open field. Judge the surface from color and texture: recently cut or grazed fields are often suitable; tall crops can hide ditches and can be dangerous. Avoid fields with livestock if a better choice exists, and look for fences.\n- **Wind and slope.** Land into the wind when possible. Wind indicators include smoke, flags, drift, ripples on water, and crop movement. Land uphill when the slope matters. If a tailwind landing is unavoidable, use a shallower approach.\n- **Obstacles.** Clear each obstacle by a safe margin. Assume wires run between poles, towers, and buildings, and plan to fly over them even if the wires themselves are hard to see. Look for poles first.\n- **Approach.** The altimeter may not show height above an unknown field, so fly the approach by the angle to the aiming point, as in a normal approach. Use the normal approach speed and configuration, and plan to stop the glider as soon as possible after touchdown.\n- **Search direction.** When looking for a field, flying downwind gives more range and a larger area to search than flying upwind.\n- **After landing.** Secure the glider, check for injuries, report the location with landmarks or coordinates, and follow the club retrieve procedure. Carry survival gear on cross-country flights.\n- **Simulation.** The instructor names the simulated problem and the decision height. The student selects the field, plans the pattern, and flies the approach until the instructor calls for the recovery. The instructor watches for traffic and terrain throughout.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 12,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Simulated Off-Airport Landing."
+    },
+    {
+      "item": "Explain decision heights, field selection, wind, slope, and obstacles",
+      "minutes": 6
+    },
+    {
+      "item": "Select fields from the chart and discuss wires, crops, and slope",
+      "minutes": 5
+    },
+    {
+      "item": "Student briefs the simulated plan and the recovery height",
+      "minutes": 4
+    },
+    {
+      "item": "Student describes the approach and the after-landing actions",
+      "minutes": 3
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 30,
+      "detail": "Simulated off-airport approach: the instructor sets the scenario, the student selects a field and flies the approach to the agreed height, then recovers as briefed. No off-airport landing is made."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 6,
+      "detail": "Compare the field choice and approach with the completion standards and set the next practice."
+    }
+  ],
+  "schedule_total_minutes": 66,
+  "planned_flight_minutes": 30,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with normal approach speed and configuration\n- Sectional chart of the practice area\n- Survival kit if the flight goes away from the field\n- Radio, if installed, for the recovery\n\n**Setup and safety:**\n- Brief the scenario, the decision height, and the recovery before the flight.\n- Simulate only over suitable terrain, with a clear recovery path and enough height to return or climb.\n- The instructor keeps responsibility for traffic, terrain, and the decision to end the simulation.\n- Do not descend below the agreed height during the simulation.\n- Do not practice actual off-airport landings except as the club and the instructor authorize.\n- Watch for other aircraft, especially towplanes and gliders returning to the field.",
+  "instructor_actions": "1. **Explain:** Causes of off-airport landings; denial; decision heights; field selection; wind, slope, wires, and crops.\n2. **Demonstrate:** From altitude, select a field, name the wind, and plan the approach, pointing out obstacles.\n3. **Student does:** Student selects a field and flies the simulated approach to the agreed height, then recovers as briefed.\n4. **Vary the scenario:** Change the wind, the height, or the available fields so the student must choose again.\n5. **Review:** Compare the choice and the approach with the completion standards.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Study the practice area on the chart and note typical fields and obstacles.\n- On the flight, recognize the simulated problem and select a landing area while height remains.\n- Choose a field, note the wind, slope, and obstacles, and plan the approach.\n- Fly the approach at the normal approach speed to the agreed height, then recover as briefed.\n- Describe what you would do after an actual landing, including reporting the location.\n- Teach the procedure back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "- Need for an off-airport landing recognized early enough to plan.\n- Landing area and field selected by the taught decision heights.\n- Field choice considers surface, length, slope, wind, obstacles, and wires.\n- Approach planned into the wind where possible and flown at the normal approach speed to the agreed height.\n- Recovery made as briefed, and after-landing actions described.",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+}

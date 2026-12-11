@@ -1,0 +1,121 @@
+{
+  "id": "vii-cockpit-resource-management",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "CR",
+  "display_code": "CR",
+  "pts_task": "Area VII ground lesson",
+  "title": "Cockpit Resource Management",
+  "instructor_affirmation": "I set up the cockpit before I launch—seat and pedals adjusted, belts and harness fastened, canopy closed and latched, ballast as the placard requires, and every loose item stowed—so nothing in the cockpit can distract me or jam a control.",
+  "student_objective": "Prepare the cockpit and its occupants for flight: belts, harnesses, canopy, seating and pedal adjustment, ballast, parachutes, and stowage of loose items.",
+  "setup_and_safety": "- Set up the cockpit with the glider parked and secured, canopy supported when open.\n- Keep hands clear of the canopy frame and latch; lower the canopy, do not drop it.\n- Do not place loose objects on the glare shield, seat, or floor.\n- Confirm full control movement with the belts fastened and the seat and pedals adjusted.\n- Check the parachute packing date and condition before it is worn.\n- Treat ballast as part of the preflight: the wrong ballast, or a missing pin, can put the glider outside its limits.",
+  "teaching_sequence": "1. **Explain:** Why cockpit setup matters; §91.107 belt briefing; canopy latch and jettison; seat and pedal adjustment; ballast and the placard; parachute requirements; stowage.\n2. **Demonstrate:** Adjust the seat and pedals, fasten and release the belts, close and latch the canopy, show the jettison handle, fit a parachute, and show where loose items can jam controls.\n3. **Ballast:** Work the placard with the student’s weight and show when seat ballast or removable ballast is required and how it is secured.\n4. **Student does:** Student sets up both seats, briefs a passenger, and completes the cockpit portion of the before-takeoff checklist while the instructor checks each item.\n5. **Teach back:** Student explains the setup to a new student and answers the understanding check.",
+  "common_errors": [
+    {
+      "cue": "Launches with the belt or harness loose or twisted",
+      "cause": "Hurrying the checklist",
+      "correction": "Stop; refasten and tighten the belts, and brief the passenger before launch"
+    },
+    {
+      "cue": "Cannot reach full rudder or the pedals move in flight",
+      "cause": "Seat or pedals not adjusted, or the pedal lock not set",
+      "correction": "Readjust on the ground and confirm the pedal adjustment is locked before launch"
+    },
+    {
+      "cue": "Canopy not fully latched",
+      "cause": "Latch checked by feel only",
+      "correction": "Check the latch visually and by the checklist callout; do not launch until it is secure"
+    },
+    {
+      "cue": "Flies below the placard minimum weight without ballast",
+      "cause": "Placard not read or pilot weight guessed",
+      "correction": "Use the pilot’s actual weight and add seat ballast or install removable ballast as the placard requires"
+    },
+    {
+      "cue": "Removable ballast installed but the pin left out",
+      "cause": "Ballast treated as cargo, not as a secured installation",
+      "correction": "Insert and check the snap-in pin, and use the placard that matches the ballast installed"
+    },
+    {
+      "cue": "Parachute past its packing date",
+      "cause": "Packing date not checked",
+      "correction": "Do not wear it; replace it with a parachute packed within the required interval"
+    },
+    {
+      "cue": "Water bottle, chart, or phone left loose",
+      "cause": "Convenience",
+      "correction": "Stow every item before launch and check the rear seat as well as the front"
+    },
+    {
+      "cue": "Cushion added without considering weight and balance",
+      "cause": "Cushion treated as comfort only",
+      "correction": "Count the cushion as payload at its seat and confirm the glider stays within limits"
+    }
+  ],
+  "teaching_aid": "Training glider cockpit; Flight Limits placard; seat ballast or removable ballast; practice parachute; checklist.",
+  "understanding_check": "“The front-seat pilot weighs less than the placard minimum and wants a thick cushion and a water bottle on the seat—what do you check, and what do you change before launch?”",
+  "references": [
+    "GFH (FAA-H-8083-13B) Ch. 5 Preflight and Ground Operations context and Ch. 6 Preflight — cockpit checks; Ch. 8 Emergency Equipment & Survival Gear — Stowage; Parachute",
+    "14 CFR §91.107 Use of safety belts, shoulder harnesses, and child restraint systems",
+    "14 CFR §91.307 Parachutes and parachuting",
+    "Schweizer 2-33 GFM — cockpit checks, Flight Limits placard, seat and removable ballast; FLF 2-33 supplement",
+    "FAA-S-8081-22A Preflight Preparation — cockpit management, weight and balance"
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I set up the cockpit before I launch—seat and pedals adjusted, belts and harness fastened, canopy closed and latched, ballast as the placard requires, and every loose item stowed—so nothing in the cockpit can distract me or jam a control.",
+  "objective": "Prepare the cockpit and its occupants for flight: belts, harnesses, canopy, seating and pedal adjustment, ballast, parachutes, and stowage of loose items.\n\nThe glider is then safe to launch, and nothing in the cockpit can interfere with the controls or the occupants.\n\n- **Safety belts and shoulder harnesses.** The pilot in command briefs each person on how to fasten and unfasten the belt and, if installed, the shoulder harness, and ensures each person is notified to fasten them (14 CFR §91.107). Each occupant occupies an approved seat with the belt and harness secured during surface movement, takeoff, and landing. Check that the belts attach to the structure, are not frayed, and release freely.\n- **Canopy.** Close and latch the canopy before launch and confirm the latch with the checklist. Know how the canopy opens, how it is jettisoned, and that the canopy must be closed and latched while the glider is moved on the ground. Clean the canopy so the view is clear; do not use solvents the manual does not allow.\n- **Seat and pedal adjustments.** Adjust the seat, cushions, and rudder pedals so the pilot can reach full rudder travel and full control travel, see the instruments, and look outside. Adjust them on the ground, before launch, and check that the pedal adjustment is locked. Cushions that raise or move the pilot change the seating position and the weight and balance.\n- **Ballast.** Keep the glider within its weight and center-of-gravity limits. On the 2-33 the Flight Limits placard gives minimum and maximum pilot weights; seat ballast is added if the pilot weighs less than the placard minimum, and removable nose ballast, when installed, is a steel bar held by a snap-in pin with its own placard. A cushion or a parachute is payload. The 2-33 has no water ballast. **Placard weights and ballast for this ship: verify in this ship’s GFM.**\n- **Parachutes.** A parachute carried for emergency use must be an approved type, packed by a certificated and appropriately rated rigger within the preceding 180 days when made of nylon or similar synthetic fiber, or 60 days if any part is silk or other natural fiber (14 CFR §91.307). Fit the harness, know the ripcord location, and brief the bailout: canopy jettison, release the belts, clear the glider, then pull. Parachutes are worn for aerobatic and spin training as the regulations and the instructor require.\n- **Water bottle and personal items.** Carry drinking water for longer flights, secured so it cannot spill onto instruments or move the controls. Sunglasses, charts, and a hat belong where they cannot fall into the controls.\n- **Stowage.** Loose items can shift in turbulence, in low-G flight, or in a hard landing, and can jam the stick, rudder pedals, release, or dive-brake handle. Stow or secure every item, including the rear seat, before launch.\n- **Cockpit resources.** Use the checklist, the other pilot or instructor, the radio, and the crew as resources; brief who does what, and speak up if something is not right.\n\n**2-33 cockpit, before takeoff, in the manual’s order (verify in this ship’s GFM):** altimeter and instruments, seating adjusted; belts and harnesses on and secured; cable and tow release checked; controls checked and trim set; canopy closed and latched; dive brakes closed and locked; wind and the emergency plan for this runway. Solo flight is from the front seat only.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Cockpit Resource Management."
+    },
+    {
+      "item": "Explain belts, canopy, seat and pedal adjustment, ballast, parachutes, and stowage",
+      "minutes": 6
+    },
+    {
+      "item": "Demonstrate cockpit setup in the front and rear seats",
+      "minutes": 6
+    },
+    {
+      "item": "Student sets up the cockpit, computes ballast from the placard, and stows loose items",
+      "minutes": 8
+    },
+    {
+      "item": "Student briefs a passenger on belts, canopy, and bailout",
+      "minutes": 5
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 0,
+      "detail": "Not applicable — cockpit setup is completed on the ground before launch and is checked again on the next scheduled flight lesson."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Review the cockpit setup against the completion standards and note anything left unsecured."
+    }
+  ],
+  "schedule_total_minutes": 40,
+  "planned_flight_minutes": 0,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider, its GFM/POH, Flight Limits placard, and weight-and-balance data\n- Safety belts and shoulder harnesses in both seats; seat cushions; rudder pedal adjustment\n- Canopy latch and jettison handle; canopy cleaning materials approved by the manual\n- Seat ballast or removable ballast as this ship uses; a scale or the pilot’s known weight\n- Approved parachute with a current packing date, if parachutes are used; a practice parachute for fitting\n- Water bottle, charts, and a stowage bag or pocket; the items a student might otherwise leave loose\n\n**Setup and safety:**\n- Set up the cockpit with the glider parked and secured, canopy supported when open.\n- Keep hands clear of the canopy frame and latch; lower the canopy, do not drop it.\n- Do not place loose objects on the glare shield, seat, or floor.\n- Confirm full control movement with the belts fastened and the seat and pedals adjusted.\n- Check the parachute packing date and condition before it is worn.\n- Treat ballast as part of the preflight: the wrong ballast, or a missing pin, can put the glider outside its limits.",
+  "instructor_actions": "1. **Explain:** Why cockpit setup matters; §91.107 belt briefing; canopy latch and jettison; seat and pedal adjustment; ballast and the placard; parachute requirements; stowage.\n2. **Demonstrate:** Adjust the seat and pedals, fasten and release the belts, close and latch the canopy, show the jettison handle, fit a parachute, and show where loose items can jam controls.\n3. **Ballast:** Work the placard with the student’s weight and show when seat ballast or removable ballast is required and how it is secured.\n4. **Student does:** Student sets up both seats, briefs a passenger, and completes the cockpit portion of the before-takeoff checklist while the instructor checks each item.\n5. **Teach back:** Student explains the setup to a new student and answers the understanding check.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Read the Flight Limits placard and identify the minimum and maximum weights for each seat.\n- Adjust the seat, cushions, and pedals, then confirm full control and rudder travel with the belts fastened.\n- Fasten the belts and harness and brief the passenger on fastening and releasing them.\n- Close and latch the canopy and point out the jettison handle.\n- Determine whether ballast is required, and secure it as the manual describes.\n- Fit a parachute if one is used, check its packing date, and state the bailout sequence.\n- Stow the water bottle, charts, and any other loose item in both seats.\n- Teach the cockpit setup back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "- Belts and harnesses inspected, fastened, and briefed to the passenger.\n- Seat, cushions, and pedals adjusted so full control travel is available and the adjustment is secure.\n- Canopy closed, latched, and checked; jettison handle identified.\n- Ballast determined from the placard and the pilot’s weight, and secured correctly when required.\n- Parachute, when used, is approved, within its packing interval, and fitted; bailout sequence stated.\n- Loose items stowed in both seats; cockpit checklist completed in order.",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+}
