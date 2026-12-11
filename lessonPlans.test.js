@@ -410,6 +410,15 @@ test('new ground lessons sit in Area VII in teaching order and keep existing ids
   const handling = await getLessonPlan('vii-ground-handling', { force: true });
   assert.match(handling.objective, /half the wingspan/);
   assert.match(handling.objective, /brisk walk/);
+  assert.match(handling.objective, /facing into the wind/i);
+  assert.match(handling.objective, /wheel brake/i);
+  assert.match(handling.objective, /upwind wing/i);
+  assert.match(handling.objective, /unattended/i);
+  const handlingText = JSON.stringify(handling);
+  assert.doesNotMatch(handlingText, /tie-down|tied down|tiedown|tie down|untied/i);
+  assert.match(handling.completion_standards, /spoilers\/dive brakes open/i);
+  assert.match(handling.student_actions, /upwind wing/i);
+  assert.match(handling.understanding_check, /spoilers/i);
   const controls = await getLessonPlan('vii-introduction-to-flight-controls', { force: true });
   assert.match(controls.objective, /adverse yaw/i);
   assert.match(controls.objective, /Ailerons/);
@@ -482,6 +491,21 @@ test('six added lessons sit in teaching order with stable display codes', async 
   const off = await getLessonPlan('vii-simulated-off-airport-landing', { force: true });
   assert.match(off.objective, /2,000 feet AGL/);
   assert.match(off.objective, /1,000 feet AGL/);
+  const crmParked = await getLessonPlan('vii-cockpit-resource-management', { force: true });
+  assert.match(crmParked.equipment_setup_safety, /spoilers open/i);
+  assert.doesNotMatch(JSON.stringify(crmParked), /tie-down|tied down|tie down/i);
+  for (const id of [
+    'vii-assembly',
+    'vii-introduction-to-flight-controls',
+    'vii-emergency-equipment-survival-gear',
+    'vii-visual-signals',
+    'vii-radio-atc-light-signals',
+    'vii-traffic-pattern',
+    'vii-simulated-off-airport-landing'
+  ]) {
+    const lesson = await getLessonPlan(id, { force: true });
+    assert.doesNotMatch(JSON.stringify(lesson), /tie-down|tied down|tiedown|tie down/i, `${id} has no conflicting tie-down instruction`);
+  }
   const gear = await getLessonPlan('vii-emergency-equipment-survival-gear', { force: true });
   assert.match(gear.objective, /121\.5/);
   assert.match(gear.objective, /water/i);
