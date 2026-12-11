@@ -1,7 +1,7 @@
 # CFI-G Lesson Plans — Area X: Soaring Techniques
 
 
-**How to use.** These are maneuver lesson plans for teaching a student. Use each lesson’s objective, sequence, and completion standards on the ground and in the air.
+**How to use.** These are maneuver lesson plans for teaching a student. Follow each lesson’s sections in order: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Student Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log.
 
 **Student standards.** Completion standards use **Private Pilot Glider (FAA-S-8081-22A)** tolerances for a primary student. Where **Commercial Glider (FAA-S-8081-23B)** is tighter, that difference is noted.
 
@@ -21,7 +21,13 @@
 
 **Student objective:** Find, enter, center, and remain in a thermal with coordinated flight, orientation, traffic scan, and proper speeds—or demonstrate full instructional knowledge orally if conditions do not permit.
 
-### 1. Objective and completion standard
+### 1. Affirmation
+
+I clear the thermal before I own it—see, enter, center, and always leave a landable field under the circle.
+
+### 2. Objective
+
+**Student objective:** Find, enter, center, and remain in a thermal with coordinated flight, orientation, traffic scan, and proper speeds—or demonstrate full instructional knowledge orally if conditions do not permit.
 
 CFI-G X note: evaluator selects soaring task for geography/conditions; oral allowed if demonstration impossible.
 
@@ -29,20 +35,47 @@ Teach: thermal production; recognition; entry; structure/turn direction (rising 
 
 **Speeds:** min sink in thermal; speed-to-fly between. **2-33** spiraling speeds from GFM; bank raises stall/min sink.
 
-**Completion:** Instructional competence on elements/common errors; flight demo when conditions allow. (CFI-G X.A.)
+### 3. Schedule
 
-### 2. Setup and safety
+- Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Soaring — Thermal Soaring.
+- Ground: thermal structure sketch 3 minutes
+- Entry: tighten toward core when lift peaks 3 minutes
+- Lookout cadence 3 minutes
+- Flight Lesson 45 minutes — Practice in flight when conditions allow; otherwise cover the same elements orally during this block.
+- Postflight discussion 7 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
+**Total:** 71 minutes (flight lesson 45 minutes).
+
+### 4. Equipment, Setup and Safety
+
+**Equipment:**
+- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards
+- Teaching aid: Thermal cross-section sketch; toy gliders for multi-ship rules.
+
+**Setup and safety:**
 - Collision avoidance primary; circle with traffic direction already established.
 - Intervene if student thermals beyond glide of landable fields or into traffic conflict.
 
-### 3. Teaching sequence
+### 5. Instructor Actions
 
 1. Ground: thermal structure sketch; rising-wing rule.
 2. Entry: tighten toward core when lift peaks.
 3. Lookout cadence; leave-early decision for overdevelopment (link weather lesson).
 
-### 4. Common errors
+### 6. Student Actions
+
+- Review the affirmation, objective, and completion standards before the discussion.
+- Ask questions during the briefing and restate the key points in your own words.
+- Follow each instructor demonstration, then practice the maneuver while naming the cues you use.
+- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
+- After landing, compare your performance with the completion standards and answer the understanding check.
+- Add questions or reflections to the Notes Log.
+
+### 7. Completion Standards
+
+**Completion:** Instructional competence on elements/common errors; flight demo when conditions allow. (CFI-G X.A.)
+
+### 8. Common Errors
 
 | Cue you notice | Likely cause | Correction you coach |
 | --- | --- | --- |
@@ -51,17 +84,21 @@ Teach: thermal production; recognition; entry; structure/turn direction (rising 
 | Climbs out of glide range | Soar greed | Set a floor altitude; leave with a field |
 | Wrong speed between thermals | Always min sink | Apply speed-to-fly in sink |
 
-### 5. Teaching aid and understanding check
+### 9. Teaching Aid and Understanding Check
 
 **Aid:** Thermal cross-section sketch; toy gliders for multi-ship rules.
 
 **Check:** “You hit lift with the left wing rising—teach your first 360 and how you’ll re-enter if you fall out downwind.”
 
-### 6. References
+### 10. References
 
 - GFH Ch. 9 Thermals; Ch. 10 Thermal Soaring (~10-1 to 10-12)
 - FLF weather session / commercial study guide VI.A
 - PTS: FAA-S-8081-8C X.A; Private VI.A
+
+### 11. Notes Log
+
+Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area X Task A*
@@ -73,7 +110,13 @@ Teach: thermal production; recognition; entry; structure/turn direction (rising 
 
 **Student objective:** Explain and (when available) demonstrate safe ridge/slope soaring: entry, lateral terrain clearance, ridge-crossing technique, and landing options.
 
-### 1. Objective and completion standard
+### 1. Affirmation
+
+I keep the ridge on a safe side—extra speed, turns away, and a field that still works if the wind dies.
+
+### 2. Objective
+
+**Student objective:** Explain and (when available) demonstrate safe ridge/slope soaring: entry, lateral terrain clearance, ridge-crossing technique, and landing options.
 
 Teach: orographic lift requirements; terrain height estimate; entry; coordinated flight; safe lateral distance; re-entry; ridge approach/crossing; always within glide of landing area; traffic/orientation; changing weather.
 
@@ -81,20 +124,47 @@ Teach: orographic lift requirements; terrain height estimate; entry; coordinated
 
 **FLF geography:** may be primarily oral if no local ridge—still required knowledge.
 
-**Completion:** Instructional competence; safe demo if conditions exist. (CFI-G X.B.)
+### 3. Schedule
 
-### 2. Setup and safety
+- Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Soaring — Ridge and Slope Soaring.
+- Wind-into-slope diagram 3 minutes
+- Passing traffic: ridge-on-right continues 3 minutes
+- Crossing ridge: angle, speed, far-side landing plan 3 minutes
+- Flight Lesson 30 minutes — Practice in flight when conditions allow; otherwise cover the same elements orally during this block.
+- Postflight discussion 7 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
+**Total:** 56 minutes (flight lesson 30 minutes).
+
+### 4. Equipment, Setup and Safety
+
+**Equipment:**
+- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards
+- Teaching aid: Topo sketch with wind arrows; etiquette diagram.
+
+**Setup and safety:**
 - Extra speed in turbulence; never lee-side loiter.
 - Intervene immediately if turn toward terrain or loss of escape route.
 
-### 3. Teaching sequence
+### 5. Instructor Actions
 
 1. Wind-into-slope diagram.
 2. Passing traffic: ridge-on-right continues (teach standard ridge etiquette).
 3. Crossing ridge: angle, speed, far-side landing plan.
 
-### 4. Common errors
+### 6. Student Actions
+
+- Review the affirmation, objective, and completion standards before the discussion.
+- Ask questions during the briefing and restate the key points in your own words.
+- Follow each instructor demonstration, then practice the maneuver while naming the cues you use.
+- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
+- After landing, compare your performance with the completion standards and answer the understanding check.
+- Add questions or reflections to the Notes Log.
+
+### 7. Completion Standards
+
+**Completion:** Instructional competence; safe demo if conditions exist. (CFI-G X.B.)
+
+### 8. Common Errors
 
 | Cue you notice | Likely cause | Correction you coach |
 | --- | --- | --- |
@@ -103,17 +173,21 @@ Teach: orographic lift requirements; terrain height estimate; entry; coordinated
 | No landing option | Hope for continued lift | Set escape altitude/field before entering |
 | Slow in turbulence | Min-sink habit | Carry margin; Va awareness |
 
-### 5. Teaching aid and understanding check
+### 9. Teaching Aid and Understanding Check
 
 **Aid:** Topo sketch with wind arrows; etiquette diagram.
 
 **Check:** “Wind is 20 kt perpendicular to the ridge—teach entry, a pass with opposing traffic, and a crossing.”
 
-### 6. References
+### 10. References
 
 - GFH Ch. 9 Weather for Slope Soaring; Ch. 10 Ridge/Slope (~10-12 to 10-18)
 - Commercial study guide VI.B
 - PTS: FAA-S-8081-8C X.B; Private VI.B
+
+### 11. Notes Log
+
+Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area X Task B*
@@ -125,27 +199,61 @@ Teach: orographic lift requirements; terrain height estimate; entry; coordinated
 
 **Student objective:** Explain wave formation, entry, smooth-lift flying, rotor avoidance, airspeeds, ATC/airspace, and high-altitude equipment/training needs.
 
-### 1. Objective and completion standard
+### 1. Affirmation
+
+I treat rotor as a wall—I enter the wave only where the smooth lift lives, with oxygen and airspace planned.
+
+### 2. Objective
+
+**Student objective:** Explain wave formation, entry, smooth-lift flying, rotor avoidance, airspeeds, ATC/airspace, and high-altitude equipment/training needs.
 
 Teach CFI-G X.C elements including rotor/wave turbulence recognition and high-altitude equipment.
 
 **Usually oral at FLF** unless wave resources exist. Still a selected-task candidate.
 
-**Completion:** Instructional competence on all listed elements/common errors. (CFI-G X.C.)
+### 3. Schedule
 
-### 2. Setup and safety
+- Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Soaring — Wave Soaring.
+- Lenticular vs rotor cloud sketch 3 minutes
+- Entry upwind of rotor / local SOP 3 minutes
+- Airspace 3 minutes
+- Descent planning with daylight/fields 3 minutes
+- Flight Lesson 30 minutes — Practice in flight when conditions allow; otherwise cover the same elements orally during this block.
+- Postflight discussion 7 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
+**Total:** 59 minutes (flight lesson 30 minutes).
+
+### 4. Equipment, Setup and Safety
+
+**Equipment:**
+- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards
+- Teaching aid: Wave/rotor cross-section; oxygen equipment if available.
+
+**Setup and safety:**
 - Emphasize: violent turbulence → leave (near rotor).
 - Oxygen/hypoxia link to aeromedical (Area II.A)—coordinate, don’t duplicate whole lesson.
 
-### 3. Teaching sequence
+### 5. Instructor Actions
 
 1. Lenticular vs rotor cloud sketch.
 2. Entry upwind of rotor / local SOP.
 3. Airspace (Class A) and oxygen planning.
 4. Descent planning with daylight/fields.
 
-### 4. Common errors
+### 6. Student Actions
+
+- Review the affirmation, objective, and completion standards before the discussion.
+- Ask questions during the briefing and restate the key points in your own words.
+- Follow each instructor demonstration, then practice the maneuver while naming the cues you use.
+- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
+- After landing, compare your performance with the completion standards and answer the understanding check.
+- Add questions or reflections to the Notes Log.
+
+### 7. Completion Standards
+
+**Completion:** Instructional competence on all listed elements/common errors. (CFI-G X.C.)
+
+### 8. Common Errors
 
 | Cue you notice | Likely cause | Correction you coach |
 | --- | --- | --- |
@@ -154,19 +262,21 @@ Teach CFI-G X.C elements including rotor/wave turbulence recognition and high-al
 | No oxygen plan | “Just a little higher” | Hard stop altitudes without O2 training/equipment |
 | Late descent | Climb addiction | Set turnaround time/altitude |
 
-### 5. Teaching aid and understanding check
+### 9. Teaching Aid and Understanding Check
 
 **Aid:** Wave/rotor cross-section; oxygen equipment if available.
 
 **Check:** “Teach wave entry and three reasons you would abandon the climb.”
 
-### 6. References
+### 10. References
 
 - GFH Ch. 9 Mountain Waves; Ch. 10 Wave Soaring (~10-21 to 10-25)
 - Commercial study guide VI.C; FLF weather lesson (lenticulars/rotor)
 - PTS: FAA-S-8081-8C X.C; Private VI.C
 
+### 11. Notes Log
+
+Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+
 ---
 *PTS task: FAA-S-8081-8C Area X Task C*
-
-

@@ -1,11 +1,22 @@
 #!/usr/bin/env node
 /**
- * Parse approved CFI-G lesson markdown into content/cfi-g-lessons/*.json
+ * Parse CFI-G lesson markdown into content/cfi-g-lessons/*.json
+ *
+ * Sources in the eleven-section layout (Affirmation … Notes Log) are parsed
+ * directly. Sources still in the earlier six-section layout are parsed and then
+ * mapped onto the eleven sections with src/lessonPlanFormat.js.
+ *
  * Usage: node scripts/build-cfi-g-lesson-plans.mjs [source-dir]
  */
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import {
+  LESSON_SECTION_ORDER,
+  NOTES_LOG_TEXT,
+  isRestructuredLesson,
+  toRestructuredLesson
+} from '../src/lessonPlanFormat.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, '..');
@@ -23,7 +34,7 @@ const AREA_META = {
   XII: { roman: 'XII', title: 'Slow Flight, Stalls, and Spins', order: 12 }
 };
 
-const SECTION_KEYS = [
+const LEGACY_SECTION_KEYS = [
   ['1. Objective and completion standard', 'objective_and_completion_standard'],
   ['2. Setup and safety', 'setup_and_safety'],
   ['3. Teaching sequence', 'teaching_sequence'],
@@ -31,6 +42,9 @@ const SECTION_KEYS = [
   ['5. Teaching aid and understanding check', 'teaching_aid_and_understanding_check'],
   ['6. References', 'references']
 ];
+
+export const INDEX_DESCRIPTION =
+  'Maneuver lesson plans for teaching a student — Areas VII–XII. Each lesson follows the same sections: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Student Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log.';
 
 /** Local teaching notes — numbers/hardware to verify against ship GFM / field SOP. */
 const VERIFICATION_NOTES = [
@@ -122,7 +136,11 @@ function parseReferences(sectionBody) {
     .map((l) => l.replace(/^- /, '').trim());
 }
 
-function parseLesson(block) {
+function escapeRe(text) {
+  return text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function lessonHeader(block) {
   const titleMatch = block.match(/^##\s+(.+)$/m);
   const title = titleMatch ? titleMatch[1].trim() : 'Untitled';
   const affirmationMatch = block.match(
@@ -132,45 +150,142 @@ function parseLesson(block) {
   const ptsTask = parsePtsFooter(block);
   const { area, task } = parseAreaTask(ptsTask);
   const areaMeta = AREA_META[area] || { roman: area, title: '', order: 99 };
-
-  const sections = {};
-  for (let i = 0; i < SECTION_KEYS.length; i++) {
-    const [heading] = SECTION_KEYS[i];
-    const nextHeading = i + 1 < SECTION_KEYS.length ? SECTION_KEYS[i + 1][0] : null;
-    const startRe = new RegExp(`###\\s+${heading.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s*\\n`);
-    const endRe = nextHeading
-      ? new RegExp(`\\n###\\s+${nextHeading.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`)
-      : /\n---\s*\n\*PTS task:/;
-    const body = extractBetween(block, startRe, endRe);
-    sections[SECTION_KEYS[i][1]] = { heading, body };
-  }
-
-  const commonErrors = parseCommonErrorsTable(sections.common_errors?.body || '');
-  const { teaching_aid, understanding_check } = parseTeachingAid(
-    sections.teaching_aid_and_understanding_check?.body || ''
-  );
-  const references = parseReferences(sections.references?.body || '');
-
-  const id = `${area.toLowerCase()}-${task.toLowerCase()}-${slugify(title)}`;
-
   return {
-    id,
-    area: areaMeta.roman,
-    area_order: areaMeta.order,
-    area_title: areaMeta.title,
-    task,
-    pts_task: ptsTask,
     title,
-    instructor_affirmation: affirmationMatch ? affirmationMatch[1].replace(/\n>\s*/g, ' ').trim() : '',
-    student_objective: objectiveMatch ? objectiveMatch[1].trim() : '',
-    objective_and_completion_standard: sections.objective_and_completion_standard?.body || '',
-    setup_and_safety: sections.setup_and_safety?.body || '',
-    teaching_sequence: sections.teaching_sequence?.body || '',
+    affirmation: affirmationMatch ? affirmationMatch[1].replace(/\n>\s*/g, ' ').trim() : '',
+    studentObjective: objectiveMatch ? objectiveMatch[1].trim() : '',
+    ptsTask,
+    area,
+    task,
+    areaMeta,
+    id: `${area.toLowerCase()}-${task.toLowerCase()}-${slugify(title)}`
+  };
+}
+
+function sectionBodies(block, keys, lastEndRe) {
+  const sections = {};
+  for (let i = 0; i < keys.length; i++) {
+    const [heading, key] = keys[i];
+    const nextHeading = i + 1 < keys.length ? keys[i + 1][0] : null;
+    const startRe = new RegExp(`###\\s+${escapeRe(heading)}\\s*\\n`);
+    const endRe = nextHeading ? new RegExp(`\\n###\\s+${escapeRe(nextHeading)}`) : lastEndRe;
+    sections[key] = extractBetween(block, startRe, endRe);
+  }
+  return sections;
+}
+
+export function parseSchedule(body) {
+  const items = [];
+  for (const line of String(body || '').split('\n')) {
+    const m = line.trim().match(/^-\s+(.+?)\s+(\d+)\s+minutes?(?:\s+—\s+(.*))?$/);
+    if (!m) continue;
+    const item = { item: m[1].trim(), minutes: Number(m[2]) };
+    if (m[3]) item.detail = m[3].trim();
+    items.push(item);
+  }
+  const totalMatch = String(body || '').match(/\*\*Total:\*\*\s*(\d+)\s*minutes(?:\s*\(flight lesson\s*(\d+)\s*minutes\))?/);
+  const sum = items.reduce((acc, it) => acc + it.minutes, 0);
+  return {
+    items,
+    total_minutes: totalMatch ? Number(totalMatch[1]) : sum,
+    flight_minutes: totalMatch && totalMatch[2] ? Number(totalMatch[2]) : null
+  };
+}
+
+function parseLegacyLesson(block) {
+  const head = lessonHeader(block);
+  const sections = sectionBodies(
+    block,
+    LEGACY_SECTION_KEYS,
+    /\n---\s*\n\*PTS task:/
+  );
+  const commonErrors = parseCommonErrorsTable(sections.common_errors || '');
+  const { teaching_aid, understanding_check } = parseTeachingAid(
+    sections.teaching_aid_and_understanding_check || ''
+  );
+  const references = parseReferences(sections.references || '');
+
+  return toRestructuredLesson({
+    id: head.id,
+    area: head.areaMeta.roman,
+    area_order: head.areaMeta.order,
+    area_title: head.areaMeta.title,
+    task: head.task,
+    pts_task: head.ptsTask,
+    title: head.title,
+    instructor_affirmation: head.affirmation,
+    student_objective: head.studentObjective,
+    objective_and_completion_standard: sections.objective_and_completion_standard || '',
+    setup_and_safety: sections.setup_and_safety || '',
+    teaching_sequence: sections.teaching_sequence || '',
     common_errors: commonErrors,
     teaching_aid,
     understanding_check,
     references
+  });
+}
+
+function parseStructuredLesson(block) {
+  const head = lessonHeader(block);
+  const keys = LESSON_SECTION_ORDER.map((s) => [`${s.number}. ${s.title}`, s.key]);
+  const sections = sectionBodies(block, keys, /\n---\s*\n\*PTS task:/);
+  for (const [heading, key] of keys) {
+    if (!sections[key] && key !== 'notes_log') {
+      throw new Error(`${head.title}: missing section "${heading}"`);
+    }
+  }
+  const schedule = parseSchedule(sections.schedule);
+  if (!schedule.items.length) throw new Error(`${head.title}: schedule has no timed items`);
+  const sum = schedule.items.reduce((acc, it) => acc + it.minutes, 0);
+  if (sum !== schedule.total_minutes) {
+    throw new Error(`${head.title}: schedule total ${schedule.total_minutes} != sum ${sum}`);
+  }
+  const flight = schedule.items.find((it) => /^Flight Lesson$/i.test(it.item));
+  if (!flight) throw new Error(`${head.title}: schedule is missing "Flight Lesson"`);
+  if (!/^Postflight discussion$/i.test(schedule.items[schedule.items.length - 1].item)) {
+    throw new Error(`${head.title}: schedule must end with "Postflight discussion"`);
+  }
+  const { teaching_aid, understanding_check } = parseTeachingAid(
+    sections.teaching_aid_and_understanding_check || ''
+  );
+  const setup = sections.equipment_setup_safety || '';
+  const setupMatch = setup.match(/\*\*Setup and safety:\*\*\s*([\s\S]*)$/);
+
+  return {
+    id: head.id,
+    area: head.areaMeta.roman,
+    area_order: head.areaMeta.order,
+    area_title: head.areaMeta.title,
+    task: head.task,
+    pts_task: head.ptsTask,
+    title: head.title,
+    // Legacy fields kept for older consumers and search.
+    instructor_affirmation: sections.affirmation || head.affirmation,
+    student_objective: head.studentObjective,
+    setup_and_safety: setupMatch ? setupMatch[1].trim() : setup,
+    teaching_sequence: sections.instructor_actions || '',
+    common_errors: parseCommonErrorsTable(sections.common_errors || ''),
+    teaching_aid,
+    understanding_check,
+    references: parseReferences(sections.references || ''),
+    schedule_version: 2,
+    section_order: LESSON_SECTION_ORDER.map((s) => s.key),
+    affirmation: sections.affirmation || head.affirmation,
+    objective: sections.objective || '',
+    schedule: schedule.items,
+    schedule_total_minutes: schedule.total_minutes,
+    planned_flight_minutes: schedule.flight_minutes ?? flight.minutes,
+    equipment_setup_safety: setup,
+    instructor_actions: sections.instructor_actions || '',
+    student_actions: sections.student_actions || '',
+    completion_standards: sections.completion_standards || '',
+    notes_log: sections.notes_log || NOTES_LOG_TEXT
   };
+}
+
+export function parseLesson(block) {
+  if (/^###\s+1\.\s+Affirmation\s*$/m.test(block)) return parseStructuredLesson(block);
+  return parseLegacyLesson(block);
 }
 
 function parseAreaIntro(md) {
@@ -180,6 +295,57 @@ function parseAreaIntro(md) {
     .map((l) => l.trim())
     .filter((l) => l && !l.startsWith('# '));
   return lines.join('\n');
+}
+
+/** JSON with legacy objective text preserved when the previous file had it. */
+function lessonJson(lesson, previous) {
+  const out = { ...lesson };
+  if (previous?.objective_and_completion_standard && !out.objective_and_completion_standard) {
+    out.objective_and_completion_standard = previous.objective_and_completion_standard;
+  }
+  // Stable key order: identity, legacy fields, new sections.
+  const order = [
+    'id',
+    'area',
+    'area_order',
+    'area_title',
+    'task',
+    'pts_task',
+    'title',
+    'instructor_affirmation',
+    'student_objective',
+    'objective_and_completion_standard',
+    'setup_and_safety',
+    'teaching_sequence',
+    'common_errors',
+    'teaching_aid',
+    'understanding_check',
+    'references',
+    'schedule_version',
+    'section_order',
+    'affirmation',
+    'objective',
+    'schedule',
+    'schedule_total_minutes',
+    'planned_flight_minutes',
+    'equipment_setup_safety',
+    'instructor_actions',
+    'student_actions',
+    'completion_standards',
+    'notes_log'
+  ];
+  const sorted = {};
+  for (const key of order) if (out[key] !== undefined) sorted[key] = out[key];
+  for (const key of Object.keys(out)) if (!(key in sorted)) sorted[key] = out[key];
+  return sorted;
+}
+
+async function readPrevious(id) {
+  try {
+    return JSON.parse(await readFile(path.join(OUT_DIR, `${id}.json`), 'utf8'));
+  } catch {
+    return null;
+  }
 }
 
 async function main() {
@@ -220,12 +386,12 @@ async function main() {
 
   const index = {
     title: 'CFI-G Maneuver Lesson Plans',
-    description:
-      'Maneuver lesson plans for teaching a student — Areas VII–XII. Each lesson has an affirmation, student objective, teaching sequence, common errors, and references.',
+    description: INDEX_DESCRIPTION,
     source_pts: 'FAA-S-8081-8C',
     source_pts_title: 'Flight Instructor Practical Test Standards for Glider Category',
     source_pts_date: 'November 2023 (effective May 31, 2024)',
     verification_notes: VERIFICATION_NOTES,
+    section_order: LESSON_SECTION_ORDER.map((s) => ({ number: s.number, title: s.title })),
     areas: areas.map(({ area, area_title, area_order, lesson_ids }) => ({
       area,
       area_title,
@@ -246,10 +412,14 @@ async function main() {
 
   await writeFile(path.join(OUT_DIR, 'index.json'), JSON.stringify(index, null, 2) + '\n');
   for (const lesson of lessons) {
-    await writeFile(path.join(OUT_DIR, `${lesson.id}.json`), JSON.stringify(lesson, null, 2) + '\n');
+    if (!isRestructuredLesson(lesson)) throw new Error(`${lesson.id} was not restructured`);
+    const previous = await readPrevious(lesson.id);
+    await writeFile(
+      path.join(OUT_DIR, `${lesson.id}.json`),
+      JSON.stringify(lessonJson(lesson, previous), null, 2) + '\n'
+    );
   }
 
-  // Keep area intros available for optional UI notes
   await writeFile(
     path.join(OUT_DIR, 'area-intros.json'),
     JSON.stringify(
@@ -266,7 +436,10 @@ async function main() {
   }
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+const invokedDirectly = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+if (invokedDirectly) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

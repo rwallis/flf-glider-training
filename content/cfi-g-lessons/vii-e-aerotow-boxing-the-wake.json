@@ -45,5 +45,61 @@
     "AIH Ch. 7",
     "FLF commercial study guide Aerotow E",
     "PTS: FAA-S-8081-8C VII.E; Private FAA-S-8081-22A IV.E"
-  ]
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I box the wake with small hands—rectangle outside the wake, rope always working, towplane undisturbed.",
+  "objective": "**Student objective:** Fly a rectangular path slightly outside the wake with coordinated controls and a taut towline.\n\nThe student will:\n\n- Brief the tow pilot; perform outside the pattern, typically no lower than ~1,000 ft AGL (club/GFH practice—confirm local SOP).\n- Sequence: High tow → through the wake to low → cross low to the left → climb to high outside the wake → cross high → descend → cross low to the middle (low tow) → through the wake to high.\n- Keep rectangle modest; smooth rates; maintain tension.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 13,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Aerotow — Boxing the Wake."
+    },
+    {
+      "item": "Explain: Purpose",
+      "minutes": 3
+    },
+    {
+      "item": "Demonstrate: On the whiteboard, sketch the towplane, the wake,…",
+      "minutes": 6
+    },
+    {
+      "item": "Feel: Wake bump on through-wake verticals",
+      "minutes": 4
+    },
+    {
+      "item": "Practice: Student talks you through all eight legs from memory",
+      "minutes": 3
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 35,
+      "detail": "Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 7,
+      "detail": "Compare the flight with the completion standards, review errors seen, and set the next practice."
+    }
+  ],
+  "schedule_total_minutes": 71,
+  "planned_flight_minutes": 35,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Towplane, towline with the correct weak link, and a briefed wing runner / tow pilot\n- Teaching aid: Whiteboard rectangle around a wake sketch with the box path labeled; string models.\n\n**Setup and safety:**\n- Tow pilot briefed and willing; clear of pattern/thermals crowded with traffic.\n- Limits: avoid huge side loads on towplane; abort to high tow if position unstable.\n- Transition high↔low smoothly—aggressive pitch can bow the rope (GFH Slack Line).\n- Intervene: diving at towplane, excessive lateral offset, growing rope bow, or student task-saturated—take controls, return high tow.",
+  "instructor_actions": "1. **Explain:** Purpose (wake awareness + precise tow control); smooth high↔low transitions to avoid rope bows.\n2. **Demonstrate:** On the whiteboard, sketch the towplane, the wake, and your glider's path, then trace the box one leg at a time. Repeat it with model aircraft:\n    1. Start in high tow.\n    2. Go down through the wake to low tow.\n    3. Move left across low tow.\n    4. Climb to high tow, outside the wake.\n    5. Move across at high tow.\n    6. Descend, staying outside the wake.\n    7. Move across low to the middle (low tow).\n    8. Go up through the wake back to high tow.\n3. **Feel:** Wake bump on through-wake verticals (high→low and return low→high); tension cue on lateral legs; bow risk if high↔low is abrupt.\n4. **Practice:** Student talks you through all eight legs from memory; then common error quiz.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - Practice: Student talks you through all eight legs from memory; then common error quiz.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "**Completion:** Recognizable rectangle slightly outside wake; coordinated; no abrupt position changes. (CFI-G VII.E; Private PTS IV.E.)",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
 }

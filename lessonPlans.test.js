@@ -1,11 +1,43 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { readFile } from 'node:fs/promises';
 import {
   getLessonPlan,
   listLessonPlanFiles,
   listLessonPlanSummaries,
   loadLessonPlanIndex
 } from './src/lessonPlans.js';
+import {
+  LESSON_SECTION_TITLES,
+  isRestructuredLesson,
+  schedulePartLabel,
+  teachingSequenceParts,
+  toRestructuredLesson
+} from './src/lessonPlanFormat.js';
+import { parseLesson, parseSchedule } from './scripts/build-cfi-g-lesson-plans.mjs';
+
+const EXPECTED_TITLES = [
+  '1. Affirmation',
+  '2. Objective',
+  '3. Schedule',
+  '4. Equipment, Setup and Safety',
+  '5. Instructor Actions',
+  '6. Student Actions',
+  '7. Completion Standards',
+  '8. Common Errors',
+  '9. Teaching Aid and Understanding Check',
+  '10. References',
+  '11. Notes Log'
+];
+
+async function allLessons() {
+  const index = await loadLessonPlanIndex({ force: true });
+  const out = [];
+  for (const summary of index.lessons) {
+    out.push(await getLessonPlan(summary.id, { force: true }));
+  }
+  return out;
+}
 
 test('lesson plan index lists 32 Area VII–XII lessons', async () => {
   const index = await loadLessonPlanIndex({ force: true });
@@ -28,6 +60,66 @@ test('listLessonPlanSummaries groups by area and exposes task codes', async () =
   assert.ok(first);
   assert.equal(first.task, 'A');
   assert.match(first.pts_task, /Area VII Task A/);
+  assert.deepEqual(
+    payload.section_order.map((s) => `${s.number}. ${s.title}`),
+    EXPECTED_TITLES
+  );
+});
+
+test('section titles follow the requested order and naming', () => {
+  assert.deepEqual(LESSON_SECTION_TITLES, EXPECTED_TITLES);
+});
+
+test('every lesson is stored in the eleven-section structure', async () => {
+  const lessons = await allLessons();
+  assert.equal(lessons.length, 32);
+  for (const lesson of lessons) {
+    assert.ok(isRestructuredLesson(lesson), `${lesson.id} not restructured`);
+    assert.deepEqual(lesson.section_order, [
+      'affirmation',
+      'objective',
+      'schedule',
+      'equipment_setup_safety',
+      'instructor_actions',
+      'student_actions',
+      'completion_standards',
+      'common_errors',
+      'teaching_aid_and_understanding_check',
+      'references',
+      'notes_log'
+    ]);
+    assert.equal(lesson.affirmation, lesson.instructor_affirmation, `${lesson.id} affirmation kept`);
+    assert.ok(lesson.affirmation.length > 10, `${lesson.id} affirmation`);
+    assert.ok(lesson.objective.includes(lesson.student_objective), `${lesson.id} objective`);
+    assert.ok(lesson.equipment_setup_safety.includes(lesson.setup_and_safety), `${lesson.id} setup kept`);
+    assert.equal(lesson.instructor_actions, lesson.teaching_sequence, `${lesson.id} sequence kept`);
+    assert.ok(lesson.student_actions.length > 40, `${lesson.id} student actions`);
+    assert.ok(lesson.completion_standards.length > 20, `${lesson.id} completion standards`);
+    assert.ok(lesson.common_errors.length >= 2, `${lesson.id} common errors`);
+    assert.ok(lesson.teaching_aid, `${lesson.id} aid`);
+    assert.ok(lesson.understanding_check, `${lesson.id} check`);
+    assert.ok(lesson.references.length >= 2, `${lesson.id} references`);
+    assert.match(lesson.notes_log, /Notes|notes/);
+  }
+});
+
+test('every schedule is timed, sums to its total, and ends with flight and postflight', async () => {
+  for (const lesson of await allLessons()) {
+    const s = lesson.schedule;
+    assert.ok(Array.isArray(s) && s.length >= 3, `${lesson.id} schedule`);
+    assert.equal(s[0].item, 'Discussion', `${lesson.id} starts with Discussion`);
+    assert.equal(s[s.length - 2].item, 'Flight Lesson', `${lesson.id} flight lesson`);
+    assert.equal(s[s.length - 1].item, 'Postflight discussion', `${lesson.id} ends with postflight`);
+    for (const item of s) {
+      assert.ok(Number.isInteger(item.minutes) && item.minutes > 0, `${lesson.id} minutes`);
+      assert.ok(item.item.length > 2, `${lesson.id} label`);
+    }
+    const sum = s.reduce((acc, item) => acc + item.minutes, 0);
+    assert.equal(sum, lesson.schedule_total_minutes, `${lesson.id} total`);
+    assert.equal(s[s.length - 2].minutes, lesson.planned_flight_minutes, `${lesson.id} flight time`);
+    assert.ok(lesson.planned_flight_minutes >= 20 && lesson.planned_flight_minutes <= 45);
+    assert.ok(sum >= 40 && sum <= 80, `${lesson.id} total ${sum} sensible`);
+  }
 });
 
 test('getLessonPlan returns structured sections and common errors', async () => {
@@ -38,6 +130,7 @@ test('getLessonPlan returns structured sections and common errors', async () => 
   assert.ok(lesson.instructor_affirmation.includes('pitch'));
   assert.ok(lesson.student_objective.length > 10);
   assert.ok(lesson.objective_and_completion_standard.includes('Private PTS'));
+  assert.ok(lesson.completion_standards.includes('Private PTS'));
   assert.ok(Array.isArray(lesson.common_errors));
   assert.ok(lesson.common_errors.length >= 2);
   assert.ok(lesson.common_errors[0].cue);
@@ -47,6 +140,158 @@ test('getLessonPlan returns structured sections and common errors', async () => 
   assert.ok(lesson.understanding_check);
   assert.ok(lesson.references.length >= 2);
   assert.match(lesson.pts_task, /VIII Task A/);
+});
+
+test('earlier requested lesson edits survive the restructure', async () => {
+  const landing = await getLessonPlan('vii-r-landings-normal-and-crosswind-landing', { force: true });
+  const cues = landing.common_errors.map((e) => e.cue);
+  assert.ok(cues.some((c) => /Late wind awareness on base/.test(c)));
+  assert.ok(cues.some((c) => /Overshoots centerline/.test(c)));
+  assert.ok(cues.some((c) => /Too low on final in a headwind/.test(c)));
+  assert.equal(landing.common_errors.length, 7);
+
+  for (const id of [
+    'vii-k-self-launch-engine-starting',
+    'vii-l-self-launch-taxiing',
+    'vii-m-self-launch-before-takeoff-check',
+    'vii-n-self-launch-normal-and-crosswind-takeoff-and-climb',
+    'vii-o-self-launch-engine-shutdown-in-flight',
+    'vii-p-self-launch-engine-restart-in-flight',
+    'vii-q-self-launch-abnormal-occurrences'
+  ]) {
+    const lesson = await getLessonPlan(id, { force: true });
+    assert.doesNotMatch(JSON.stringify(lesson), /not a self-launch glider/);
+  }
+
+  const tow = await getLessonPlan('vii-c-aerotow-maintaining-tow-positions', { force: true });
+  assert.match(JSON.stringify(tow), /low tow/i);
+  assert.match(tow.objective + tow.instructor_actions, /low/i);
+
+  const release = await getLessonPlan('vii-f-aerotow-tow-release', { force: true });
+  assert.match(release.affirmation, /normal tension/);
+
+  const details = JSON.parse(await readFile(new URL('./content/card-details.json', import.meta.url), 'utf8'));
+  const detailRows = Array.isArray(details) ? details : details.details || Object.values(details);
+  const pitch = JSON.stringify(detailRows);
+  assert.match(pitch, /15° at 50 ft, 30° at 100 ft, and 45° at 200 ft/);
+  assert.match(pitch, /Soaring Flight Manual \(p\. 13-9\)/);
+});
+
+test('lesson sources use the new headings in order', async () => {
+  const dir = new URL('./content/cfi-g-lessons/source/', import.meta.url);
+  const { readdir } = await import('node:fs/promises');
+  let blocks = 0;
+  for (const name of (await readdir(dir)).filter((n) => n.endsWith('.md'))) {
+    const md = await readFile(new URL(name, dir), 'utf8');
+    assert.doesNotMatch(md, /### \d\. (Objective and completion standard|Setup and safety|Teaching sequence)\n/);
+    for (const block of md.split(/\n(?=## )/).filter((b) => b.startsWith('## ') && !b.startsWith('## Lessons'))) {
+      blocks += 1;
+      const headings = [...block.matchAll(/^### (.+)$/gm)].map((m) => m[1].trim());
+      assert.deepEqual(headings, EXPECTED_TITLES, `${name}: ${block.slice(0, 60)}`);
+      const lesson = parseLesson(block.trim());
+      assert.ok(isRestructuredLesson(lesson));
+    }
+  }
+  assert.equal(blocks, 32);
+});
+
+test('legacy six-section lessons are mapped onto the new structure on read', () => {
+  const legacy = {
+    id: 'viii-a-fundamentals-straight-glides',
+    area: 'VIII',
+    title: 'Fundamentals — Straight Glides',
+    instructor_affirmation: 'I make pitch the airspeed captain.',
+    student_objective: 'Track a landmark at a specified airspeed.',
+    objective_and_completion_standard:
+      '**Private PTS:** heading **±10°**, airspeed **±10 knots**.\n\n**2-33 teaching speeds:** best glide ~50 mph dual.',
+    setup_and_safety: '- Clear area; pick a prominent landmark.',
+    teaching_sequence: '1. Explain pitch ↔ IAS.\n2. Demonstrate brake effect.\n3. Student flies/trims.',
+    common_errors: [{ cue: 'Never trims', cause: 'Busy hands', correction: 'Trim until pressure free' }],
+    teaching_aid: 'Landmark on sectional.',
+    understanding_check: '“Hold 55 mph”',
+    references: ['GFH Ch. 7', 'PTS VIII.A']
+  };
+  const mapped = toRestructuredLesson(legacy);
+  assert.ok(isRestructuredLesson(mapped));
+  assert.equal(mapped.affirmation, legacy.instructor_affirmation);
+  assert.ok(mapped.objective.includes('best glide ~50 mph dual'));
+  assert.ok(mapped.objective.includes(legacy.student_objective));
+  assert.ok(mapped.completion_standards.includes('Private PTS'));
+  assert.ok(mapped.equipment_setup_safety.includes('Clear area'));
+  assert.equal(mapped.instructor_actions, legacy.teaching_sequence);
+  assert.match(mapped.student_actions, /Student flies\/trims/);
+  assert.deepEqual(mapped.common_errors, legacy.common_errors);
+  assert.deepEqual(mapped.references, legacy.references);
+  assert.equal(mapped.schedule[0].item, 'Discussion');
+  assert.equal(mapped.schedule.length, 3 + 3);
+  assert.equal(toRestructuredLesson(mapped), mapped, 'mapping is idempotent');
+
+  const fromSource = parseLesson(`## Fundamentals — Straight Glides
+
+> **Affirmation:** I make pitch the airspeed captain.
+
+**Student objective:** Track a landmark at a specified airspeed.
+
+### 1. Objective and completion standard
+
+**Completion:** Holds heading and airspeed.
+
+### 2. Setup and safety
+
+- Clear area.
+
+### 3. Teaching sequence
+
+1. Explain pitch.
+2. Demonstrate trim.
+
+### 4. Common errors
+
+| Cue you notice | Likely cause | Correction you coach |
+| --- | --- | --- |
+| Never trims | Busy hands | Trim |
+
+### 5. Teaching aid and understanding check
+
+**Aid:** Landmark.
+
+**Check:** “Hold 55.”
+
+### 6. References
+
+- GFH Ch. 7
+- PTS VIII.A
+
+---
+*PTS task: FAA-S-8081-8C Area VIII Task A*`);
+  assert.ok(isRestructuredLesson(fromSource));
+  assert.equal(fromSource.completion_standards, '**Completion:** Holds heading and airspeed.');
+  assert.equal(fromSource.id, 'viii-a-fundamentals-straight-glides');
+});
+
+test('schedule parsing round-trips the markdown list', () => {
+  const parsed = parseSchedule(
+    '- Discussion 10 minutes — Brief the objective.\n- Explain pitch 3 minutes\n- Flight Lesson 30 minutes — Practice.\n- Postflight discussion 5 minutes — Review.\n\n**Total:** 48 minutes (flight lesson 30 minutes).'
+  );
+  assert.equal(parsed.items.length, 4);
+  assert.equal(parsed.items[0].detail, 'Brief the objective.');
+  assert.equal(parsed.items[2].minutes, 30);
+  assert.equal(parsed.total_minutes, 48);
+  assert.equal(parsed.flight_minutes, 30);
+});
+
+test('teaching sequence parts and labels', () => {
+  assert.deepEqual(teachingSequenceParts('Explain A → demonstrate B → student does C.'), [
+    'Explain A',
+    'demonstrate B',
+    'student does C.'
+  ]);
+  assert.deepEqual(
+    teachingSequenceParts('1. First step.\n2. Second step:\n    1. nested\n    2. nested\n3. Third.'),
+    ['First step.', 'Second step:', 'Third.']
+  );
+  assert.equal(schedulePartLabel('**Explain:** Walk the checklist aloud; connect items.', 0), 'Explain: Walk the checklist aloud');
+  assert.equal(schedulePartLabel('demonstrate clear call', 1), 'Demonstrate clear call');
 });
 
 test('getLessonPlan rejects missing and unsafe ids', async () => {

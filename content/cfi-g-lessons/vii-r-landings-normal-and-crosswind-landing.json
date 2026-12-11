@@ -55,5 +55,61 @@
     "2-33 GFM; FLF 2-33 supplement landing section",
     "FLF commercial study guide Landings Q (note: guide’s ±5 / 100 ft reflects commercial; private differs as above)",
     "PTS: FAA-S-8081-8C VII.R; Private IV.Q; Commercial landing task"
-  ]
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I make the aim point honest—speed with pitch, path with dive brakes, and the stop point before I turn final.",
+  "objective": "**Student objective:** Fly a normal/crosswind approach and landing to a designated area with correct speed, energy management, and directional control.\n\n**2-33:** Normal approach **55 mph** (~48 kt). Wind factor per GFM: add ~1 mph IAS per 1 mph wind. Max demonstrated crosswind **17 mph**. Dive brakes = path control; pitch = speed. Flare with brakes open ~2–5 ft at ~43–47 mph.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 13,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Landings — Normal and Crosswind Landing."
+    },
+    {
+      "item": "Explain pitch/path split",
+      "minutes": 3
+    },
+    {
+      "item": "Demonstrate aim-point / brake relationship on whiteboard",
+      "minutes": 3
+    },
+    {
+      "item": "Crosswind: crab vs wing-low as taught for 2-33",
+      "minutes": 3
+    },
+    {
+      "item": "Student teaches a full final including stop-point planning",
+      "minutes": 3
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 35,
+      "detail": "Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 8,
+      "detail": "Compare the flight with the completion standards, review errors seen, and set the next practice."
+    }
+  ],
+  "schedule_total_minutes": 68,
+  "planned_flight_minutes": 35,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Teaching aid: Aim-point diagram; 2-33 speed card.\n\n**Setup and safety:**\n- Stabilized final; bank ≤45° to final (pattern standard).\n- Intervene: low energy / high sink with brakes open in unsafe band (2-33: 38–45 mph with brakes open called unsafe in GFM); wing drop in crosswind—take controls.",
+  "instructor_actions": "1. Explain pitch/path split.\n2. Demonstrate aim-point / brake relationship on whiteboard.\n3. Crosswind: crab vs wing-low as taught for 2-33 (GFM: crab then align).\n4. Student teaches a full final including stop-point planning.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - Student teaches a full final including stop-point planning.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "**Private PTS (FAA-S-8081-22A) completion standards:**\n\n- Recommended approach airspeed **+10 / −5 knots**\n- Crosswind correction and directional control throughout\n- Smooth roundout/touchdown in designated area, no appreciable drift, longitudinal axis aligned\n- Stop short of and within **200 feet** of designated point (without rolling past)\n\n**Commercial PTS (FAA-S-8081-23B):** approach **±5 knots**; stop within **100 feet** of designated point.\n\n**If no crosswind:** crosswind knowledge oral.",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
 }

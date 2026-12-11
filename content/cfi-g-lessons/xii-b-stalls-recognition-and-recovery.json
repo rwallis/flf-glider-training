@@ -44,5 +44,61 @@
     "GFH Ch. 3 Stalls; Ch. 7 Stall Recognition & Recovery (~7-46 to 7-50); AC 61-67",
     "FLF commercial study guide IX.B; `ppg-04-aerodynamics-stalls`",
     "PTS: FAA-S-8081-8C XII.B; Private IX.B; Commercial stall task"
-  ]
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I recover at the first buffet—because a deep stall near the ground is how we write accident reports.",
+  "objective": "**Student objective:** Recognize the approach to stall and recover promptly in straight and turning configurations, with and without dive brakes as specified.\n\n**Altitude:** complete no lower than **1,500 ft AGL** (Private & Commercial).\n\n**Private PTS:** turning stalls up to **15° bank ±10°**; recover **at the stall**.\n\n**Commercial PTS:** **15° ±5°** bank; recover promptly at **first buffet or rapid decay of control effectiveness**.\n\nFor CFI teaching primary students, emphasize **early recovery** (commercial wording) as best practice even when private says “at the stall.”\n\nTeach factors: weight, CG, load factor, dive brakes, bank; uncoordinated stall → spin risk (pattern).\n\n**2-33:** stalls approved; utility allows spins (other aerobatics prohibited). Brakes-open stall speeds higher (dual Vso ~40 mph).",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 13,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Stalls — Recognition and Recovery."
+    },
+    {
+      "item": "AOA story",
+      "minutes": 3
+    },
+    {
+      "item": "Demo straight then turning",
+      "minutes": 3
+    },
+    {
+      "item": "Student calls “buffet” and recovers immediately",
+      "minutes": 3
+    },
+    {
+      "item": "Debrief pattern-stall scenarios",
+      "minutes": 3
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 30,
+      "detail": "Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 7,
+      "detail": "Compare the flight with the completion standards, review errors seen, and set the next practice."
+    }
+  ],
+  "schedule_total_minutes": 62,
+  "planned_flight_minutes": 30,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Teaching aid: Model + AOA card; 2-33 stall speed table.\n\n**Setup and safety:**\n- Entry altitude planned for ≥1,500 AGL at completion.\n- Clear area; recover coordinated; no aileron pickup of dropped wing while stalled.\n- Intervene on delayed recovery, secondary stall, or skidding entry.",
+  "instructor_actions": "1. AOA story (not ASI myth).\n2. Demo straight then turning; brakes open/closed as planned.\n3. Student calls “buffet” and recovers immediately.\n4. Debrief pattern-stall scenarios.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - Student calls “buffet” and recovers immediately.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "**Private PTS:** turning stalls up to **15° bank ±10°**; recover **at the stall**.\n\n**Commercial PTS:** **15° ±5°** bank; recover promptly at **first buffet or rapid decay of control effectiveness**.",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
 }

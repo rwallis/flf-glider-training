@@ -28,5 +28,49 @@
   "references": [
     "GFH Ch. 7 Pretakeoff Check (~7-26)",
     "PTS: FAA-S-8081-8C VII.M; Private FAA-S-8081-22A IV.M"
-  ]
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I treat the powered before-takeoff check as a go/no-go gate—engine numbers and the failure plan both have to be honest.",
+  "objective": "**Student objective:** Position safely, run the checklist, verify engine instruments for takeoff, and review performance and emergencies.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Self-Launch — Before Takeoff Check."
+    },
+    {
+      "item": "Student runs checklist aloud",
+      "minutes": 3
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 25,
+      "detail": "Apply the procedure on the ground and through the launch, with the instructor coaching and intervening as needed."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Compare the flight with the completion standards, review errors seen, and set the next practice."
+    }
+  ],
+  "schedule_total_minutes": 43,
+  "planned_flight_minutes": 25,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Motorglider used for the lesson and that aircraft’s GFM procedures\n- Towplane, towline with the correct weak link, and a briefed wing runner / tow pilot\n- Teaching aid: GFM performance page + checklist.\n\n**Setup and safety:**\nDo not accept marginal engine indications. Intervene/stop launch.",
+  "instructor_actions": "Student runs checklist aloud; instructor injects a marginal oil-temp or mag issue—student must scrub.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - Student runs checklist aloud; instructor injects a marginal oil-temp or mag issue—student must scrub.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "**Completion:** Checklist complete; engine within limits; takeoff/emergency review done; area clear. (CFI-G VII.M.)",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
 }

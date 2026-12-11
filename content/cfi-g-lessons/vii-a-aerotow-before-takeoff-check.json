@@ -41,5 +41,61 @@
     "Schweizer 2-33 GFM / FLF `schweizer-2-33-supplement.md` (checklist, speeds, weak link)",
     "FLF `commercial-glider-practical-study-guide.md` Aerotow A",
     "PTS: FAA-S-8081-8C VII.A; Private FAA-S-8081-22A IV.A"
-  ]
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I brief the launch before the rope tightens—checklist, hook, signals, and the low-altitude plan I will fly.",
+  "objective": "**Student objective:** Complete a thorough aerotow before-takeoff check, brief the crew on signals/speeds/emergencies, and confirm the correct hook and release.\n\nThe student will, with the glider configured for aerotow and the crew briefed:\n\n- Explain why each checklist item matters (canopy, dive brakes/spoilers locked, ballast, harnesses, altimeter, controls free).\n- Establish course of action with crewmembers: visual signals, tow speed, wind, and takeoff emergencies.\n- Use the **nose/aerotow hitch** (not a CG-only habit that can kite on aerotow).\n- Check towline hookup and release under tension.\n- Ensure traffic clearance before launch.\n\n**2-33 numbers to brief:** normal aero-tow 60–70 mph; max aero tow 98 mph (1,040 lb); weak-link band per 14 CFR §91.309 (at 1,040 lb: 832–2,080 lb)—**club ring color/rating: verify on this ship’s GFM/ops.**",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 15,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Aerotow — Before Takeoff Check."
+    },
+    {
+      "item": "Explain: Walk the checklist aloud",
+      "minutes": 4
+    },
+    {
+      "item": "Demonstrate: Hook check under tension",
+      "minutes": 4
+    },
+    {
+      "item": "Student sees/feels: Release handle path",
+      "minutes": 3
+    },
+    {
+      "item": "Practice: Student runs the full brief and checklist while you…",
+      "minutes": 3
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 25,
+      "detail": "Apply the procedure on the ground and through the launch, with the instructor coaching and intervening as needed."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 7,
+      "detail": "Compare the flight with the completion standards, review errors seen, and set the next practice."
+    }
+  ],
+  "schedule_total_minutes": 61,
+  "planned_flight_minutes": 25,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Towplane, towline with the correct weak link, and a briefed wing runner / tow pilot\n- Teaching aid: Checklist card + model glider showing nose vs CG hooks.\n\n**Setup and safety:**\n- Aircraft: Schweizer 2-33/2-33A on aerotow; dive brakes closed and locked; tail dolly off; canopy locked; trim set (bungee full forward or ratchet neutral arrow per GFM).\n- Limits: max aero tow 98 mph; Va 65 mph; do not exceed placards.\n- Clearing: pattern and runway clear; wing runner and towplane briefed.\n- Intervene / take controls: any launch without completed checklist, wrong hitch, failed release check, unlocked dive brakes, or confused emergency brief—stop the launch.",
+  "instructor_actions": "1. **Explain:** Walk the checklist aloud; connect each item to a failure mode (unlocked dive brakes → launch abort; wrong hook → kite).\n2. **Demonstrate:** Hook check under tension; show nose vs CG hook positions on the 2-33; rehearse wing-runner signals (take up slack, hold, ready, stop).\n3. **Student sees/feels:** Release handle path; tension on rope; canopy latch confirmation.\n4. **Practice:** Student runs the full brief and checklist while you role-play wing runner; then student teaches it back.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - Student sees/feels: Release handle path; tension on rope; canopy latch confirmation.\n  - Practice: Student runs the full brief and checklist while you role-play wing runner; then student teaches it back.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "**Completion:** Checklist complete without omitted critical items; hook/release verified; emergency plan stated; ready for launch signals. (CFI-G VII.A instructional elements; student skill aligned to Private PTS IV.A.)",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
 }

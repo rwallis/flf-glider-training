@@ -34,5 +34,49 @@
     "GFH Ch. 8 ground-launch emergencies",
     "FLF commercial study guide Ground tow J",
     "PTS: FAA-S-8081-8C VII.J; Private FAA-S-8081-22A IV.J"
-  ]
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I rehearse the cable break until the nose-down response is automatic.",
+  "objective": "**Student objective:** State and apply correct responses to overrunning the towline, launch power failure/towline break, inability to release, and porpoising; know emergency severance methods.\n\nCover CFI-G VII.J elements:\n\n- Agree course of action with crewmembers before launch.\n- Overrunning towline → release; don’t settle onto slack cable.\n- Power failure/break → nose to approach attitude/speed immediately; land ahead or abbreviated pattern by height.\n- Cannot release → CG back-release expectation; GFM procedure if it fails.\n- Porpoising → stabilize with smaller inputs.\n- Emergency release/severance methods.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 12,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Ground Tow — Abnormal Occurrences."
+    },
+    {
+      "item": "Scenario drill with timed answers",
+      "minutes": 3
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 30,
+      "detail": "Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Compare the flight with the completion standards, review errors seen, and set the next practice."
+    }
+  ],
+  "schedule_total_minutes": 50,
+  "planned_flight_minutes": 30,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Ground-launch equipment (winch or automobile), cable, weak link, and briefed launch crew\n- Teaching aid: Emergency card for winch/auto.\n\n**Setup and safety:**\n- Same intervention philosophy as aerotow abnormals.\n- 2-33 max ground launch 69 mph—overspeed is both failed task and structural concern.",
+  "instructor_actions": "Scenario drill with timed answers; whiteboard height bands identical in spirit to aerotow.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- Follow each instructor demonstration, then practice the maneuver while naming the cues you use.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "**Completion:** Rapid correct first actions; no low unsafe turn. (CFI-G VII.J.)",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
 }

@@ -45,5 +45,61 @@
     "AIH Ch. 7",
     "FLF commercial study guide Aerotow C",
     "PTS: FAA-S-8081-8C VII.C; Private FAA-S-8081-22A IV.C"
-  ]
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I fly the towplane’s path—not my own idea of a turn—so the rope stays honest.",
+  "objective": "**Student objective:** Recognize and hold high and low tow, transition through the wake, and fly turns matching the towplane’s bank and path.\n\nThe student will:\n\n- Describe high tow (just above wake—normal US climb/tow) and low tow (just below wake), wake location, and transition technique (wings level through wake).\n- State when each position is used: high tow as the standard; low tow when needed (e.g. level/cross-country tow per GFH; local SOP).\n- Before a planned release from low tow: wings-level through the wake to high tow, stabilize, then release (see VII.F).\n- Fly/teach turns on tow: match bank; aim toward towplane outside wingtip; avoid early/steep or late/shallow banks that create slack or climb.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 16,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Aerotow — Maintaining Tow Positions."
+    },
+    {
+      "item": "Explain: Wake geometry",
+      "minutes": 4
+    },
+    {
+      "item": "Demonstrate: Sketch “high → through wake → low”",
+      "minutes": 4
+    },
+    {
+      "item": "Feel: Wake bump with wings level",
+      "minutes": 3
+    },
+    {
+      "item": "Practice: Student describes transition steps, high vs low use,…",
+      "minutes": 4
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 35,
+      "detail": "Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 7,
+      "detail": "Compare the flight with the completion standards, review errors seen, and set the next practice."
+    }
+  ],
+  "schedule_total_minutes": 73,
+  "planned_flight_minutes": 35,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Towplane, towline with the correct weak link, and a briefed wing runner / tow pilot\n- Teaching aid: Model airplane+glider on a string; wake box sketch.\n\n**Setup and safety:**\n- Start outside the pattern; adequate altitude for box/transition practice.\n- Limits: do not climb so high that towplane pitch/control is compromised—release if in doubt.\n- Low-tow caution: a rope/weak-link break or towplane release in low tow can trail the rope toward the glider or towplane tail (fouling risk); the glider is also nearer the wake. For a planned release, move low → high first, then release.\n- Clearing: continuous scan; announce position changes to tow pilot when briefing.\n- Intervene: loss of towplane behind nose; banked wake penetration; vertical position that lifts towplane tail—take controls / release call.",
+  "instructor_actions": "1. **Explain:** Wake geometry (propwash + wingtip vortices); high tow as normal/standard; when low tow is used; canopy sight picture for high tow.\n2. **Demonstrate:** Sketch “high → through wake → low”; turn geometry with matched bank; then “if releasing from low: through wake to high → stabilize → release.”\n3. **Feel:** Wake bump with wings level; rope tension change with bank mismatch.\n4. **Practice:** Student describes transition steps, high vs low use, the low→high→release step, then turn rules; teaches back with the model.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - Practice: Student describes transition steps, high vs low use, the low→high→release step, then turn rules; teaches back with the model.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "**Completion:** Stable high and low positions; controlled wake transition; can explain high vs low use and the low→high→release step; turns without chronic slack or climbing the towplane. (CFI-G VII.C; Private PTS IV.C.)",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
 }

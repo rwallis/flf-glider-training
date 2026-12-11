@@ -33,5 +33,57 @@
   "references": [
     "GFH Ch. 7 Normal/Crosswind Takeoff & Climb (~7-27 to 7-29)",
     "PTS: FAA-S-8081-8C VII.N; Private/Commercial self-launch takeoff tasks"
-  ]
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I rotate and climb on the numbers—because a self-launch still becomes a glider if the noise stops.",
+  "objective": "**Student objective:** Perform a normal/crosswind takeoff and climb at recommended speeds with directional control and correct power management.\n\n**Student flying standard (Commercial PTS often cited for climb):** rotate at recommended speed; climb speed **±5 knots** (FAA-S-8081-23B). Private PTS also requires recommended rotate/climb discipline—use the GFM speeds for the aircraft used.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Self-Launch — Normal and Crosswind Takeoff and Climb."
+    },
+    {
+      "item": "Explain power/pitch scan",
+      "minutes": 3
+    },
+    {
+      "item": "Demonstrate crosswind aileron on roll",
+      "minutes": 3
+    },
+    {
+      "item": "Student teaches abort options by height",
+      "minutes": 3
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 35,
+      "detail": "Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Compare the flight with the completion standards, review errors seen, and set the next practice."
+    }
+  ],
+  "schedule_total_minutes": 59,
+  "planned_flight_minutes": 35,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Motorglider used for the lesson and that aircraft’s GFM procedures\n- Teaching aid: GFM takeoff/climb speed card.\n\n**Setup and safety:**\nIntervene on engine failure: pitch for best glide / GFM emergency speed, land ahead if needed.",
+  "instructor_actions": "Explain power/pitch scan → demonstrate crosswind aileron on roll → student teaches abort options by height.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - student teaches abort options by height.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "**Student flying standard (Commercial PTS often cited for climb):** rotate at recommended speed; climb speed **±5 knots** (FAA-S-8081-23B). Private PTS also requires recommended rotate/climb discipline—use the GFM speeds for the aircraft used.\n\n**Completion:** Aligned takeoff path; proper power; liftoff attitude/speed; climb attitude/power/speed; crosswind track. (CFI-G VII.N.)",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
 }

@@ -1,6 +1,6 @@
 {
   "title": "CFI-G Maneuver Lesson Plans",
-  "description": "Maneuver lesson plans for teaching a student — Areas VII–XII. Each lesson has an affirmation, student objective, teaching sequence, common errors, and references.",
+  "description": "Maneuver lesson plans for teaching a student — Areas VII–XII. Each lesson follows the same sections: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Student Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log.",
   "source_pts": "FAA-S-8081-8C",
   "source_pts_title": "Flight Instructor Practical Test Standards for Glider Category",
   "source_pts_date": "November 2023 (effective May 31, 2024)",
@@ -14,6 +14,52 @@
     "GFH page numbers use FAA-H-8083-13B TOC section numbers (e.g., ~7-14 slack line); confirm against the edition on your shelf.",
     "Approach stop-distance and airspeed tolerances differ for private (+10/−5 kt, 200 ft) vs commercial (±5 kt, 100 ft). Lessons teach both.",
     "Downwind landings — no universal FAA “do not attempt above X wind” number; use GFM/field rule or teach the risk factors."
+  ],
+  "section_order": [
+    {
+      "number": 1,
+      "title": "Affirmation"
+    },
+    {
+      "number": 2,
+      "title": "Objective"
+    },
+    {
+      "number": 3,
+      "title": "Schedule"
+    },
+    {
+      "number": 4,
+      "title": "Equipment, Setup and Safety"
+    },
+    {
+      "number": 5,
+      "title": "Instructor Actions"
+    },
+    {
+      "number": 6,
+      "title": "Student Actions"
+    },
+    {
+      "number": 7,
+      "title": "Completion Standards"
+    },
+    {
+      "number": 8,
+      "title": "Common Errors"
+    },
+    {
+      "number": 9,
+      "title": "Teaching Aid and Understanding Check"
+    },
+    {
+      "number": 10,
+      "title": "References"
+    },
+    {
+      "number": 11,
+      "title": "Notes Log"
+    }
   ],
   "areas": [
     {

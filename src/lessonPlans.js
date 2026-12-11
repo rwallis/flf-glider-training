@@ -1,6 +1,7 @@
 import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { LESSON_SECTION_ORDER, toRestructuredLesson } from './lessonPlanFormat.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const LESSONS_DIR = path.join(__dirname, '..', 'content', 'cfi-g-lessons');
@@ -28,7 +29,9 @@ export async function listLessonPlanSummaries({ force = false } = {}) {
     verification_notes: index.verification_notes || [],
     areas: index.areas || [],
     lessons: index.lessons || [],
-    count: index.count ?? (index.lessons || []).length
+    count: index.count ?? (index.lessons || []).length,
+    section_order:
+      index.section_order || LESSON_SECTION_ORDER.map((s) => ({ number: s.number, title: s.title }))
   };
 }
 
@@ -41,8 +44,11 @@ export async function getLessonPlan(id, { force = false } = {}) {
 
   try {
     const raw = await readFile(path.join(LESSONS_DIR, `${key}.json`), 'utf8');
-    const lesson = JSON.parse(raw);
-    if (!lesson?.id) return null;
+    const parsed = JSON.parse(raw);
+    if (!parsed?.id) return null;
+    // Lessons still stored in the earlier six-section layout are mapped on read,
+    // so content from an older build renders in the current section order.
+    const lesson = toRestructuredLesson(parsed);
     lessonCache.set(key, lesson);
     return lesson;
   } catch (error) {

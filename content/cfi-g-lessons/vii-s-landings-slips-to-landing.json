@@ -39,5 +39,57 @@
     "GFH Ch. 3 Slips; Ch. 7 Forward/Side slips (~7-36)",
     "2-33 GFM slip notes; FLF commercial study guide R",
     "PTS: FAA-S-8081-8C VII.S; Private IV.R"
-  ]
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I use the slip as a precision path control—attitude known, ASI doubted, recovery finished before the flare.",
+  "objective": "**Student objective:** Recognize when a slip is needed and fly a forward, side, or turning slip to landing—demonstration without drag devices—then recover to a smooth touchdown.\n\nStudent must discuss forward, side, and turning slips **with and without** drag devices.\n\n**2-33:** Rudder-limited forward slip (little bank + full rudder). GFM recommends normal approach speed; recover with ≥50 ft remaining; dive brakes usually make low slips unnecessary. ASI may lie in slip—fly known attitude.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 12,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Landings — Slips to Landing."
+    },
+    {
+      "item": "Explain types of slips and when each helps",
+      "minutes": 3
+    },
+    {
+      "item": "Demonstrate with model: bank/rudder opposition",
+      "minutes": 3
+    },
+    {
+      "item": "Student practices verbal “recover by __ ft” discipline",
+      "minutes": 3
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 35,
+      "detail": "Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 7,
+      "detail": "Compare the flight with the completion standards, review errors seen, and set the next practice."
+    }
+  ],
+  "schedule_total_minutes": 63,
+  "planned_flight_minutes": 35,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Teaching aid: Model glider; yaw string discussion.\n\n**Setup and safety:**\n- High enough to recover aligned before flare.\n- Intervene if skidding recovery or wingtip hazard near ground.",
+  "instructor_actions": "1. Explain types of slips and when each helps.\n2. Demonstrate with model: bank/rudder opposition; track over ground.\n3. Student practices verbal “recover by __ ft” discipline.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - Student practices verbal “recover by __ ft” discipline.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "**Demonstration standard:** establish slip **without** drag devices; maintain ground track and approach attitude; smooth recovery; touchdown in designated area. (Private/Commercial slips tasks; CFI-G VII.S.)",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
 }

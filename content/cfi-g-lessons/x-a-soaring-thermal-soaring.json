@@ -39,5 +39,57 @@
     "GFH Ch. 9 Thermals; Ch. 10 Thermal Soaring (~10-1 to 10-12)",
     "FLF weather session / commercial study guide VI.A",
     "PTS: FAA-S-8081-8C X.A; Private VI.A"
-  ]
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I clear the thermal before I own it—see, enter, center, and always leave a landable field under the circle.",
+  "objective": "**Student objective:** Find, enter, center, and remain in a thermal with coordinated flight, orientation, traffic scan, and proper speeds—or demonstrate full instructional knowledge orally if conditions do not permit.\n\nCFI-G X note: evaluator selects soaring task for geography/conditions; oral allowed if demonstration impossible.\n\nTeach: thermal production; recognition; entry; structure/turn direction (rising wing); coordination; orientation to ground/wind/traffic; speeds in/between thermals; re-entry.\n\n**Speeds:** min sink in thermal; speed-to-fly between. **2-33** spiraling speeds from GFM; bank raises stall/min sink.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Soaring — Thermal Soaring."
+    },
+    {
+      "item": "Ground: thermal structure sketch",
+      "minutes": 3
+    },
+    {
+      "item": "Entry: tighten toward core when lift peaks",
+      "minutes": 3
+    },
+    {
+      "item": "Lookout cadence",
+      "minutes": 3
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 45,
+      "detail": "Practice in flight when conditions allow; otherwise cover the same elements orally during this block."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 7,
+      "detail": "Compare the flight with the completion standards, review errors seen, and set the next practice."
+    }
+  ],
+  "schedule_total_minutes": 71,
+  "planned_flight_minutes": 45,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Teaching aid: Thermal cross-section sketch; toy gliders for multi-ship rules.\n\n**Setup and safety:**\n- Collision avoidance primary; circle with traffic direction already established.\n- Intervene if student thermals beyond glide of landable fields or into traffic conflict.",
+  "instructor_actions": "1. Ground: thermal structure sketch; rising-wing rule.\n2. Entry: tighten toward core when lift peaks.\n3. Lookout cadence; leave-early decision for overdevelopment (link weather lesson).",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- Follow each instructor demonstration, then practice the maneuver while naming the cues you use.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "**Completion:** Instructional competence on elements/common errors; flight demo when conditions allow. (CFI-G X.A.)",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
 }

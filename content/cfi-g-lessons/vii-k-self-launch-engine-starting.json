@@ -34,5 +34,57 @@
     "GFH Ch. 7 Self-Launch Preparation & Engine Start (~7-25); AC 61-94",
     "AIH Ch. 7",
     "PTS: FAA-S-8081-8C VII.K; Private FAA-S-8081-22A IV.K"
-  ]
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I clear the prop arc like it is the most important piece of airspace on the airport.",
+  "objective": "**Student objective:** Start the engine using the appropriate checklist with safe prop clearance and correct control of RPM/movement after start.\n\nStudent will use checklist; apply atmospheric starting considerations; prevent glider movement after start; avoid excessively high RPM.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Self-Launch — Engine Starting."
+    },
+    {
+      "item": "Explain checklist discipline",
+      "minutes": 3
+    },
+    {
+      "item": "Demonstrate clear call",
+      "minutes": 3
+    },
+    {
+      "item": "Student performs start briefing on a specific motorglider GFM",
+      "minutes": 3
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 25,
+      "detail": "Apply the procedure on the ground and through the launch, with the instructor coaching and intervening as needed."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Compare the flight with the completion standards, review errors seen, and set the next practice."
+    }
+  ],
+  "schedule_total_minutes": 49,
+  "planned_flight_minutes": 25,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Motorglider used for the lesson and that aircraft’s GFM procedures\n- Teaching aid: That aircraft’s GFM start checklist.\n\n**Setup and safety:**\n- Clear prop blast and arc of people/gliders; chocks/brake as GFM requires.\n- Intervene: anyone in arc, improper flooded/hot procedure, or unsecured glider movement.",
+  "instructor_actions": "Explain checklist discipline → demonstrate clear call → student performs start briefing on a specific motorglider GFM (bring that GFM to the lesson).",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - student performs start briefing on a specific motorglider GFM (bring that GFM to the lesson).\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "**Completion:** Safe start procedure without omitted checklist items. (CFI-G VII.K.)",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
 }

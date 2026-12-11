@@ -40,5 +40,61 @@
     "AIH Ch. 7",
     "FLF commercial study guide Aerotow D",
     "PTS: FAA-S-8081-8C VII.D; Private FAA-S-8081-22A IV.D"
-  ]
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I treat the first bow in the rope as an emergency in slow motion—fix it early or release.",
+  "objective": "**Student objective:** Recognize situations that create slack, correct with the proper technique, and release immediately when the slack is hazardous.\n\nThe student will:\n\n- List causes: inside bank in turns, towplane descent/speed-up, diving from high tow, abrupt wake-box corners, gusts.\n- Apply correction: slip back into alignment; if needed, small dive-brake to sit back, then ease brakes off as rope tightens (avoid snatch).\n- State immediate-release criteria: severe bow, wrap risk, loss of rope/towplane sight.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Aerotow — Slack Line."
+    },
+    {
+      "item": "Explain: Why slack is dangerous",
+      "minutes": 3
+    },
+    {
+      "item": "Demonstrate: Model the bow",
+      "minutes": 3
+    },
+    {
+      "item": "Feel: Tension returning gradually vs crack of a snatch",
+      "minutes": 3
+    },
+    {
+      "item": "Practice: Scenario cards",
+      "minutes": 3
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 35,
+      "detail": "Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 7,
+      "detail": "Compare the flight with the completion standards, review errors seen, and set the next practice."
+    }
+  ],
+  "schedule_total_minutes": 64,
+  "planned_flight_minutes": 35,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Towplane, towline with the correct weak link, and a briefed wing runner / tow pilot\n- Teaching aid: Rope/string on models to show bow vs taut line.\n\n**Setup and safety:**\n- Practice only with altitude and briefed tow pilot; prefer discussion + controlled mild slack if demonstrated in flight later.\n- Limits: never snatch a large bow; structural risk to hook/weak link/glider.\n- Intervene: student freezes or yaws wildly; bow growing—take controls and release if needed.",
+  "instructor_actions": "1. **Explain:** Why slack is dangerous (snatch loads; rope over wing/tail).\n2. **Demonstrate:** Model the bow; show slip-back path; show “spoilers on briefly, then off smoothly.”\n3. **Feel:** Tension returning gradually vs crack of a snatch (describe; do not demonstrate snatch).\n4. **Practice:** Scenario cards—student picks correction or “release now.”",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - Practice: Scenario cards—student picks correction or “release now.”\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "**Completion:** Corrective action at first indication; no shock-loading; release decision verbalized correctly. (CFI-G VII.D; Private PTS IV.D.)",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
 }

@@ -39,5 +39,57 @@
     "GFH Ch. 7 Ground Launch Takeoff & Climb (~7-19 to 7-24)",
     "2-33 GFM speeds; FLF commercial study guide Ground tow I",
     "PTS: FAA-S-8081-8C VII.I; Private FAA-S-8081-22A IV.I"
-  ]
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I climb on a ground tow with airspeed as the truth—pitch is backwards from free flight until I release.",
+  "objective": "**Student objective:** Execute a controlled ground-tow takeoff and climb within placarded speeds, with correct pitch, track, and release technique.\n\nThe student will:\n\n- Calculate/brief launch airspeed; configure and position; correct controls and signals.\n- Directional/crosswind control; pitch/groundtrack in climb; adjust for porpoising; proper release (lower nose, reduce tension, multiple release pulls, watch cable).\n\n**Pitch vs speed on powered ground tow:** raising nose can increase speed; easing forward can reduce speed—opposite of free-flight intuition (teach explicitly).\n\n**2-33:** Establish climb by ~200 ft with stall margin and below max ground-launch speed; crosswind crab so cable falls back toward runway.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 12,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Ground Tow — Normal and Crosswind Takeoff."
+    },
+    {
+      "item": "Explain reverse pitch-speed relationship",
+      "minutes": 3
+    },
+    {
+      "item": "Demonstrate climb profile sketch",
+      "minutes": 3
+    },
+    {
+      "item": "Practice: student narrates cable-break response at 50/150/400…",
+      "minutes": 3
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 35,
+      "detail": "Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 7,
+      "detail": "Compare the flight with the completion standards, review errors seen, and set the next practice."
+    }
+  ],
+  "schedule_total_minutes": 63,
+  "planned_flight_minutes": 35,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Ground-launch equipment (winch or automobile), cable, weak link, and briefed launch crew\n- Teaching aid: ASI placard photo / speed card; pitch-speed “opposite” sketch.\n\n**Setup and safety:**\n- Stick forward initially to avoid kite; abort/release if overspeed or critically slow low.\n- Intervene on porpoising or overspeed through placard.",
+  "instructor_actions": "1. Explain reverse pitch-speed relationship; signals (yaw = less speed; wing rock = more).\n2. Demonstrate climb profile sketch (shallow → climb attitude by ~200 ft).\n3. Practice: student narrates cable-break response at 50/150/400 ft during climb discussion.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - Practice: student narrates cable-break response at 50/150/400 ft during climb discussion.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "**Completion:** Controlled climb profile; does not exceed max launch airspeed; proper release timing/technique. (CFI-G VII.I.)",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
 }

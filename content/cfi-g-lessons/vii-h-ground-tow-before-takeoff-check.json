@@ -35,5 +35,57 @@
     "2-33 GFM / FLF 2-33 supplement (69 mph max; release notes)",
     "FLF commercial study guide Ground tow H",
     "PTS: FAA-S-8081-8C VII.H; Private FAA-S-8081-22A IV.H"
-  ]
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I treat every ground launch as a short flight that can end in seconds—brief speeds, signals, and the break plan first.",
+  "objective": "**Student objective:** Complete a ground-tow (auto/winch) before-takeoff check with correct hitch, signals, speeds, and emergencies briefed.\n\nSame instructional skeleton as aerotow before-takeoff (VII.A), plus ground-tow specifics:\n\n- CG hook for ground launch (nose hook can pull nose down / overload tail—teach the hazard).\n- Cable layout; max placarded ground-launch speed; weak link; winch/car crew; flag/paddle signals.\n- If launch starts before ready signal → release immediately.\n\n**2-33:** Max auto/winch 69 mph (1,040 lb); normal 55–60 mph; CG or forward release allowed per GFM for 2-33/2-33A (not 2-33B forward-release rule). Do not full-aft climb until safe recovery height (GFM ~75–100 ft).",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 12,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Ground Tow — Before Takeoff Check."
+    },
+    {
+      "item": "Explain differences from aerotow",
+      "minutes": 3
+    },
+    {
+      "item": "Demonstrate flag/paddle meanings",
+      "minutes": 3
+    },
+    {
+      "item": "Student teaches the brief back",
+      "minutes": 3
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 25,
+      "detail": "Apply the procedure on the ground and through the launch, with the instructor coaching and intervening as needed."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Compare the flight with the completion standards, review errors seen, and set the next practice."
+    }
+  ],
+  "schedule_total_minutes": 51,
+  "planned_flight_minutes": 25,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Towplane, towline with the correct weak link, and a briefed wing runner / tow pilot\n- Ground-launch equipment (winch or automobile), cable, weak link, and briefed launch crew\n- Teaching aid: Hook diagram on 2-33; signal card for ground launch.\n\n**Setup and safety:**\n- FLF primary ops are aerotow; still teach ground tow when the student will fly or brief ground launches.\n- Intervene: wrong hook, no break plan, or launch without ready signal—stop.",
+  "instructor_actions": "1. Explain differences from aerotow (CG hook, speed signals, back-release concept).\n2. Demonstrate flag/paddle meanings; cable layout in crosswind (slightly into wind / glider angled).\n3. Student teaches the brief back.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - Student teaches the brief back.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "**Completion:** Checklist + ground-tow emergency brief complete; correct hitch verified. (CFI-G VII.H.)",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
 }

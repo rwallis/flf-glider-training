@@ -33,5 +33,57 @@
   "references": [
     "GFH Ch. 7 Taxiing (~7-26)",
     "PTS: FAA-S-8081-8C VII.L; Private FAA-S-8081-22A IV.L"
-  ]
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I taxi a powered sailplane with wingtip awareness first—speed second.",
+  "objective": "**Student objective:** Taxi with proper brake check, wind-aware controls, safe speed, and clearance from hazards considering wingspan.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Self-Launch — Taxiing."
+    },
+    {
+      "item": "Explain wind control positions",
+      "minutes": 3
+    },
+    {
+      "item": "Demonstrate brake check timing",
+      "minutes": 3
+    },
+    {
+      "item": "Student teaches a taxi route with hazard callouts",
+      "minutes": 3
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 20,
+      "detail": "Apply the procedure on the ground and through the launch, with the instructor coaching and intervening as needed."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Compare the flight with the completion standards, review errors seen, and set the next practice."
+    }
+  ],
+  "schedule_total_minutes": 44,
+  "planned_flight_minutes": 20,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Motorglider used for the lesson and that aircraft’s GFM procedures\n- Teaching aid: Airport diagram; wind arrow.\n\n**Setup and safety:**\nIntervene for excessive taxi speed or wingtip conflict.",
+  "instructor_actions": "Explain wind control positions → demonstrate brake check timing → student teaches a taxi route with hazard callouts.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - student teaches a taxi route with hazard callouts.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "**Completion:** Brake check; complies with markings/signals; correct wind control positions; safe speed/spacing. (CFI-G VII.L.)",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
 }

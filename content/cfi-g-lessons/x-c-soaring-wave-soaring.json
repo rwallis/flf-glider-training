@@ -39,5 +39,61 @@
     "GFH Ch. 9 Mountain Waves; Ch. 10 Wave Soaring (~10-21 to 10-25)",
     "Commercial study guide VI.C; FLF weather lesson (lenticulars/rotor)",
     "PTS: FAA-S-8081-8C X.C; Private VI.C"
-  ]
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I treat rotor as a wall—I enter the wave only where the smooth lift lives, with oxygen and airspace planned.",
+  "objective": "**Student objective:** Explain wave formation, entry, smooth-lift flying, rotor avoidance, airspeeds, ATC/airspace, and high-altitude equipment/training needs.\n\nTeach CFI-G X.C elements including rotor/wave turbulence recognition and high-altitude equipment.\n\n**Usually oral at FLF** unless wave resources exist. Still a selected-task candidate.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Soaring — Wave Soaring."
+    },
+    {
+      "item": "Lenticular vs rotor cloud sketch",
+      "minutes": 3
+    },
+    {
+      "item": "Entry upwind of rotor / local SOP",
+      "minutes": 3
+    },
+    {
+      "item": "Airspace",
+      "minutes": 3
+    },
+    {
+      "item": "Descent planning with daylight/fields",
+      "minutes": 3
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 30,
+      "detail": "Practice in flight when conditions allow; otherwise cover the same elements orally during this block."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 7,
+      "detail": "Compare the flight with the completion standards, review errors seen, and set the next practice."
+    }
+  ],
+  "schedule_total_minutes": 59,
+  "planned_flight_minutes": 30,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Teaching aid: Wave/rotor cross-section; oxygen equipment if available.\n\n**Setup and safety:**\n- Emphasize: violent turbulence → leave (near rotor).\n- Oxygen/hypoxia link to aeromedical (Area II.A)—coordinate, don’t duplicate whole lesson.",
+  "instructor_actions": "1. Lenticular vs rotor cloud sketch.\n2. Entry upwind of rotor / local SOP.\n3. Airspace (Class A) and oxygen planning.\n4. Descent planning with daylight/fields.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- Follow each instructor demonstration, then practice the maneuver while naming the cues you use.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "**Completion:** Instructional competence on all listed elements/common errors. (CFI-G X.C.)",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
 }

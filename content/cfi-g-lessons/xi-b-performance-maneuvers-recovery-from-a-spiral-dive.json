@@ -39,5 +39,57 @@
     "GFH Ch. 8 Spiral Dives (~8-10)",
     "AIH Ch. 7",
     "PTS: FAA-S-8081-8C XI.B"
-  ]
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I name the spiral early—reduce bank, then unload—because pulling only digs the grave deeper.",
+  "objective": "**Student objective:** Recognize a developing high-speed spiral and recover with the correct smooth control sequence.\n\nTeach: causes (steep turn gone wrong, disorientation, chasing nose with elevator while banked); recognition (high bank, rapidly increasing IAS, high sink, G onset); recovery; smooth controls.\n\n**Recovery sequence (instructional standard from GFH spiral-dive guidance):**  \n1) Reduce bank with coordinated aileron/rudder  \n2) Ease out of the dive (smooth back-pressure once wings nearer level)  \n3) Avoid abrupt pullup (overstress / accelerated stall)  \n4) Return to stable glide\n\n**2-33:** Vne 98 mph; Va 65 mph; limit load +4.67g—spiral can reach dangerous speed/load quickly.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 12,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Performance Maneuvers — Recovery from a Spiral Dive."
+    },
+    {
+      "item": "Contrast spin vs spiral",
+      "minutes": 3
+    },
+    {
+      "item": "Board the recovery order",
+      "minutes": 3
+    },
+    {
+      "item": "Student teaches recovery without touching elevator first",
+      "minutes": 3
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 30,
+      "detail": "Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 7,
+      "detail": "Compare the flight with the completion standards, review errors seen, and set the next practice."
+    }
+  ],
+  "schedule_total_minutes": 58,
+  "planned_flight_minutes": 30,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Teaching aid: Two-column “spin vs spiral” card.\n\n**Setup and safety:**\n- Demonstrate only with safe altitude and intentional mild entry under instructor control as appropriate; much of this lesson is recognition/oral + careful flight demo.\n- Intervene instantly if speed toward Vne or student pulls while steeply banked.",
+  "instructor_actions": "1. Contrast spin vs spiral (ASI high in spiral; stalled/yawing in spin).\n2. Board the recovery order.\n3. Student teaches recovery without touching elevator first.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - Student teaches recovery without touching elevator first.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "**Completion:** Correct recognition and sequence; no delayed recovery. (CFI-G XI.B; GFH Ch. 8 Spiral Dives ~8-10.)",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
 }

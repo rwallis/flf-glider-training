@@ -34,5 +34,57 @@
     "GFH Ch. 7 Turns (~7-41); Ch. 3 Turning Flight / adverse yaw",
     "AIH Ch. 7",
     "PTS: FAA-S-8081-8C VIII.B; Private VII.B"
-  ]
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I fly the turn as one coordinated motion—bank, back-pressure, and rudder against adverse yaw together.",
+  "objective": "**Student objective:** Enter, maintain, and roll out of turns to assigned headings with coordinated controls and stable airspeed.\n\n**Private PTS:** airspeed **±10 knots**; rollout **±10°**.\n\n**Commercial PTS:** airspeed **±5 knots**; rollout **±10°**.\n\nTeach: pitch/bank/airspeed relationship; adverse yaw; load factor rise with bank; smooth roll-in/out.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Fundamentals — Turns to Headings."
+    },
+    {
+      "item": "Explain adverse yaw and yaw-string centered",
+      "minutes": 3
+    },
+    {
+      "item": "Demonstrate lead for rollout",
+      "minutes": 3
+    },
+    {
+      "item": "Student calls headings and coaches themselves aloud",
+      "minutes": 3
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 30,
+      "detail": "Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Compare the flight with the completion standards, review errors seen, and set the next practice."
+    }
+  ],
+  "schedule_total_minutes": 54,
+  "planned_flight_minutes": 30,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Teaching aid: Heading bug / DG if installed; otherwise landmark headings + yaw string.\n\n**Setup and safety:**\n- Clear before turn; moderate bank for fundamentals (save steep for XI.A).\n- Intervene on skidding base-to-final type patterns if demonstrated low—keep this lesson at altitude.",
+  "instructor_actions": "1. Explain adverse yaw and yaw-string centered.\n2. Demonstrate lead for rollout (roll out before heading).\n3. Student calls headings and coaches themselves aloud.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - Student calls headings and coaches themselves aloud.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "**Private PTS:** airspeed **±10 knots**; rollout **±10°**.\n\n**Commercial PTS:** airspeed **±5 knots**; rollout **±10°**.",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
 }

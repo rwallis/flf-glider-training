@@ -34,5 +34,57 @@
     "GFH Ch. 5 Glider Performance (polar, min sink ~Figs 5-11+)",
     "2-33 GFM performance; FLF 2-33 supplement speed card; commercial study guide V.A",
     "PTS: FAA-S-8081-8C IX.A; Private V.A; Commercial V.A"
-  ]
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I fly the polar peak—minimum sink is a speed I choose on purpose when lift is paying me.",
+  "objective": "**Student objective:** Determine minimum-sink airspeed for the situation and maintain it within tolerance.\n\n**Private & Commercial PTS:** determine min-sink for the situation and maintain **±5 knots**.\n\n**Aerodynamics:** min sink is slower than best L/D; used in lift to minimize descent rate. Weight/bank raise the speed. Ballast shifts polar.\n\n**2-33 (GFM):** solo ~38 mph (2.6 fps); dual ~42 mph (3.1 fps); 1,080 lb ~44 mph. Thermal spiraling speeds slightly above (solo 39 / dual 43 mph).",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Performance Airspeeds — Minimum Sink."
+    },
+    {
+      "item": "Show polar: peak sink vs tangent best L/D",
+      "minutes": 3
+    },
+    {
+      "item": "Student picks today’s weight column from speed card",
+      "minutes": 3
+    },
+    {
+      "item": "Hold speed ±5 kt equivalent",
+      "minutes": 3
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 30,
+      "detail": "Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Compare the flight with the completion standards, review errors seen, and set the next practice."
+    }
+  ],
+  "schedule_total_minutes": 54,
+  "planned_flight_minutes": 30,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Teaching aid: 2-33 polar (`sgs-233-polar.json` / GFM performance curves) + speed card.\n\n**Setup and safety:**\n- Smooth air preferred for precise hold; add margin in turbulence.\n- Intervene near buffet if student over-slows.",
+  "instructor_actions": "1. Show polar: peak sink vs tangent best L/D.\n2. Student picks today’s weight column from speed card.\n3. Hold speed ±5 kt equivalent (~±6 mph) while describing vario behavior.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - Student picks today’s weight column from speed card.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "**Private & Commercial PTS:** determine min-sink for the situation and maintain **±5 knots**.",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
 }

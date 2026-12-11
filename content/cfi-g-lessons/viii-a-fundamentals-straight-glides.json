@@ -34,5 +34,57 @@
     "GFH Ch. 7 Straight Glides (~7-41); Ch. 5 polar concepts",
     "FLF `content/sgs-233-polar.json`; commercial study guide VII.A (note area numbering differs in commercial guide)",
     "PTS: FAA-S-8081-8C VIII.A; Private VII.A; Commercial straight glides task"
-  ]
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I make pitch the airspeed captain—trim is the autopilot that lets me look outside.",
+  "objective": "**Student objective:** Track a landmark at a specified airspeed with smooth control and correct use of trim and dive brakes/spoilers.\n\n**Private PTS:** heading **±10°**, airspeed **±10 knots**, while tracking a landmark; show effect of flaps/spoilers/dive brakes on pitch/speed.\n\n**Commercial PTS:** heading **±10°**, airspeed **±5 knots**.\n\n**2-33 teaching speeds:** e.g., best glide ~50 mph dual; min sink ~42 mph dual—pick a clear target for the lesson.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Fundamentals — Straight Glides."
+    },
+    {
+      "item": "Explain pitch ↔ IAS",
+      "minutes": 3
+    },
+    {
+      "item": "Demonstrate: open dive brakes → nose must lower to hold same IAS",
+      "minutes": 3
+    },
+    {
+      "item": "Student flies/trims",
+      "minutes": 3
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 30,
+      "detail": "Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Compare the flight with the completion standards, review errors seen, and set the next practice."
+    }
+  ],
+  "schedule_total_minutes": 54,
+  "planned_flight_minutes": 30,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Teaching aid: Landmark on sectional/visual; 2-33 polar to show speed vs sink.\n\n**Setup and safety:**\n- Clear area; pick a prominent landmark.\n- Intervene if airspeed trends toward buffet without recognition.",
+  "instructor_actions": "1. Explain pitch ↔ IAS.\n2. Demonstrate: open dive brakes → nose must lower to hold same IAS; sink increases.\n3. Student flies/trims; then teaches the brake effect.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - Student flies/trims; then teaches the brake effect.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "**Private PTS:** heading **±10°**, airspeed **±10 knots**, while tracking a landmark; show effect of flaps/spoilers/dive brakes on pitch/speed.\n\n**Commercial PTS:** heading **±10°**, airspeed **±5 knots**.",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
 }

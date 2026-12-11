@@ -33,5 +33,49 @@
   "references": [
     "GFH Ch. 8 self-launch abnormal/restart material",
     "PTS: FAA-S-8081-8C VII.P; Private FAA-S-8081-22A IV.P"
-  ]
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I brief a restart ceiling—so I never trade a landable field for an engine that might not light.",
+  "objective": "**Student objective:** Restart the engine in flight using proper airspeed, altitude judgment, propeller/engine procedures, and warm-up while maintaining control.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Self-Launch — Engine Restart In Flight."
+    },
+    {
+      "item": "Scenario: weak battery vs windmill start",
+      "minutes": 3
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 35,
+      "detail": "Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Compare the flight with the completion standards, review errors seen, and set the next practice."
+    }
+  ],
+  "schedule_total_minutes": 53,
+  "planned_flight_minutes": 35,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Motorglider used for the lesson and that aircraft’s GFM procedures\n- Teaching aid: GFM restart checklist + “land anyway” decision tree.\n\n**Setup and safety:**\nHard deck: if below briefed restart altitude, fly as glider to landing. Intervene if student persists on restart to the exclusion of a safe landing.",
+  "instructor_actions": "Scenario: weak battery vs windmill start; student chooses method from GFM.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - Scenario: weak battery vs windmill start; student chooses method from GFM.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "**Completion:** Correct airspeed/altitude decision; proper unfeather/start method; warm-up; control maintained. (CFI-G VII.P.)",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
 }

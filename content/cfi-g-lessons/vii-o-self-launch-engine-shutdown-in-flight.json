@@ -33,5 +33,49 @@
   "references": [
     "GFH Ch. 7 Climb-Out & Engine Shutdown (~7-29)",
     "PTS: FAA-S-8081-8C VII.O; Private FAA-S-8081-22A IV.O"
-  ]
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I shut the engine down on the checklist—because a half-feathered prop ruins the glide I planned.",
+  "objective": "**Student objective:** Shut down and secure the engine/propeller in flight per the manufacturer’s procedure while maintaining aircraft control.\n\nElements: cooling power setting; airspeed; electrical loads; feather/position/stow; static source if required.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Self-Launch — Engine Shutdown In Flight."
+    },
+    {
+      "item": "Teach checklist as a flow with verbal callouts",
+      "minutes": 3
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 35,
+      "detail": "Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Compare the flight with the completion standards, review errors seen, and set the next practice."
+    }
+  ],
+  "schedule_total_minutes": 53,
+  "planned_flight_minutes": 35,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Motorglider used for the lesson and that aircraft’s GFM procedures\n- Teaching aid: GFM shutdown/feather checklist card.\n\n**Setup and safety:**\nPractice at safe altitude; go-around to restart plan briefed. Intervene if airspeed decays toward stall during procedure.",
+  "instructor_actions": "Teach checklist as a flow with verbal callouts; emphasize positive control throughout.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- Follow each instructor demonstration, then practice the maneuver while naming the cues you use.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "**Completion:** Follows GFM sequence; maintains control; prop secured as required. (CFI-G VII.O.)",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
 }

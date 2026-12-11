@@ -1,7 +1,7 @@
 # CFI-G Lesson Plans — Area XI: Performance Maneuvers
 
 
-**How to use.** These are maneuver lesson plans for teaching a student. Use each lesson’s objective, sequence, and completion standards on the ground and in the air.
+**How to use.** These are maneuver lesson plans for teaching a student. Follow each lesson’s sections in order: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Student Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log.
 
 **Student standards.** Completion standards use **Private Pilot Glider (FAA-S-8081-22A)** tolerances for a primary student. Where **Commercial Glider (FAA-S-8081-23B)** is tighter, that difference is noted.
 
@@ -18,7 +18,13 @@
 
 **Student objective:** Perform steep turns with understanding of load factor, stall-speed increase, and overbanking tendency.
 
-### 1. Objective and completion standard
+### 1. Affirmation
+
+I clear, set entry speed, and respect the load factor—45° is steep enough to feel the truth without inviting a spiral.
+
+### 2. Objective
+
+**Student objective:** Perform steep turns with understanding of load factor, stall-speed increase, and overbanking tendency.
 
 **Private PTS:** bank **45° ±5°**; airspeed **±10 knots**; recover within **10°** of desired heading; recommended entry speed.
 
@@ -28,18 +34,50 @@
 
 **2-33:** Utility category; Va 65 mph. GFM does not publish a dedicated steep-turn entry speed—**verify club technique / compute margin above turning stall.** Dual wings-level stall 38 mph → rough 45° stall order ~45 mph; carry safe margin. **Flag: exact entry speed not printed in GFM.**
 
-### 2. Setup and safety
+### 3. Schedule
 
+- Discussion 12 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Performance Maneuvers — Steep Turns.
+- Explain load factor vs stall speed with numbers 3 minutes
+- Demonstrate entry: speed set → bank → back-pressure → opposite… 3 minutes
+- Student calls bank and IAS aloud each 90° 3 minutes
+- Flight Lesson 30 minutes — Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed.
+- Postflight discussion 7 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
+
+**Total:** 58 minutes (flight lesson 30 minutes).
+
+### 4. Equipment, Setup and Safety
+
+**Equipment:**
+- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards
+- Teaching aid: Load-factor table sketch; model glider bank demo.
+
+**Setup and safety:**
 - Clear area; altitude sufficient for recovery.
 - Intervene if bank/speed depart toward spiral (nose down, rapidly rising IAS)—reduce bank first, then unload.
 
-### 3. Teaching sequence
+### 5. Instructor Actions
 
 1. Explain load factor vs stall speed with numbers.
 2. Demonstrate entry: speed set → bank → back-pressure → opposite aileron as needed.
 3. Student calls bank and IAS aloud each 90°.
 
-### 4. Common errors
+### 6. Student Actions
+
+- Review the affirmation, objective, and completion standards before the discussion.
+- Ask questions during the briefing and restate the key points in your own words.
+- During the lesson parts:
+  - Student calls bank and IAS aloud each 90°.
+- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
+- After landing, compare your performance with the completion standards and answer the understanding check.
+- Add questions or reflections to the Notes Log.
+
+### 7. Completion Standards
+
+**Private PTS:** bank **45° ±5°**; airspeed **±10 knots**; recover within **10°** of desired heading; recommended entry speed.
+
+**Commercial PTS:** **720°** turn; bank **45° ±5°**; airspeed **±5 knots**; rollout on entry heading **±10°**.
+
+### 8. Common Errors
 
 | Cue you notice | Likely cause | Correction you coach |
 | --- | --- | --- |
@@ -48,17 +86,21 @@
 | Speed runaway / spiral developing | Pulling while bank steep | Reduce bank, then pitch; do not pull harder |
 | Lost heading on rollout | Eyes inside | Outside reference; lead rollout |
 
-### 5. Teaching aid and understanding check
+### 9. Teaching Aid and Understanding Check
 
 **Aid:** Load-factor table sketch; model glider bank demo.
 
 **Check:** “Why does stall speed rise in this turn, and what is your first fix if IAS starts racing up?”
 
-### 6. References
+### 10. References
 
 - GFH Ch. 3 Load Factor / Turning; Ch. 7 performance maneuvers
 - FLF commercial study guide VII.C Steep Turns; 2-33 supplement Va/stall notes
 - PTS: FAA-S-8081-8C XI.A; Private VII.C; Commercial steep turns
+
+### 11. Notes Log
+
+Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area XI Task A*
@@ -70,7 +112,13 @@
 
 **Student objective:** Recognize a developing high-speed spiral and recover with the correct smooth control sequence.
 
-### 1. Objective and completion standard
+### 1. Affirmation
+
+I name the spiral early—reduce bank, then unload—because pulling only digs the grave deeper.
+
+### 2. Objective
+
+**Student objective:** Recognize a developing high-speed spiral and recover with the correct smooth control sequence.
 
 Teach: causes (steep turn gone wrong, disorientation, chasing nose with elevator while banked); recognition (high bank, rapidly increasing IAS, high sink, G onset); recovery; smooth controls.
 
@@ -82,20 +130,48 @@ Teach: causes (steep turn gone wrong, disorientation, chasing nose with elevator
 
 **2-33:** Vne 98 mph; Va 65 mph; limit load +4.67g—spiral can reach dangerous speed/load quickly.
 
-**Completion:** Correct recognition and sequence; no delayed recovery. (CFI-G XI.B; GFH Ch. 8 Spiral Dives ~8-10.)
+### 3. Schedule
 
-### 2. Setup and safety
+- Discussion 12 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Performance Maneuvers — Recovery from a Spiral Dive.
+- Contrast spin vs spiral 3 minutes
+- Board the recovery order 3 minutes
+- Student teaches recovery without touching elevator first 3 minutes
+- Flight Lesson 30 minutes — Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed.
+- Postflight discussion 7 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
+**Total:** 58 minutes (flight lesson 30 minutes).
+
+### 4. Equipment, Setup and Safety
+
+**Equipment:**
+- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards
+- Teaching aid: Two-column “spin vs spiral” card.
+
+**Setup and safety:**
 - Demonstrate only with safe altitude and intentional mild entry under instructor control as appropriate; much of this lesson is recognition/oral + careful flight demo.
 - Intervene instantly if speed toward Vne or student pulls while steeply banked.
 
-### 3. Teaching sequence
+### 5. Instructor Actions
 
 1. Contrast spin vs spiral (ASI high in spiral; stalled/yawing in spin).
 2. Board the recovery order.
 3. Student teaches recovery without touching elevator first.
 
-### 4. Common errors
+### 6. Student Actions
+
+- Review the affirmation, objective, and completion standards before the discussion.
+- Ask questions during the briefing and restate the key points in your own words.
+- During the lesson parts:
+  - Student teaches recovery without touching elevator first.
+- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
+- After landing, compare your performance with the completion standards and answer the understanding check.
+- Add questions or reflections to the Notes Log.
+
+### 7. Completion Standards
+
+**Completion:** Correct recognition and sequence; no delayed recovery. (CFI-G XI.B; GFH Ch. 8 Spiral Dives ~8-10.)
+
+### 8. Common Errors
 
 | Cue you notice | Likely cause | Correction you coach |
 | --- | --- | --- |
@@ -104,19 +180,21 @@ Teach: causes (steep turn gone wrong, disorientation, chasing nose with elevator
 | Abrupt pullout | Fear of ground/speed | Smooth unload within Va/Vne discipline |
 | Delays recovery | Hope it stabilizes | Immediate structured recovery |
 
-### 5. Teaching aid and understanding check
+### 9. Teaching Aid and Understanding Check
 
 **Aid:** Two-column “spin vs spiral” card.
 
 **Check:** “IAS rising through 80 mph, bank 60°—speak the recovery while moving the model.”
 
-### 6. References
+### 10. References
 
 - GFH Ch. 8 Spiral Dives (~8-10)
 - AIH Ch. 7
 - PTS: FAA-S-8081-8C XI.B
 
+### 11. Notes Log
+
+Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+
 ---
 *PTS task: FAA-S-8081-8C Area XI Task B*
-
-
