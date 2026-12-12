@@ -1,0 +1,119 @@
+{
+  "id": "vii-principles-of-flight",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "PF",
+  "display_code": "PF",
+  "pts_task": "Area VII ground lesson",
+  "title": "Principles of Flight",
+  "instructor_affirmation": "I understand the four forces, how lift is made, what angle of attack does, and how stalls and stability show up in the glider I fly.",
+  "student_objective": "Explain the four forces, lift (Bernoulli and Newton), angle of attack, stalls, and stability for glider flight using PHAK and GFH aerodynamics concepts.",
+  "setup_and_safety": "- Keep the discussion operational: every concept should map to something the student feels in the 2-33.\n- Do not practice stalls in this ground block; that remains a flight lesson with altitude and coaching.\n- Correct myths early (stall only at a certain speed; lift only from Bernoulli).",
+  "teaching_sequence": "1. **Explain:** Four forces in a powered climb versus a steady glide.\n2. **Explain:** Bernoulli and Newton contributions to lift; density, speed, area, Cl.\n3. **Demonstrate:** Model wing changing AoA to critical; relate buffet and recovery to reducing AoA.\n4. **Explain:** Stability axes and why CG position matters.\n5. **Teach back:** Student explains why a stall can occur in a turn at a higher indicated airspeed.",
+  "common_errors": [
+    {
+      "cue": "Says stalls only happen at a published stall speed",
+      "cause": "Airspeed fixation",
+      "correction": "Stall is critical AoA; speed changes with weight, load factor, and CG"
+    },
+    {
+      "cue": "Equates nose-high attitude with high AoA always",
+      "cause": "Attitude/AoA confusion",
+      "correction": "Relative wind can make AoA high in other attitudes; use buffet and feel"
+    },
+    {
+      "cue": "Rejects Newton or Bernoulli entirely",
+      "cause": "Internet myth wars",
+      "correction": "Teach both as useful descriptions of the same flow"
+    },
+    {
+      "cue": "Thinks a glider has no “thrust” so forces do not balance",
+      "cause": "Powered-airplane only model",
+      "correction": "In a glide, weight’s forward component fills the thrust role along the path"
+    },
+    {
+      "cue": "Believes spoilers stall the wing immediately when opened",
+      "cause": "Configuration myth",
+      "correction": "Spoilers reduce lift and add drag; they do not redefine critical AoA by themselves"
+    },
+    {
+      "cue": "Ignores CG when talking stability",
+      "cause": "W&B siloed elsewhere",
+      "correction": "Connect aft CG to reduced longitudinal stability in this lesson"
+    },
+    {
+      "cue": "Describes stall recovery as power plus flaps",
+      "cause": "Airplane habit",
+      "correction": "Reduce AoA first; then coordinate and use glider configuration as trained"
+    },
+    {
+      "cue": "Mixes flutter/Vne topics into basic lift without foundation",
+      "cause": "Jumping ahead",
+      "correction": "Finish AoA/stall/stability before limit speeds"
+    }
+  ],
+  "teaching_aid": "Model wing; four-forces glide diagram; AoA poster; PHAK/GFH figures.",
+  "understanding_check": "“In a steep turn the ASI reads well above the wings-level stall speed and the glider still buffets—what caused that, and what do you change first?”",
+  "references": [
+    "PHAK (FAA-H-8083-25) aerodynamics chapters — forces, lift, AoA, stalls, stability",
+    "GFH (FAA-H-8083-13B) Ch. 3 Aerodynamics of Flight",
+    "FAA-S-8081-22A / ACS — principles of flight knowledge elements as applicable"
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I understand the four forces, how lift is made, what angle of attack does, and how stalls and stability show up in the glider I fly.",
+  "objective": "Explain the four forces, lift (Bernoulli and Newton), angle of attack, stalls, and stability for glider flight using PHAK and GFH aerodynamics concepts.\n\n**Four forces in gliding flight**\n- **Lift, weight, drag, and thrust:** in a steady glide the “thrust” component is the forward component of weight along the flight path; lift and drag balance the weight components. There is no continuous engine thrust in a pure glider.\n- Changing pitch attitude changes airspeed and the lift and drag required; configuration changes (spoilers) change drag and the glide path.\n\n**Lift — Bernoulli and Newton**\n- **Bernoulli:** faster flow over the upper surface relates to lower static pressure; the pressure difference contributes to lift.\n- **Newton:** the wing deflects air downward (downwash); equal-and-opposite reaction contributes to lift.\n- Both descriptions are useful; teach them as complementary, not as a fight between theories.\n- Lift depends on air density, velocity, surface area, and coefficient of lift (which changes with angle of attack and camber).\n\n**Angle of attack, stalls, and stability**\n- **Angle of attack (AoA):** angle between the chord line and the relative wind—not the same as pitch attitude relative to the horizon.\n- **Stall:** critical AoA exceeded; airflow separates; lift decreases sharply and drag rises. A stall can occur at any attitude and any airspeed if AoA is high enough (including in a turn or pull-up).\n- **Indicators:** buffet, sink, aft stick, mushy controls, high descent rate; recovery reduces AoA (relax back pressure / move stick forward as trained) and then returns to coordinated flight.\n- **Stability:** positive static stability returns toward the trimmed condition when disturbed. Wing design, CG position, and tail surfaces affect longitudinal, lateral, and directional stability. An aft CG reduces longitudinal stability and stall margin awareness—tie to weight-and-balance discipline.\n- **Load factor:** in a turn, lift must increase; stall speed rises with the square root of load factor—preview for steep turns and stall awareness.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Principles of Flight."
+    },
+    {
+      "item": "Explain the four forces in a steady glide",
+      "minutes": 7
+    },
+    {
+      "item": "Explain Bernoulli/Newton lift and the lift equation factors",
+      "minutes": 8
+    },
+    {
+      "item": "Explain angle of attack, stall, and stability with a model wing",
+      "minutes": 8
+    },
+    {
+      "item": "Student teaches AoA versus attitude and a stall recovery concept",
+      "minutes": 5
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 0,
+      "detail": "Not applicable — ground/knowledge lesson; relate the ideas to control feel on the next dual flight."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Tie classroom AoA and stall talk to any buffet or high-AoA cues seen in training."
+    }
+  ],
+  "schedule_total_minutes": 43,
+  "planned_flight_minutes": 0,
+  "equipment_setup_safety": "**Equipment:**\n- Model wing or glider; AoA diagram; four-forces diagram for gliding flight\n- PHAK and GFH aerodynamics excerpts; optional streamer or yarn for relative-wind demo\n\n**Setup and safety:**\n- Keep the discussion operational: every concept should map to something the student feels in the 2-33.\n- Do not practice stalls in this ground block; that remains a flight lesson with altitude and coaching.\n- Correct myths early (stall only at a certain speed; lift only from Bernoulli).",
+  "instructor_actions": "1. **Explain:** Four forces in a powered climb versus a steady glide.\n2. **Explain:** Bernoulli and Newton contributions to lift; density, speed, area, Cl.\n3. **Demonstrate:** Model wing changing AoA to critical; relate buffet and recovery to reducing AoA.\n4. **Explain:** Stability axes and why CG position matters.\n5. **Teach back:** Student explains why a stall can occur in a turn at a higher indicated airspeed.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Draw the four forces on a glider in a steady glide.\n- Explain lift using both Bernoulli and Newton in one short statement.\n- Define angle of attack and contrast it with pitch attitude.\n- Describe stall recognition and the first recovery priority (reduce AoA).\n- State how an aft CG affects stability.\n- Teach the key ideas back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "- Four forces in gliding flight explained correctly.\n- Lift described with Bernoulli and Newton; factors affecting lift named.\n- Angle of attack defined; stall tied to critical AoA at any attitude/airspeed.\n- Basic stability concept and CG effect stated.\n- Student can explain why stall speed increases in a turn (load factor).",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+}

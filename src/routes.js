@@ -6,8 +6,15 @@ import {
   areaProgressCounts,
   isValidUserKey
 } from './lessonProgress.js';
-import { getLessonPlan, listLessonPlanSummaries } from './lessonPlans.js';
-import { loadLessonQuizContent } from './lessonQuizzes.js';
+import {
+  filterLessonCatalogForViewer,
+  getLessonPlan,
+  instructorOnlyLessonIdSet,
+  isInstructorOnlyLesson,
+  listLessonPlanSummaries,
+  loadLessonPlanIndex
+} from './lessonPlans.js';
+import { lessonIdFromTopic, loadLessonQuizContent } from './lessonQuizzes.js';
 import {
   nextProgress,
   parseImportPayload,
@@ -81,19 +88,35 @@ export function cardQuestionNumber(card) {
 }
 
 export function registerGliderApi(app, { store, config }) {
-  async function listCoursesWithCounts() {
+  async function listCoursesWithCounts(req) {
     const tracks = await store.listTracks();
+    const hideInstructor = denyInstructorOnlyLesson(req);
+    const blocked = hideInstructor ? await instructorOnlyIds() : null;
     return Promise.all(
       tracks.map(async (t) => {
-        const cards = await store.listCards({ trackId: t.id });
+        let cards = await store.listCards({ trackId: t.id });
+        if (hideInstructor && blocked && t.id === 'lessons') {
+          cards = cards.filter((card) => !blocked.has(lessonIdFromTopic(card.topic_id)));
+        }
         return { ...t, card_count: cards.length };
       })
     );
   }
 
-  app.get('/api/lesson-quizzes', async (_req, res) => {
+  async function instructorOnlyIds() {
+    const index = await loadLessonPlanIndex();
+    return instructorOnlyLessonIdSet(index);
+  }
+
+  function denyInstructorOnlyLesson(req) {
+    return !resolveIsAdmin(req, config);
+  }
+
+  app.get('/api/lesson-quizzes', async (req, res) => {
     try {
-      const content = await loadLessonQuizContent();
+      const content = await loadLessonQuizContent({
+        includeInstructorOnly: resolveIsAdmin(req, config)
+      });
       res.json({
         track: content.track.id,
         lessons: content.catalog,
@@ -105,10 +128,12 @@ export function registerGliderApi(app, { store, config }) {
     }
   });
 
-  app.get('/api/lesson-plans', async (_req, res) => {
+  app.get('/api/lesson-plans', async (req, res) => {
     try {
       const payload = await listLessonPlanSummaries();
-      res.json(payload);
+      res.json(
+        filterLessonCatalogForViewer(payload, { isInstructor: resolveIsAdmin(req, config) })
+      );
     } catch (error) {
       res.status(500).json({ error: error.message || String(error) });
     }
@@ -117,7 +142,7 @@ export function registerGliderApi(app, { store, config }) {
   app.get('/api/lesson-plans/:id', async (req, res) => {
     try {
       const lesson = await getLessonPlan(req.params.id);
-      if (!lesson) {
+      if (!lesson || (isInstructorOnlyLesson(lesson) && denyInstructorOnlyLesson(req))) {
         res.status(404).json({ error: 'lesson not found' });
         return;
       }
@@ -146,13 +171,20 @@ export function registerGliderApi(app, { store, config }) {
       if (!target) return;
       const progress = await store.listLessonProgressForUser(target.targetUserKey);
       const index = await listLessonPlanSummaries();
-      const areas = areaProgressCounts(index.lessons || [], progress);
+      const visible = filterLessonCatalogForViewer(index, {
+        isInstructor: target.isInstructor
+      });
+      const allowed = new Set((visible.lessons || []).map((lesson) => lesson.id));
+      const filteredProgress = target.isInstructor
+        ? progress
+        : Object.fromEntries(Object.entries(progress || {}).filter(([id]) => allowed.has(id)));
+      const areas = areaProgressCounts(visible.lessons || [], filteredProgress);
       res.json({
         user_key: target.targetUserKey,
         is_instructor_view: target.isInstructor,
         aging_days: LESSON_DONE_AGING_DAYS,
         statuses: LESSON_STATUSES,
-        progress,
+        progress: filteredProgress,
         areas
       });
     } catch (error) {
@@ -166,7 +198,7 @@ export function registerGliderApi(app, { store, config }) {
       const target = resolveLessonProgressTarget(req, res, config);
       if (!target) return;
       const lesson = await getLessonPlan(req.params.lessonId);
-      if (!lesson) {
+      if (!lesson || (isInstructorOnlyLesson(lesson) && !target.isInstructor)) {
         res.status(404).json({ error: 'lesson not found' });
         return;
       }
@@ -260,18 +292,22 @@ export function registerGliderApi(app, { store, config }) {
     }
   });
 
-  app.get('/api/tracks', async (_req, res) => {
-    const tracks = await listCoursesWithCounts();
+  app.get('/api/tracks', async (req, res) => {
+    const tracks = await listCoursesWithCounts(req);
     res.json({ tracks });
   });
 
-  app.get('/api/courses', async (_req, res) => {
-    const courses = await listCoursesWithCounts();
+  app.get('/api/courses', async (req, res) => {
+    const courses = await listCoursesWithCounts(req);
     res.json({ courses, tracks: courses });
   });
 
   app.get('/api/topics', async (req, res) => {
-    const topics = await store.listTopics(req.query.track || undefined);
+    let topics = await store.listTopics(req.query.track || undefined);
+    if (String(req.query.track || '') === 'lessons' && denyInstructorOnlyLesson(req)) {
+      const blocked = await instructorOnlyIds();
+      topics = topics.filter((topic) => !blocked.has(lessonIdFromTopic(topic.id)));
+    }
     res.json({ topics });
   });
 
@@ -279,6 +315,15 @@ export function registerGliderApi(app, { store, config }) {
     const card = await store.getCard(req.params.cardId);
     if (!card || (card.hidden && !resolveIsAdmin(req, config))) {
       return res.status(404).json({ error: 'card not found' });
+    }
+    if (denyInstructorOnlyLesson(req) && Array.isArray(card.tags) && card.tags.includes('instructor_only')) {
+      return res.status(404).json({ error: 'card not found' });
+    }
+    if (denyInstructorOnlyLesson(req) && String(card.track_id || '') === 'lessons') {
+      const blocked = await instructorOnlyIds();
+      if (blocked.has(lessonIdFromTopic(card.topic_id))) {
+        return res.status(404).json({ error: 'card not found' });
+      }
     }
     res.json({ card });
   });
@@ -294,7 +339,7 @@ export function registerGliderApi(app, { store, config }) {
       return res.status(403).json({ error: 'Admin access required to include hidden cards' });
     }
     const limitRaw = Number(req.query.limit);
-    const cards = await store.listCards({
+    let cards = await store.listCards({
       trackId: req.query.track || undefined,
       topicId: req.query.topic || undefined,
       q: req.query.q || undefined,
@@ -302,6 +347,14 @@ export function registerGliderApi(app, { store, config }) {
       includeHidden: wantHidden,
       limit: Number.isFinite(limitRaw) ? limitRaw : undefined
     });
+    if (denyInstructorOnlyLesson(req)) {
+      const blocked = await instructorOnlyIds();
+      cards = cards.filter((card) => {
+        if (Array.isArray(card.tags) && card.tags.includes('instructor_only')) return false;
+        if (String(card.track_id || '') !== 'lessons') return true;
+        return !blocked.has(lessonIdFromTopic(card.topic_id));
+      });
+    }
     res.json({ cards });
   });
 
@@ -383,7 +436,28 @@ export function registerGliderApi(app, { store, config }) {
       .split(',')
       .map((g) => g.trim().toLowerCase())
       .filter((g) => ['again', 'hard', 'good', 'easy'].includes(g));
-    const cards = await store.listCards({ trackId, topicId });
+    let cards = await store.listCards({ trackId, topicId });
+    if (denyInstructorOnlyLesson(req)) {
+      const blocked = await instructorOnlyIds();
+      cards = cards.filter((card) => {
+        if (Array.isArray(card.tags) && card.tags.includes('instructor_only')) return false;
+        if (String(card.track_id || '') !== 'lessons') return true;
+        return !blocked.has(lessonIdFromTopic(card.topic_id));
+      });
+      if (topicId && blocked.has(lessonIdFromTopic(topicId))) {
+        return res.json({
+          mode,
+          sort,
+          track: trackId || null,
+          topic: topicId || null,
+          grades,
+          limit,
+          matched: 0,
+          count: 0,
+          cards: []
+        });
+      }
+    }
     const progress = await store.getProgress(uk);
     const byCard = new Map(progress.map((p) => [p.card_id, p]));
     const now = Date.now();

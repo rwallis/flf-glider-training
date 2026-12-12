@@ -1,0 +1,121 @@
+{
+  "id": "vii-visual-scanning-collision-avoidance",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "SC",
+  "display_code": "SC",
+  "pts_task": "Area VII ground lesson",
+  "title": "Visual Scanning & Collision Avoidance",
+  "instructor_affirmation": "I keep my eyes outside, I use a deliberate scan and clearing turns, and I yield according to right-of-way rules so I see and avoid other traffic.",
+  "student_objective": "Apply see-and-avoid technique with effective scan patterns and clearing turns, and state right-of-way rules under 14 CFR §91.113 and AIM collision-avoidance guidance—distinct from tow and launch visual signals.",
+  "setup_and_safety": "- Separate this content explicitly from tow Visual Signals to avoid mixing the two skill sets.\n- Emphasize that being “right” under §91.113 still requires avoiding the collision.\n- Use local traffic examples (towplane returning, second glider in the thermal, powered traffic in the pattern).",
+  "teaching_sequence": "1. **Explain:** Midair risk near airports; empty-field myopia; structured scan versus staring.\n2. **Demonstrate:** Sector scan and the lookout sequence before a clearing turn.\n3. **Explain:** §91.113 category priority, converging, overtaking, and landing rules with glider examples.\n4. **Student does:** Student narrates scan and right-of-way decisions for three scenarios.\n5. **Teach back:** Student explains how this lesson differs from Visual Signals, then teaches one right-of-way case.",
+  "common_errors": [
+    {
+      "cue": "Stares at the yaw string or vario for long stretches",
+      "cause": "Instrument fixation",
+      "correction": "Limit inside glances; return eyes outside on a rhythm"
+    },
+    {
+      "cue": "Mixes wing-runner signals with traffic right-of-way",
+      "cause": "Lesson confusion",
+      "correction": "Separate Visual Signals (launch) from see-and-avoid (traffic)"
+    },
+    {
+      "cue": "Assumes airplanes must always yield, so scan can relax",
+      "cause": "Category priority misused",
+      "correction": "Yield rules help, but every pilot must still see and avoid"
+    },
+    {
+      "cue": "Turns without clearing above and toward the turn",
+      "cause": "Habit from calm practice areas",
+      "correction": "Require a verbal clear-left/clear-right before the turn"
+    },
+    {
+      "cue": "Passes another glider closely on the left when overtaking",
+      "cause": "Overtaking rule forgotten",
+      "correction": "Pass well clear to the right when overtaking"
+    },
+    {
+      "cue": "Cuts in front on final because “I was lower”",
+      "cause": "Landing rule half-remembered",
+      "correction": "Lower aircraft should not cut in front of or overtake the other on final"
+    },
+    {
+      "cue": "Fixates on one thermal companion and misses a third glider",
+      "cause": "Tunnel vision in lift",
+      "correction": "Scan the whole thermal entry sector, not only the glider beside you"
+    },
+    {
+      "cue": "Ignores towplane return path while on downwind",
+      "cause": "Pattern scan incomplete",
+      "correction": "Include the towplane’s typical rejoin path in the pattern scan"
+    }
+  ],
+  "teaching_aid": "Traffic scenario cards; §91.113 summary; airport diagram; canopy blind-spot photo.",
+  "understanding_check": "“You are a glider on a long final; a powered airplane is on a closer base for the same runway, and another glider is thermaling ahead on a converging path at your altitude—what do you do first for each conflict, and who has right-of-way if paths still conflict?”",
+  "references": [
+    "AIM Chapter 7 — Collision Avoidance; related airport operations guidance",
+    "14 CFR §91.113 Right-of-way rules; §91.111 Operating near other aircraft",
+    "PHAK human factors / collision avoidance discussions as applicable",
+    "GFH traffic and soaring lookout practices",
+    "FAA-S-8081-22A / ACS — collision avoidance / scanning (as applicable in preflight or flight tasks)"
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I keep my eyes outside, I use a deliberate scan and clearing turns, and I yield according to right-of-way rules so I see and avoid other traffic.",
+  "objective": "Apply see-and-avoid technique with effective scan patterns and clearing turns, and state right-of-way rules under 14 CFR §91.113 and AIM collision-avoidance guidance—distinct from tow and launch visual signals.\n\n**See-and-avoid (AIM)**\n- Most midair collisions occur in daylight VFR near airports and in busy practice areas; gliderports with towplanes and multiple sailplanes are high-threat environments.\n- Empty-field myopia and windshield posts create blind volumes; move the head and look through, not at, the canopy.\n- A structured scan (for example short eye movements across sectors, then a brief instrument check) beats staring at one point. Limit continuous inside time.\n- High-visibility clothing, landing lights on towplanes when used, and radio calls support but do not replace the visual scan.\n\n**Scan patterns and clearing turns**\n- Before clearing turns or practice maneuvers, clear the airspace above, below, and toward the turn.\n- On tow and in thermals, scan for traffic joining the same lift; announce intentions when radio is used.\n- In the pattern, prioritize traffic on base, final, and opposing patterns; towplanes may be on conflicting paths.\n- This lesson is **not** Visual Signals (tow/wing-runner signals). Those remain in their own lesson; here the focus is traffic conflict avoidance in flight and near the airport.\n\n**Right-of-way (§91.113) — teach the glider-relevant order**\n- Aircraft in distress have right-of-way over all others.\n- Balloon, then glider, then airship, then powered parachute / weight-shift / airplane / rotorcraft—among converging aircraft of different categories, the less maneuverable category listed earlier has right-of-way (gliders yield to balloons; airplanes yield to gliders).\n- When aircraft of the same category converge, the one on the right has right-of-way.\n- Overtaking: the aircraft being overtaken has right-of-way; pass well clear to the right.\n- Landing: aircraft on final have right-of-way over aircraft in flight or on the ground; when two are approaching to land, the lower one has right-of-way, but shall not cut in front of or overtake the other.\n- Still: **see and avoid remains every pilot’s responsibility**; right-of-way is not a shield against collision.\n\n**Wake turbulence:** towplane and jet wake are collision-adjacent hazards; avoid flying through the towplane wake except when boxing as trained, and avoid heavy-aircraft wake near runways.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Visual Scanning & Collision Avoidance."
+    },
+    {
+      "item": "Explain see-and-avoid threats at gliderports and AIM scan technique",
+      "minutes": 7
+    },
+    {
+      "item": "Demonstrate a sector scan and clearing-turn lookout on the ground or with a model",
+      "minutes": 6
+    },
+    {
+      "item": "Teach §91.113 right-of-way with glider/airplane/balloon examples",
+      "minutes": 8
+    },
+    {
+      "item": "Student works three traffic scenarios and states who yields and how to scan",
+      "minutes": 6
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 0,
+      "detail": "Not applicable — ground/knowledge lesson; practice the scan and clearing turns on the next dual flight."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Review scenario answers and set a personal scan habit to use in the pattern."
+    }
+  ],
+  "schedule_total_minutes": 42,
+  "planned_flight_minutes": 0,
+  "equipment_setup_safety": "**Equipment:**\n- AIM collision-avoidance excerpts; §91.113 text\n- Model aircraft or whiteboard traffic diagrams; airport diagram of the home field\n- Optional: canopy photo showing posts/blind spots\n\n**Setup and safety:**\n- Separate this content explicitly from tow Visual Signals to avoid mixing the two skill sets.\n- Emphasize that being “right” under §91.113 still requires avoiding the collision.\n- Use local traffic examples (towplane returning, second glider in the thermal, powered traffic in the pattern).",
+  "instructor_actions": "1. **Explain:** Midair risk near airports; empty-field myopia; structured scan versus staring.\n2. **Demonstrate:** Sector scan and the lookout sequence before a clearing turn.\n3. **Explain:** §91.113 category priority, converging, overtaking, and landing rules with glider examples.\n4. **Student does:** Student narrates scan and right-of-way decisions for three scenarios.\n5. **Teach back:** Student explains how this lesson differs from Visual Signals, then teaches one right-of-way case.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Describe a scan pattern you will use in cruise and in the pattern.\n- List blind spots created by the canopy structure and how you move your head to clear them.\n- State right-of-way outcomes for glider-versus-airplane and two-glider converging cases.\n- Explain overtaking and final-approach right-of-way rules.\n- Teach the scan and one right-of-way rule back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "- See-and-avoid and structured scan described correctly; clearing-turn lookout stated.\n- §91.113 right-of-way rules applied correctly to glider-relevant scenarios.\n- Student distinguishes this lesson from tow/launch Visual Signals.\n- Wake awareness near towplanes stated.\n- Student accepts that right-of-way does not replace collision avoidance.",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+}

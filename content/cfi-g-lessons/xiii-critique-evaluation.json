@@ -1,0 +1,116 @@
+{
+  "id": "xiii-critique-evaluation",
+  "area": "XIII",
+  "area_order": 13,
+  "area_title": "Instructor Lessons",
+  "task": "CE",
+  "display_code": "CE",
+  "instructor_only": true,
+  "pts_task": "Area XIII instructor lesson",
+  "title": "Critique & Evaluation",
+  "instructor_affirmation": "I critique to improve the next performance—specific, constructive, and fair—and I evaluate against clear standards, not against my mood or memory of other students.",
+  "student_objective": "Deliver effective critiques and select appropriate evaluation techniques (oral quiz, written test, and performance assessment) that measure progress against stated objectives.",
+  "setup_and_safety": "- Critique practice must remain professional; no mocking language or public embarrassment of any learner.\n- When discussing real student records, protect privacy and use only authorized training files.\n- Keep evaluation scenarios realistic for glider training; do not invent unsafe “gotchas” that teach the wrong habit.\n- If the sample performance involves a flight video, pause discussion for any actual safety concern raised.",
+  "teaching_sequence": "1. **Explain:** Critique vs evaluation; characteristics of effective critique; oral, written, and performance tools; traditional vs authentic assessment.\n2. **Demonstrate:** Critique a sample performance aloud, modeling specificity, organization, and a constructive close.\n3. **Student does:** Trainee critiques a second sample and drafts oral questions that probe understanding and application.\n4. **Verify:** Confirm the critique was objective and specific, tied to standards, and balanced with recognition of correct performance.\n5. **Teach back:** Trainee lists the critique characteristics and when to choose oral, written, or performance evaluation.",
+  "common_errors": [
+    {
+      "cue": "Vague praise or “that was fine” with no detail",
+      "cause": "Avoiding discomfort or lack of observation notes",
+      "correction": "Take notes during the activity; cite specific actions against standards"
+    },
+    {
+      "cue": "Personal criticism (“you’re careless”)",
+      "cause": "Frustration or poor phrasing habit",
+      "correction": "Criticize the performance and the fix, not the person"
+    },
+    {
+      "cue": "Lists every error with no priority",
+      "cause": "Desire to be comprehensive without organizing",
+      "correction": "Lead with safety-critical items, then secondary technique"
+    },
+    {
+      "cue": "Oral quiz that only tests rote memory",
+      "cause": "Questions not planned to levels of learning",
+      "correction": "Ask “why,” “what if,” and “how would you” items"
+    },
+    {
+      "cue": "Written test items that are ambiguous or trick-worded",
+      "cause": "Poor item writing",
+      "correction": "Check validity and clarity; one clear correct answer"
+    },
+    {
+      "cue": "Evaluation with no recorded result",
+      "cause": "Relies on memory between lessons",
+      "correction": "Log outcomes against objectives for the next plan"
+    },
+    {
+      "cue": "Critiques only after the student asks",
+      "cause": "Treats critique as optional",
+      "correction": "Build critique into every practice block"
+    }
+  ],
+  "teaching_aid": "AIH critique-characteristics list; sample performance notes; oral-question worksheet tied to a lesson completion standard.",
+  "understanding_check": "“After a student’s first aerotow release was late and high, how do you structure the critique so it is specific, constructive, and useful for the next tow?”",
+  "references": [
+    "AIH (FAA-H-8083-9) — Critique and Evaluation (characteristics of effective critique; oral quiz; written tests; performance tests)",
+    "AIH — Assessment of Piloting Ability / authentic vs traditional assessment concepts as presented in the current handbook",
+    "FAA-S-8081-8C / current CFI PTS or ACS — evaluation and instructional knowledge, as applicable",
+    "Local training syllabus completion standards used with lesson plans"
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I critique to improve the next performance—specific, constructive, and fair—and I evaluate against clear standards, not against my mood or memory of other students.",
+  "objective": "Deliver effective critiques and select appropriate evaluation techniques (oral quiz, written test, and performance assessment) that measure progress against stated objectives.\n\n- Distinguish critique (constructive analysis after an activity) from evaluation (measuring progress against standards).\n- Apply the characteristics of an effective critique: objective, flexible, acceptable, comprehensive, constructive, organized, thoughtful, and specific.\n- Use oral questions to check understanding in real time and to deepen discussion without humiliating the student.\n- Design or select written items that are valid, reliable, comprehensive, discriminating, objective, and usable.\n- Conduct performance evaluations that match the skill: observe the maneuver or task against completion standards, then debrief with evidence.\n- Prefer authentic assessment when judgment matters (scenario oral, realistic flight or ground task) while still using traditional quizzes for knowledge sampling.\n- Give credit for what was done well before correcting errors; keep criticism aimed at the performance, not the person.\n- Record evaluation results so the next lesson builds on facts, not impressions.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Critique & Evaluation."
+    },
+    {
+      "item": "Explain critique characteristics and oral, written, and performance evaluation",
+      "minutes": 12
+    },
+    {
+      "item": "Demonstrate a post-maneuver critique using a recorded or role-played student performance",
+      "minutes": 8
+    },
+    {
+      "item": "Student critiques a sample performance and writes three oral-quiz questions",
+      "minutes": 15
+    },
+    {
+      "item": "Student teaches the critique principles back and answers the understanding check",
+      "minutes": 5
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 0,
+      "detail": "Not applicable — ground lesson"
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Compare the trainee’s critique to the completion standards and set practice goals for the next dual lesson."
+    }
+  ],
+  "schedule_total_minutes": 55,
+  "planned_flight_minutes": 0,
+  "equipment_setup_safety": "**Equipment:**\n- AIH chapters on critique and evaluation\n- Sample student performance notes or a short video/role-play script of a glider lesson segment\n- Blank oral-quiz and written-item worksheets; PTS/ACS or lesson completion standards for reference\n- Private space for candid critique practice\n\n**Setup and safety:**\n- Critique practice must remain professional; no mocking language or public embarrassment of any learner.\n- When discussing real student records, protect privacy and use only authorized training files.\n- Keep evaluation scenarios realistic for glider training; do not invent unsafe “gotchas” that teach the wrong habit.\n- If the sample performance involves a flight video, pause discussion for any actual safety concern raised.",
+  "instructor_actions": "1. **Explain:** Critique vs evaluation; characteristics of effective critique; oral, written, and performance tools; traditional vs authentic assessment.\n2. **Demonstrate:** Critique a sample performance aloud, modeling specificity, organization, and a constructive close.\n3. **Student does:** Trainee critiques a second sample and drafts oral questions that probe understanding and application.\n4. **Verify:** Confirm the critique was objective and specific, tied to standards, and balanced with recognition of correct performance.\n5. **Teach back:** Trainee lists the critique characteristics and when to choose oral, written, or performance evaluation.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Study AIH critique/evaluation material and bring an example of a weak critique to rewrite.\n- Observe the model critique and note structure and wording.\n- Deliver a critique of the assigned sample without personal attacks or vague praise.\n- Write oral questions that require more than yes/no answers.\n- Answer the understanding check and log what to improve in the Notes Log.",
+  "completion_standards": "- Delivers a critique that is specific, organized, constructive, and tied to stated standards.\n- Names and applies the characteristics of an effective critique.\n- Selects an appropriate evaluation method for a knowledge objective and for a skill objective.\n- Writes oral questions that check understanding or application, not only rote recall.\n- Explains the difference between critique and evaluation and when each is used in a lesson.",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+}

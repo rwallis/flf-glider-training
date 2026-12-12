@@ -45,7 +45,7 @@ async function readQuizParts() {
  * Choice order is rotated by question number so the answer is not always first,
  * and stays stable across restarts.
  */
-export async function loadLessonQuizContent() {
+export async function loadLessonQuizContent({ includeInstructorOnly = true } = {}) {
   const index = await loadLessonPlanIndex();
   const lessonsById = new Map((index.lessons || []).map((lesson) => [lesson.id, lesson]));
   const order = [];
@@ -55,6 +55,12 @@ export async function loadLessonQuizContent() {
       if (!order.includes(id)) order.push(id);
     }
   }
+  const visibleOrder = includeInstructorOnly
+    ? order
+    : order.filter((id) => {
+        const lesson = lessonsById.get(id);
+        return !(lesson?.instructor_only || String(lesson?.area || '') === 'XIII');
+      });
 
   const questionsByLesson = new Map();
   for (const part of await readQuizParts()) {
@@ -79,20 +85,22 @@ export async function loadLessonQuizContent() {
   const cards = [];
   const catalog = [];
 
-  order.forEach((lessonId, lessonIndex) => {
+  visibleOrder.forEach((lessonId, lessonIndex) => {
     const questions = questionsByLesson.get(lessonId);
     if (!questions?.length) return;
     const lesson = lessonsById.get(lessonId) || {};
     const code = lesson.display_code || lesson.task || '';
     const topicId = lessonQuizTopicId(lessonId);
     const title = `${lesson.area || ''}${code ? '.' + code : ''} ${lesson.title || lessonId}`.trim();
+    const instructorOnly = Boolean(lesson.instructor_only) || String(lesson.area || '') === 'XIII';
     topics.push({
       id: topicId,
       track_id: LESSON_QUIZ_TRACK_ID,
       title,
       description: `Quiz for ${lesson.title || lessonId}`,
       pts_ref: lesson.pts_task || '',
-      sort_order: lessonIndex + 1
+      sort_order: lessonIndex + 1,
+      ...(instructorOnly ? { instructor_only: true } : {})
     });
     let count = 0;
     questions.forEach((question, questionIndex) => {
@@ -105,6 +113,8 @@ export async function loadLessonQuizContent() {
       if (!text || !answer || choices.length !== 3 || !choices.includes(answer) || !why) return;
       count += 1;
       const id = `lesson_quiz_${lessonId}_${String(questionIndex + 1).padStart(2, '0')}`;
+      const tags = ['lesson_quiz', 'multiple_choice', 'lessons', lessonId];
+      if (instructorOnly) tags.push('instructor_only');
       cards.push({
         id,
         track_id: LESSON_QUIZ_TRACK_ID,
@@ -113,8 +123,9 @@ export async function loadLessonQuizContent() {
         answer,
         choices: placeChoices(choices, answer, questionIndex),
         source: `Lesson quiz · ${title}`,
-        tags: ['lesson_quiz', 'multiple_choice', 'lessons', lessonId],
-        details: { summary: why, links: [] }
+        tags,
+        details: { summary: why, links: [] },
+        ...(instructorOnly ? { instructor_only: true } : {})
       });
     });
     catalog.push({
@@ -125,11 +136,20 @@ export async function loadLessonQuizContent() {
       area_title: lesson.area_title || '',
       code: code ? `${lesson.area}.${code}` : String(lesson.area || ''),
       count,
-      sort_order: lessonIndex + 1
+      sort_order: lessonIndex + 1,
+      ...(instructorOnly ? { instructor_only: true } : {})
     });
   });
 
-  return { track, topics, cards, catalog, lessonCount: catalog.length, questionCount: cards.length };
+  return {
+    track,
+    topics,
+    cards,
+    catalog,
+    lessonCount: catalog.length,
+    questionCount: cards.length,
+    allLessonIds: order
+  };
 }
 
 /**

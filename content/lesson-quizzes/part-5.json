@@ -426,10 +426,10 @@
         "q": "Where should an instructor look first for standard endorsement sample wording?",
         "choices": [
           "An old personal notebook from a different AC revision",
-          "AC 61-65 (current version, such as 61-65H) endorsement samples",
+          "AC 61-65K endorsement samples",
           "Whatever the student drafts in pencil"
         ],
-        "answer": "AC 61-65 (current version, such as 61-65H) endorsement samples",
+        "answer": "AC 61-65K endorsement samples",
         "why": "AC 61-65 publishes the FAA sample endorsement language instructors use as the practical template. Current wording prevents drifted or incomplete entries."
       },
       {

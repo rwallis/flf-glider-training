@@ -585,14 +585,14 @@ Complete required pilot logbook entries and flight instructor certificate endors
 - Know additional type/complex/high-performance and related training endorsement frameworks under §61.31(d) and associated paragraphs as they apply to the aircraft and operation being taught.
 - Prepare applicants with knowledge-test and practical-test endorsements and prerequisites under §§61.35/61.39 and private pilot eligibility/aeronautical knowledge/flight proficiency/experience under §§61.103, 61.105, 61.107, and 61.109 (glider as applicable).
 - Address flight review, instrument proficiency, and PIC recent-experience concepts under §§61.56 and 61.57, and type-rating/SIC contexts under §61.55 when relevant to the trainee’s teaching environment.
-- Use AC 61-65 (current version, e.g. 61-65H) sample endorsement wording as the practical template; adapt only as the AC and rule allow.
+- Use AC 61-65K (current) sample endorsement wording as the practical template; adapt only as the AC and rule allow.
 - Comply with §61.189: flight instructor records of endorsements and related training, retained for at least 3 years, and other record duties stated in the section.
 - Refuse incomplete, backdated, or undeserved endorsements; correct errors transparently.
 
 ### 3. Schedule
 
 - Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Logbook Entries & Certificate Endorsements.
-- Explain 61.51 logging, key endorsement rules, AC 61-65 samples, and 61.189 record retention 15 minutes
+- Explain 61.51 logging, key endorsement rules, AC 61-65K samples, and 61.189 record retention 15 minutes
 - Demonstrate correct solo, training, and practical-test endorsement entries using sample log pages 10 minutes
 - Student completes sample endorsements and a 61.189 record entry for a scenario student 15 minutes
 - Student teaches the endorsement checklist back and answers the understanding check 5 minutes
@@ -605,7 +605,7 @@ Complete required pilot logbook entries and flight instructor certificate endors
 
 **Equipment:**
 - Current 14 CFR part 61 excerpts or eCFR access for §§61.51, 61.55–61.57, 61.87, 61.93, 61.31(d), 61.39, 61.103, 61.105, 61.107, 61.109, and 61.189
-- AC 61-65H (or current AC 61-65) endorsement samples (PDF)
+- AC 61-65K endorsement samples (PDF)
 - Sample pilot logbook pages and instructor record forms; black/blue pen; endorsement stamp if used by the school
 - PTS/ACS and knowledge-test authorization references for the certificate discussed
 
@@ -617,7 +617,7 @@ Complete required pilot logbook entries and flight instructor certificate endors
 
 ### 5. Instructor Actions
 
-1. **Explain:** Logging under 61.51; endorsement families for solo, additional training, tests, and reviews; AC 61-65 as the wording source; 61.189 retention (3 years) and required records.
+1. **Explain:** Logging under 61.51; endorsement families for solo, additional training, tests, and reviews; AC 61-65K as the wording source; 61.189 retention (3 years) and required records.
 2. **Demonstrate:** Fill sample endorsements with correct dates, aircraft, limitations, certificate numbers, and signature blocks.
 3. **Student does:** Trainee writes endorsements for assigned scenarios and completes a matching instructor record entry.
 4. **Verify:** Check regulatory basis, AC alignment, completeness, and refusal of undeserved endorsements.
@@ -626,7 +626,7 @@ Complete required pilot logbook entries and flight instructor certificate endors
 ### 6. Student Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
-- Read the cited part 61 sections and AC 61-65 samples before class; bring questions on glider-specific cases.
+- Read the cited part 61 sections and AC 61-65K samples before class; bring questions on glider-specific cases.
 - Watch the demonstration without copying errors from old personal habits.
 - Complete sample logbook and endorsement entries that match the scenario facts exactly.
 - Build a 61.189-style record noting the endorsement and retention reminder.
@@ -635,7 +635,7 @@ Complete required pilot logbook entries and flight instructor certificate endors
 ### 7. Completion Standards
 
 - Produces correct sample logbook training entries consistent with §61.51 requirements discussed in the lesson.
-- Writes solo / training / test endorsements that match AC 61-65 sample structure and the governing rule for the scenario.
+- Writes solo / training / test endorsements that match AC 61-65K sample structure and the governing rule for the scenario.
 - States the §61.189 duty to maintain records of endorsements and retain them for 3 years (and any other record elements taught from that section).
 - Identifies when an endorsement must be refused or limited.
 - Cites the correct regulatory section for the endorsement types covered in the scenarios.
@@ -644,9 +644,9 @@ Complete required pilot logbook entries and flight instructor certificate endors
 
 | Cue you notice | Likely cause | Correction you coach |
 | --- | --- | --- |
-| Missing aircraft make/model or airport limitations on solo endorsements | Incomplete 61.87/61.93 checklist | Use AC 61-65 samples and verify every blank against the rule |
+| Missing aircraft make/model or airport limitations on solo endorsements | Incomplete 61.87/61.93 checklist | Use AC 61-65K samples and verify every blank against the rule |
 | Backdates or “pencils in” training not given | Schedule pressure or poor records | Enter only training actually given; correct forward with honesty |
-| Uses memorized wording that drifted from the AC | Outdated personal template | Open the current AC 61-65 PDF and copy the sample structure |
+| Uses memorized wording that drifted from the AC | Outdated personal template | Open the current AC 61-65K PDF and copy the sample structure |
 | No instructor record of the endorsement | Unaware of 61.189 | Log the endorsement in the required instructor record and retain 3 years |
 | Endorses for practical test without required experience | Checklist not used | Verify 61.39 / 61.103–61.109 (as applicable) before signing |
 | Omits certificate number, date, or signature elements | Rushing paperwork | Use a completion checklist before releasing the logbook |
@@ -654,9 +654,9 @@ Complete required pilot logbook entries and flight instructor certificate endors
 
 ### 9. Teaching Aid and Understanding Check
 
-**Aid:** AC 61-65H PDF sample endorsements; blank sample log pages; eCFR part 61 printouts or bookmarks; instructor record retention checklist for §61.189.
+**Aid:** AC 61-65K PDF sample endorsements; blank sample log pages; eCFR part 61 printouts or bookmarks; instructor record retention checklist for §61.189.
 
-**Check:** “A private pilot glider applicant asks for a practical-test endorsement. Which logbook and instructor-record items must be correct under part 61 and AC 61-65 before you sign, and how long do you keep your instructor record of that endorsement?”
+**Check:** “A private pilot glider applicant asks for a practical-test endorsement. Which logbook and instructor-record items must be correct under part 61 and AC 61-65K before you sign, and how long do you keep your instructor record of that endorsement?”
 
 ### 10. References
 
@@ -673,7 +673,7 @@ Complete required pilot logbook entries and flight instructor certificate endors
 - 14 CFR 61.105 Aeronautical knowledge — https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-E/section-61.105
 - 14 CFR 61.107 Flight proficiency — https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-E/section-61.107
 - 14 CFR 61.109 Aeronautical experience — https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-E/section-61.109
-- AC 61-65H Certification: Pilots and Flight and Ground Instructors (endorsement samples) — https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_61-65H.pdf
+- AC 61-65K Certification: Pilots and Flight and Ground Instructors (endorsement samples) — https://www.faa.gov/documentlibrary/media/advisory_circular/ac_61-65K.pdf
 - AIH (FAA-H-8083-9) — instructor professionalism and recordkeeping responsibilities as they relate to endorsements
 
 ### 11. Notes Log

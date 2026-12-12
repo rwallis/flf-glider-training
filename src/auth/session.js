@@ -54,12 +54,18 @@ export function createTestSessionMiddleware(authConfig) {
     const email = request.headers['x-test-auth-email'];
     const sub = request.headers['x-test-auth-sub'] || `test-${email}`;
     if (email) {
-      attachSessionUser(request, {
-        sub: String(sub),
-        email: String(email).toLowerCase(),
-        name: 'Test User',
-        picture: null
-      });
+      const adminRaw = String(request.headers['x-test-auth-admin'] || '').trim().toLowerCase();
+      const isAdmin = ['1', 'true', 'yes', 'on'].includes(adminRaw);
+      attachSessionUser(
+        request,
+        {
+          sub: String(sub),
+          email: String(email).toLowerCase(),
+          name: isAdmin ? 'Test Instructor' : 'Test Student',
+          picture: null
+        },
+        { isAdmin }
+      );
     }
     next();
   };

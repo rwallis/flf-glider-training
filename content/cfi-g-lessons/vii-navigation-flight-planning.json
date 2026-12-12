@@ -1,0 +1,121 @@
+{
+  "id": "vii-navigation-flight-planning",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "NF",
+  "display_code": "NF",
+  "pts_task": "Area VII ground lesson",
+  "title": "Navigation & Flight Planning",
+  "instructor_affirmation": "I plan the route on a current chart, I know my course and heading, and I can navigate by pilotage and dead reckoning with GPS as a backup—not as my only plan.",
+  "student_objective": "Use sectional charts and basic navigation methods—course and heading, pilotage, dead reckoning, and GPS awareness—to plan a cross-country glider flight, including weather-related go/no-go factors that affect the route.",
+  "setup_and_safety": "- Plan with current charts and a current weather brief concept.\n- Emphasize landable options continuously—glider XC planning is energy management, not only point-to-point navigation.\n- If demonstrating electronic navigation, keep eyes-outside discipline as a teaching point.",
+  "teaching_sequence": "1. **Explain:** Measuring true course, applying variation and wind to get heading; reading the legend.\n2. **Demonstrate:** Select checkpoints on a local XC route; compute time and distance with a sample wind.\n3. **Explain:** GPS as backup; failure modes; chart cross-check.\n4. **Student does:** Student produces a one-leg plan with course, heading, checkpoints, weather notes, and outs.\n5. **Teach back:** Student explains how the plan changes if cloud base drops 1,000 feet or a headwind increases.",
+  "common_errors": [
+    {
+      "cue": "Confuses true course with magnetic heading",
+      "cause": "Variation and wind skipped",
+      "correction": "Walk true → magnetic course → wind correction → heading"
+    },
+    {
+      "cue": "Chooses vague checkpoints (“that town”)",
+      "cause": "Landmarks not unique",
+      "correction": "Pick features that cannot be confused with similar ones nearby"
+    },
+    {
+      "cue": "Relies on GPS alone for the route",
+      "cause": "Moving-map comfort",
+      "correction": "Cover the screen and continue the leg by chart for practice"
+    },
+    {
+      "cue": "Plans XC without landing options between turnpoints",
+      "cause": "Airplane fuel-stop mindset",
+      "correction": "Require a reachable field from each segment using altitude and wind"
+    },
+    {
+      "cue": "Ignores winds aloft in the heading and final-glide plan",
+      "cause": "Surface wind used alone",
+      "correction": "Apply winds aloft to drift and glide distance"
+    },
+    {
+      "cue": "Uses an outdated sectional database in the GPS",
+      "cause": "Database never updated",
+      "correction": "Check chart and database currency before planning"
+    },
+    {
+      "cue": "Draws a route through a TFR or hot restricted area",
+      "cause": "Airspace not checked on the chart",
+      "correction": "Overlay NOTAMs/TFRs and SUA status on the drawn route"
+    },
+    {
+      "cue": "Omits soaring weather from the nav brief",
+      "cause": "Nav treated as pure chart work",
+      "correction": "Add cloud base, thermal height, and convection to the go/no-go"
+    }
+  ],
+  "teaching_aid": "Sectional and plotter; sample XC route card; winds-aloft strip; GPS failure scenario card.",
+  "understanding_check": "“Halfway to the first turnpoint your GPS blanks, cloud base is lower than briefed, and the yaw string shows a stronger headwind—what do you use to know where you are, and what decides whether you continue or divert to a field?”",
+  "references": [
+    "PHAK navigation and charting chapters; AIM chart/navigation guidance as applicable",
+    "GFH cross-country and flight-planning discussions",
+    "Sectional Chart legend; Chart Supplement",
+    "Obtaining Weather Information lesson products (METAR/TAF/winds/soaring forecast) as inputs to the plan",
+    "FAA-S-8081-22A / ACS Preflight Preparation — cross-country flight planning / navigation"
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I plan the route on a current chart, I know my course and heading, and I can navigate by pilotage and dead reckoning with GPS as a backup—not as my only plan.",
+  "objective": "Use sectional charts and basic navigation methods—course and heading, pilotage, dead reckoning, and GPS awareness—to plan a cross-country glider flight, including weather-related go/no-go factors that affect the route.\n\n**Sectional chart basics**\n- Scale, legend, topography, airports, airspace, obstacles, and frequencies.\n- True course measured from the chart; magnetic variation applied to get magnetic course; wind correction and compass deviation yield heading to fly.\n- Checkpoint selection: prominent, unique landmarks spaced so the pilot can confirm position frequently.\n- Glider-specific chart use: landable fields, retrieve roads, airspace shelves that cut thermal climbs, and ridgelines or wave windows when relevant.\n\n**Pilotage and dead reckoning**\n- **Pilotage:** navigating by reference to landmarks. Primary method for local soaring and many glider cross-countries.\n- **Dead reckoning:** computing position from heading, speed, time, and wind. Used when landmarks are sparse or to estimate time and distance between thermals or turnpoints.\n- Combine both: compute an expected ETA to a checkpoint, then confirm by sight.\n\n**GPS awareness**\n- GPS and moving maps are powerful situational tools; they fail, mislead when databases are outdated, or distract from outside scan.\n- Brief the GPS setup (units, map north, go-to logic) before launch; know how to continue by chart if the unit blanks.\n- Do not follow a magenta line into airspace, terrain, or weather without chart cross-check.\n\n**Cross-country glider flight planning**\n- Declare task or route, turnpoints, and landing options; brief retrieve and radio plan.\n- Weather: winds aloft for drift and final glide, soaring forecast for thermal height and strength, AIRMETs/SIGMETs, and cloud bases versus airspace floors (tie to Obtaining Weather Information).\n- Performance: expected L/D, MacCready or speed-to-fly choices, and altitude needed to reach the next landable option.\n- Fuel analogue for gliders: energy and landing options—always know the next field that can be reached from present altitude and wind.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Navigation & Flight Planning."
+    },
+    {
+      "item": "Explain sectional symbols, course, heading, and variation",
+      "minutes": 8
+    },
+    {
+      "item": "Demonstrate pilotage checkpoints and a dead-reckoning time/distance estimate",
+      "minutes": 8
+    },
+    {
+      "item": "Discuss GPS backup discipline and a sample cross-country energy plan",
+      "minutes": 7
+    },
+    {
+      "item": "Student plans a short dual cross-country leg with checkpoints and outs",
+      "minutes": 7
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 0,
+      "detail": "Not applicable — ground/knowledge lesson; fly the planned leg on a later dual cross-country."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Review the plan against weather and energy margins and note chart skills to practice."
+    }
+  ],
+  "schedule_total_minutes": 45,
+  "planned_flight_minutes": 0,
+  "equipment_setup_safety": "**Equipment:**\n- Current sectional; plotter; flight computer or E6B (electronic or paper)\n- Sample winds-aloft and soaring forecast for a practice route\n- Training GPS or phone app in airplane mode for demonstration only, if used\n- Airport diagrams / Chart Supplement notes for departure and destination\n\n**Setup and safety:**\n- Plan with current charts and a current weather brief concept.\n- Emphasize landable options continuously—glider XC planning is energy management, not only point-to-point navigation.\n- If demonstrating electronic navigation, keep eyes-outside discipline as a teaching point.",
+  "instructor_actions": "1. **Explain:** Measuring true course, applying variation and wind to get heading; reading the legend.\n2. **Demonstrate:** Select checkpoints on a local XC route; compute time and distance with a sample wind.\n3. **Explain:** GPS as backup; failure modes; chart cross-check.\n4. **Student does:** Student produces a one-leg plan with course, heading, checkpoints, weather notes, and outs.\n5. **Teach back:** Student explains how the plan changes if cloud base drops 1,000 feet or a headwind increases.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Measure a true course on the sectional and convert to magnetic course.\n- Select at least three checkpoints on a practice route.\n- Estimate time and distance with a stated wind.\n- List landing options and airspace constraints along the route.\n- State how you would continue if GPS failed mid-route.\n- Teach the plan back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "- Sectional used to measure course and identify airspace, airports, and obstacles along a sample route.\n- Pilotage and dead reckoning explained and applied to at least one leg.\n- GPS described as a backup that requires chart cross-check and failure planning.\n- Cross-country plan includes weather factors, energy/landing options, and checkpoints.\n- Student can adjust the plan when wind or ceiling changes.",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+}

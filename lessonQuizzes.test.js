@@ -24,7 +24,7 @@ test('every lesson has a quiz of 5 to 10 three-choice questions', async () => {
   for (const area of index.areas || []) {
     for (const id of area.lesson_ids || []) order.push(id);
   }
-  assert.equal(order.length, 46);
+  assert.equal(order.length, 61);
   const content = await loadLessonQuizContent();
   assert.equal(content.track.id, 'lessons');
   assert.equal(content.track.title, 'Lessons');
@@ -108,6 +108,46 @@ test('ground handling quiz parks facing the wind with spoilers open and no tie-d
   assert.match(text, /spoiler/);
   assert.match(text, /wheel brake/);
   assert.equal(/tie[- ]?down/.test(text), false);
+});
+
+test('student quiz catalog omits instructor-only lessons', async () => {
+  const full = await loadLessonQuizContent({ includeInstructorOnly: true });
+  const student = await loadLessonQuizContent({ includeInstructorOnly: false });
+  assert.equal(full.lessonCount, 61);
+  assert.equal(student.lessonCount, 55);
+  assert.equal(student.catalog.some((lesson) => lesson.id.startsWith('xiii-')), false);
+  assert.ok(full.catalog.some((lesson) => lesson.id === 'xiii-teaching-methods'));
+  assert.ok(student.catalog.some((lesson) => lesson.id === 'vii-aeromedical-factors'));
+});
+
+test('new group A and B lesson quizzes each have 5 to 10 questions', async () => {
+  const content = await loadLessonQuizContent();
+  const ids = [
+    'xiii-teaching-methods',
+    'xiii-critique-evaluation',
+    'xiii-instructor-characteristics-responsibilities',
+    'xiii-planning-instructional-activity',
+    'xiii-use-of-distracted-during-flight-training',
+    'xiii-logbook-entries-certificate-endorsements',
+    'vii-regulations-publications',
+    'vii-national-airspace-system',
+    'vii-navigation-flight-planning',
+    'vii-aeromedical-factors',
+    'vii-visual-scanning-collision-avoidance',
+    'vii-principles-of-flight',
+    'vii-elevator-ailerons-rudder',
+    'vii-trim-lift-drag-devices',
+    'vii-glider-weight-balance'
+  ];
+  for (const id of ids) {
+    const cards = content.cards.filter((card) => card.topic_id === lessonQuizTopicId(id));
+    assert.ok(cards.length >= 5 && cards.length <= 10, `${id} has ${cards.length}`);
+  }
+  const endorsements = content.cards
+    .filter((card) => card.topic_id === lessonQuizTopicId('xiii-logbook-entries-certificate-endorsements'))
+    .map((card) => `${card.question} ${card.answer}`)
+    .join('\n');
+  assert.match(endorsements, /61\.189|61-65K|3 years/i);
 });
 
 test('lesson quiz deep links parse and rebuild', () => {

@@ -127,14 +127,25 @@ export function areaProgressCounts(lessons, progressByLesson) {
   const byArea = new Map();
   for (const lesson of lessons || []) {
     const area = String(lesson.area || '').trim() || '?';
-    if (!byArea.has(area)) byArea.set(area, { area, done: 0, in_progress: 0, total: 0 });
+    if (!byArea.has(area)) {
+      byArea.set(area, {
+        area,
+        area_order: Number(lesson.area_order) || 99,
+        done: 0,
+        in_progress: 0,
+        total: 0
+      });
+    }
     const row = byArea.get(area);
+    if (Number.isFinite(Number(lesson.area_order))) {
+      row.area_order = Math.min(row.area_order, Number(lesson.area_order));
+    }
     row.total += 1;
     const status = normalizeLessonStatus(get(lesson.id)?.status) || 'not_started';
     if (status === 'done') row.done += 1;
     else if (status === 'in_progress') row.in_progress += 1;
   }
-  return [...byArea.values()].sort((a, b) => String(a.area).localeCompare(String(b.area)));
+  return [...byArea.values()].sort((a, b) => (a.area_order || 99) - (b.area_order || 99));
 }
 
 export function nextCompletedAt({ previousStatus, nextStatus, previousCompletedAt, now = new Date() }) {

@@ -3439,6 +3439,7 @@
         state.lessons.detail = data.lesson;
         await loadLessonProgressDetail(id);
       } catch (err) {
+        state.lessons.detail = null;
         state.lessons.error = err.message || 'Failed to load lesson';
       } finally {
         state.lessons.loading = false;
@@ -3644,7 +3645,14 @@
         )
         .join('');
       const refs = (lesson.references || [])
-        .map((r) => `<li>${escapeHtml(r)}</li>`)
+        .map((r) => {
+          const escaped = escapeHtml(r);
+          const linked = escaped.replace(
+            /(https?:\/\/[^\s<]+)/g,
+            '<a href="$1" target="_blank" rel="noopener noreferrer">$1</a>'
+          );
+          return `<li>${linked}</li>`;
+        })
         .join('');
       const statusPills = instructor
         ? `<div class="lesson-status-pills">
@@ -3837,7 +3845,7 @@
 
       return `
         <h2 style="margin:0 0 6px;font-size:1.1rem">${escapeHtml(index.title || 'Lesson Plans')}</h2>
-        <p class="hint">${escapeHtml(index.description || 'Maneuver lesson plans for teaching a student — Areas VII–XII.')}</p>
+        <p class="hint">${escapeHtml(index.description || 'Maneuver lesson plans for teaching a student — Areas VII–XII, plus Instructor Lessons.')}</p>
         <p class="hint" style="margin-top:4px">${index.count || matched.length} lessons</p>
         ${studentPicker}
         ${caveats ? `
@@ -6890,13 +6898,31 @@
       }
     }
 
+    function instructorOnlyLessonIds() {
+      const fromIndex = (state.lessons.index?.lessons || [])
+        .filter((lesson) => lesson.instructor_only || lesson.area === 'XIII')
+        .map((lesson) => lesson.id);
+      // When the filtered student catalog omits Area XIII, keep known instructor ids for deep-link denial.
+      const known = [
+        'xiii-teaching-methods',
+        'xiii-critique-evaluation',
+        'xiii-instructor-characteristics-responsibilities',
+        'xiii-planning-instructional-activity',
+        'xiii-use-of-distracted-during-flight-training',
+        'xiii-logbook-entries-certificate-endorsements'
+      ];
+      return [...new Set([...fromIndex, ...known])];
+    }
+
     async function showAppRoute(rawRoute) {
       const route = window.FlfDeepLinks.authorizeRoute(rawRoute, {
         isAdmin: isAdminUser(),
-        canSeeClasses: canSeeClassesFeature()
+        canSeeClasses: canSeeClassesFeature(),
+        instructorOnlyLessonIds: instructorOnlyLessonIds()
       });
       if (route.denied === 'admin') toast('Admin access required');
       if (route.denied === 'classes') toast('Classes are not available for this account');
+      if (route.denied === 'instructor_lesson') toast('That lesson is for instructors only');
 
       if (route.view === 'home') {
         state.view = 'home';
@@ -7092,7 +7118,7 @@
         if (state.lessons.detail?.title) {
           sub.textContent = `Lesson · ${state.lessons.detail.title}`;
         } else {
-          sub.textContent = 'Lesson plans · Areas VII–XII';
+          sub.textContent = 'Lesson plans · Areas VII–XIII';
         }
       }
       if (state.view === 'classes') {

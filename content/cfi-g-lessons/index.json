@@ -1,6 +1,6 @@
 {
   "title": "CFI-G Maneuver Lesson Plans",
-  "description": "Maneuver lesson plans for teaching a student — Areas VII–XII. Each lesson follows the same sections: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Student Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log.",
+  "description": "Maneuver lesson plans for teaching a student — Areas VII–XII, plus Instructor Lessons (Area XIII, instructors only). Each lesson follows the same sections: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Student Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log.",
   "source_pts": "FAA-S-8081-8C",
   "source_pts_title": "Flight Instructor Practical Test Standards for Glider Category",
   "source_pts_date": "November 2023 (effective May 31, 2024)",
@@ -70,16 +70,25 @@
         "vii-assembly",
         "vii-ground-handling",
         "vii-certificates-documentation",
+        "vii-regulations-publications",
+        "vii-national-airspace-system",
         "vii-obtaining-weather-information",
+        "vii-navigation-flight-planning",
         "vii-cockpit-resource-management",
+        "vii-aeromedical-factors",
+        "vii-visual-scanning-collision-avoidance",
         "vii-operations-of-glider-systems",
         "vii-emergency-equipment-survival-gear",
         "vii-visual-signals",
         "vii-radio-atc-light-signals",
         "vii-airport-signs-lighting-markings",
         "vii-a-aerotow-before-takeoff-check",
+        "vii-principles-of-flight",
+        "vii-elevator-ailerons-rudder",
+        "vii-trim-lift-drag-devices",
         "vii-introduction-to-flight-controls",
         "vii-performance-limitations",
+        "vii-glider-weight-balance",
         "vii-b-aerotow-normal-and-crosswind-takeoff",
         "vii-c-aerotow-maintaining-tow-positions",
         "vii-d-aerotow-slack-line",
@@ -149,6 +158,19 @@
         "xii-b-stalls-recognition-and-recovery",
         "xii-c-spins-entry-recognition-and-recovery"
       ]
+    },
+    {
+      "area": "XIII",
+      "area_title": "Instructor Lessons",
+      "area_order": 13,
+      "lesson_ids": [
+        "xiii-teaching-methods",
+        "xiii-critique-evaluation",
+        "xiii-instructor-characteristics-responsibilities",
+        "xiii-planning-instructional-activity",
+        "xiii-use-of-distracted-during-flight-training",
+        "xiii-logbook-entries-certificate-endorsements"
+      ]
     }
   ],
   "lessons": [
@@ -160,6 +182,16 @@
       "task": "A",
       "pts_task": "FAA-S-8081-8C Area VII Task A",
       "title": "Aerotow — Before Takeoff Check"
+    },
+    {
+      "id": "vii-aeromedical-factors",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "AM",
+      "display_code": "AM",
+      "pts_task": "Area VII ground lesson",
+      "title": "Aeromedical Factors"
     },
     {
       "id": "vii-assembly",
@@ -226,6 +258,16 @@
       "task": "E",
       "pts_task": "FAA-S-8081-8C Area VII Task E",
       "title": "Aerotow — Boxing the Wake"
+    },
+    {
+      "id": "vii-elevator-ailerons-rudder",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "EA",
+      "display_code": "EA",
+      "pts_task": "Area VII ground lesson",
+      "title": "Elevator, Ailerons, & Rudder"
     },
     {
       "id": "vii-emergency-equipment-survival-gear",
@@ -349,6 +391,26 @@
       "title": "Self-Launch — Normal and Crosswind Takeoff and Climb"
     },
     {
+      "id": "vii-navigation-flight-planning",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "NF",
+      "display_code": "NF",
+      "pts_task": "Area VII ground lesson",
+      "title": "Navigation & Flight Planning"
+    },
+    {
+      "id": "vii-national-airspace-system",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "NS",
+      "display_code": "NS",
+      "pts_task": "Area VII ground lesson",
+      "title": "National Airspace System"
+    },
+    {
       "id": "vii-o-self-launch-engine-shutdown-in-flight",
       "area": "VII",
       "area_title": "Launches and Landings",
@@ -375,6 +437,16 @@
       "task": "P",
       "pts_task": "FAA-S-8081-8C Area VII Task P",
       "title": "Self-Launch — Engine Restart In Flight"
+    },
+    {
+      "id": "vii-principles-of-flight",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "PF",
+      "display_code": "PF",
+      "pts_task": "Area VII ground lesson",
+      "title": "Principles of Flight"
     },
     {
       "id": "vii-performance-limitations",
@@ -415,6 +487,16 @@
       "title": "Radio & ATC Light Signals"
     },
     {
+      "id": "vii-regulations-publications",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "RP",
+      "display_code": "RP",
+      "pts_task": "Area VII ground lesson",
+      "title": "Regulations & Publications"
+    },
+    {
       "id": "vii-s-landings-slips-to-landing",
       "area": "VII",
       "area_title": "Launches and Landings",
@@ -422,6 +504,16 @@
       "task": "S",
       "pts_task": "FAA-S-8081-8C Area VII Task S",
       "title": "Landings — Slips to Landing"
+    },
+    {
+      "id": "vii-visual-scanning-collision-avoidance",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "SC",
+      "display_code": "SC",
+      "pts_task": "Area VII ground lesson",
+      "title": "Visual Scanning & Collision Avoidance"
     },
     {
       "id": "vii-airport-signs-lighting-markings",
@@ -443,6 +535,16 @@
       "title": "Landings — Downwind Landing"
     },
     {
+      "id": "vii-trim-lift-drag-devices",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "TD",
+      "display_code": "TD",
+      "pts_task": "Area VII ground lesson",
+      "title": "Trim, Lift & Drag Devices"
+    },
+    {
       "id": "vii-traffic-pattern",
       "area": "VII",
       "area_title": "Launches and Landings",
@@ -461,6 +563,16 @@
       "display_code": "VS",
       "pts_task": "Area VII ground lesson",
       "title": "Visual Signals"
+    },
+    {
+      "id": "vii-glider-weight-balance",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "WB",
+      "display_code": "WB",
+      "pts_task": "Area VII ground lesson",
+      "title": "Glider Weight & Balance"
     },
     {
       "id": "vii-obtaining-weather-information",
@@ -579,7 +691,73 @@
       "task": "C",
       "pts_task": "FAA-S-8081-8C Area XII Task C",
       "title": "Spins — Entry, Recognition, and Recovery"
+    },
+    {
+      "id": "xiii-critique-evaluation",
+      "area": "XIII",
+      "area_title": "Instructor Lessons",
+      "area_order": 13,
+      "task": "CE",
+      "display_code": "CE",
+      "instructor_only": true,
+      "pts_task": "Area XIII instructor lesson",
+      "title": "Critique & Evaluation"
+    },
+    {
+      "id": "xiii-use-of-distracted-during-flight-training",
+      "area": "XIII",
+      "area_title": "Instructor Lessons",
+      "area_order": 13,
+      "task": "DT",
+      "display_code": "DT",
+      "instructor_only": true,
+      "pts_task": "Area XIII instructor lesson",
+      "title": "Use of Distracted During Flight Training"
+    },
+    {
+      "id": "xiii-instructor-characteristics-responsibilities",
+      "area": "XIII",
+      "area_title": "Instructor Lessons",
+      "area_order": 13,
+      "task": "IC",
+      "display_code": "IC",
+      "instructor_only": true,
+      "pts_task": "Area XIII instructor lesson",
+      "title": "Instructor Characteristics & Responsibilities"
+    },
+    {
+      "id": "xiii-logbook-entries-certificate-endorsements",
+      "area": "XIII",
+      "area_title": "Instructor Lessons",
+      "area_order": 13,
+      "task": "LE",
+      "display_code": "LE",
+      "instructor_only": true,
+      "pts_task": "Area XIII instructor lesson",
+      "title": "Logbook Entries & Certificate Endorsements"
+    },
+    {
+      "id": "xiii-planning-instructional-activity",
+      "area": "XIII",
+      "area_title": "Instructor Lessons",
+      "area_order": 13,
+      "task": "PI",
+      "display_code": "PI",
+      "instructor_only": true,
+      "pts_task": "Area XIII instructor lesson",
+      "title": "Planning Instructional Activity"
+    },
+    {
+      "id": "xiii-teaching-methods",
+      "area": "XIII",
+      "area_title": "Instructor Lessons",
+      "area_order": 13,
+      "task": "TM",
+      "display_code": "TM",
+      "instructor_only": true,
+      "pts_task": "Area XIII instructor lesson",
+      "title": "Teaching Methods"
     }
   ],
-  "count": 46
+  "count": 61
 }

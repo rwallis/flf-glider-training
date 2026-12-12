@@ -1,0 +1,120 @@
+{
+  "id": "vii-glider-weight-balance",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "WB",
+  "display_code": "WB",
+  "pts_task": "Area VII ground lesson",
+  "title": "Glider Weight & Balance",
+  "instructor_affirmation": "I compute weight and balance before I fly, I stay inside the CG range, and I use ballast correctly for dual and solo loadings in this glider.",
+  "student_objective": "Compute and verify glider weight and balance—empty weight, CG, stations, ballast, and dual versus solo loading—using the Flight Limits data for this ship (including 2-33 CG stations 78.20–86.10 when that range applies), with emphasis on how loading affects performance and handling.",
+  "setup_and_safety": "- Use this aircraft’s actual empty-weight data, not a generic textbook airplane example alone.\n- Emphasize grounding the flight if CG or gross weight is out of limits—no “close enough.”\n- Show where ballast is secured so it cannot shift in flight.",
+  "teaching_sequence": "1. **Explain:** Datum, arm, moment, CG; why empty weight must be current.\n2. **Demonstrate:** Dual calculation into the 78.20–86.10 range (or this ship’s placard range); then a solo front-seat case with ballast.\n3. **Explain:** Handling and performance effects of forward/aft CG and high weight.\n4. **Student does:** Student computes a third loading and states go/no-go with corrections (move ballast / change seats / reduce baggage).\n5. **Teach back:** Student teaches solo-front-seat and minimum-weight ballast rules for the 2-33.",
+  "common_errors": [
+    {
+      "cue": "Uses another glider’s empty weight",
+      "cause": "Assumed all 2-33s match",
+      "correction": "Open this ship’s current weight-and-balance record"
+    },
+    {
+      "cue": "Flies solo from the rear seat",
+      "cause": "Airplane dual-control habit",
+      "correction": "2-33 solo is front seat only per placard"
+    },
+    {
+      "cue": "Skips ballast when under minimum pilot weight",
+      "cause": "Placard not read",
+      "correction": "Add required seat/nose ballast and recompute CG"
+    },
+    {
+      "cue": "Adds moments incorrectly or mixes units",
+      "cause": "Rushed arithmetic",
+      "correction": "Rewrite the table; weight × arm = moment; sum; divide"
+    },
+    {
+      "cue": "Treats “within gross weight” as enough",
+      "cause": "CG forgotten",
+      "correction": "Check both gross weight and CG station limits"
+    },
+    {
+      "cue": "Does not recompute when swapping dual for solo",
+      "cause": "Same-day habit",
+      "correction": "New loading means new calculation"
+    },
+    {
+      "cue": "Ignores parachute or handheld bag weight",
+      "cause": "Small items dismissed",
+      "correction": "Include occupied equipment that adds weight and moment"
+    },
+    {
+      "cue": "Cannot link aft CG to stall/spin risk",
+      "cause": "Performance silo",
+      "correction": "Restate aft CG → reduced stability and stall/spin exposure"
+    }
+  ],
+  "teaching_aid": "Flight Limits placard; blank W&B worksheet; ballast examples; polar or handling note for weight change.",
+  "understanding_check": "“A light solo pilot sits in the front seat without ballast and the computed CG is aft of 86.10—what do you do before launch, and what handling change would that aft CG have caused if you had flown?”",
+  "references": [
+    "GFH weight and balance / performance discussions; PHAK weight and balance chapter",
+    "14 CFR §91.9 operating limitations / placards",
+    "Schweizer 2-33 GFM and Flight Limits placard — CG stations 78.20–86.10 (verify for this ship); FLF 2-33 supplement",
+    "FAA-S-8081-22A / ACS Preflight Preparation — weight and balance; Performance & Limitations lesson for polar links"
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I compute weight and balance before I fly, I stay inside the CG range, and I use ballast correctly for dual and solo loadings in this glider.",
+  "objective": "Compute and verify glider weight and balance—empty weight, CG, stations, ballast, and dual versus solo loading—using the Flight Limits data for this ship (including 2-33 CG stations 78.20–86.10 when that range applies), with emphasis on how loading affects performance and handling.\n\n**Core concepts**\n- **Empty weight and empty CG:** from the current weight-and-balance record for this aircraft after equipment changes. Do not use a memory value from another ship.\n- **Station / arm:** location of a weight along the longitudinal axis, measured from the datum. **Moment** = weight × arm. Total moment ÷ total weight = CG.\n- **Maximum gross weight:** never exceed the placarded limit.\n- **CG range:** approved forward and aft limits. For the Schweizer 2-33, the published CG range commonly taught is stations **78.20 to 86.10**—**verify on this ship’s Flight Limits placard and GFM.**\n- **Ballast:** seat cushions or removable nose/seat ballast to meet minimum pilot weight and keep CG in range. Some sailplanes use water ballast for performance; the 2-33 does not.\n\n**Dual versus solo**\n- Dual: two occupants shift total weight and usually move CG; compute both seats, parachutes if worn, and handheld equipment.\n- Solo on the 2-33: **front seat only** as placarded; add ballast when the pilot is below the minimum weight on the Flight Limits placard.\n- Changing from dual to solo without recomputing is a common error—always recompute for the actual loading.\n\n**Performance and handling links**\n- Aft CG: less longitudinal stability, easier to stall or enter a spin, lighter stick forces.\n- Forward CG: heavier stick forces, higher stall speed tendency, more elevator needed to flare—can become critical if too far forward.\n- Higher weight: higher stall speeds and a polar shifted toward higher speeds; tow and pattern energy planning change.\n- Density altitude combined with a heavy loading reduces towplane climb margins—brief performance with today’s weight.\n\n**ACS/PTS:** compute or verify weight and balance; know consequences of exceeding weight or CG limits.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Glider Weight & Balance."
+    },
+    {
+      "item": "Explain empty weight, datum, arm, moment, and CG calculation",
+      "minutes": 8
+    },
+    {
+      "item": "Work dual and solo 2-33 examples against stations 78.20–86.10 and the Flight Limits placard",
+      "minutes": 10
+    },
+    {
+      "item": "Relate CG position to stability, stall behavior, and performance",
+      "minutes": 6
+    },
+    {
+      "item": "Student computes a new loading and gives go/no-go",
+      "minutes": 5
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 0,
+      "detail": "Not applicable — ground/knowledge lesson; verify today’s loading before the next flight."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Review calculation accuracy and any ballast or solo-front-seat items to habit-check."
+    }
+  ],
+  "schedule_total_minutes": 44,
+  "planned_flight_minutes": 0,
+  "equipment_setup_safety": "**Equipment:**\n- Current empty weight and CG record for the training glider; Flight Limits placard\n- Weight-and-balance worksheet; calculator\n- Sample pilot/passenger weights; seat or nose ballast available for demonstration\n- 2-33 GFM loading information (verify stations 78.20–86.10 on this ship)\n\n**Setup and safety:**\n- Use this aircraft’s actual empty-weight data, not a generic textbook airplane example alone.\n- Emphasize grounding the flight if CG or gross weight is out of limits—no “close enough.”\n- Show where ballast is secured so it cannot shift in flight.",
+  "instructor_actions": "1. **Explain:** Datum, arm, moment, CG; why empty weight must be current.\n2. **Demonstrate:** Dual calculation into the 78.20–86.10 range (or this ship’s placard range); then a solo front-seat case with ballast.\n3. **Explain:** Handling and performance effects of forward/aft CG and high weight.\n4. **Student does:** Student computes a third loading and states go/no-go with corrections (move ballast / change seats / reduce baggage).\n5. **Teach back:** Student teaches solo-front-seat and minimum-weight ballast rules for the 2-33.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Locate the empty weight/CG record and the Flight Limits placard.\n- Compute total weight and CG for a dual example and a solo example.\n- State the 2-33 CG station range used for training (78.20–86.10) and verify it on this ship.\n- Explain handling risks of aft and forward CG.\n- Teach the loading rules back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "- Empty weight, arm, moment, and CG computed correctly on sample loadings.\n- Gross weight and CG shown inside limits, including 2-33 stations 78.20–86.10 when that placard applies.\n- Dual versus solo (front seat only on 2-33) and ballast use explained.\n- Performance/handling effects of weight and CG stated.\n- Student gives a clear go/no-go from a computed loading.",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+}

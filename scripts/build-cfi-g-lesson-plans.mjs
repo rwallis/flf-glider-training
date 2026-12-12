@@ -32,7 +32,8 @@ const AREA_META = {
   IX: { roman: 'IX', title: 'Performance Airspeeds', order: 9 },
   X: { roman: 'X', title: 'Soaring Techniques', order: 10 },
   XI: { roman: 'XI', title: 'Performance Maneuvers', order: 11 },
-  XII: { roman: 'XII', title: 'Slow Flight, Stalls, and Spins', order: 12 }
+  XII: { roman: 'XII', title: 'Slow Flight, Stalls, and Spins', order: 12 },
+  XIII: { roman: 'XIII', title: 'Instructor Lessons', order: 13 }
 };
 
 const LEGACY_SECTION_KEYS = [
@@ -45,7 +46,7 @@ const LEGACY_SECTION_KEYS = [
 ];
 
 export const INDEX_DESCRIPTION =
-  'Maneuver lesson plans for teaching a student — Areas VII–XII. Each lesson follows the same sections: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Student Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log.';
+  'Maneuver lesson plans for teaching a student — Areas VII–XII, plus Instructor Lessons (Area XIII, instructors only). Each lesson follows the same sections: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Student Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log.';
 
 /** Local teaching notes — numbers/hardware to verify against ship GFM / field SOP. */
 const VERIFICATION_NOTES = [
@@ -155,7 +156,13 @@ function parseGroundFooter(text) {
   const idMatch = text.match(/\*Lesson id:\s*([a-z0-9][a-z0-9_-]{0,120})\s*\*/i);
   const codeMatch = text.match(/\*Display code:\s*([A-Z0-9]{1,4})\s*\*/i);
   if (!idMatch || !codeMatch) throw new Error('Ground lesson footer needs a lesson id and a display code');
-  return { area: areaMatch[1].toUpperCase(), id: idMatch[1], code: codeMatch[1].toUpperCase() };
+  const instructorOnly = /\*Instructor only:\s*yes\s*\*/i.test(text);
+  return {
+    area: areaMatch[1].toUpperCase(),
+    id: idMatch[1],
+    code: codeMatch[1].toUpperCase(),
+    instructorOnly
+  };
 }
 
 function lessonHeader(block) {
@@ -169,15 +176,19 @@ function lessonHeader(block) {
   const ground = ptsTask ? null : parseGroundFooter(block);
   const { area, task } = ground ? { area: ground.area, task: ground.code } : parseAreaTask(ptsTask);
   const areaMeta = AREA_META[area] || { roman: area, title: '', order: 99 };
+  const instructorOnly = Boolean(ground?.instructorOnly) || area === 'XIII';
   return {
     title,
     affirmation: affirmationMatch ? affirmationMatch[1].replace(/\n>\s*/g, ' ').trim() : '',
     studentObjective: objectiveMatch ? objectiveMatch[1].trim() : '',
-    ptsTask: ground ? `Area ${ground.area} ground lesson` : ptsTask,
+    ptsTask: ground
+      ? `Area ${ground.area}${instructorOnly ? ' instructor' : ' ground'} lesson`
+      : ptsTask,
     area,
     task,
     areaMeta,
     displayCode: ground ? ground.code : '',
+    instructorOnly,
     id: ground ? ground.id : `${area.toLowerCase()}-${task.toLowerCase()}-${slugify(title)}`
   };
 }
@@ -278,6 +289,7 @@ function parseStructuredLesson(block) {
     area_title: head.areaMeta.title,
     task: head.task,
     ...(head.displayCode ? { display_code: head.displayCode } : {}),
+    ...(head.instructorOnly ? { instructor_only: true } : {}),
     pts_task: head.ptsTask,
     title: head.title,
     // Legacy fields kept for older consumers and search.
@@ -332,6 +344,7 @@ function lessonJson(lesson, previous) {
     'area_title',
     'task',
     'display_code',
+    'instructor_only',
     'pts_task',
     'title',
     'instructor_affirmation',
@@ -372,7 +385,9 @@ async function readPrevious(id) {
 
 async function main() {
   await mkdir(OUT_DIR, { recursive: true });
-  const names = (await readdir(DEFAULT_SRC)).filter((n) => n.endsWith('.md')).sort();
+  const names = (await readdir(DEFAULT_SRC))
+    .filter((n) => n.endsWith('.md') && !n.startsWith('_') && !n.startsWith('.'))
+    .sort();
   const lessons = [];
   const areas = [];
 
@@ -425,10 +440,11 @@ async function main() {
       area: l.area,
       area_title: l.area_title,
       area_order: l.area_order,
-    task: l.task,
-    ...(l.display_code ? { display_code: l.display_code } : {}),
-    pts_task: l.pts_task,
-    title: l.title
+      task: l.task,
+      ...(l.display_code ? { display_code: l.display_code } : {}),
+      ...(l.instructor_only ? { instructor_only: true } : {}),
+      pts_task: l.pts_task,
+      title: l.title
     })),
     count: lessons.length
   };
@@ -453,8 +469,8 @@ async function main() {
   );
 
   console.log(`Wrote ${lessons.length} lessons + index to ${OUT_DIR}`);
-  if (lessons.length !== 46) {
-    console.warn(`Expected 46 lessons, got ${lessons.length}`);
+  if (lessons.length !== 61) {
+    console.warn(`Expected 61 lessons, got ${lessons.length}`);
     process.exitCode = 1;
   }
 }

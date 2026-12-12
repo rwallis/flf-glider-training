@@ -1,0 +1,121 @@
+{
+  "id": "vii-aeromedical-factors",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "AM",
+  "display_code": "AM",
+  "pts_task": "Area VII ground lesson",
+  "title": "Aeromedical Factors",
+  "instructor_affirmation": "I fly only when I am fit—I use IMSAFE, I know the signs of hypoxia, hyperventilation, dehydration, fatigue, and spatial disorientation, and I do not fly under medications that impair me.",
+  "student_objective": "Recognize aeromedical factors that affect glider pilots—hypoxia, hyperventilation, spatial disorientation, dehydration, fatigue, and medications—and apply IMSAFE self-assessment using PHAK aeromedical guidance, with emphasis on physiology and fitness to fly.",
+  "setup_and_safety": "- Keep discussion general; do not diagnose student medical conditions in class.\n- Emphasize grounding yourself is a professional decision, not a failure.\n- Stress that “no medical certificate required” for many glider privileges still means §61.53 fitness applies.",
+  "teaching_sequence": "1. **Explain:** IMSAFE items with soaring-specific examples (heat, long retrieves, early launches).\n2. **Explain:** Hypoxia signs, hyperventilation contrast, and oxygen rules at altitude.\n3. **Explain:** Spatial disorientation risks in cloud/haze; dehydration and fatigue on long soaring days; medication caution.\n4. **Student does:** Student applies IMSAFE to scenarios and states cancel/delay/fly with mitigations.\n5. **Teach back:** Student teaches IMSAFE to a peer and names two hypoxia symptoms.",
+  "common_errors": [
+    {
+      "cue": "Believes no medical certificate means fitness rules do not apply",
+      "cause": "Exception misread",
+      "correction": "Cite §61.53: do not fly with a known impairing condition or medication"
+    },
+    {
+      "cue": "Attributes all dizziness at altitude to hyperventilation",
+      "cause": "Single explanation habit",
+      "correction": "Consider hypoxia first at altitude; use oxygen as required and slow breathing if hyperventilating"
+    },
+    {
+      "cue": "Skips water on a hot dual day",
+      "cause": "“Short flight” optimism",
+      "correction": "Preload fluids; plan water for long flights and retrieves"
+    },
+    {
+      "cue": "Flies after poor sleep because the schedule is set",
+      "cause": "Social pressure",
+      "correction": "Cancel or reschedule; fatigue is an IMSAFE fail"
+    },
+    {
+      "cue": "Takes a sedating cold medicine “just this once”",
+      "cause": "Underestimates impairment",
+      "correction": "Ground until clear of impairing medication; check with an AME or pharmacist guidance for pilots"
+    },
+    {
+      "cue": "Enters haze or cloud without a spatial-D plan",
+      "cause": "See-and-avoid overconfidence",
+      "correction": "Stay VMC; brief turn-around limits before wave or overcast days"
+    },
+    {
+      "cue": "Ignores stress or emotion on the IMSAFE check",
+      "cause": "Focus only on illness",
+      "correction": "Include stress and emotion as equal go/no-go items"
+    },
+    {
+      "cue": "Waits for severe hypoxia symptoms before acting",
+      "cause": "Insidious onset unknown",
+      "correction": "Brief early symptoms and oxygen use before high flights"
+    }
+  ],
+  "teaching_aid": "IMSAFE card; PHAK aeromedical figures; altitude/oxygen scenario; medication scenario cards.",
+  "understanding_check": "“You slept four hours, took a nighttime cold medicine, and feel fine on a hot morning—walk IMSAFE and say whether you launch a dual training flight, and why.”",
+  "references": [
+    "PHAK (FAA-H-8083-25) Aeromedical Factors",
+    "14 CFR §61.53 Prohibition on operations during medical deficiency; §91.17 Alcohol or drugs; oxygen rules in part 91 as applicable",
+    "AIM aeromedical / fitness guidance as applicable",
+    "GFH human-factors notes related to soaring operations",
+    "FAA-S-8081-22A / ACS Preflight Preparation — aeromedical factors"
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I fly only when I am fit—I use IMSAFE, I know the signs of hypoxia, hyperventilation, dehydration, fatigue, and spatial disorientation, and I do not fly under medications that impair me.",
+  "objective": "Recognize aeromedical factors that affect glider pilots—hypoxia, hyperventilation, spatial disorientation, dehydration, fatigue, and medications—and apply IMSAFE self-assessment using PHAK aeromedical guidance, with emphasis on physiology and fitness to fly.\n\n**IMSAFE checklist**\n- **I**llness — symptoms that reduce performance or judgment.\n- **M**edication — prescription or over-the-counter drugs that sedate, distort perception, or are not approved for flight.\n- **S**tress — acute or chronic stress that narrows attention.\n- **A**lcohol — 14 CFR §91.17 rules; hangover still impairs.\n- **F**atigue — sleep loss and circadian lows; soaring days are long and physically demanding.\n- **E**motion / **E**ating — strong emotion and inadequate food or hydration.\n\n**Physiology topics (PHAK)**\n- **Hypoxia:** insufficient oxygen; insidious at altitude. Know the four types in broad terms (hypoxic, hypemic, stagnant, histotoxic) and the need for supplemental oxygen for prolonged flight at higher altitudes under part 91. Wave flights and high tows raise the risk.\n- **Hyperventilation:** excess breathing often from stress or hypoxia symptoms; dizziness, tingling, visual changes. Slow the breathing rate; do not confuse it with hypoxia and ignore oxygen needs at altitude.\n- **Spatial disorientation:** vestibular and visual illusions—the leans, Coriolis, somatogravic—especially in cloud, haze, or wave rotor. Glider rule: stay visual; if orientation is lost, trust instruments if trained and equipped, and prioritize exiting IMC.\n- **Dehydration:** cockpit heat, dry air at altitude, and long flights. Thirst lags; plan water before and during flight.\n- **Fatigue:** physical (assembly, wing running, heat) and mental (decision load). End-of-day pattern flights are high-risk for poor judgment.\n- **Medications and fitness:** §61.53—do not act as crewmember with a known medical condition or medication that makes safe operation doubtful. Glider medical-certificate exceptions do not remove the duty to be fit.\n\n**Focus:** This lesson is about the pilot’s body and judgment, not aircraft documents. Link fitness calls to go/no-go before launch.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Aeromedical Factors."
+    },
+    {
+      "item": "Explain IMSAFE with glider-day examples",
+      "minutes": 7
+    },
+    {
+      "item": "Explain hypoxia, hyperventilation, and oxygen awareness for high flight",
+      "minutes": 8
+    },
+    {
+      "item": "Explain spatial disorientation, dehydration, fatigue, and medications",
+      "minutes": 8
+    },
+    {
+      "item": "Student runs IMSAFE on two scenarios and gives go/no-go",
+      "minutes": 5
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 0,
+      "detail": "Not applicable — ground/knowledge lesson; apply IMSAFE before every subsequent flight."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Review any fitness issues the student self-identified and set personal limits."
+    }
+  ],
+  "schedule_total_minutes": 43,
+  "planned_flight_minutes": 0,
+  "equipment_setup_safety": "**Equipment:**\n- PHAK aeromedical chapter excerpts; IMSAFE card\n- Oxygen-system briefing sheet if the club flies wave or high altitude\n- Sample medication / illness scenario cards (no real medical records)\n\n**Setup and safety:**\n- Keep discussion general; do not diagnose student medical conditions in class.\n- Emphasize grounding yourself is a professional decision, not a failure.\n- Stress that “no medical certificate required” for many glider privileges still means §61.53 fitness applies.",
+  "instructor_actions": "1. **Explain:** IMSAFE items with soaring-specific examples (heat, long retrieves, early launches).\n2. **Explain:** Hypoxia signs, hyperventilation contrast, and oxygen rules at altitude.\n3. **Explain:** Spatial disorientation risks in cloud/haze; dehydration and fatigue on long soaring days; medication caution.\n4. **Student does:** Student applies IMSAFE to scenarios and states cancel/delay/fly with mitigations.\n5. **Teach back:** Student teaches IMSAFE to a peer and names two hypoxia symptoms.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Recite IMSAFE and give a glider example for each letter.\n- Describe hypoxia and hyperventilation and how you would respond to each.\n- Explain why dehydration and fatigue matter on a summer soaring day.\n- State the medication/fitness duty under §61.53 even when no medical certificate is required.\n- Teach IMSAFE back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "- IMSAFE recited and applied to at least two scenarios with a clear go/no-go.\n- Hypoxia and hyperventilation distinguished; altitude/oxygen awareness stated.\n- Spatial disorientation, dehydration, fatigue, and medication risks explained in operational terms.\n- Student affirms the §61.53 fitness duty for glider flight.\n- Student can name personal red flags that would cancel a training flight.",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+}

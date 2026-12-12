@@ -1,0 +1,120 @@
+{
+  "id": "vii-trim-lift-drag-devices",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "TD",
+  "display_code": "TD",
+  "pts_task": "Area VII ground lesson",
+  "title": "Trim, Lift & Drag Devices",
+  "instructor_affirmation": "I set trim so the glider holds the speed I choose, and I use spoilers or dive brakes for path control—knowing the 2-33 has spoilers, not flaps.",
+  "student_objective": "Explain trim systems and lift/drag devices used on gliders—trim tabs or spring/bungee trim, spoilers/dive brakes, flaps if equipped, and speed brakes—and apply 2-33-specific facts (spoilers/dive brakes, no flaps) without covering parking or securing procedures.",
+  "setup_and_safety": "- Clear the area before moving spoilers through full travel.\n- Do not demonstrate wheel-brake engagement in a way that damages the tire or startles bystanders; explain the end-of-travel relationship.\n- Keep Ground Handling parking procedures out of this block.",
+  "teaching_sequence": "1. **Explain:** Why trim exists; tab versus spring/bungee/ratchet systems; this ship’s takeoff trim.\n2. **Explain:** Spoilers/dive brakes for path; pitch for speed; wheel brake at end of travel on this trainer.\n3. **Explain:** Flaps on equipped sailplanes versus **2-33 has no flaps**.\n4. **Student does:** Student sets takeoff trim, opens and closes dive brakes, and narrates expected flight effects.\n5. **Teach back:** Student teaches path-versus-speed and the no-flaps 2-33 fact.",
+  "common_errors": [
+    {
+      "cue": "Uses dive brakes to chase airspeed",
+      "cause": "Airplane throttle habit",
+      "correction": "Pitch for speed; spoilers for path; retrim"
+    },
+    {
+      "cue": "Briefs flap settings for the 2-33",
+      "cause": "Generic sailplane checklist",
+      "correction": "Stop; the 2-33 has spoilers, not flaps"
+    },
+    {
+      "cue": "Leaves trim at the last cruise setting for takeoff",
+      "cause": "Habit",
+      "correction": "Set takeoff trim per GFM every launch"
+    },
+    {
+      "cue": "Pulls dive brakes to the stop on short final unintentionally",
+      "cause": "Unaware of wheel-brake travel",
+      "correction": "Feel the end of spoiler range; apply wheel brake only when needed on the ground roll"
+    },
+    {
+      "cue": "Never retrims after opening spoilers",
+      "cause": "Trim forgotten",
+      "correction": "Change configuration, set attitude/speed, then trim"
+    },
+    {
+      "cue": "Calls all devices “flaps”",
+      "cause": "Vocabulary blur",
+      "correction": "Name spoilers/dive brakes, speed brakes, and flaps distinctly"
+    },
+    {
+      "cue": "Wants to discuss parking with spoilers open in this block",
+      "cause": "Lessons bleeding together",
+      "correction": "Redirect parking to Ground Handling; stay on in-flight device purpose here"
+    },
+    {
+      "cue": "Assumes every glider has the same trim type",
+      "cause": "Serial differences ignored",
+      "correction": "Check this ship’s GFM for bungee versus ratchet trim"
+    }
+  ],
+  "teaching_aid": "2-33 cockpit trim and dive-brake handle; GFM trim note; photo of a flapped sailplane for contrast.",
+  "understanding_check": "“You are high on final at the correct airspeed in the 2-33—what do you move to steepen the path, do you have flaps available, and what happens if you pull the dive-brake handle all the way aft?”",
+  "references": [
+    "GFH (FAA-H-8083-13B) Ch. 2 — spoilers/dive brakes, flaps, trim",
+    "PHAK high-lift / drag device concepts as applicable",
+    "Schweizer 2-33 GFM — dive brakes, trim by serial number; FLF 2-33 supplement",
+    "FAA-S-8081-22A / related systems and fundamentals knowledge"
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I set trim so the glider holds the speed I choose, and I use spoilers or dive brakes for path control—knowing the 2-33 has spoilers, not flaps.",
+  "objective": "Explain trim systems and lift/drag devices used on gliders—trim tabs or spring/bungee trim, spoilers/dive brakes, flaps if equipped, and speed brakes—and apply 2-33-specific facts (spoilers/dive brakes, no flaps) without covering parking or securing procedures.\n\n**Trim**\n- **Purpose:** relieve continuous stick pressure at a chosen airspeed/attitude so the pilot can look outside and scan.\n- **Trim tabs:** small tabs on the elevator (or other surfaces) that hold an aerodynamic trim force when set.\n- **Spring / bungee / ratchet trim:** common on trainers; a spring or bungee biases the stick, or a ratchet locks a trim position. Set takeoff trim as the GFM specifies, then retrim in flight after speed or configuration changes.\n- **2-33:** trim type varies by serial (bungee on earlier ships—typically full forward before takeoff; ratchet-lock on later 2-33A—often set to the neutral arrow). **Verify in this ship’s GFM.**\n\n**Spoilers / dive brakes / speed brakes**\n- **Spoilers / dive brakes:** devices that disrupt lift and add drag, steepening the glide path without a large airspeed increase when used correctly. Primary approach path control on most training gliders.\n- Pitch still controls airspeed; spoilers control descent path. Retrim after large spoiler changes.\n- On many trainers including the 2-33, full travel of the dive-brake handle also applies the **wheel brake**—use only the spoiler range needed in the air, and understand when the wheel brake engages.\n- **Speed brakes:** term often used interchangeably with dive brakes/spoilers in sailplanes; some designs use fuselage speed brakes. Teach the device on the aircraft you fly.\n\n**Flaps**\n- Flaps increase camber (and sometimes area), increasing lift and drag for climb, approach, or landing when the sailplane is so equipped.\n- **The Schweizer 2-33 has spoilers/dive brakes and does not have flaps.** Do not brief flap settings for the 2-33. When flying a flapped sailplane later, use that ship’s GFM flap speeds and markings (Vfe).\n\n**Scope note:** This lesson does not cover how the glider is parked or secured on the ground; those skills belong in Ground Handling.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Trim, Lift & Drag Devices."
+    },
+    {
+      "item": "Explain trim types and takeoff trim for this ship",
+      "minutes": 7
+    },
+    {
+      "item": "Explain spoilers/dive brakes, path versus speed, and wheel-brake relationship",
+      "minutes": 8
+    },
+    {
+      "item": "Contrast flaps (if equipped on other gliders) with the 2-33’s spoiler-only configuration",
+      "minutes": 6
+    },
+    {
+      "item": "Student sets trim and moves dive brakes on the ground while teaching the effects",
+      "minutes": 6
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 0,
+      "detail": "Not applicable — ground/knowledge lesson; practice trim and spoiler path control on the next dual flight."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Review trim and spoiler use against the objective and note any path-versus-speed confusion to fix in flight."
+    }
+  ],
+  "schedule_total_minutes": 42,
+  "planned_flight_minutes": 0,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with trim and dive brakes/spoilers; GFM trim procedure for this serial\n- Photos or model of a flapped sailplane for contrast only\n- ASI/placard card showing that flap speeds do not apply to the 2-33\n\n**Setup and safety:**\n- Clear the area before moving spoilers through full travel.\n- Do not demonstrate wheel-brake engagement in a way that damages the tire or startles bystanders; explain the end-of-travel relationship.\n- Keep Ground Handling parking procedures out of this block.",
+  "instructor_actions": "1. **Explain:** Why trim exists; tab versus spring/bungee/ratchet systems; this ship’s takeoff trim.\n2. **Explain:** Spoilers/dive brakes for path; pitch for speed; wheel brake at end of travel on this trainer.\n3. **Explain:** Flaps on equipped sailplanes versus **2-33 has no flaps**.\n4. **Student does:** Student sets takeoff trim, opens and closes dive brakes, and narrates expected flight effects.\n5. **Teach back:** Student teaches path-versus-speed and the no-flaps 2-33 fact.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Set takeoff trim for this serial as the GFM requires.\n- Open and close the spoilers/dive brakes and state when the wheel brake engages on this glider.\n- Explain why pitch, not spoilers, is the primary airspeed control.\n- State that the 2-33 has spoilers/dive brakes and no flaps.\n- Teach trim and drag-device use back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "- Trim purpose and this ship’s takeoff trim setting stated correctly.\n- Spoilers/dive brakes explained as path/drag devices; pitch retained for airspeed.\n- Wheel-brake relationship at end of dive-brake travel stated for this trainer.\n- Student correctly states that the 2-33 has no flaps.\n- Student keeps parking/securing topics out of this lesson’s answers.",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+}

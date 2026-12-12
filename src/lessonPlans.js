@@ -16,13 +16,57 @@ export async function loadLessonPlanIndex({ force = false } = {}) {
   return indexCache;
 }
 
+export function isInstructorOnlyLesson(lesson) {
+  if (!lesson) return false;
+  if (lesson.instructor_only === true) return true;
+  return String(lesson.area || '').toUpperCase() === 'XIII';
+}
+
+/** Lesson ids that must stay hidden from non-instructors. */
+export function instructorOnlyLessonIdSet(index) {
+  const ids = new Set();
+  for (const lesson of index?.lessons || []) {
+    if (isInstructorOnlyLesson(lesson)) ids.add(lesson.id);
+  }
+  return ids;
+}
+
+/**
+ * Filter a lesson catalog/index payload for the viewer.
+ * Instructors/admins see everything; students never see instructor-only lessons,
+ * including in area lists and counts.
+ */
+export function filterLessonCatalogForViewer(payload, { isInstructor = false } = {}) {
+  if (!payload) return payload;
+  if (isInstructor) {
+    return {
+      ...payload,
+      count: (payload.lessons || []).length
+    };
+  }
+  const lessons = (payload.lessons || []).filter((lesson) => !isInstructorOnlyLesson(lesson));
+  const allowed = new Set(lessons.map((lesson) => lesson.id));
+  const areas = (payload.areas || [])
+    .map((area) => ({
+      ...area,
+      lesson_ids: (area.lesson_ids || []).filter((id) => allowed.has(id))
+    }))
+    .filter((area) => (area.lesson_ids || []).length > 0);
+  return {
+    ...payload,
+    areas,
+    lessons,
+    count: lessons.length
+  };
+}
+
 export async function listLessonPlanSummaries({ force = false } = {}) {
   const index = await loadLessonPlanIndex({ force });
   return {
     title: index.title || 'CFI-G Maneuver Lesson Plans',
     description:
       index.description ||
-      'Maneuver lesson plans for teaching a student — Areas VII–XII.',
+      'Maneuver lesson plans for teaching a student — Areas VII–XII, plus Instructor Lessons.',
     source_pts: index.source_pts,
     source_pts_title: index.source_pts_title,
     source_pts_date: index.source_pts_date,
@@ -49,6 +93,9 @@ export async function getLessonPlan(id, { force = false } = {}) {
     // Lessons still stored in the earlier six-section layout are mapped on read,
     // so content from an older build renders in the current section order.
     const lesson = toRestructuredLesson(parsed);
+    if (parsed.instructor_only === true || lesson.area === 'XIII') {
+      lesson.instructor_only = true;
+    }
     lessonCache.set(key, lesson);
     return lesson;
   } catch (error) {

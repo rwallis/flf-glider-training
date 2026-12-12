@@ -452,6 +452,11 @@
     const next = { ...(route || emptyRoute('home')) };
     const isAdmin = Boolean(access && access.isAdmin);
     const canSeeClasses = Boolean(access && access.canSeeClasses);
+    const instructorOnly = new Set(
+      Array.isArray(access && access.instructorOnlyLessonIds)
+        ? access.instructorOnlyLessonIds
+        : []
+    );
     if (next.view === 'admin' && !isAdmin) {
       const home = emptyRoute('home');
       home.fallback = true;
@@ -465,6 +470,27 @@
       home.fallbackTo = 'home';
       home.denied = 'classes';
       return home;
+    }
+    if (!isAdmin && next.view === 'lessons' && next.lessonId && instructorOnly.has(next.lessonId)) {
+      const lessons = emptyRoute('lessons');
+      lessons.fallback = true;
+      lessons.fallbackTo = 'lessons';
+      lessons.denied = 'instructor_lesson';
+      return lessons;
+    }
+    if (
+      !isAdmin &&
+      next.view === 'study' &&
+      next.track === 'lessons' &&
+      next.lessonQuizId &&
+      instructorOnly.has(next.lessonQuizId)
+    ) {
+      const study = emptyRoute('study');
+      study.track = 'lessons';
+      study.fallback = true;
+      study.fallbackTo = 'study';
+      study.denied = 'instructor_lesson';
+      return study;
     }
     if (next.sort === 'number' && !isAdmin) next.sort = 'schedule';
     if (next.limit > 80 && !isAdmin && ![10, 20, 40, 80].includes(Number(next.limit))) {

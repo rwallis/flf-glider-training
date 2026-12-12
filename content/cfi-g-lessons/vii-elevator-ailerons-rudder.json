@@ -1,0 +1,120 @@
+{
+  "id": "vii-elevator-ailerons-rudder",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "EA",
+  "display_code": "EA",
+  "pts_task": "Area VII ground lesson",
+  "title": "Elevator, Ailerons, & Rudder",
+  "instructor_affirmation": "I use the elevator for pitch, the ailerons for roll, and the rudder for yaw, and I always add rudder with aileron so adverse yaw does not pull me out of coordinated flight.",
+  "student_objective": "Identify the elevator, ailerons, and rudder as the primary flight controls, explain adverse yaw and coordinated flight, and describe how each surface is used in the glider (GFH), with focus on the three surfaces.",
+  "setup_and_safety": "- Move controls only when the area around surfaces is clear.\n- Keep this block focused on primary controls; defer spoiler/trim deep-dives to their lesson.\n- Instructor confirms control sense before any student-led surface demo.",
+  "teaching_sequence": "1. **Explain:** Elevator → pitch/AoA/airspeed; ailerons → roll; rudder → yaw.\n2. **Demonstrate:** Adverse yaw on the model; show correct rudder with aileron.\n3. **Demonstrate (ground):** Student watches each surface while another person moves cockpit controls.\n4. **Student does:** Student narrates a coordinated turn entry using all three controls.\n5. **Teach back:** Student explains why gliders need more rudder with aileron than many airplanes.",
+  "common_errors": [
+    {
+      "cue": "Rolls with aileron only",
+      "cause": "Adverse yaw not felt yet",
+      "correction": "Require matching rudder and watch the yaw string"
+    },
+    {
+      "cue": "Uses rudder as the main turn control",
+      "cause": "Airplane “rudder turn” myth",
+      "correction": "Bank with aileron; rudder coordinates; elevator sets speed"
+    },
+    {
+      "cue": "Looks only at the ASI while discussing elevator",
+      "cause": "Speed fixation",
+      "correction": "Tie elevator to AoA and pitch attitude first, then airspeed result"
+    },
+    {
+      "cue": "Reverses rudder when correcting a slip",
+      "cause": "Yaw-string picture unclear",
+      "correction": "Press the pedal toward the string deflection as taught for this ship"
+    },
+    {
+      "cue": "Mixes spoiler discussion into every answer",
+      "cause": "Systems lessons overlapping",
+      "correction": "Park spoiler questions for the trim/drag-devices lesson"
+    },
+    {
+      "cue": "Expects little adverse yaw because “it’s just a trainer”",
+      "cause": "Underestimates span",
+      "correction": "Emphasize 2-33 / glider span versus typical airplane trainers"
+    },
+    {
+      "cue": "Moves pedals without looking at the rudder surface on the ground demo",
+      "cause": "Incomplete verification",
+      "correction": "Watch the surface until sense is automatic"
+    },
+    {
+      "cue": "Describes coordination as “ball centered” only",
+      "cause": "Airplane instrument habit",
+      "correction": "Prefer yaw string in the glider; relate ball only if installed"
+    }
+  ],
+  "teaching_aid": "Model glider; training-glider surfaces; yaw string; three-axis card.",
+  "understanding_check": "“You move the stick right to roll into a turn and the yaw string flicks left—what caused that, which surface fixes it, and what should the string look like when the roll is coordinated?”",
+  "references": [
+    "GFH (FAA-H-8083-13B) Ch. 2 flight controls; Ch. 3 adverse yaw and axes; Ch. 7 effects of controls",
+    "PHAK principles of flight — primary control effects",
+    "Schweizer 2-33 GFM control descriptions; FLF 2-33 supplement as applicable",
+    "FAA-S-8081-22A / related fundamentals knowledge"
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I use the elevator for pitch, the ailerons for roll, and the rudder for yaw, and I always add rudder with aileron so adverse yaw does not pull me out of coordinated flight.",
+  "objective": "Identify the elevator, ailerons, and rudder as the primary flight controls, explain adverse yaw and coordinated flight, and describe how each surface is used in the glider (GFH), with focus on the three surfaces.\n\n**Primary flight controls (GFH)**\n- **Elevator:** stick fore and aft changes horizontal-stabilizer/elevator deflection, changing pitching moment and angle of attack. Pitch primarily controls airspeed in a glider.\n- **Ailerons:** stick left and right differentially deflects ailerons to produce roll about the longitudinal axis. Long-wing gliders have strong aileron drag effects.\n- **Rudder:** pedals deflect the rudder to yaw about the vertical axis; used for coordination, slips, and crosswind corrections as trained.\n\n**Adverse yaw and coordination**\n- When aileron is applied, the downgoing aileron creates more drag than the upgoing aileron, yawing the nose toward the rising wing—**adverse yaw**.\n- Gliders, with long spans, show more adverse yaw than typical trainers; rudder must accompany aileron into and out of turns.\n- **Coordinated flight:** fuselage aligned with the relative wind; yaw string centered (or ball centered if used). Slip: yaw string toward the inside/low wing side as taught; skid: toward the outside—coach with the ship’s yaw string.\n- Use rudder as needed to keep the string centered while rolling; do not “step on the ball” from airplane habit without confirming the yaw-string picture.\n\n**Focus boundary**\n- This lesson concentrates on the three primary surfaces and coordination.\n- Trim, spoilers/dive brakes, and flaps belong in Trim, Lift & Drag Devices and in Introduction to Flight Controls for integrated practice.\n\n**2-33 note:** Confirm control sense on the ground during preflight: stick aft raises the elevator trailing edge (nose-up pitching moment when airflow is present), stick left lowers the left aileron and raises the right, and left pedal moves the rudder left. Verify free, correct movement with a positive control check when assembly or control work is involved.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Elevator, Ailerons, & Rudder."
+    },
+    {
+      "item": "Explain each primary surface and its axis",
+      "minutes": 7
+    },
+    {
+      "item": "Demonstrate adverse yaw with a model and yaw-string coordination picture",
+      "minutes": 8
+    },
+    {
+      "item": "Student predicts surface motion for stick and pedal inputs at the glider",
+      "minutes": 6
+    },
+    {
+      "item": "Student teaches coordinated roll-in and roll-out",
+      "minutes": 5
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 0,
+      "detail": "Not applicable — ground/knowledge lesson; practice coordinated use of the three controls on the next dual flight."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Review coordination cues and any adverse-yaw habits to correct in flight."
+    }
+  ],
+  "schedule_total_minutes": 41,
+  "planned_flight_minutes": 0,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with visible elevator, ailerons, and rudder; yaw string\n- Model glider with movable primary surfaces\n- GFH flight-controls figures\n\n**Setup and safety:**\n- Move controls only when the area around surfaces is clear.\n- Keep this block focused on primary controls; defer spoiler/trim deep-dives to their lesson.\n- Instructor confirms control sense before any student-led surface demo.",
+  "instructor_actions": "1. **Explain:** Elevator → pitch/AoA/airspeed; ailerons → roll; rudder → yaw.\n2. **Demonstrate:** Adverse yaw on the model; show correct rudder with aileron.\n3. **Demonstrate (ground):** Student watches each surface while another person moves cockpit controls.\n4. **Student does:** Student narrates a coordinated turn entry using all three controls.\n5. **Teach back:** Student explains why gliders need more rudder with aileron than many airplanes.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Point to elevator, ailerons, and rudder on the glider and name the axis each controls.\n- Explain adverse yaw and why span increases it.\n- Describe a centered yaw string versus slip and skid.\n- Predict surface movements for named stick and pedal inputs, then verify.\n- Teach coordinated roll-in/roll-out back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "- Three primary surfaces identified with correct axes and cockpit controls.\n- Adverse yaw explained; rudder-with-aileron coordination stated.\n- Yaw-string picture for coordinated, slip, and skid described correctly.\n- Student keeps trim/spoiler topics from displacing primary-control mastery in this block.\n- Student can teach a coordinated turn entry on the model.",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+}

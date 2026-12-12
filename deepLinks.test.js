@@ -146,6 +146,42 @@ test('role limits send admin and class links home', () => {
     canSeeClasses: false
   });
   assert.equal(sort.sort, 'schedule');
+
+  const instructorLesson = links.authorizeRoute(
+    links.parseAppLocation('/lessons/xiii-teaching-methods'),
+    {
+      isAdmin: false,
+      canSeeClasses: false,
+      instructorOnlyLessonIds: ['xiii-teaching-methods']
+    }
+  );
+  assert.equal(instructorLesson.view, 'lessons');
+  assert.equal(instructorLesson.lessonId, '');
+  assert.equal(instructorLesson.denied, 'instructor_lesson');
+
+  const instructorQuiz = links.authorizeRoute(
+    links.parseAppLocation('/lessons/xiii-teaching-methods/quiz'),
+    {
+      isAdmin: false,
+      canSeeClasses: false,
+      instructorOnlyLessonIds: ['xiii-teaching-methods']
+    }
+  );
+  assert.equal(instructorQuiz.view, 'study');
+  assert.equal(instructorQuiz.track, 'lessons');
+  assert.equal(instructorQuiz.lessonQuizId, '');
+  assert.equal(instructorQuiz.denied, 'instructor_lesson');
+
+  const instructorOk = links.authorizeRoute(
+    links.parseAppLocation('/lessons/xiii-teaching-methods'),
+    {
+      isAdmin: true,
+      canSeeClasses: true,
+      instructorOnlyLessonIds: ['xiii-teaching-methods']
+    }
+  );
+  assert.equal(instructorOk.view, 'lessons');
+  assert.equal(instructorOk.lessonId, 'xiii-teaching-methods');
 });
 
 test('aircraft detail and class detail paths round-trip', () => {

@@ -1,0 +1,121 @@
+{
+  "id": "vii-national-airspace-system",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "NS",
+  "display_code": "NS",
+  "pts_task": "Area VII ground lesson",
+  "title": "National Airspace System",
+  "instructor_affirmation": "I know which airspace I am about to enter, I brief the weather minima and any special use or TFR restrictions, and I stay clear of airspace I am not authorized to use.",
+  "student_objective": "Identify Classes A through G airspace, special-use airspace, and TFRs relevant to glider operations, and state the VFR weather minima that apply, using AIM and PHAK references.",
+  "setup_and_safety": "- Use a current chart; outdated airspace depictions are unsafe teaching tools.\n- Stress that entering Class B/C/D without the required communication or clearance is a violation and a collision risk.\n- Treat active TFRs and hot restricted areas as hard no-go boundaries for training flights.",
+  "teaching_sequence": "1. **Explain:** Each class with entry requirements and typical glider exposure.\n2. **Demonstrate:** Trace local Class D/E/G boundaries and any nearby Class B/C or SUA on the sectional.\n3. **Explain:** TFR/NOTAM briefing habit; special-use status checks.\n4. **Student does:** Student states weather minima and entry rules for a sample route that clips two airspace classes.\n5. **Teach back:** Student teaches Class E versus G near the home field and the applicable visibility/cloud clearances.",
+  "common_errors": [
+    {
+      "cue": "Treats all airspace outside the pattern as “uncontrolled”",
+      "cause": "Class E floors not read",
+      "correction": "Point to the vignette and boxed altitudes on the sectional"
+    },
+    {
+      "cue": "Plans to enter Class D without radio contact",
+      "cause": "Radio optional habit from remote fields",
+      "correction": "Establish two-way communication before entering Class D"
+    },
+    {
+      "cue": "Ignores TFRs on a “local only” day",
+      "cause": "Assumes TFRs are for cross-country",
+      "correction": "Check NOTAMs/TFRs before every launch"
+    },
+    {
+      "cue": "Quotes airplane Class G night minima for a day training flight",
+      "cause": "Table memorized without context",
+      "correction": "Read the correct row of §91.155 for day, altitude, and class"
+    },
+    {
+      "cue": "Flies toward a restricted area without checking hot/cold status",
+      "cause": "Chart outline treated as always open or always closed",
+      "correction": "Get current SUA status before approaching the boundary"
+    },
+    {
+      "cue": "Confuses MOA entry rules with Restricted Area rules",
+      "cause": "Special-use types blurred",
+      "correction": "Review AIM special-use definitions; MOAs do not prohibit VFR but demand caution and status awareness"
+    },
+    {
+      "cue": "Uses an expired sectional",
+      "cause": "Club chart not replaced",
+      "correction": "Replace the chart; airspace and frequencies change"
+    },
+    {
+      "cue": "Applies Class B clear-of-clouds rule in Class E",
+      "cause": "Minima mixed across classes",
+      "correction": "Recite minima by class from the §91.155 table"
+    }
+  ],
+  "teaching_aid": "Current sectional for the home field; §91.155 table; sample TFR; AIM airspace graphics.",
+  "understanding_check": "“Thermals take you from Class G into Class E at 1,200 feet AGL with a 2-mile visibility and a broken layer nearby—are you legal for VFR, and what else must you check before climbing toward the nearby Class D?”",
+  "references": [
+    "AIM Chapter 3 — Airspace; Chapter 5 — Air Traffic Procedures (as applicable)",
+    "PHAK airspace chapter",
+    "14 CFR §91.126–§91.135 airspace operating rules; §91.155 Basic VFR weather minima",
+    "Sectional Chart / TAC legend; NOTAMs and TFR sources",
+    "FAA-S-8081-22A / ACS Preflight Preparation — national airspace system"
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I know which airspace I am about to enter, I brief the weather minima and any special use or TFR restrictions, and I stay clear of airspace I am not authorized to use.",
+  "objective": "Identify Classes A through G airspace, special-use airspace, and TFRs relevant to glider operations, and state the VFR weather minima that apply, using AIM and PHAK references.\n\n**Airspace classes (AIM / PHAK)**\n- **Class A:** generally 18,000 feet MSL to FL600; IFR only. Glider pilots rarely enter Class A; oxygen and ATC clearance requirements apply if planned.\n- **Class B:** surface to a depicted ceiling around major terminals; ATC clearance required before entry. Chart the shelves; glider traffic near Class B needs careful planning and radio.\n- **Class C:** towered airports with radar approach; two-way radio and Mode C (when required) before entry; establish communication before entering.\n- **Class D:** surface area around towered airports; two-way radio communication required before entry.\n- **Class E:** controlled airspace that is not A–D; often begins at 700 or 1,200 feet AGL, or at the surface at some airports. Most soaring occurs in Class E and G.\n- **Class G:** uncontrolled airspace. Still subject to VFR weather minima and see-and-avoid.\n\n**Special use and temporary**\n- **Prohibited, Restricted, Warning, MOA, Alert, and Controlled Firing Areas:** know chart symbology and whether entry is allowed, and how to get status (NOTAMs, Flight Service, SUA websites).\n- **TFRs:** temporary flight restrictions from NOTAMs—sporting events, VIP movement, disaster areas, and other temporary limits. Brief TFRs before every flight, including local soaring.\n- **National security and other special notices:** follow current NOTAMs and Chart Supplement notes for the area.\n\n**VFR weather minima (14 CFR §91.155) — teach the glider-applicable figures**\n- Below 10,000 feet MSL in Class C, D, and E: 3 statute miles visibility; 500 feet below, 1,000 feet above, and 2,000 feet horizontal from clouds.\n- Class G below 1,200 feet AGL (day, below 10,000 feet MSL): 1 statute mile visibility and clear of clouds (night and higher altitudes have tighter minima—teach the table).\n- Class B: 3 statute miles and clear of clouds.\n- Class A is IFR; VFR weather minima do not authorize VFR flight there.\n- Emphasize that club or soaring minima may be more restrictive than the FARs; fly the more restrictive rule.\n\n**Charts:** sectional and terminal charts show airspace boundaries, floors/ceilings, and special-use outlines. Teach reading the magenta/blue vignettes and boxed altitudes that affect a local soaring area.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for National Airspace System."
+    },
+    {
+      "item": "Explain Classes A–G with local chart examples",
+      "minutes": 10
+    },
+    {
+      "item": "Explain special-use airspace and how to check TFR/NOTAM status",
+      "minutes": 7
+    },
+    {
+      "item": "Review §91.155 VFR weather minima applicable to typical glider altitudes",
+      "minutes": 7
+    },
+    {
+      "item": "Student briefs a local dual flight’s airspace and minima",
+      "minutes": 6
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 0,
+      "detail": "Not applicable — ground/knowledge lesson; apply the airspace brief before the next flight."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Compare the briefed airspace with what was observed and note any TFR habit to strengthen."
+    }
+  ],
+  "schedule_total_minutes": 45,
+  "planned_flight_minutes": 0,
+  "equipment_setup_safety": "**Equipment:**\n- Current sectional (and TAC if used) covering the home field\n- AIM airspace chapter excerpts; §91.155 table; sample TFR NOTAM\n- Local SUA / MOA status printout if available\n\n**Setup and safety:**\n- Use a current chart; outdated airspace depictions are unsafe teaching tools.\n- Stress that entering Class B/C/D without the required communication or clearance is a violation and a collision risk.\n- Treat active TFRs and hot restricted areas as hard no-go boundaries for training flights.",
+  "instructor_actions": "1. **Explain:** Each class with entry requirements and typical glider exposure.\n2. **Demonstrate:** Trace local Class D/E/G boundaries and any nearby Class B/C or SUA on the sectional.\n3. **Explain:** TFR/NOTAM briefing habit; special-use status checks.\n4. **Student does:** Student states weather minima and entry rules for a sample route that clips two airspace classes.\n5. **Teach back:** Student teaches Class E versus G near the home field and the applicable visibility/cloud clearances.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Identify the airspace over and around the home field on the sectional.\n- State entry/communication requirements for Classes B, C, and D.\n- State VFR weather minima for the altitudes and classes used in local training.\n- Check for TFRs and special-use status for today’s date in a practice brief.\n- Teach the local airspace picture back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "- Classes A–G identified with basic entry/communication requirements.\n- Special-use airspace types recognized on the chart; TFR briefing habit stated.\n- Applicable §91.155 VFR weather minima stated for typical glider training altitudes and classes.\n- Student can brief airspace and minima for a local dual flight using the sectional.\n- Student applies the more restrictive of FAR or club minima.",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+}
