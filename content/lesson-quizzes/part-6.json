@@ -1,0 +1,743 @@
+{
+  "note": "Lesson quiz questions, part 6: Area VII ground/knowledge lessons (regulations, airspace, navigation, aeromedical, scanning, principles of flight, primary controls, trim/drag devices, and weight & balance).",
+  "lessons": {
+    "vii-regulations-publications": [
+      {
+        "q": "Which two parts of 14 CFR are the primary daily working set for a private glider applicant’s certificate and operating rules?",
+        "choices": [
+          "Parts 61 and 91",
+          "Parts 43 and 67",
+          "Parts 121 and 135"
+        ],
+        "answer": "Parts 61 and 91",
+        "why": "Part 61 covers certification, privileges, logbooks, and related training rules. Part 91 covers general operating and flight rules that apply when flying the glider. Other parts matter in specific cases, but 61 and 91 are the core set for private glider training."
+      },
+      {
+        "q": "How does the AIM differ from 14 CFR for a glider student?",
+        "choices": [
+          "The AIM is recommended procedures and explanations; 14 CFR contains the binding regulations",
+          "The AIM replaces parts 61 and 91 for glider pilots",
+          "The AIM is only for instrument-rated airplane pilots"
+        ],
+        "answer": "The AIM is recommended procedures and explanations; 14 CFR contains the binding regulations",
+        "why": "The Aeronautical Information Manual explains procedures such as airspace use and collision avoidance. It is essential study material, but the enforceable operating and certification rules live in the Code of Federal Regulations."
+      },
+      {
+        "q": "You need glider-specific launch, soaring, and component information. Which handbook should lead that study?",
+        "choices": [
+          "GFH (FAA-H-8083-13B)",
+          "Only the Chart Supplement",
+          "Only an airline operations manual"
+        ],
+        "answer": "GFH (FAA-H-8083-13B)",
+        "why": "The Glider Flying Handbook is the FAA handbook written for glider systems, aerodynamics, launches, and soaring. The PHAK covers shared aeronautical knowledge, while the GFH carries the glider-specific depth."
+      },
+      {
+        "q": "Before relying on a club copy of the PHAK or AIM, what should you verify?",
+        "choices": [
+          "The revision date or edition against the current FAA publication",
+          "That the cover is the same color as last year’s copy",
+          "That a quiz app paraphrases the same paragraphs"
+        ],
+        "answer": "The revision date or edition against the current FAA publication",
+        "why": "Handbooks and the AIM are updated. Studying an outdated club copy can teach superseded procedures. Checking the revision on FAA.gov (or the dated title page against the current issue) keeps the source trustworthy."
+      },
+      {
+        "q": "Where should you look up the official text of a cited Federal Aviation Regulation?",
+        "choices": [
+          "The electronic Code of Federal Regulations (eCFR) or the current text on FAA.gov",
+          "Any social-media summary that quotes part of the rule",
+          "Only the club SOP binder"
+        ],
+        "answer": "The electronic Code of Federal Regulations (eCFR) or the current text on FAA.gov",
+        "why": "Official electronic sources stay current as amendments publish. Paraphrases and local SOPs can help teaching, but they are not a substitute for the regulation’s actual wording."
+      },
+      {
+        "q": "What is the ACS/PTS used for in glider training?",
+        "choices": [
+          "It defines what the examiner expects on the knowledge and practical tests for the certificate sought",
+          "It replaces the Glider Flight Manual for weight and balance",
+          "It is only a suggested reading list with no test connection"
+        ],
+        "answer": "It defines what the examiner expects on the knowledge and practical tests for the certificate sought",
+        "why": "The Airman Certification Standards or Practical Test Standards list the knowledge and skill elements evaluated. Students and instructors use the current glider standard that matches the certificate sought."
+      },
+      {
+        "q": "A question asks about private pilot privileges and limitations for a glider rating. Which source type answers it?",
+        "choices": [
+          "14 CFR part 61",
+          "Only the AIM weather chapter",
+          "Only the glider’s ASI color markings"
+        ],
+        "answer": "14 CFR part 61",
+        "why": "Privileges, limitations, and certification rules for pilots are in part 61. Weather procedures and airspeed markings answer different questions."
+      },
+      {
+        "q": "Why is a study-guide paraphrase a weak primary source for regulations?",
+        "choices": [
+          "It may omit wording or lag behind amendments, so the primary FAR or handbook text should be confirmed",
+          "Study guides are illegal to own",
+          "Examiners never ask about regulations"
+        ],
+        "answer": "It may omit wording or lag behind amendments, so the primary FAR or handbook text should be confirmed",
+        "why": "Condensed guides help memory but can miss conditions or become outdated. Confirming the primary text prevents learning a rule that is incomplete or no longer current."
+      }
+    ],
+    "vii-national-airspace-system": [
+      {
+        "q": "Which statement best describes Class G airspace for a glider pilot?",
+        "choices": [
+          "Uncontrolled airspace that still requires compliance with VFR weather minima and see-and-avoid",
+          "Airspace that requires an IFR clearance at all altitudes",
+          "Airspace where right-of-way and weather minima never apply"
+        ],
+        "answer": "Uncontrolled airspace that still requires compliance with VFR weather minima and see-and-avoid",
+        "why": "Class G has no ATC control service in the usual sense, but pilots remain responsible for weather minima, right-of-way, and collision avoidance. Much local soaring begins in Class G under a Class E floor."
+      },
+      {
+        "q": "What is required before entering Class D airspace?",
+        "choices": [
+          "Two-way radio communication with the tower must be established",
+          "Only a Mode C transponder, with no radio required",
+          "Nothing, because gliders are exempt from Class D rules"
+        ],
+        "answer": "Two-way radio communication with the tower must be established",
+        "why": "Class D surface areas require two-way radio communication before entry. Glider category does not create a blanket exemption from that operating rule."
+      },
+      {
+        "q": "Below 10,000 feet MSL in Class E airspace, what are the basic VFR visibility and cloud-clearance minima?",
+        "choices": [
+          "3 statute miles visibility; 500 feet below, 1,000 feet above, and 2,000 feet horizontal from clouds",
+          "1 statute mile visibility and clear of clouds at all Class E altitudes",
+          "5 statute miles visibility and 2,000 feet from clouds in all directions only"
+        ],
+        "answer": "3 statute miles visibility; 500 feet below, 1,000 feet above, and 2,000 feet horizontal from clouds",
+        "why": "Section 91.155 sets those Class C/D/E figures below 10,000 feet MSL. Class G and altitudes at or above 10,000 feet MSL use different rows of the same table."
+      },
+      {
+        "q": "Why must TFRs be checked even for a local soaring flight?",
+        "choices": [
+          "Temporary flight restrictions can appear over familiar practice areas for events, VIP movement, or disasters",
+          "TFRs apply only to cross-country flights beyond 50 nautical miles",
+          "TFRs replace the need to read airspace on the sectional"
+        ],
+        "answer": "Temporary flight restrictions can appear over familiar practice areas for events, VIP movement, or disasters",
+        "why": "NOTAMed TFRs can appear with little geographic warning relative to a pilot’s usual local box. Checking them before every launch prevents an inadvertent violation near home."
+      },
+      {
+        "q": "How should a Restricted Area be treated on a training day?",
+        "choices": [
+          "Get current hot/cold status and stay out when active unless clearance or authorization allows entry",
+          "Enter freely if the chart outline is dashed",
+          "Ignore it if the flight remains below 3,000 feet AGL"
+        ],
+        "answer": "Get current hot/cold status and stay out when active unless clearance or authorization allows entry",
+        "why": "Restricted Areas can contain hazards to aircraft when active. Status comes from NOTAMs, Flight Service, or SUA information—not from assuming the outline is always cold."
+      },
+      {
+        "q": "Most training soaring near many gliderports occurs in which pair of airspace classes?",
+        "choices": [
+          "Class E and Class G",
+          "Class A and Class B only",
+          "Class C only from the surface upward"
+        ],
+        "answer": "Class E and Class G",
+        "why": "Uncontrolled Class G often underlies a Class E floor at 700 or 1,200 feet AGL. Thermals commonly climb from G into E, so both classes and their minima matter."
+      },
+      {
+        "q": "If club weather minima are more restrictive than §91.155, which do you fly?",
+        "choices": [
+          "The more restrictive club minima",
+          "Only the FAR minima, because club rules are optional when legal",
+          "Neither, because gliders have no weather minima"
+        ],
+        "answer": "The more restrictive club minima",
+        "why": "The FARs set the legal floor. Club or training limits may raise the bar for safety and standardization; operating under the stricter rule keeps the flight both legal and within local policy."
+      },
+      {
+        "q": "Class B VFR cloud clearance is best remembered as which requirement?",
+        "choices": [
+          "3 statute miles visibility and clear of clouds",
+          "1 statute mile visibility and 500 feet from clouds",
+          "5 statute miles visibility with no cloud-clearance rule"
+        ],
+        "answer": "3 statute miles visibility and clear of clouds",
+        "why": "Class B uses 3 miles visibility and clear of clouds, which differs from the 500/1,000/2,000 pattern used in Class C, D, and E below 10,000 feet MSL. Mixing the tables is a common exam error."
+      }
+    ],
+    "vii-navigation-flight-planning": [
+      {
+        "q": "What is the usual sequence from a charted true course to the heading you fly?",
+        "choices": [
+          "Apply variation to get magnetic course, then apply wind correction (and compass deviation as needed) to get heading",
+          "Fly the true course number directly on the magnetic compass",
+          "Use only GPS track and ignore variation"
+        ],
+        "answer": "Apply variation to get magnetic course, then apply wind correction (and compass deviation as needed) to get heading",
+        "why": "True course comes from the chart. Magnetic variation converts it to magnetic course; wind correction yields the heading to fly, with deviation applied when using the magnetic compass."
+      },
+      {
+        "q": "What is pilotage?",
+        "choices": [
+          "Navigating by reference to landmarks",
+          "Navigating only by timed headings with no outside reference",
+          "Following ATC radar vectors without a chart"
+        ],
+        "answer": "Navigating by reference to landmarks",
+        "why": "Pilotage matches charted features to what is seen outside. It is a primary method for local soaring and many glider cross-country legs."
+      },
+      {
+        "q": "How should GPS fit into a glider cross-country plan?",
+        "choices": [
+          "As a powerful backup and situational tool that still requires chart cross-check and a failure plan",
+          "As the only navigation method needed once a go-to is entered",
+          "As optional equipment that should never be briefed"
+        ],
+        "answer": "As a powerful backup and situational tool that still requires chart cross-check and a failure plan",
+        "why": "GPS helps situational awareness but can fail, distract, or use outdated data. Chart pilotage and dead reckoning keep the flight navigable if the unit blanks."
+      },
+      {
+        "q": "For glider cross-country planning, what is the closest analogue to powered-aircraft fuel reserves?",
+        "choices": [
+          "Energy altitude and continuous landing options within glide range for the wind",
+          "A mandatory 45-minute fuel burn calculation in the glider",
+          "Carrying extra water ballast as reserve fuel"
+        ],
+        "answer": "Energy altitude and continuous landing options within glide range for the wind",
+        "why": "A pure glider has no fuel load to burn. Safe XC planning keeps a landable field reachable from present altitude, configuration, and wind—the energy and outs mindset."
+      },
+      {
+        "q": "Why include winds aloft in a navigation brief for a soaring cross-country?",
+        "choices": [
+          "They affect drift, heading to fly, and final-glide distance over the ground",
+          "They matter only for powered airplanes on IFR flight plans",
+          "Surface METAR wind fully replaces winds aloft for cruise planning"
+        ],
+        "answer": "They affect drift, heading to fly, and final-glide distance over the ground",
+        "why": "Cruise and final-glide altitudes often differ from surface wind. Winds aloft change groundspeed, drift between thermals, and whether a field remains reachable."
+      },
+      {
+        "q": "What makes a good pilotage checkpoint?",
+        "choices": [
+          "A prominent, unique landmark that cannot easily be confused with similar features nearby",
+          "Any town name printed in large type, even if several towns look alike",
+          "A feature visible only on the GPS database"
+        ],
+        "answer": "A prominent, unique landmark that cannot easily be confused with similar features nearby",
+        "why": "Ambiguous checkpoints create false confidence. Unique features spaced along the route let the pilot confirm position often by sight."
+      },
+      {
+        "q": "Cloud base drops 1,000 feet after you planned a ridge of thermals under a Class E shelf. What should the plan do?",
+        "choices": [
+          "Reassess airspace floors, soaring height, and landing options before continuing",
+          "Continue unchanged because the true course line is already drawn",
+          "Climb into IMC to keep the original GPS go-to"
+        ],
+        "answer": "Reassess airspace floors, soaring height, and landing options before continuing",
+        "why": "Lower bases shrink usable lift height and may change legality or comfort under shelves and near cloud. Navigation plans for gliders must update with weather, not only with the inked course line."
+      },
+      {
+        "q": "Dead reckoning on a glider leg primarily uses which inputs?",
+        "choices": [
+          "Heading, speed, time, and wind to estimate position and ETA",
+          "Only the names of airports printed along the route",
+          "Only the towplane’s GPS track from the launch"
+        ],
+        "answer": "Heading, speed, time, and wind to estimate position and ETA",
+        "why": "Dead reckoning computes progress from direction, rate, and time, corrected for wind. Combining it with pilotage checkpoints confirms whether the estimate matches the real world."
+      }
+    ],
+    "vii-aeromedical-factors": [
+      {
+        "q": "What does the “M” in IMSAFE remind a glider pilot to check?",
+        "choices": [
+          "Medication that could impair perception, judgment, or alertness",
+          "Magnetic compass deviation only",
+          "Maximum certificated takeoff weight only"
+        ],
+        "answer": "Medication that could impair perception, judgment, or alertness",
+        "why": "IMSAFE’s Medication item covers prescription and over-the-counter drugs that can sedate or distort performance. Fitness to fly includes drugs even when a medical certificate is not required for the glider privilege."
+      },
+      {
+        "q": "A glider pilot without a medical certificate still may not fly when which condition is true?",
+        "choices": [
+          "The pilot knows or has reason to know of a medical condition that would make safe operation doubtful (§61.53)",
+          "The pilot ate breakfast within two hours of launch",
+          "The flight remains inside the traffic pattern"
+        ],
+        "answer": "The pilot knows or has reason to know of a medical condition that would make safe operation doubtful (§61.53)",
+        "why": "Medical-certificate exceptions for many glider privileges do not erase the duty to self-assess fitness. Section 61.53 prohibits acting as a crewmember when a known deficiency makes safe flight doubtful."
+      },
+      {
+        "q": "Why is hypoxia especially dangerous on a high wave flight?",
+        "choices": [
+          "Onset can be insidious, impairing judgment before the pilot recognizes the problem",
+          "It only occurs below 2,000 feet MSL",
+          "It is identical to a middle-ear block and always hurts immediately"
+        ],
+        "answer": "Onset can be insidious, impairing judgment before the pilot recognizes the problem",
+        "why": "Hypoxia can degrade thinking and vision with little pain or drama. Wave and high-altitude soaring raise the need for oxygen planning and early symptom recognition."
+      },
+      {
+        "q": "How does hyperventilation differ in management emphasis from hypoxia at altitude?",
+        "choices": [
+          "Hyperventilation is addressed by slowing the breathing rate, while altitude hypoxia may require oxygen—and the two can be confused",
+          "Hyperventilation is treated by climbing higher without oxygen",
+          "Hypoxia is treated only by breathing faster into a paper bag"
+        ],
+        "answer": "Hyperventilation is addressed by slowing the breathing rate, while altitude hypoxia may require oxygen—and the two can be confused",
+        "why": "Stress can cause hyperventilation with tingling and dizziness that resemble hypoxia. At altitude, consider oxygen needs while also restoring a normal breathing rate when hyperventilation is present."
+      },
+      {
+        "q": "Which IMSAFE failure is common after a long hot day of assembly, instructing, and retrieves?",
+        "choices": [
+          "Fatigue that reduces judgment for a late pattern flight",
+          "Excess magnetic variation",
+          "Overfilling the water ballast tanks on a 2-33"
+        ],
+        "answer": "Fatigue that reduces judgment for a late pattern flight",
+        "why": "Soaring days combine physical work and decision load. Fatigue is an IMSAFE item that should cancel or delay flying even when the weather remains flyable."
+      },
+      {
+        "q": "Why plan water intake before and during long glider flights?",
+        "choices": [
+          "Cockpit heat and dry air at altitude cause dehydration, and thirst often lags behind need",
+          "Water is required ballast for every 2-33 dual flight",
+          "Dehydration only affects pilots who hold medical certificates"
+        ],
+        "answer": "Cockpit heat and dry air at altitude cause dehydration, and thirst often lags behind need",
+        "why": "Dehydration degrades performance before a pilot feels severely thirsty. Hot cockpits and altitude dryness make proactive hydration part of fitness to fly."
+      },
+      {
+        "q": "Spatial disorientation risk rises most when a glider pilot does which of the following?",
+        "choices": [
+          "Continues into haze or cloud where visual references disappear",
+          "Trims for hands-off speed in clear VMC",
+          "Drinks water on a long flight"
+        ],
+        "answer": "Continues into haze or cloud where visual references disappear",
+        "why": "Vestibular illusions become dangerous when outside visual references are lost. Glider discipline is to remain in visual conditions and brief turn-back limits before marginal visibility days."
+      },
+      {
+        "q": "You slept poorly and took a sedating nighttime cold medicine but feel “okay.” What does IMSAFE support?",
+        "choices": [
+          "Cancel or delay the flight until rest and medication effects are cleared",
+          "Launch immediately because subjective “okay” overrides IMSAFE",
+          "Fly solo only, since dual flights ignore medication"
+        ],
+        "answer": "Cancel or delay the flight until rest and medication effects are cleared",
+        "why": "Fatigue and impairing medication are independent IMSAFE failures. Feeling subjectively acceptable is not a reliable clearance for training or passenger flying."
+      }
+    ],
+    "vii-visual-scanning-collision-avoidance": [
+      {
+        "q": "What is the core idea of see-and-avoid?",
+        "choices": [
+          "Keep a deliberate outside visual scan so conflicting traffic is detected and avoided in time",
+          "Rely only on right-of-way rules so other aircraft must miss you",
+          "Replace scanning with tow-launch wing-runner signals"
+        ],
+        "answer": "Keep a deliberate outside visual scan so conflicting traffic is detected and avoided in time",
+        "why": "Midairs often occur in VFR near airports and busy practice areas. Structured outside scanning is the primary defense; rules and radios support it but do not replace it."
+      },
+      {
+        "q": "How does Visual Scanning & Collision Avoidance differ from the Visual Signals lesson?",
+        "choices": [
+          "This lesson covers traffic see-and-avoid and right-of-way; Visual Signals covers tow and launch crew signals",
+          "They are identical lessons with two names",
+          "This lesson only covers light-gun signals from the tower"
+        ],
+        "answer": "This lesson covers traffic see-and-avoid and right-of-way; Visual Signals covers tow and launch crew signals",
+        "why": "Wing-runner and aerotow signals are a separate skill set. Scanning and §91.113 address conflicts with other airborne or pattern traffic."
+      },
+      {
+        "q": "When aircraft of different categories converge, which statement matches §91.113 priority among balloon, glider, and airplane?",
+        "choices": [
+          "Balloon has right-of-way over glider; glider has right-of-way over airplane",
+          "Airplane has right-of-way over glider and balloon",
+          "Glider always yields to airplanes regardless of path"
+        ],
+        "answer": "Balloon has right-of-way over glider; glider has right-of-way over airplane",
+        "why": "Category priority gives less maneuverable aircraft earlier right-of-way: balloon, then glider, then airship, then powered airplanes among the common training mix. Same-category conflicts use other §91.113 rules."
+      },
+      {
+        "q": "When overtaking another aircraft in flight, which side do you pass on under §91.113?",
+        "choices": [
+          "Well clear to the right",
+          "Well clear to the left",
+          "Directly overhead as closely as practical"
+        ],
+        "answer": "Well clear to the right",
+        "why": "The aircraft being overtaken has right-of-way, and the overtaking aircraft alters course to the right, remaining well clear."
+      },
+      {
+        "q": "Why are clearing turns taught before practice maneuvers?",
+        "choices": [
+          "They force a look for traffic above, below, and toward the turn before the maneuver begins",
+          "They replace the need for any scan during the maneuver",
+          "They are only required at night"
+        ],
+        "answer": "They force a look for traffic above, below, and toward the turn before the maneuver begins",
+        "why": "Maneuvering without clearing leaves blind volumes unchecked. A deliberate lookout before rolling reduces midair risk in practice areas."
+      },
+      {
+        "q": "Two aircraft approach to land; one is lower on a longer final and the other is ahead on a closer final. What does §91.113 emphasize?",
+        "choices": [
+          "The lower aircraft has right-of-way but shall not cut in front of or overtake the other",
+          "The higher aircraft always lands first",
+          "Right-of-way on final never applies to gliders"
+        ],
+        "answer": "The lower aircraft has right-of-way but shall not cut in front of or overtake the other",
+        "why": "Landing right-of-way protects the aircraft on final, and among aircraft approaching to land the lower one has priority—but not permission to cut in or pass dangerously."
+      },
+      {
+        "q": "What scanning problem does empty-field myopia describe?",
+        "choices": [
+          "Eyes focusing on a near distance when looking at empty sky, so distant traffic is missed",
+          "Only failing to read the altimeter",
+          "Focusing exclusively on the tow rope during every cruise segment"
+        ],
+        "answer": "Eyes focusing on a near distance when looking at empty sky, so distant traffic is missed",
+        "why": "Without a distant visual target, the eyes may settle at a near focal length. Moving the head and looking through the canopy for real infinity targets improves detection."
+      },
+      {
+        "q": "You have right-of-way under §91.113, but a conflicting airplane does not seem to see you. What remains your duty?",
+        "choices": [
+          "Maneuver as necessary to avoid the collision; right-of-way is not a shield",
+          "Hold heading and altitude to prove the rule",
+          "Close your eyes and rely on the airplane’s TCAS alone"
+        ],
+        "answer": "Maneuver as necessary to avoid the collision; right-of-way is not a shield",
+        "why": "See-and-avoid remains every pilot’s responsibility. Winning a right-of-way argument after a midair is not a successful outcome."
+      }
+    ],
+    "vii-principles-of-flight": [
+      {
+        "q": "In a steady wings-level glide, how is the “thrust” role provided on a pure glider?",
+        "choices": [
+          "By the forward component of weight along the flight path",
+          "By continuous propeller thrust from the towplane after release",
+          "By opening the spoilers"
+        ],
+        "answer": "By the forward component of weight along the flight path",
+        "why": "Without an engine, a portion of weight acts along the glide path and balances drag in a steady glide. Lift and drag together support and resist the weight components."
+      },
+      {
+        "q": "How should Bernoulli’s and Newton’s descriptions of lift be taught together?",
+        "choices": [
+          "As complementary ways to describe the same airflow and force production",
+          "As mutually exclusive theories where only one can be true",
+          "As unrelated to glider wings"
+        ],
+        "answer": "As complementary ways to describe the same airflow and force production",
+        "why": "Pressure differences associated with faster upper-surface flow and the downward deflection of air (downwash) are two useful views of lift. Operational teaching uses both without turning it into a theory fight."
+      },
+      {
+        "q": "What is angle of attack?",
+        "choices": [
+          "The angle between the wing chord line and the relative wind",
+          "The angle between the nose and the horizon only",
+          "The angle of bank shown on the yaw string"
+        ],
+        "answer": "The angle between the wing chord line and the relative wind",
+        "why": "AoA is aerodynamic, not merely attitude. A glider can have a high AoA in attitudes that do not look “nose high” relative to the horizon."
+      },
+      {
+        "q": "A stall occurs when which condition is met?",
+        "choices": [
+          "Critical angle of attack is exceeded, regardless of attitude or indicated airspeed",
+          "Indicated airspeed reaches a single published number in level flight only",
+          "The tow rope is still attached"
+        ],
+        "answer": "Critical angle of attack is exceeded, regardless of attitude or indicated airspeed",
+        "why": "Stall is an AoA event. Weight, load factor, and CG change the airspeed at which critical AoA is reached, so stalls can occur in turns or other attitudes above the wings-level stall speed."
+      },
+      {
+        "q": "Why does stall speed increase in a steep turn?",
+        "choices": [
+          "Load factor rises, so more lift is required and critical AoA is reached at a higher airspeed",
+          "The rudder stops working in banked flight",
+          "Bernoulli’s principle reverses in a turn"
+        ],
+        "answer": "Load factor rises, so more lift is required and critical AoA is reached at a higher airspeed",
+        "why": "In a level turn, lift must exceed weight by the load factor. The wing reaches critical AoA at a higher indicated airspeed as that required lift increases."
+      },
+      {
+        "q": "What is the first priority in stall recovery conceptually?",
+        "choices": [
+          "Reduce angle of attack",
+          "Open dive brakes fully before lowering the nose",
+          "Add flaps on the 2-33"
+        ],
+        "answer": "Reduce angle of attack",
+        "why": "The stall exists because AoA is too high. Reducing AoA restores attached flow; configuration and coordination follow the trained recovery sequence afterward."
+      },
+      {
+        "q": "How does an aft CG tend to affect longitudinal stability?",
+        "choices": [
+          "It reduces longitudinal stability and can make stall/spin behavior more hazardous",
+          "It always increases stability and prevents stalls",
+          "It has no effect on handling"
+        ],
+        "answer": "It reduces longitudinal stability and can make stall/spin behavior more hazardous",
+        "why": "Aft loading shortens the restoring pitching moment from the tail. Stick forces lighten and departure from controlled flight can be more abrupt—one reason CG limits are hard limits."
+      },
+      {
+        "q": "Lift produced by a wing depends on which set of factors?",
+        "choices": [
+          "Air density, velocity, wing area, and coefficient of lift (AoA and camber)",
+          "Only the color of the wingtip",
+          "Only the pilot’s certificate level"
+        ],
+        "answer": "Air density, velocity, wing area, and coefficient of lift (AoA and camber)",
+        "why": "The lift equation groups density, speed squared, area, and Cl. Pilots change Cl mainly with AoA and configuration, while density altitude and speed change the dynamic pressure available."
+      }
+    ],
+    "vii-elevator-ailerons-rudder": [
+      {
+        "q": "Which primary control primarily changes pitch and angle of attack?",
+        "choices": [
+          "Elevator",
+          "Ailerons",
+          "Rudder"
+        ],
+        "answer": "Elevator",
+        "why": "Fore-and-aft stick moves the elevator, changing pitching moment and AoA. In a glider, that pitch change is the primary airspeed control."
+      },
+      {
+        "q": "What is adverse yaw?",
+        "choices": [
+          "Yaw toward the rising wing caused by greater drag on the downgoing aileron when roll is commanded",
+          "Yaw caused only by a stuck trim tab",
+          "Yaw that appears only after the spoilers are locked closed"
+        ],
+        "answer": "Yaw toward the rising wing caused by greater drag on the downgoing aileron when roll is commanded",
+        "why": "The downgoing aileron makes more lift and more drag, pulling the nose opposite the intended turn. Long-wing gliders show this strongly, so rudder must accompany aileron."
+      },
+      {
+        "q": "How should aileron and rudder be used when rolling into a turn in a training glider?",
+        "choices": [
+          "Apply rudder with aileron in the same direction to keep the yaw string centered",
+          "Use aileron only, because adverse yaw is negligible on gliders",
+          "Use opposite rudder to increase the roll rate"
+        ],
+        "answer": "Apply rudder with aileron in the same direction to keep the yaw string centered",
+        "why": "Coordination means the fuselage tracks the relative wind. Matching rudder counters adverse yaw so the yaw string stays near center during the roll."
+      },
+      {
+        "q": "What does a centered yaw string indicate?",
+        "choices": [
+          "Coordinated flight with the fuselage aligned to the relative wind",
+          "That airspeed is exactly at best L/D",
+          "That the elevator is trimmed full nose-up"
+        ],
+        "answer": "Coordinated flight with the fuselage aligned to the relative wind",
+        "why": "The yaw string is the glider’s primary slip-skid cue. Centered means coordinated; deflections show slip or skid that rudder should correct."
+      },
+      {
+        "q": "What does the rudder primarily control?",
+        "choices": [
+          "Yaw about the vertical axis",
+          "Roll about the longitudinal axis alone",
+          "Pitch about the lateral axis alone"
+        ],
+        "answer": "Yaw about the vertical axis",
+        "why": "Pedal inputs deflect the rudder and yaw the nose. Roll comes from ailerons; pitch from elevator. Rudder’s job in turns is coordination, not banking the glider by itself."
+      },
+      {
+        "q": "Why do training gliders often need more conscious rudder with aileron than many airplane trainers?",
+        "choices": [
+          "Long wings increase adverse yaw from aileron drag differences",
+          "Gliders have no elevator",
+          "Rudders on gliders move the ailerons mechanically"
+        ],
+        "answer": "Long wings increase adverse yaw from aileron drag differences",
+        "why": "Span magnifies the drag difference between ailerons. Students who learned airplanes with milder adverse yaw must rebuild the feet-and-hands habit in the glider."
+      },
+      {
+        "q": "On the ground, stick left should produce which aileron motion?",
+        "choices": [
+          "Left aileron down and right aileron up (for a left roll when airflow is present)",
+          "Both ailerons up equally",
+          "Rudder trailing edge left with no aileron movement"
+        ],
+        "answer": "Left aileron down and right aileron up (for a left roll when airflow is present)",
+        "why": "Control sense checks confirm correct hookup: stick left commands a left roll, which means the left aileron goes down and the right goes up. Wrong sense is a grounding item."
+      },
+      {
+        "q": "This lesson’s focus on elevator, ailerons, and rudder deliberately defers which topic to another lesson?",
+        "choices": [
+          "Trim tabs/spring trim and spoilers/dive brakes as secondary devices",
+          "The definition of adverse yaw",
+          "Which axis the rudder controls"
+        ],
+        "answer": "Trim tabs/spring trim and spoilers/dive brakes as secondary devices",
+        "why": "Primary-surface coordination is easier to master when trim and drag devices are taught in their own block. Adverse yaw and axis definitions remain part of this lesson."
+      }
+    ],
+    "vii-trim-lift-drag-devices": [
+      {
+        "q": "What is the primary purpose of pitch trim in a glider?",
+        "choices": [
+          "Relieve continuous stick pressure at the chosen airspeed so the pilot can look outside",
+          "Replace the elevator for all pitch changes",
+          "Increase maximum gross weight"
+        ],
+        "answer": "Relieve continuous stick pressure at the chosen airspeed so the pilot can look outside",
+        "why": "Trim holds the aerodynamic or spring force that would otherwise require constant stick pressure. The pilot still uses the elevator to change attitude, then trims off the pressure."
+      },
+      {
+        "q": "Which statement about the Schweizer 2-33 is accurate?",
+        "choices": [
+          "It uses spoilers/dive brakes for path control and does not have flaps",
+          "It uses flaps for approach path and has no spoilers",
+          "It requires flap settings from a flapped sailplane checklist"
+        ],
+        "answer": "It uses spoilers/dive brakes for path control and does not have flaps",
+        "why": "The 2-33’s drag/lift devices for approach are spoilers/dive brakes. Briefing flap numbers from another sailplane type does not apply to this trainer."
+      },
+      {
+        "q": "In the approach, what should control airspeed versus glide path on a typical training glider?",
+        "choices": [
+          "Pitch primarily for airspeed; spoilers/dive brakes primarily for path",
+          "Spoilers primarily for airspeed; pitch only for path",
+          "Trim tab alone for both airspeed and path"
+        ],
+        "answer": "Pitch primarily for airspeed; spoilers/dive brakes primarily for path",
+        "why": "Configuration changes alter drag and sink, which change the path. Pitch sets AoA and airspeed; mixing those jobs produces unstable approaches."
+      },
+      {
+        "q": "On many trainers including the 2-33, what happens at the aft end of dive-brake handle travel?",
+        "choices": [
+          "The wheel brake is applied",
+          "The flaps extend to 45 degrees",
+          "The tow release opens automatically"
+        ],
+        "answer": "The wheel brake is applied",
+        "why": "Full spoiler/dive-brake travel often couples to the wheel brake. In the air, pilots use the spoiler range needed for path and avoid unintended braking at the stop."
+      },
+      {
+        "q": "After opening a large amount of spoiler, what trim action is usually needed?",
+        "choices": [
+          "Retrim after the new attitude and airspeed are set",
+          "Never touch trim again until after landing",
+          "Trim full aft automatically whenever spoilers move"
+        ],
+        "answer": "Retrim after the new attitude and airspeed are set",
+        "why": "Configuration changes alter the pitch force needed to hold speed. Setting attitude/speed first, then trimming, restores a pressure-free stick."
+      },
+      {
+        "q": "What should you verify about 2-33 trim before takeoff?",
+        "choices": [
+          "The takeoff trim setting for this serial number’s system (bungee or ratchet) in the GFM",
+          "That flaps are set to 10 degrees",
+          "That trim is left wherever the last flight ended, without checking"
+        ],
+        "answer": "The takeoff trim setting for this serial number’s system (bungee or ratchet) in the GFM",
+        "why": "Earlier 2-33s and later 2-33A ships can differ in trim hardware and takeoff setting. The GFM for this serial is the authority."
+      },
+      {
+        "q": "Flaps on a sailplane that has them primarily change which wing characteristic?",
+        "choices": [
+          "Camber (and sometimes area), altering lift and drag for the selected setting",
+          "Only the color of the trailing edge",
+          "The empty weight CG station permanently"
+        ],
+        "answer": "Camber (and sometimes area), altering lift and drag for the selected setting",
+        "why": "Flaps reshape the wing section for climb, cruise, or landing performance when installed. That does not apply to the 2-33, which has no flaps."
+      },
+      {
+        "q": "Which topic is intentionally outside this trim and drag-devices lesson?",
+        "choices": [
+          "How the glider is parked or secured on the ground",
+          "How spoilers change glide path",
+          "How trim relieves stick pressure"
+        ],
+        "answer": "How the glider is parked or secured on the ground",
+        "why": "Parking and ground securing belong in Ground Handling. This lesson stays on in-flight trim and lift/drag device purpose and 2-33 configuration facts."
+      }
+    ],
+    "vii-glider-weight-balance": [
+      {
+        "q": "How is CG computed from a weight-and-balance table?",
+        "choices": [
+          "Divide total moment by total weight after summing weight × arm for each item",
+          "Multiply maximum gross weight by the stall speed",
+          "Average the front-seat and rear-seat station numbers without weights"
+        ],
+        "answer": "Divide total moment by total weight after summing weight × arm for each item",
+        "why": "Moment is weight times arm. The CG station is the total moment divided by total weight, then compared with the approved forward and aft limits."
+      },
+      {
+        "q": "For the Schweizer 2-33, which CG range is commonly taught and must be verified on this ship’s placard?",
+        "choices": [
+          "Stations 78.20 to 86.10",
+          "Stations 10.00 to 20.00",
+          "Stations 100.00 to 120.00 only"
+        ],
+        "answer": "Stations 78.20 to 86.10",
+        "why": "Training references for the 2-33 use a CG envelope of stations 78.20–86.10. Always confirm the Flight Limits placard and GFM for the actual aircraft."
+      },
+      {
+        "q": "Where may a pilot solo the 2-33?",
+        "choices": [
+          "From the front seat only, within placarded weight and CG limits",
+          "From either seat without ballast considerations",
+          "From the rear seat only when dual controls are installed"
+        ],
+        "answer": "From the front seat only, within placarded weight and CG limits",
+        "why": "The 2-33 is placarded for solo flight from the front seat. Weight and CG must still fall inside the Flight Limits data, using ballast when required."
+      },
+      {
+        "q": "What should a light solo pilot do when below the placarded minimum pilot weight?",
+        "choices": [
+          "Add the required seat or nose ballast and recompute weight and CG",
+          "Sit in the rear seat to move the CG forward without ballast",
+          "Ignore the minimum weight if the flight is short"
+        ],
+        "answer": "Add the required seat or nose ballast and recompute weight and CG",
+        "why": "Minimum pilot weight and CG limits protect controllability. Ballast restores both the weight floor and a legal CG when used and secured as the GFM describes."
+      },
+      {
+        "q": "Why must empty weight and empty CG come from this aircraft’s current record?",
+        "choices": [
+          "Equipment changes alter empty weight and CG, and other ships of the same type may differ",
+          "All 2-33s share one permanent empty CG by regulation",
+          "Empty weight is optional if gross weight looks reasonable"
+        ],
+        "answer": "Equipment changes alter empty weight and CG, and other ships of the same type may differ",
+        "why": "Radios, instruments, and repairs change the baseline. Using another glider’s numbers can put the computed loading outside the real envelope."
+      },
+      {
+        "q": "What handling change is associated with an aft CG?",
+        "choices": [
+          "Reduced longitudinal stability with lighter stick forces and increased stall/spin hazard",
+          "Heavier stick forces and no change in stall behavior",
+          "Automatic increase in best L/D ratio"
+        ],
+        "answer": "Reduced longitudinal stability with lighter stick forces and increased stall/spin hazard",
+        "why": "Aft CG reduces the tail’s stabilizing authority. Departures can occur more readily, which is why the aft limit is not a soft preference."
+      },
+      {
+        "q": "You flew dual in the morning and will solo the same glider after lunch. What is required?",
+        "choices": [
+          "Recompute weight and balance for the new loading before launch",
+          "Reuse the dual CG numbers because the glider did not change",
+          "Only check fuel, because W&B is a one-time annual task"
+        ],
+        "answer": "Recompute weight and balance for the new loading before launch",
+        "why": "Occupant count, seat, and ballast change the totals. Dual numbers do not authorize a different solo loading without a new calculation."
+      },
+      {
+        "q": "How does a higher flying weight typically affect performance planning?",
+        "choices": [
+          "Stall speeds increase and the polar shifts toward higher speeds; tow and pattern energy planning change",
+          "Stall speed always decreases and best glide slows dramatically",
+          "Weight has no link to performance once CG is legal"
+        ],
+        "answer": "Stall speeds increase and the polar shifts toward higher speeds; tow and pattern energy planning change",
+        "why": "Higher wing loading raises the speeds associated with stall and efficient glide. Combined with density altitude, heavy loadings also affect tow climb margins and pattern energy."
+      }
+    ]
+  }
+}
