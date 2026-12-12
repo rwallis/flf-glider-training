@@ -1,11 +1,11 @@
 # CFI-G Lesson Plans — Area XIII: Instructor Lessons
 
 
-**How to use.** These are instructor-only Fundamentals of Instruction (FOI) lessons for the CFI trainee. Follow each lesson’s sections in order: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Student Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log.
+**How to use.** These are instructor-only Fundamentals of Instruction (FOI) lessons for the instructor or instructor candidate. You are the learner: study and practice each FOI topic yourself. Follow each lesson’s sections in order: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Student Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log. (Section 6 keeps the shared heading for the lesson builder; its body is your own practice and self-check work—there is no trainee actor in these lessons.)
 
-**Student standards.** The “student” in these lessons is the flight instructor applicant (CFI trainee). Completion standards match the knowledge and practical teaching skills expected in the Aviation Instructor’s Handbook (FAA-H-8083-9) and 14 CFR part 61 for flight instructor applicants.
+**Instructor standards.** Completion standards match the knowledge and practical teaching skills expected in the Aviation Instructor’s Handbook (FAA-H-8083-9) and 14 CFR part 61 for flight instructor applicants. Measure yourself against those standards.
 
-**Area XIII note:** Instructor Lessons cover teaching methods, critique and evaluation, instructor characteristics and responsibilities, planning instructional activity, managing distractions during dual instruction, and logbook entries with certificate endorsements. Teach on the ground; Flight Lesson time is not applicable.
+**Area XIII note:** Instructor Lessons cover teaching methods, critique and evaluation, instructor characteristics and responsibilities, planning instructional activity, managing distractions during dual instruction, and logbook entries with certificate endorsements. These are ground/FOI lessons; Flight Lesson time is not applicable.
 
 ## Lessons in this file
 - [Teaching Methods](#teaching-methods)
@@ -18,36 +18,36 @@
 ---
 ## Teaching Methods
 
-> **Affirmation:** I choose the teaching method that fits the objective—lecture for facts, discussion for understanding, demonstration–performance for skills—and I keep the student active so learning sticks.
+> **Affirmation:** I choose the teaching method that fits the objective—lecture for facts, discussion for understanding, demonstration–performance for skills—and I keep the learner active so learning sticks.
 
 **Student objective:** Select and apply appropriate teaching methods (lecture, discussion, guided discussion, demonstration–performance, e-learning, and related techniques) for a given aviation instructional objective.
 
 ### 1. Affirmation
 
-I choose the teaching method that fits the objective—lecture for facts, discussion for understanding, demonstration–performance for skills—and I keep the student active so learning sticks.
+I choose the teaching method that fits the objective—lecture for facts, discussion for understanding, demonstration–performance for skills—and I keep the learner active so learning sticks.
 
 ### 2. Objective
 
 Select and apply appropriate teaching methods (lecture, discussion, guided discussion, demonstration–performance, e-learning, and related techniques) for a given aviation instructional objective.
 
 - Match method to domain: cognitive (knowledge), affective (attitudes/safety culture), or psychomotor (flight skills).
-- Use the lecture method efficiently for organized facts, then follow with questions or practice so the student does more than listen.
-- Lead a guided discussion with planned questions that move the student from rote recall toward understanding, application, and correlation.
+- Use the lecture method efficiently for organized facts, then follow with questions or practice so the learner does more than listen.
+- Lead a guided discussion with planned questions that move learning from rote recall toward understanding, application, and correlation.
 - Use demonstration–performance (tell / show / do / review) as the primary method for maneuvers and ground procedures that require hands-on skill.
 - Integrate e-learning and computer-assisted materials when they support the objective—self-paced knowledge, scenarios, or review—without replacing dual instruction or supervision.
 - Use instructional aids that clarify a teaching point (model, chart, checklist, video), not as decoration.
-- Adapt delivery for individual differences: experience, learning style preferences, anxiety, and readiness.
-- Plan transitions between methods in one lesson so the student always knows what to do next.
+- Adapt delivery for individual differences: experience, learning preferences, anxiety, and readiness.
+- Plan transitions between methods in one lesson so the next step is always clear.
 
 ### 3. Schedule
 
-- Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Teaching Methods.
-- Explain lecture, discussion, guided discussion, demonstration–performance, and e-learning with examples 12 minutes
-- Demonstrate a short guided-discussion lead-in and a tell/show/do/review sequence on a sample ground topic 10 minutes
-- Student selects a method for two sample objectives and teaches a five-minute segment 15 minutes
-- Student teaches the method choice back and answers the understanding check 5 minutes
-- Flight Lesson 0 minutes — Not applicable — ground lesson
-- Postflight discussion 5 minutes — Review method choices against the completion standards, note gaps, and plan the next FOI lesson.
+- Discussion 10 minutes — Review the objective, equipment, setup and safety, common errors, and understanding check for Teaching Methods.
+- Self-study AIH teaching-methods material and note method-to-objective matches 12 minutes
+- Practice selecting a method for two sample objectives and outline the transitions 10 minutes
+- Practice-teaching a five-minute segment using the chosen method 15 minutes
+- Self-check method choices against completion standards and answer the understanding check 5 minutes
+- Flight Lesson 0 minutes — Not applicable — instructor ground/FOI lesson; no student flight.
+- Postflight discussion 5 minutes — Instructor self-review: which methods fit, where delivery went passive, and what to rehearse next.
 
 **Total:** 57 minutes (flight lesson 0 minutes).
 
@@ -56,30 +56,30 @@ Select and apply appropriate teaching methods (lecture, discussion, guided discu
 **Equipment:**
 - Aviation Instructor’s Handbook (FAA-H-8083-9), teaching methods chapters
 - Sample lesson objective cards (knowledge, attitude, and skill examples)
-- Whiteboard or notepad; optional model glider, checklist, or short e-learning clip for demonstration
+- Whiteboard or notepad; optional model glider, checklist, or short e-learning clip for demonstration practice
 - Quiet classroom or briefing area free of launch-line noise when possible
 
 **Setup and safety:**
-- Seat the trainee where they can see aids and take notes; keep phones silenced during practice teaching.
+- Set up so you can see your aids and take notes; silence phones during practice-teaching.
 - Use only instructional materials cleared for training; do not invent regulatory quotes from memory.
 - If a live demonstration uses the glider or hangar, treat it as a ground operation: canopy secure, people clear of control surfaces, and no movement of the ship without a briefed crew.
-- Keep practice teaching segments short enough that attention and standards stay high.
+- Keep practice-teaching segments short enough that attention and standards stay high.
 
 ### 5. Instructor Actions
 
-1. **Explain:** Why method selection matters; when lecture, guided discussion, demonstration–performance, and e-learning each fit; how aids support—not replace—instruction.
-2. **Demonstrate:** Lead a brief guided discussion with planned questions; then run a tell/show/do/review sequence on a simple ground task (for example a checklist item).
-3. **Student does:** Trainee picks a method for two assigned objectives and delivers a short teaching segment using that method.
-4. **Verify:** Check that the method matched the objective, that the trainee kept the learner active, and that transitions and aids were purposeful.
-5. **Teach back:** Trainee explains why each method was chosen and what would change for a different student or objective.
+1. **Plan:** State the objective first, then choose the method that produces that outcome; list planned questions or tell/show/do/review steps.
+2. **Demonstrate:** Deliver a brief guided-discussion lead-in and a tell/show/do/review sequence on a sample ground topic (for example a checklist item).
+3. **Practice:** Select methods for two assigned objectives and teach a short segment without reading the handbook aloud.
+4. **Self-evaluate:** Check that each method matched the objective, that the learner stayed active, and that transitions and aids were purposeful.
+5. **Reinforce:** Restate why each method was chosen and what would change for a different learner or objective.
 
 ### 6. Student Actions
 
-- Review the affirmation, objective, and completion standards before the discussion.
-- Read the AIH teaching-methods material before the lesson and bring questions.
-- Participate in the guided discussion and demonstration sequence.
-- Select methods for assigned objectives and teach a short segment without reading the handbook aloud.
-- Keep the “student” (role-play learner) engaged with questions, practice, or teach-back.
+- Review the affirmation, objective, and completion standards before the discussion block.
+- Read the AIH teaching-methods material and bring written questions.
+- Rehearse planned questions for a guided discussion and the tell/show/do/review steps for a skill topic.
+- Practice writing two method-to-objective matches and teach a five-minute segment.
+- Self-check that every few minutes include a question, teach-back, or practice step.
 - Answer the understanding check and record reflections in the Notes Log.
 
 ### 7. Completion Standards
@@ -96,7 +96,7 @@ Select and apply appropriate teaching methods (lecture, discussion, guided discu
 | --- | --- | --- |
 | Lectures a skill that needs hands-on practice | Method not matched to psychomotor objective | Switch to demonstration–performance: tell, show, do, review |
 | Asks only yes/no questions in a “discussion” | Guided discussion not planned | Prepare open questions that force explanation and judgment |
-| Reads slides or the handbook to the student | Over-reliance on lecture aids | Use the aid as a prompt; require the student to explain and apply |
+| Reads slides or the handbook aloud | Over-reliance on lecture aids | Use the aid as a prompt; require explanation and application |
 | Skips the “do” and “review” after a demo | Rushed lesson or poor timing | Protect practice and critique time in the schedule |
 | Uses e-learning as a substitute for dual instruction | Misunderstanding of technology’s role | Assign e-learning for knowledge/review; keep skill and decision training supervised |
 | Chooses a method from habit, not the objective | No conscious method selection | State the objective first, then pick the method that produces that outcome |
@@ -106,7 +106,7 @@ Select and apply appropriate teaching methods (lecture, discussion, guided discu
 
 **Aid:** AIH teaching-methods summary table; sample objective cards; optional short checklist or model for a demo–performance practice.
 
-**Check:** “You must teach a new student how to perform a positive control check. Which method do you lead with, and what does the student do in the ‘do’ and ‘review’ steps?”
+**Check:** “As an instructor, you must teach a new flight student how to perform a positive control check. Which method do you lead with, and what happens in the ‘do’ and ‘review’ steps?”
 
 ### 10. References
 
@@ -117,7 +117,7 @@ Select and apply appropriate teaching methods (lecture, discussion, guided discu
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what you practiced, what went well, and what to reinforce next time. Entries are saved per instructor and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area XIII, Teaching Methods*
@@ -128,13 +128,13 @@ Record what was covered, what the student did well, and what to repeat next time
 
 ## Critique & Evaluation
 
-> **Affirmation:** I critique to improve the next performance—specific, constructive, and fair—and I evaluate against clear standards, not against my mood or memory of other students.
+> **Affirmation:** I critique to improve the next performance—specific, constructive, and fair—and I evaluate against clear standards, not against my mood or memory of other performances.
 
 **Student objective:** Deliver effective critiques and select appropriate evaluation techniques (oral quiz, written test, and performance assessment) that measure progress against stated objectives.
 
 ### 1. Affirmation
 
-I critique to improve the next performance—specific, constructive, and fair—and I evaluate against clear standards, not against my mood or memory of other students.
+I critique to improve the next performance—specific, constructive, and fair—and I evaluate against clear standards, not against my mood or memory of other performances.
 
 ### 2. Objective
 
@@ -142,7 +142,7 @@ Deliver effective critiques and select appropriate evaluation techniques (oral q
 
 - Distinguish critique (constructive analysis after an activity) from evaluation (measuring progress against standards).
 - Apply the characteristics of an effective critique: objective, flexible, acceptable, comprehensive, constructive, organized, thoughtful, and specific.
-- Use oral questions to check understanding in real time and to deepen discussion without humiliating the student.
+- Use oral questions to check understanding in real time and to deepen discussion without humiliating the learner.
 - Design or select written items that are valid, reliable, comprehensive, discriminating, objective, and usable.
 - Conduct performance evaluations that match the skill: observe the maneuver or task against completion standards, then debrief with evidence.
 - Prefer authentic assessment when judgment matters (scenario oral, realistic flight or ground task) while still using traditional quizzes for knowledge sampling.
@@ -151,21 +151,21 @@ Deliver effective critiques and select appropriate evaluation techniques (oral q
 
 ### 3. Schedule
 
-- Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Critique & Evaluation.
-- Explain critique characteristics and oral, written, and performance evaluation 12 minutes
-- Demonstrate a post-maneuver critique using a recorded or role-played student performance 8 minutes
-- Student critiques a sample performance and writes three oral-quiz questions 15 minutes
-- Student teaches the critique principles back and answers the understanding check 5 minutes
-- Flight Lesson 0 minutes — Not applicable — ground lesson
-- Postflight discussion 5 minutes — Compare the trainee’s critique to the completion standards and set practice goals for the next dual lesson.
+- Discussion 10 minutes — Review the objective, equipment, setup and safety, common errors, and understanding check for Critique & Evaluation.
+- Self-study AIH critique and evaluation material; list the eight critique characteristics 12 minutes
+- Practice writing a post-activity critique from sample performance notes 10 minutes
+- Practice-teaching the critique aloud and drafting three oral-quiz questions 15 minutes
+- Self-check critique quality against completion standards and answer the understanding check 5 minutes
+- Flight Lesson 0 minutes — Not applicable — instructor ground/FOI lesson; no student flight.
+- Postflight discussion 5 minutes — Instructor self-review: specificity, balance, and evaluation method choice for the next dual lesson.
 
-**Total:** 55 minutes (flight lesson 0 minutes).
+**Total:** 57 minutes (flight lesson 0 minutes).
 
 ### 4. Equipment, Setup and Safety
 
 **Equipment:**
 - AIH chapters on critique and evaluation
-- Sample student performance notes or a short video/role-play script of a glider lesson segment
+- Sample performance notes or a short video/role-play script of a glider lesson segment
 - Blank oral-quiz and written-item worksheets; PTS/ACS or lesson completion standards for reference
 - Private space for candid critique practice
 
@@ -177,19 +177,19 @@ Deliver effective critiques and select appropriate evaluation techniques (oral q
 
 ### 5. Instructor Actions
 
-1. **Explain:** Critique vs evaluation; characteristics of effective critique; oral, written, and performance tools; traditional vs authentic assessment.
-2. **Demonstrate:** Critique a sample performance aloud, modeling specificity, organization, and a constructive close.
-3. **Student does:** Trainee critiques a second sample and drafts oral questions that probe understanding and application.
-4. **Verify:** Confirm the critique was objective and specific, tied to standards, and balanced with recognition of correct performance.
-5. **Teach back:** Trainee lists the critique characteristics and when to choose oral, written, or performance evaluation.
+1. **Plan:** Separate critique from evaluation; pick the tool (oral, written, or performance) that measures the stated objective.
+2. **Demonstrate:** Deliver a model critique of a sample performance aloud—specific, organized, and constructive.
+3. **Practice:** Critique a second sample and draft oral questions that probe understanding and application.
+4. **Self-evaluate:** Confirm the critique was objective and specific, tied to standards, and balanced with recognition of correct performance.
+5. **Reinforce:** Restate the critique characteristics and when to choose oral, written, or performance evaluation.
 
 ### 6. Student Actions
 
-- Review the affirmation, objective, and completion standards before the discussion.
-- Study AIH critique/evaluation material and bring an example of a weak critique to rewrite.
-- Observe the model critique and note structure and wording.
-- Deliver a critique of the assigned sample without personal attacks or vague praise.
-- Write oral questions that require more than yes/no answers.
+- Review the affirmation, objective, and completion standards before the discussion block.
+- Study AIH critique/evaluation material and rewrite one weak critique example.
+- Observe or rehearse the model critique structure and wording.
+- Practice writing a critique of the assigned sample without personal attacks or vague praise.
+- Rehearse oral questions that require more than yes/no answers.
 - Answer the understanding check and log what to improve in the Notes Log.
 
 ### 7. Completion Standards
@@ -210,13 +210,13 @@ Deliver effective critiques and select appropriate evaluation techniques (oral q
 | Oral quiz that only tests rote memory | Questions not planned to levels of learning | Ask “why,” “what if,” and “how would you” items |
 | Written test items that are ambiguous or trick-worded | Poor item writing | Check validity and clarity; one clear correct answer |
 | Evaluation with no recorded result | Relies on memory between lessons | Log outcomes against objectives for the next plan |
-| Critiques only after the student asks | Treats critique as optional | Build critique into every practice block |
+| Critiques only when asked | Treats critique as optional | Build critique into every practice block |
 
 ### 9. Teaching Aid and Understanding Check
 
 **Aid:** AIH critique-characteristics list; sample performance notes; oral-question worksheet tied to a lesson completion standard.
 
-**Check:** “After a student’s first aerotow release was late and high, how do you structure the critique so it is specific, constructive, and useful for the next tow?”
+**Check:** “As an instructor, after a flight student’s first aerotow release was late and high, how do you structure the critique so it is specific, constructive, and useful for the next tow?”
 
 ### 10. References
 
@@ -227,7 +227,7 @@ Deliver effective critiques and select appropriate evaluation techniques (oral q
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what you practiced, what went well, and what to reinforce next time. Entries are saved per instructor and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area XIII, Critique & Evaluation*
@@ -238,13 +238,13 @@ Record what was covered, what the student did well, and what to repeat next time
 
 ## Instructor Characteristics & Responsibilities
 
-> **Affirmation:** I teach as a professional—sincere, consistent, and ethically accountable to the student and to aviation—and I demand standards while helping the student succeed.
+> **Affirmation:** I teach as a professional—sincere, consistent, and ethically accountable to my flight students and to aviation—and I demand standards while helping each student succeed.
 
 **Student objective:** Demonstrate the personal characteristics and professional responsibilities of an aviation instructor, including duties to the student, to aviation safety, and to an ethical code of conduct.
 
 ### 1. Affirmation
 
-I teach as a professional—sincere, consistent, and ethically accountable to the student and to aviation—and I demand standards while helping the student succeed.
+I teach as a professional—sincere, consistent, and ethically accountable to my flight students and to aviation—and I demand standards while helping each student succeed.
 
 ### 2. Objective
 
@@ -260,15 +260,15 @@ Demonstrate the personal characteristics and professional responsibilities of an
 
 ### 3. Schedule
 
-- Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Instructor Characteristics & Responsibilities.
-- Explain professionalism, student/aviation responsibilities, ethics, and frustration reducers 12 minutes
-- Demonstrate responses to two scenario prompts (frustrated student; pressure to endorse early) 8 minutes
-- Student role-plays instructor responses and teaches professionalism points back 15 minutes
-- Student answers the understanding check and commits to one personal improvement action 5 minutes
-- Flight Lesson 0 minutes — Not applicable — ground lesson
-- Postflight discussion 5 minutes — Review scenario decisions against ethical and safety standards and plan follow-up mentoring.
+- Discussion 10 minutes — Review the objective, equipment, setup and safety, common errors, and understanding check for Instructor Characteristics & Responsibilities.
+- Self-study AIH professionalism, responsibilities, ethics, and frustration reducers 12 minutes
+- Practice written responses to two scenario prompts (frustrated student; pressure to endorse early) 10 minutes
+- Practice-teaching professionalism points and rehearse spoken responses to the scenarios 15 minutes
+- Self-check decisions against ethical and safety standards and answer the understanding check 5 minutes
+- Flight Lesson 0 minutes — Not applicable — instructor ground/FOI lesson; no student flight.
+- Postflight discussion 5 minutes — Instructor self-review: scenario choices, one habit to strengthen, and follow-up mentoring goals.
 
-**Total:** 55 minutes (flight lesson 0 minutes).
+**Total:** 57 minutes (flight lesson 0 minutes).
 
 ### 4. Equipment, Setup and Safety
 
@@ -282,23 +282,23 @@ Demonstrate the personal characteristics and professional responsibilities of an
 - Scenario practice must not normalize unsafe flying or falsified records—even as a joke.
 - Discuss real club incidents only with identifying details removed unless authorized.
 - Emphasize that ethics and safety override schedule pressure on the flight line.
-- If a scenario triggers genuine distress for the trainee, pause and debrief supportively.
+- If a scenario triggers genuine distress, pause and debrief supportively.
 
 ### 5. Instructor Actions
 
-1. **Explain:** Professional characteristics; responsibilities to student and aviation; ethics; minimizing frustrations; dangerous attitudes.
+1. **Plan:** List the professional characteristics and duties owed to the student and to aviation for today’s scenarios.
 2. **Demonstrate:** Walk through two scenarios with model instructor language and decision points.
-3. **Student does:** Trainee role-plays instructor responses and explains the duty owed in each case.
-4. **Verify:** Check that answers protect safety, honesty of records, and student dignity while still holding standards.
-5. **Teach back:** Trainee lists responsibilities and one concrete habit that will embody professionalism on the line.
+3. **Practice:** Role-play instructor responses and explain the duty owed in each case.
+4. **Self-evaluate:** Check that answers protect safety, honesty of records, and student dignity while still holding standards.
+5. **Reinforce:** State one concrete habit that will embody professionalism on the line this week.
 
 ### 6. Student Actions
 
-- Review the affirmation, objective, and completion standards before the discussion.
+- Review the affirmation, objective, and completion standards before the discussion block.
 - Read AIH instructor-responsibility material and note personal strengths and gaps.
-- Participate in scenario discussion without dismissing “soft” skills as optional.
-- Role-play instructor responses that are firm on standards and fair to the student.
-- Identify one frustration reducer to practice on the next dual lesson.
+- Participate in scenario study without dismissing “soft” skills as optional.
+- Rehearse instructor responses that are firm on standards and fair to the flight student.
+- Self-check by naming one frustration reducer to practice on the next dual lesson.
 - Answer the understanding check and record commitments in the Notes Log.
 
 ### 7. Completion Standards
@@ -325,7 +325,7 @@ Demonstrate the personal characteristics and professional responsibilities of an
 
 **Aid:** AIH professionalism and responsibilities summary; scenario cards; optional club ethics/SOP excerpt.
 
-**Check:** “A student wants a solo endorsement today, but the last pattern was unsafe. What responsibilities do you owe the student and aviation, and what do you say?”
+**Check:** “As an instructor, a flight student wants a solo endorsement today, but the last pattern was unsafe. What responsibilities do you owe the student and aviation, and what do you say?”
 
 ### 10. References
 
@@ -336,7 +336,7 @@ Demonstrate the personal characteristics and professional responsibilities of an
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what you practiced, what went well, and what to reinforce next time. Entries are saved per instructor and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area XIII, Instructor Characteristics & Responsibilities*
@@ -365,18 +365,18 @@ Plan instructional activity using lesson plans, blocks of learning, and a course
 - Use a training syllabus or equivalent outline so lessons do not drift and prerequisites are respected.
 - Select scenario-based elements when decision-making is part of the objective, not only isolated maneuvers.
 - Plan time realistically: discussion, demonstration, practice, critique, and contingency for weather or interruptions.
-- Prepare materials and the training environment before the student arrives.
+- Prepare materials and the training environment before the flight student arrives.
 - After the lesson, update the plan and student record so the next block continues from evidence, not guesswork.
 
 ### 3. Schedule
 
-- Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Planning Instructional Activity.
-- Explain course of training, blocks of learning, syllabi, and lesson-plan elements 12 minutes
-- Demonstrate building a one-period lesson plan from a syllabus block 10 minutes
-- Student writes a lesson plan for an assigned glider ground or dual objective 15 minutes
-- Student teaches the plan structure back and answers the understanding check 5 minutes
-- Flight Lesson 0 minutes — Not applicable — ground lesson
-- Postflight discussion 5 minutes — Review the written plan against completion standards and assign revisions if needed.
+- Discussion 10 minutes — Review the objective, equipment, setup and safety, common errors, and understanding check for Planning Instructional Activity.
+- Self-study AIH planning material: course of training, blocks of learning, and lesson-plan elements 12 minutes
+- Planning practice: convert a syllabus block into a timed one-period lesson plan 15 minutes
+- Practice-teaching the plan structure and how evaluation closes the objective 10 minutes
+- Self-check schedule totals and evaluation alignment; answer the understanding check 5 minutes
+- Flight Lesson 0 minutes — Not applicable — instructor ground/FOI lesson; no student flight.
+- Postflight discussion 5 minutes — Instructor self-review: revise weak plan elements and set the next planning practice goal.
 
 **Total:** 57 minutes (flight lesson 0 minutes).
 
@@ -390,25 +390,25 @@ Plan instructional activity using lesson plans, blocks of learning, and a course
 
 **Setup and safety:**
 - Plans must include safety setup for any ground or flight activity described—not only academic content.
-- Do not schedule dual flight elements that exceed aircraft, weather, or trainee qualifications for the imagined lesson.
-- Keep regulatory and handbook cites accurate; verify before putting them in a plan the student will use.
-- Store completed plans with the trainee’s training record as the school procedure requires.
+- Do not schedule dual flight elements that exceed aircraft, weather, or learner qualifications for the imagined lesson.
+- Keep regulatory and handbook cites accurate; verify before putting them in a plan a flight student will use.
+- Store completed plans with the training record as the school procedure requires.
 
 ### 5. Instructor Actions
 
-1. **Explain:** Course of training, blocks of learning, syllabus use, and required parts of a lesson plan.
+1. **Plan:** Identify the syllabus block, prerequisites, objective, and evaluation method before writing timed lines.
 2. **Demonstrate:** Convert a syllabus block into a timed lesson plan with objectives and evaluation.
-3. **Student does:** Trainee drafts a complete lesson plan for the assigned objective, including schedule totals that add up.
-4. **Verify:** Check objectives, standards, equipment/safety, teaching sequence, and evaluation alignment.
-5. **Teach back:** Trainee explains how the lesson fits the larger course and what evidence ends the lesson.
+3. **Practice:** Draft a complete lesson plan for the assigned objective, including schedule totals that add up.
+4. **Self-evaluate:** Check objectives, standards, equipment/safety, teaching sequence, and evaluation alignment.
+5. **Reinforce:** Explain how the lesson fits the larger course and what evidence ends the lesson.
 
 ### 6. Student Actions
 
-- Review the affirmation, objective, and completion standards before the discussion.
+- Review the affirmation, objective, and completion standards before the discussion block.
 - Study AIH planning material and bring a syllabus excerpt or prior lesson plan to improve.
 - Follow the demonstration of building a plan from a block of learning.
-- Write a lesson plan with timed schedule items that total correctly, including Flight Lesson 0 minutes when the plan is ground-only.
-- Align evaluation with the stated objective and completion standards.
+- Practice writing a lesson plan with timed schedule items that total correctly, including Flight Lesson 0 minutes when the plan is ground-only.
+- Self-check that evaluation matches the stated objective and completion standards.
 - Answer the understanding check and note revisions in the Notes Log.
 
 ### 7. Completion Standards
@@ -435,7 +435,7 @@ Plan instructional activity using lesson plans, blocks of learning, and a course
 
 **Aid:** AIH lesson-plan outline; sample syllabus block; blank eleven-section or school lesson-plan template; timer.
 
-**Check:** “You must teach ‘Ground Handling’ as the next block. What belongs in the objective, the schedule, and the evaluation so the lesson is complete before anyone moves a glider?”
+**Check:** “As an instructor, you must teach ‘Ground Handling’ as the next block. What belongs in the objective, the schedule, and the evaluation so the lesson is complete before anyone moves a glider?”
 
 ### 10. References
 
@@ -446,7 +446,7 @@ Plan instructional activity using lesson plans, blocks of learning, and a course
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what you practiced, what went well, and what to reinforce next time. Entries are saved per instructor and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area XIII, Planning Instructional Activity*
@@ -457,13 +457,13 @@ Record what was covered, what the student did well, and what to repeat next time
 
 ## Use of Distracted During Flight Training
 
-> **Affirmation:** I manage distractions so the student can learn—and I take the controls the moment safety requires it—because dual instruction is never a time to divide attention from the flight path.
+> **Affirmation:** I manage distractions so my flight student can learn—and I take the controls the moment safety requires it—because dual instruction is never a time to divide attention from the flight path.
 
 **Student objective:** Recognize, introduce, and manage distractions during dual flight training; apply sterile-cockpit principles; and take control promptly when safety or teaching effectiveness requires it.
 
 ### 1. Affirmation
 
-I manage distractions so the student can learn—and I take the controls the moment safety requires it—because dual instruction is never a time to divide attention from the flight path.
+I manage distractions so my flight student can learn—and I take the controls the moment safety requires it—because dual instruction is never a time to divide attention from the flight path.
 
 ### 2. Objective
 
@@ -480,13 +480,13 @@ Recognize, introduce, and manage distractions during dual flight training; apply
 
 ### 3. Schedule
 
-- Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Use of Distracted During Flight Training.
-- Explain sterile cockpit, intentional vs harmful distractions, control transfer, and when to take the aircraft 12 minutes
-- Demonstrate a dual-seat brief and a scripted distraction scenario on the ground (cockpit mockup or parked glider) 10 minutes
-- Student runs a briefing, introduces a safe training distraction in role-play, then practices taking controls 15 minutes
-- Student teaches the priority rules back and answers the understanding check 5 minutes
-- Flight Lesson 0 minutes — Not applicable — ground lesson
-- Postflight discussion 5 minutes — Review intervention timing and sterile-cockpit discipline; plan supervised in-flight practice on a later dual lesson.
+- Discussion 10 minutes — Review the objective, equipment, setup and safety, common errors, and understanding check for Use of Distracted During Flight Training.
+- Self-study sterile cockpit, intentional vs harmful distractions, and control-transfer criteria 12 minutes
+- Practice a dual-seat brief and a scripted distraction scenario on the ground (cockpit mockup or parked glider) 10 minutes
+- Practice-teaching: manage a safe training distraction in role-play, then rehearse taking the controls 15 minutes
+- Self-check priority rules and intervention timing; answer the understanding check 5 minutes
+- Flight Lesson 0 minutes — Not applicable — instructor ground/FOI lesson; no student flight.
+- Postflight discussion 5 minutes — Instructor self-review: sterile-cockpit discipline, take-over timing, and planned supervised in-flight practice on a later dual lesson.
 
 **Total:** 57 minutes (flight lesson 0 minutes).
 
@@ -499,26 +499,26 @@ Recognize, introduce, and manage distractions during dual flight training; apply
 - Clear verbal control-transfer phraseology card
 
 **Setup and safety:**
-- This lesson’s practice is on the ground; any later in-flight distraction training is dual only, at safe altitude, with the instructor ready to take control instantly.
+- This lesson’s practice is on the ground; any later in-flight distraction training is dual only, at safe altitude, with you ready to take control instantly.
 - Never introduce distractions during launch, low tow, pattern, or landing while the student is sole manipulator without immediate instructor backup already briefed.
-- Confirm dual controls are free and the instructor can override before any distraction role-play in the ship.
+- Confirm dual controls are free and you can override before any distraction role-play in the ship.
 - Stop the exercise for any real traffic, weather, or mechanical concern—training scenarios never outrank actual safety.
 
 ### 5. Instructor Actions
 
-1. **Explain:** Sterile cockpit in glider operations; purpose of managed distractions; control transfer; criteria for taking the aircraft.
+1. **Plan:** Name sterile-cockpit phases for the lesson; write control-transfer phrases and take-over criteria before any distraction practice.
 2. **Demonstrate:** Brief a dual flight; introduce a benign distraction in role-play; show a clean take-over and return of controls.
-3. **Student does:** Trainee briefs, manages a scripted distraction, and practices assertive take-over language and timing.
-4. **Verify:** Confirm sterile-cockpit phases are named correctly and that take-over criteria are safety-first, not ego-first.
-5. **Teach back:** Trainee explains when distractions are appropriate and when they are forbidden.
+3. **Practice:** Brief, manage a scripted distraction, and rehearse assertive take-over language and timing.
+4. **Self-evaluate:** Confirm sterile-cockpit phases are named correctly and that take-over criteria are safety-first, not ego-first.
+5. **Reinforce:** Restate when distractions are appropriate and when they are forbidden.
 
 ### 6. Student Actions
 
-- Review the affirmation, objective, and completion standards before the discussion.
+- Review the affirmation, objective, and completion standards before the discussion block.
 - Read AFH/GFH/AIM distraction and sterile-cockpit material and bring field-SOP questions.
-- Practice control-transfer phraseology until it is automatic.
-- Role-play introducing and ending a training distraction without losing the flight path priority.
-- Demonstrate taking the controls promptly in an unsafe trend scenario.
+- Rehearse control-transfer phraseology until it is automatic.
+- Practice introducing and ending a training distraction without losing the flight-path priority.
+- Self-check by demonstrating taking the controls promptly in an unsafe-trend scenario.
 - Answer the understanding check and record personal intervention triggers in the Notes Log.
 
 ### 7. Completion Standards
@@ -545,7 +545,7 @@ Recognize, introduce, and manage distractions during dual flight training; apply
 
 **Aid:** Sterile-cockpit phase card for glider ops; control-transfer phrase card; distraction scenario cards; AFH/GFH/AIM excerpt on distractions.
 
-**Check:** “On downwind the student drops a water bottle and reaches for it. What do you do immediately, what do you say about controls if needed, and when—if ever—do you use that event as a teaching distraction?”
+**Check:** “As an instructor, on downwind your flight student drops a water bottle and reaches for it. What do you do immediately, what do you say about controls if needed, and when—if ever—do you use that event as a teaching distraction?”
 
 ### 10. References
 
@@ -557,7 +557,7 @@ Recognize, introduce, and manage distractions during dual flight training; apply
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what you practiced, what went well, and what to reinforce next time. Entries are saved per instructor and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area XIII, Use of Distracted During Flight Training*
@@ -584,20 +584,20 @@ Complete required pilot logbook entries and flight instructor certificate endors
 - Apply student pilot solo and cross-country endorsement rules under §§61.87 and 61.93 with aircraft, airport, and limitation accuracy.
 - Know additional type/complex/high-performance and related training endorsement frameworks under §61.31(d) and associated paragraphs as they apply to the aircraft and operation being taught.
 - Prepare applicants with knowledge-test and practical-test endorsements and prerequisites under §§61.35/61.39 and private pilot eligibility/aeronautical knowledge/flight proficiency/experience under §§61.103, 61.105, 61.107, and 61.109 (glider as applicable).
-- Address flight review, instrument proficiency, and PIC recent-experience concepts under §§61.56 and 61.57, and type-rating/SIC contexts under §61.55 when relevant to the trainee’s teaching environment.
+- Address flight review, instrument proficiency, and PIC recent-experience concepts under §§61.56 and 61.57, and type-rating/SIC contexts under §61.55 when relevant to the teaching environment.
 - Use AC 61-65K (current) sample endorsement wording as the practical template; adapt only as the AC and rule allow.
 - Comply with §61.189: flight instructor records of endorsements and related training, retained for at least 3 years, and other record duties stated in the section.
 - Refuse incomplete, backdated, or undeserved endorsements; correct errors transparently.
 
 ### 3. Schedule
 
-- Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Logbook Entries & Certificate Endorsements.
-- Explain 61.51 logging, key endorsement rules, AC 61-65K samples, and 61.189 record retention 15 minutes
-- Demonstrate correct solo, training, and practical-test endorsement entries using sample log pages 10 minutes
-- Student completes sample endorsements and a 61.189 record entry for a scenario student 15 minutes
-- Student teaches the endorsement checklist back and answers the understanding check 5 minutes
-- Flight Lesson 0 minutes — Not applicable — ground lesson
-- Postflight discussion 5 minutes — Review sample work against the regulations and AC wording; assign any corrections.
+- Discussion 10 minutes — Review the objective, equipment, setup and safety, common errors, and understanding check for Logbook Entries & Certificate Endorsements.
+- Self-study 61.51 logging, key endorsement rules, AC 61-65K samples, and 61.189 retention 15 minutes
+- Practice filling sample solo, training, and practical-test endorsement entries 15 minutes
+- Practice-teaching the endorsement checklist and a matching 61.189 record entry 10 minutes
+- Self-check entries against the regulations and AC wording; answer the understanding check 5 minutes
+- Flight Lesson 0 minutes — Not applicable — instructor ground/FOI lesson; no student flight.
+- Postflight discussion 5 minutes — Instructor self-review: corrections needed, weak endorsement families, and retention checklist.
 
 **Total:** 60 minutes (flight lesson 0 minutes).
 
@@ -617,19 +617,19 @@ Complete required pilot logbook entries and flight instructor certificate endors
 
 ### 5. Instructor Actions
 
-1. **Explain:** Logging under 61.51; endorsement families for solo, additional training, tests, and reviews; AC 61-65K as the wording source; 61.189 retention (3 years) and required records.
+1. **Plan:** Identify the endorsement family, governing rule, AC 61-65K sample, and 61.189 record fields before writing.
 2. **Demonstrate:** Fill sample endorsements with correct dates, aircraft, limitations, certificate numbers, and signature blocks.
-3. **Student does:** Trainee writes endorsements for assigned scenarios and completes a matching instructor record entry.
-4. **Verify:** Check regulatory basis, AC alignment, completeness, and refusal of undeserved endorsements.
-5. **Teach back:** Trainee lists what must be retained under 61.189 and which rule supports each sample endorsement.
+3. **Practice:** Write endorsements for assigned scenarios and complete a matching instructor record entry.
+4. **Self-evaluate:** Check regulatory basis, AC alignment, completeness, and refusal of undeserved endorsements.
+5. **Reinforce:** List what must be retained under 61.189 and which rule supports each sample endorsement.
 
 ### 6. Student Actions
 
-- Review the affirmation, objective, and completion standards before the discussion.
+- Review the affirmation, objective, and completion standards before the discussion block.
 - Read the cited part 61 sections and AC 61-65K samples before class; bring questions on glider-specific cases.
-- Watch the demonstration without copying errors from old personal habits.
-- Complete sample logbook and endorsement entries that match the scenario facts exactly.
-- Build a 61.189-style record noting the endorsement and retention reminder.
+- Watch or rehearse the demonstration without copying errors from old personal habits.
+- Practice writing sample logbook and endorsement entries that match the scenario facts exactly.
+- Self-check by building a 61.189-style record noting the endorsement and retention reminder.
 - Answer the understanding check and log personal weak spots in the Notes Log.
 
 ### 7. Completion Standards
@@ -656,7 +656,7 @@ Complete required pilot logbook entries and flight instructor certificate endors
 
 **Aid:** AC 61-65K PDF sample endorsements; blank sample log pages; eCFR part 61 printouts or bookmarks; instructor record retention checklist for §61.189.
 
-**Check:** “A private pilot glider applicant asks for a practical-test endorsement. Which logbook and instructor-record items must be correct under part 61 and AC 61-65K before you sign, and how long do you keep your instructor record of that endorsement?”
+**Check:** “As an instructor, a private pilot glider applicant asks for a practical-test endorsement. Which logbook and instructor-record items must be correct under part 61 and AC 61-65K before you sign, and how long do you keep your instructor record of that endorsement?”
 
 ### 10. References
 
@@ -678,7 +678,7 @@ Complete required pilot logbook entries and flight instructor certificate endors
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what you practiced, what went well, and what to reinforce next time. Entries are saved per instructor and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area XIII, Logbook Entries & Certificate Endorsements*
