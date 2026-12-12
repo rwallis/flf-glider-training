@@ -56,9 +56,9 @@
   "teaching_aid": "Model wing; four-forces glide diagram; AoA poster; PHAK/GFH figures.",
   "understanding_check": "“In a steep turn the ASI reads well above the wings-level stall speed and the glider still buffets—what caused that, and what do you change first?”",
   "references": [
-    "PHAK (FAA-H-8083-25) aerodynamics chapters — forces, lift, AoA, stalls, stability",
-    "GFH (FAA-H-8083-13B) Ch. 3 Aerodynamics of Flight",
-    "FAA-S-8081-22A / ACS — principles of flight knowledge elements as applicable"
+    "PHAK (FAA-H-8083-25) aerodynamics chapters — forces, lift, AoA, stalls, stability — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf",
+    "GFH (FAA-H-8083-13B) Ch. 3 Aerodynamics of Flight — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_3.pdf",
+    "FAA-S-8081-22A / ACS — principles of flight knowledge elements as applicable — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

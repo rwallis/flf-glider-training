@@ -91,9 +91,9 @@ Track a landmark at a specified airspeed with smooth control and correct use of 
 
 ### 10. References
 
-- GFH Ch. 7 Straight Glides (~7-41); Ch. 5 polar concepts
+- GFH Ch. 7 Straight Glides (~7-41); Ch. 5 polar concepts — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
 - FLF `content/sgs-233-polar.json`; commercial study guide VII.A (note area numbering differs in commercial guide)
-- PTS: FAA-S-8081-8C VIII.A; Private VII.A; Commercial straight glides task
+- PTS: FAA-S-8081-8C VIII.A; Private VII.A; Commercial straight glides task — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -182,9 +182,9 @@ Teach: pitch/bank/airspeed relationship; adverse yaw; load factor rise with bank
 
 ### 10. References
 
-- GFH Ch. 7 Turns (~7-41); Ch. 3 Turning Flight / adverse yaw
-- AIH Ch. 7
-- PTS: FAA-S-8081-8C VIII.B; Private VII.B
+- GFH Ch. 7 Turns (~7-41); Ch. 3 Turning Flight / adverse yaw — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
+- AIH Ch. 7 — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf
+- PTS: FAA-S-8081-8C VIII.B; Private VII.B — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 

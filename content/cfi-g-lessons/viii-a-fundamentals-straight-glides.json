@@ -31,9 +31,9 @@
   "teaching_aid": "Landmark on sectional/visual; 2-33 polar to show speed vs sink.",
   "understanding_check": "“Hold 55 mph toward that silo—what do you change when you open dive brakes halfway?”",
   "references": [
-    "GFH Ch. 7 Straight Glides (~7-41); Ch. 5 polar concepts",
+    "GFH Ch. 7 Straight Glides (~7-41); Ch. 5 polar concepts — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf",
     "FLF `content/sgs-233-polar.json`; commercial study guide VII.A (note area numbering differs in commercial guide)",
-    "PTS: FAA-S-8081-8C VIII.A; Private VII.A; Commercial straight glides task"
+    "PTS: FAA-S-8081-8C VIII.A; Private VII.A; Commercial straight glides task — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

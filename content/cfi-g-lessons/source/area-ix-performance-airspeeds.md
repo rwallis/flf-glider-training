@@ -89,9 +89,9 @@ Determine minimum-sink airspeed for the situation and maintain it within toleran
 
 ### 10. References
 
-- GFH Ch. 5 Glider Performance (polar, min sink ~Figs 5-11+)
-- 2-33 GFM performance; FLF 2-33 supplement speed card; commercial study guide V.A
-- PTS: FAA-S-8081-8C IX.A; Private V.A; Commercial V.A
+- GFH Ch. 5 Glider Performance (polar, min sink ~Figs 5-11+) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_5.pdf
+- 2-33 GFM performance; FLF 2-33 supplement speed card; commercial study guide V.A — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
+- PTS: FAA-S-8081-8C IX.A; Private V.A; Commercial V.A — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -178,9 +178,9 @@ Teach factors: sink between thermals → faster than best L/D; expected next cli
 
 ### 10. References
 
-- GFH Ch. 5 speed-to-fly / polar (~5-11 to 5-13); Ch. 4 instruments (MacCready)
+- GFH Ch. 5 speed-to-fly / polar (~5-11 to 5-13); Ch. 4 instruments (MacCready) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_5.pdf
 - FLF polar JSON; 2-33 supplement speed-to-fly discussion; commercial study guide V.B
-- PTS: FAA-S-8081-8C IX.B; Private V.B; Commercial V.B
+- PTS: FAA-S-8081-8C IX.B; Private V.B; Commercial V.B — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 

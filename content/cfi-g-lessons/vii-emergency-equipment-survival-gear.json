@@ -56,10 +56,10 @@
   "teaching_aid": "Sample survival kit; survival-gear checklist; training glider for stowage practice; sectional chart of the local area.",
   "understanding_check": "“You land in a field in late autumn, the retrieve will take hours, and your phone has no signal—what do you use from the kit, and in what order?”",
   "references": [
-    "GFH (FAA-H-8083-13B) Ch. 8 Abnormal and Emergency Procedures — Emergency Equipment & Survival Gear (~8-25): Survival Gear Checklists, Food & Water, Clothing, Communication, Navigation Equipment, Medical Equipment, Stowage, Parachute",
-    "14 CFR §91.207 Emergency locator transmitters (applies to airplanes)",
-    "14 CFR §91.307 Parachutes and parachuting",
-    "AIM emergency procedures and 121.5 MHz distress frequency",
+    "GFH (FAA-H-8083-13B) Ch. 8 Abnormal and Emergency Procedures — Emergency Equipment & Survival Gear (~8-25): Survival Gear Checklists, Food & Water, Clothing, Communication, Navigation Equipment, Medical Equipment, Stowage, Parachute — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf",
+    "14 CFR §91.207 Emergency locator transmitters (applies to airplanes) — https://www.ecfr.gov/current/title-14/section-91.207",
+    "14 CFR §91.307 Parachutes and parachuting — https://www.ecfr.gov/current/title-14/section-91.307",
+    "AIM emergency procedures and 121.5 MHz distress frequency — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_3.html",
     "Club procedures for off-airport retrieves and emergency notification"
   ],
   "schedule_version": 2,

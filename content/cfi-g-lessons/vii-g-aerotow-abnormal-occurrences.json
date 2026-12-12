@@ -36,10 +36,10 @@
   "teaching_aid": "Field diagram with height bands; emergency signal card.",
   "understanding_check": "“Rope breaks at 80 feet over the runway—first three actions. Same break at 500 feet—first three actions.”",
   "references": [
-    "GFH Ch. 8 Aerotow Abnormal & Emergency; Ch. 12 Emergencies (~12-10 to 12-11)",
-    "AIH Ch. 7; risk management emphasis",
+    "GFH Ch. 8 Aerotow Abnormal & Emergency; Ch. 12 Emergencies (~12-10 to 12-11) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf",
+    "AIH Ch. 7; risk management emphasis — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf",
     "FLF commercial study guide Aerotow G; session `ppg-06-aerotow-emergencies` in repo content",
-    "PTS: FAA-S-8081-8C VII.G; Private FAA-S-8081-22A IV.G"
+    "PTS: FAA-S-8081-8C VII.G; Private FAA-S-8081-22A IV.G — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

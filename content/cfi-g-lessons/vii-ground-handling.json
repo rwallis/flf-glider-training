@@ -66,10 +66,10 @@
   "teaching_aid": "Glider on the line; sketch of the route with obstacles and wingtip clearances; signal card; parking position facing the wind.",
   "understanding_check": "“You have moved the glider to the line in a gusty wind and need to leave it for a moment—how do you park it, what do the spoilers do, and who stays with the wing?”",
   "references": [
-    "GFH (FAA-H-8083-13B) Ch. 6 Preflight and Ground Operations — Ground Handling (~6-3); Launch Equipment Inspection (~6-4)",
-    "Schweizer 2-33 GFM ground handling notes; dive brakes and wheel brake; FLF 2-33 supplement, On the ground",
+    "GFH (FAA-H-8083-13B) Ch. 6 Preflight and Ground Operations — Ground Handling (~6-3); Launch Equipment Inspection (~6-4) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_6.pdf",
+    "Schweizer 2-33 GFM ground handling notes; dive brakes and wheel brake; FLF 2-33 supplement, On the ground — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf",
     "FLF field procedures for moving, the launching line, and parking with spoilers open (club SOP)",
-    "FAA-S-8081-8C Area IV Preflight Lesson on a Maneuver to be Performed in Flight (lesson presentation)"
+    "FAA-S-8081-8C Area IV Preflight Lesson on a Maneuver to be Performed in Flight (lesson presentation) — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

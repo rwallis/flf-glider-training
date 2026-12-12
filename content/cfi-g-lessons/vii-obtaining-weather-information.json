@@ -56,11 +56,11 @@
   "teaching_aid": "aviationweather.gov; sample METAR/TAF/winds card; local soaring forecast; Flight Service briefing checklist.",
   "understanding_check": "“The METAR is VFR, but a Convective SIGMET covers the area for the next two hours and the soaring forecast shows overdevelopment by noon—what is your go/no-go for a local dual flight, and which products decided it?”",
   "references": [
-    "AIM Chapter 7 — Safety of Flight; Section 7-1 Meteorology (briefings, METAR, TAF, winds aloft, AIRMET/SIGMET)",
-    "aviationweather.gov; Flight Service 1-800-WX-BRIEF (1-800-992-7433)",
-    "PHAK (FAA-H-8083-25) weather theory and aviation weather services chapters",
+    "AIM Chapter 7 — Safety of Flight; Section 7-1 Meteorology (briefings, METAR, TAF, winds aloft, AIRMET/SIGMET) — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_7.html",
+    "aviationweather.gov; Flight Service 1-800-WX-BRIEF (1-800-992-7433) — https://aviationweather.gov/",
+    "PHAK (FAA-H-8083-25) weather theory and aviation weather services chapters — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf",
     "SSA / local soaring forecasts and Skew-T products as teaching aids",
-    "FAA-S-8081-22A / ACS Preflight Preparation — weather information; club weather minima"
+    "FAA-S-8081-22A / ACS Preflight Preparation — weather information; club weather minima — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

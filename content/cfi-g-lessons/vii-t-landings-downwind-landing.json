@@ -31,9 +31,9 @@
   "teaching_aid": "Runway sketch with wind arrow and landing distance contrast.",
   "understanding_check": "“After a rope break, you’re landing downwind—what stays the same and what changes?”",
   "references": [
-    "GFH Ch. 7 Downwind Landing (~7-38)",
-    "2-33 GFM; FLF commercial study guide S",
-    "PTS: FAA-S-8081-8C VII.T; Private IV.S"
+    "GFH Ch. 7 Downwind Landing (~7-38) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf",
+    "2-33 GFM; FLF commercial study guide S — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf",
+    "PTS: FAA-S-8081-8C VII.T; Private IV.S — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

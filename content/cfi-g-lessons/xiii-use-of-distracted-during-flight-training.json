@@ -52,10 +52,10 @@
   "teaching_aid": "Sterile-cockpit phase card for glider ops; control-transfer phrase card; distraction scenario cards; AFH/GFH/AIM excerpt on distractions.",
   "understanding_check": "“On downwind the student drops a water bottle and reaches for it. What do you do immediately, what do you say about controls if needed, and when—if ever—do you use that event as a teaching distraction?”",
   "references": [
-    "Airplane Flying Handbook (FAA-H-8083-3) — instructor responsibilities / distractions during flight training (as applicable to dual instruction technique)",
-    "Glider Flying Handbook (FAA-H-8083-13B) — aeronautical decision-making, CRM, and high-workload phases as they apply to glider dual instruction",
-    "AIM — sterile cockpit / sterile flight deck concept and related operational guidance",
-    "AIH (FAA-H-8083-9) — teaching methods and student supervision during practice",
+    "Airplane Flying Handbook (FAA-H-8083-3) — instructor responsibilities / distractions during flight training (as applicable to dual instruction technique) — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf",
+    "Glider Flying Handbook (FAA-H-8083-13B) — aeronautical decision-making, CRM, and high-workload phases as they apply to glider dual instruction — https://www.faa.gov/sites/faa.gov/files/Glider-Flying-Handbook.pdf",
+    "AIM — sterile cockpit / sterile flight deck concept and related operational guidance — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html",
+    "AIH (FAA-H-8083-9) — teaching methods and student supervision during practice — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf",
     "Local dual-instruction SOP for control transfer and pattern sterility"
   ],
   "schedule_version": 2,

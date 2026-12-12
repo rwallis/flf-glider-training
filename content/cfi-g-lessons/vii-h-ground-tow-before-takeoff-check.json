@@ -31,10 +31,10 @@
   "teaching_aid": "Hook diagram on 2-33; signal card for ground launch.",
   "understanding_check": "“Contrast aerotow vs winch before-takeoff checks on the 2-33.”",
   "references": [
-    "GFH Ch. 7 Ground Launch (~7-17 to 7-24)",
-    "2-33 GFM / FLF 2-33 supplement (69 mph max; release notes)",
+    "GFH Ch. 7 Ground Launch (~7-17 to 7-24) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf",
+    "2-33 GFM / FLF 2-33 supplement (69 mph max; release notes) — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf",
     "FLF commercial study guide Ground tow H",
-    "PTS: FAA-S-8081-8C VII.H; Private FAA-S-8081-22A IV.H"
+    "PTS: FAA-S-8081-8C VII.H; Private FAA-S-8081-22A IV.H — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

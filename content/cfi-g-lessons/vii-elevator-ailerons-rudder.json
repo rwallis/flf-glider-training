@@ -56,10 +56,10 @@
   "teaching_aid": "Model glider; training-glider surfaces; yaw string; three-axis card.",
   "understanding_check": "“You move the stick right to roll into a turn and the yaw string flicks left—what caused that, which surface fixes it, and what should the string look like when the roll is coordinated?”",
   "references": [
-    "GFH (FAA-H-8083-13B) Ch. 2 flight controls; Ch. 3 adverse yaw and axes; Ch. 7 effects of controls",
-    "PHAK principles of flight — primary control effects",
-    "Schweizer 2-33 GFM control descriptions; FLF 2-33 supplement as applicable",
-    "FAA-S-8081-22A / related fundamentals knowledge"
+    "GFH (FAA-H-8083-13B) Ch. 2 flight controls; Ch. 3 adverse yaw and axes; Ch. 7 effects of controls — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_2.pdf",
+    "PHAK principles of flight — primary control effects — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf",
+    "Schweizer 2-33 GFM control descriptions; FLF 2-33 supplement as applicable — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf",
+    "FAA-S-8081-22A / related fundamentals knowledge — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

@@ -98,9 +98,9 @@ Add speed in turbulence or as bank increases. Raising a low wing: **rudder first
 
 ### 10. References
 
-- GFH Ch. 7 Slow Flight (~7-45)
+- GFH Ch. 7 Slow Flight (~7-45) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
 - FLF commercial study guide IX.A; session `ppg-04-aerodynamics-stalls`
-- PTS: FAA-S-8081-8C XII.A; Private IX.A; Commercial MCA task
+- PTS: FAA-S-8081-8C XII.A; Private IX.A; Commercial MCA task — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -200,9 +200,9 @@ Teach factors: weight, CG, load factor, dive brakes, bank; uncoordinated stall �
 
 ### 10. References
 
-- GFH Ch. 3 Stalls; Ch. 7 Stall Recognition & Recovery (~7-46 to 7-50); AC 61-67
+- GFH Ch. 3 Stalls; Ch. 7 Stall Recognition & Recovery (~7-46 to 7-50); AC 61-67 — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_3.pdf
 - FLF commercial study guide IX.B; `ppg-04-aerodynamics-stalls`
-- PTS: FAA-S-8081-8C XII.B; Private IX.B; Commercial stall task
+- PTS: FAA-S-8081-8C XII.B; Private IX.B; Commercial stall task — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -296,10 +296,10 @@ Teach: spin aerodynamics; airworthiness category/type certificate approval; weig
 
 ### 10. References
 
-- GFH Ch. 3 Spins; Ch. 8 Spins (~8-10 to 8-12); AC 61-67; 14 CFR part 23 / TCDS G2EA
-- 2-33 GFM / FLF 2-33 supplement (utility/spin approval note)
+- GFH Ch. 3 Spins; Ch. 8 Spins (~8-10 to 8-12); AC 61-67; 14 CFR part 23 / TCDS G2EA — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_3.pdf
+- 2-33 GFM / FLF 2-33 supplement (utility/spin approval note) — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
 - CFI-G question bank topics `cfi_stalls` / performance maneuvers in `content/cfi-g-import`
-- PTS: FAA-S-8081-8C XII.C
+- PTS: FAA-S-8081-8C XII.C — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 

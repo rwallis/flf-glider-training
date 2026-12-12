@@ -110,10 +110,10 @@ Select and apply appropriate teaching methods (lecture, discussion, guided discu
 
 ### 10. References
 
-- AIH (FAA-H-8083-9) — Teaching Methods (lecture, discussion, guided discussion, demonstration–performance, e-learning / computer-assisted instruction)
-- AIH — Instructional Aids and Training Technologies
-- AIH — The Learning Process (levels of learning: rote, understanding, application, correlation)
-- FAA-S-8081-8C / current CFI PTS or ACS — Fundamentals of Instructing knowledge areas, as applicable
+- AIH (FAA-H-8083-9) — Teaching Methods (lecture, discussion, guided discussion, demonstration–performance, e-learning / computer-assisted instruction) — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf
+- AIH — Instructional Aids and Training Technologies — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf
+- AIH — The Learning Process (levels of learning: rote, understanding, application, correlation) — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf
+- FAA-S-8081-8C / current CFI PTS or ACS — Fundamentals of Instructing knowledge areas, as applicable — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -220,9 +220,9 @@ Deliver effective critiques and select appropriate evaluation techniques (oral q
 
 ### 10. References
 
-- AIH (FAA-H-8083-9) — Critique and Evaluation (characteristics of effective critique; oral quiz; written tests; performance tests)
-- AIH — Assessment of Piloting Ability / authentic vs traditional assessment concepts as presented in the current handbook
-- FAA-S-8081-8C / current CFI PTS or ACS — evaluation and instructional knowledge, as applicable
+- AIH (FAA-H-8083-9) — Critique and Evaluation (characteristics of effective critique; oral quiz; written tests; performance tests) — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/08_aih_chapter_6.pdf
+- AIH — Assessment of Piloting Ability / authentic vs traditional assessment concepts as presented in the current handbook — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/08_aih_chapter_6.pdf
+- FAA-S-8081-8C / current CFI PTS or ACS — evaluation and instructional knowledge, as applicable — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 - Local training syllabus completion standards used with lesson plans
 
 ### 11. Notes Log
@@ -329,10 +329,10 @@ Demonstrate the personal characteristics and professional responsibilities of an
 
 ### 10. References
 
-- AIH (FAA-H-8083-9) — The Instructor as a Professional; Responsibilities of Aviation Instructors; Professionalism and ethics guidance as presented in the handbook
-- AIH — Human Behavior / student reactions and barriers as they affect instruction
-- 14 CFR part 61 — flight instructor privileges, limitations, and endorsement duties (overview; detailed logbook work in Logbook Entries & Certificate Endorsements)
-- FAA-S-8081-8C / current CFI PTS or ACS — instructor responsibilities knowledge, as applicable
+- AIH (FAA-H-8083-9) — The Instructor as a Professional; Responsibilities of Aviation Instructors; Professionalism and ethics guidance as presented in the handbook — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/10_aih_chapter_8.pdf
+- AIH — Human Behavior / student reactions and barriers as they affect instruction — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf
+- 14 CFR part 61 — flight instructor privileges, limitations, and endorsement duties (overview; detailed logbook work in Logbook Entries & Certificate Endorsements) — https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61
+- FAA-S-8081-8C / current CFI PTS or ACS — instructor responsibilities knowledge, as applicable — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -439,10 +439,10 @@ Plan instructional activity using lesson plans, blocks of learning, and a course
 
 ### 10. References
 
-- AIH (FAA-H-8083-9) — Planning Instructional Activity; Lesson Plans; blocks of learning; course of training / training syllabus concepts
-- AIH — Teaching Methods (integration of methods into the plan)
+- AIH (FAA-H-8083-9) — Planning Instructional Activity; Lesson Plans; blocks of learning; course of training / training syllabus concepts — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf
+- AIH — Teaching Methods (integration of methods into the plan) — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf
 - Local CFI-G / club syllabus and maneuver lesson-plan format (Areas VII–XII structure as a model)
-- FAA-S-8081-8C / current CFI PTS or ACS — lesson planning and instructional knowledge, as applicable
+- FAA-S-8081-8C / current CFI PTS or ACS — lesson planning and instructional knowledge, as applicable — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -549,10 +549,10 @@ Recognize, introduce, and manage distractions during dual flight training; apply
 
 ### 10. References
 
-- Airplane Flying Handbook (FAA-H-8083-3) — instructor responsibilities / distractions during flight training (as applicable to dual instruction technique)
-- Glider Flying Handbook (FAA-H-8083-13B) — aeronautical decision-making, CRM, and high-workload phases as they apply to glider dual instruction
-- AIM — sterile cockpit / sterile flight deck concept and related operational guidance
-- AIH (FAA-H-8083-9) — teaching methods and student supervision during practice
+- Airplane Flying Handbook (FAA-H-8083-3) — instructor responsibilities / distractions during flight training (as applicable to dual instruction technique) — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf
+- Glider Flying Handbook (FAA-H-8083-13B) — aeronautical decision-making, CRM, and high-workload phases as they apply to glider dual instruction — https://www.faa.gov/sites/faa.gov/files/Glider-Flying-Handbook.pdf
+- AIM — sterile cockpit / sterile flight deck concept and related operational guidance — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html
+- AIH (FAA-H-8083-9) — teaching methods and student supervision during practice — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf
 - Local dual-instruction SOP for control transfer and pattern sterility
 
 ### 11. Notes Log
@@ -660,21 +660,21 @@ Complete required pilot logbook entries and flight instructor certificate endors
 
 ### 10. References
 
-- 14 CFR 61.189 Flight instructor records — https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-H/section-61.189 (logbook/endorsement records; retain at least 3 years)
-- 14 CFR 61.51 Pilot logbooks — https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-A/section-61.51
-- 14 CFR 61.55 Second-in-command qualifications — https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-A/section-61.55
-- 14 CFR 61.56 Flight review — https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-A/section-61.56
-- 14 CFR 61.57 Recent flight experience: Pilot in command — https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-A/section-61.57
-- 14 CFR 61.87 Solo requirements for student pilots — https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-C/section-61.87
-- 14 CFR 61.93 Solo cross-country flight requirements — https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-C/section-61.93
-- 14 CFR 61.31(d) Type rating requirements, additional training, and endorsement requirements — https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-A/section-61.31
-- 14 CFR 61.39 Prerequisites for practical tests — https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-A/section-61.39
-- 14 CFR 61.103 Eligibility requirements: General — https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-E/section-61.103
-- 14 CFR 61.105 Aeronautical knowledge — https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-E/section-61.105
-- 14 CFR 61.107 Flight proficiency — https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-E/section-61.107
-- 14 CFR 61.109 Aeronautical experience — https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61/subpart-E/section-61.109
+- 14 CFR 61.189 Flight instructor records (logbook/endorsement records; retain at least 3 years) — https://www.ecfr.gov/current/title-14/section-61.189
+- 14 CFR 61.51 Pilot logbooks — https://www.ecfr.gov/current/title-14/section-61.51
+- 14 CFR 61.55 Second-in-command qualifications — https://www.ecfr.gov/current/title-14/section-61.55
+- 14 CFR 61.56 Flight review — https://www.ecfr.gov/current/title-14/section-61.56
+- 14 CFR 61.57 Recent flight experience: Pilot in command — https://www.ecfr.gov/current/title-14/section-61.57
+- 14 CFR 61.87 Solo requirements for student pilots — https://www.ecfr.gov/current/title-14/section-61.87
+- 14 CFR 61.93 Solo cross-country flight requirements — https://www.ecfr.gov/current/title-14/section-61.93
+- 14 CFR 61.31(d) Type rating requirements, additional training, and endorsement requirements — https://www.ecfr.gov/current/title-14/section-61.31
+- 14 CFR 61.39 Prerequisites for practical tests — https://www.ecfr.gov/current/title-14/section-61.39
+- 14 CFR 61.103 Eligibility requirements: General — https://www.ecfr.gov/current/title-14/section-61.103
+- 14 CFR 61.105 Aeronautical knowledge — https://www.ecfr.gov/current/title-14/section-61.105
+- 14 CFR 61.107 Flight proficiency — https://www.ecfr.gov/current/title-14/section-61.107
+- 14 CFR 61.109 Aeronautical experience — https://www.ecfr.gov/current/title-14/section-61.109
 - AC 61-65K Certification: Pilots and Flight and Ground Instructors (endorsement samples) — https://www.faa.gov/documentlibrary/media/advisory_circular/ac_61-65K.pdf
-- AIH (FAA-H-8083-9) — instructor professionalism and recordkeeping responsibilities as they relate to endorsements
+- AIH (FAA-H-8083-9) — instructor professionalism and recordkeeping responsibilities as they relate to endorsements — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/10_aih_chapter_8.pdf
 
 ### 11. Notes Log
 

@@ -56,11 +56,11 @@
   "teaching_aid": "GFM assembly checklist and critical assembly checklist; hardware laid out on a mat; the glider itself with access panels open.",
   "understanding_check": "“During the positive control check the right aileron moves freely when your helper holds it—what does that tell you, and what do you do before flight?”",
   "references": [
-    "GFH (FAA-H-8083-13B) Ch. 6 Preflight and Ground Operations — Assembly & Storage (~6-1); Trailering (~6-2); Glider Preflight Inspection, critical assembly checklist and positive control check",
-    "GFH Ch. 2 Glider Components — wings, empennage, spoilers/dive brakes, trim",
-    "Schweizer 2-33 GFM assembly procedure; FLF 2-33 supplement, Preflight and assembly section",
-    "FAA-S-8081-22A Preflight Preparation — assembly procedures (oral when assembly is not practical)",
-    "FAA-S-8081-8C Area IV Preflight Lesson on a Maneuver to be Performed in Flight (lesson presentation)"
+    "GFH (FAA-H-8083-13B) Ch. 6 Preflight and Ground Operations — Assembly & Storage (~6-1); Trailering (~6-2); Glider Preflight Inspection, critical assembly checklist and positive control check — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_6.pdf",
+    "GFH Ch. 2 Glider Components — wings, empennage, spoilers/dive brakes, trim — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_2.pdf",
+    "Schweizer 2-33 GFM assembly procedure; FLF 2-33 supplement, Preflight and assembly section — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf",
+    "FAA-S-8081-22A Preflight Preparation — assembly procedures (oral when assembly is not practical) — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf",
+    "FAA-S-8081-8C Area IV Preflight Lesson on a Maneuver to be Performed in Flight (lesson presentation) — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

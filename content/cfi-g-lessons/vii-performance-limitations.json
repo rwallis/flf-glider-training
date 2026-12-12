@@ -56,10 +56,10 @@
   "teaching_aid": "Polar chart; Flight Limits placard; weight-and-balance worksheet; ASI marking card.",
   "understanding_check": "“You are between thermals with a headwind and a MacCready setting for moderate lift—do you fly minimum sink, best still-air glide, or a higher speed-to-fly, and why?”",
   "references": [
-    "GFH (FAA-H-8083-13B) Ch. 5 Glider Performance — polar, L/D, minimum sink, best glide, speed-to-fly, weight, wind",
-    "Schweizer 2-33 GFM — speed limits, weight and CG, performance notes; FLF 2-33 supplement and polar data",
-    "14 CFR §91.9 operating limitations; Flight Limits placards",
-    "FAA-S-8081-22A Performance and Limitations; related Area IX Performance Airspeeds lessons in this course"
+    "GFH (FAA-H-8083-13B) Ch. 5 Glider Performance — polar, L/D, minimum sink, best glide, speed-to-fly, weight, wind — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_5.pdf",
+    "Schweizer 2-33 GFM — speed limits, weight and CG, performance notes; FLF 2-33 supplement and polar data — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf",
+    "14 CFR §91.9 operating limitations; Flight Limits placards — https://www.ecfr.gov/current/title-14/section-91.9",
+    "FAA-S-8081-22A Performance and Limitations; related Area IX Performance Airspeeds lessons in this course — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

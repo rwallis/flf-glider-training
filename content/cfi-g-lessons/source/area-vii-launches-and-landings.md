@@ -160,11 +160,11 @@ Assemble the glider using the manufacturer’s checklist, account for all hardwa
 
 ### 10. References
 
-- GFH (FAA-H-8083-13B) Ch. 6 Preflight and Ground Operations — Assembly & Storage (~6-1); Trailering (~6-2); Glider Preflight Inspection, critical assembly checklist and positive control check
-- GFH Ch. 2 Glider Components — wings, empennage, spoilers/dive brakes, trim
-- Schweizer 2-33 GFM assembly procedure; FLF 2-33 supplement, Preflight and assembly section
-- FAA-S-8081-22A Preflight Preparation — assembly procedures (oral when assembly is not practical)
-- FAA-S-8081-8C Area IV Preflight Lesson on a Maneuver to be Performed in Flight (lesson presentation)
+- GFH (FAA-H-8083-13B) Ch. 6 Preflight and Ground Operations — Assembly & Storage (~6-1); Trailering (~6-2); Glider Preflight Inspection, critical assembly checklist and positive control check — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_6.pdf
+- GFH Ch. 2 Glider Components — wings, empennage, spoilers/dive brakes, trim — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_2.pdf
+- Schweizer 2-33 GFM assembly procedure; FLF 2-33 supplement, Preflight and assembly section — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
+- FAA-S-8081-22A Preflight Preparation — assembly procedures (oral when assembly is not practical) — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
+- FAA-S-8081-8C Area IV Preflight Lesson on a Maneuver to be Performed in Flight (lesson presentation) — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -282,10 +282,10 @@ Move, position, and park the glider safely by hand or with a tow vehicle, includ
 
 ### 10. References
 
-- GFH (FAA-H-8083-13B) Ch. 6 Preflight and Ground Operations — Ground Handling (~6-3); Launch Equipment Inspection (~6-4)
-- Schweizer 2-33 GFM ground handling notes; dive brakes and wheel brake; FLF 2-33 supplement, On the ground
+- GFH (FAA-H-8083-13B) Ch. 6 Preflight and Ground Operations — Ground Handling (~6-3); Launch Equipment Inspection (~6-4) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_6.pdf
+- Schweizer 2-33 GFM ground handling notes; dive brakes and wheel brake; FLF 2-33 supplement, On the ground — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
 - FLF field procedures for moving, the launching line, and parking with spoilers open (club SOP)
-- FAA-S-8081-8C Area IV Preflight Lesson on a Maneuver to be Performed in Flight (lesson presentation)
+- FAA-S-8081-8C Area IV Preflight Lesson on a Maneuver to be Performed in Flight (lesson presentation) — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -399,11 +399,11 @@ Identify the pilot and aircraft documents required for glider flight, and apply 
 
 ### 10. References
 
-- 14 CFR §61.3 Requirement for certificates, ratings, and authorizations; §61.51 Pilot logbooks
-- 14 CFR §61.23(b)(3) Operations not requiring a medical certificate — glider category rating in a glider; §61.53(b)
-- 14 CFR §61.56 Flight review (including §61.56(b) glider substitute); §61.57 Recent flight experience
-- 14 CFR §91.9 Civil aircraft flight manual, marking, and placard requirements; §91.203 Civil aircraft: certifications required
-- FAA-S-8081-22A / ACS Preflight Preparation — certificates and documents; Schweizer 2-33 GFM document and Flight Limits placard notes
+- 14 CFR §61.3 Requirement for certificates, ratings, and authorizations; §61.51 Pilot logbooks — https://www.ecfr.gov/current/title-14/section-61.3
+- 14 CFR §61.23(b)(3) Operations not requiring a medical certificate — glider category rating in a glider; §61.53(b) — https://www.ecfr.gov/current/title-14/section-61.23
+- 14 CFR §61.56 Flight review (including §61.56(b) glider substitute); §61.57 Recent flight experience — https://www.ecfr.gov/current/title-14/section-61.56
+- 14 CFR §91.9 Civil aircraft flight manual, marking, and placard requirements; §91.203 Civil aircraft: certifications required — https://www.ecfr.gov/current/title-14/section-91.9
+- FAA-S-8081-22A / ACS Preflight Preparation — certificates and documents; Schweizer 2-33 GFM document and Flight Limits placard notes — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
 
 ### 11. Notes Log
 
@@ -518,11 +518,11 @@ Locate and use the regulations and publications that govern glider flight—14 C
 
 ### 10. References
 
-- 14 CFR parts 61 and 91 (eCFR / FAA.gov — confirm current text)
-- AIM — Aeronautical Information Manual
-- PHAK (FAA-H-8083-25); GFH (FAA-H-8083-13B)
-- FAA-S-8081-22A / current Private Pilot Glider ACS or PTS; Commercial Glider standard as applicable
-- Chart Supplement and Advisory Circulars as supporting references
+- 14 CFR parts 61 and 91 (eCFR / FAA.gov — confirm current text) — https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61
+- AIM — Aeronautical Information Manual — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/
+- PHAK (FAA-H-8083-25); GFH (FAA-H-8083-13B) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf
+- FAA-S-8081-22A / current Private Pilot Glider ACS or PTS; Commercial Glider standard as applicable — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
+- Chart Supplement and Advisory Circulars as supporting references — https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dafd/
 
 ### 11. Notes Log
 
@@ -640,11 +640,11 @@ Identify Classes A through G airspace, special-use airspace, and TFRs relevant t
 
 ### 10. References
 
-- AIM Chapter 3 — Airspace; Chapter 5 — Air Traffic Procedures (as applicable)
-- PHAK airspace chapter
-- 14 CFR §91.126–§91.135 airspace operating rules; §91.155 Basic VFR weather minima
-- Sectional Chart / TAC legend; NOTAMs and TFR sources
-- FAA-S-8081-22A / ACS Preflight Preparation — national airspace system
+- AIM Chapter 3 — Airspace; Chapter 5 — Air Traffic Procedures (as applicable) — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_3.html
+- PHAK airspace chapter — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf
+- 14 CFR §91.126–§91.135 airspace operating rules; §91.155 Basic VFR weather minima — https://www.ecfr.gov/current/title-14/section-91.126
+- Sectional Chart / TAC legend; NOTAMs and TFR sources — https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/vfr/
+- FAA-S-8081-22A / ACS Preflight Preparation — national airspace system — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
 
 ### 11. Notes Log
 
@@ -761,11 +761,11 @@ Obtain and interpret aviation weather information for a glider flight, including
 
 ### 10. References
 
-- AIM Chapter 7 — Safety of Flight; Section 7-1 Meteorology (briefings, METAR, TAF, winds aloft, AIRMET/SIGMET)
-- aviationweather.gov; Flight Service 1-800-WX-BRIEF (1-800-992-7433)
-- PHAK (FAA-H-8083-25) weather theory and aviation weather services chapters
+- AIM Chapter 7 — Safety of Flight; Section 7-1 Meteorology (briefings, METAR, TAF, winds aloft, AIRMET/SIGMET) — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_7.html
+- aviationweather.gov; Flight Service 1-800-WX-BRIEF (1-800-992-7433) — https://aviationweather.gov/
+- PHAK (FAA-H-8083-25) weather theory and aviation weather services chapters — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf
 - SSA / local soaring forecasts and Skew-T products as teaching aids
-- FAA-S-8081-22A / ACS Preflight Preparation — weather information; club weather minima
+- FAA-S-8081-22A / ACS Preflight Preparation — weather information; club weather minima — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
 
 ### 11. Notes Log
 
@@ -885,11 +885,11 @@ Use sectional charts and basic navigation methods—course and heading, pilotage
 
 ### 10. References
 
-- PHAK navigation and charting chapters; AIM chart/navigation guidance as applicable
-- GFH cross-country and flight-planning discussions
-- Sectional Chart legend; Chart Supplement
+- PHAK navigation and charting chapters; AIM chart/navigation guidance as applicable — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf
+- GFH cross-country and flight-planning discussions — https://www.faa.gov/sites/faa.gov/files/Glider-Flying-Handbook.pdf
+- Sectional Chart legend; Chart Supplement — https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dafd/
 - Obtaining Weather Information lesson products (METAR/TAF/winds/soaring forecast) as inputs to the plan
-- FAA-S-8081-22A / ACS Preflight Preparation — cross-country flight planning / navigation
+- FAA-S-8081-22A / ACS Preflight Preparation — cross-country flight planning / navigation — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
 
 ### 11. Notes Log
 
@@ -1008,11 +1008,11 @@ The glider is then safe to launch, and nothing in the cockpit can interfere with
 
 ### 10. References
 
-- GFH (FAA-H-8083-13B) Ch. 5 Preflight and Ground Operations context and Ch. 6 Preflight — cockpit checks; Ch. 8 Emergency Equipment & Survival Gear — Stowage; Parachute
-- 14 CFR §91.107 Use of safety belts, shoulder harnesses, and child restraint systems
-- 14 CFR §91.307 Parachutes and parachuting
-- Schweizer 2-33 GFM — cockpit checks, Flight Limits placard, seat and removable ballast; FLF 2-33 supplement
-- FAA-S-8081-22A Preflight Preparation — cockpit management, weight and balance
+- GFH (FAA-H-8083-13B) Ch. 5 Preflight and Ground Operations context and Ch. 6 Preflight — cockpit checks; Ch. 8 Emergency Equipment & Survival Gear — Stowage; Parachute — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_5.pdf
+- 14 CFR §91.107 Use of safety belts, shoulder harnesses, and child restraint systems — https://www.ecfr.gov/current/title-14/section-91.107
+- 14 CFR §91.307 Parachutes and parachuting — https://www.ecfr.gov/current/title-14/section-91.307
+- Schweizer 2-33 GFM — cockpit checks, Flight Limits placard, seat and removable ballast; FLF 2-33 supplement — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
+- FAA-S-8081-22A Preflight Preparation — cockpit management, weight and balance — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
 
 ### 11. Notes Log
 
@@ -1126,11 +1126,11 @@ Recognize aeromedical factors that affect glider pilots—hypoxia, hyperventilat
 
 ### 10. References
 
-- PHAK (FAA-H-8083-25) Aeromedical Factors
-- 14 CFR §61.53 Prohibition on operations during medical deficiency; §91.17 Alcohol or drugs; oxygen rules in part 91 as applicable
-- AIM aeromedical / fitness guidance as applicable
-- GFH human-factors notes related to soaring operations
-- FAA-S-8081-22A / ACS Preflight Preparation — aeromedical factors
+- PHAK (FAA-H-8083-25) Aeromedical Factors — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf
+- 14 CFR §61.53 Prohibition on operations during medical deficiency; §91.17 Alcohol or drugs; oxygen rules in part 91 as applicable — https://www.ecfr.gov/current/title-14/section-61.53
+- AIM aeromedical / fitness guidance as applicable — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html
+- GFH human-factors notes related to soaring operations — https://www.faa.gov/sites/faa.gov/files/Glider-Flying-Handbook.pdf
+- FAA-S-8081-22A / ACS Preflight Preparation — aeromedical factors — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
 
 ### 11. Notes Log
 
@@ -1248,11 +1248,11 @@ Apply see-and-avoid technique with effective scan patterns and clearing turns, a
 
 ### 10. References
 
-- AIM Chapter 7 — Collision Avoidance; related airport operations guidance
-- 14 CFR §91.113 Right-of-way rules; §91.111 Operating near other aircraft
-- PHAK human factors / collision avoidance discussions as applicable
-- GFH traffic and soaring lookout practices
-- FAA-S-8081-22A / ACS — collision avoidance / scanning (as applicable in preflight or flight tasks)
+- AIM Chapter 7 — Collision Avoidance; related airport operations guidance — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_7.html
+- 14 CFR §91.113 Right-of-way rules; §91.111 Operating near other aircraft — https://www.ecfr.gov/current/title-14/section-91.113
+- PHAK human factors / collision avoidance discussions as applicable — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf
+- GFH traffic and soaring lookout practices — https://www.faa.gov/sites/faa.gov/files/Glider-Flying-Handbook.pdf
+- FAA-S-8081-22A / ACS — collision avoidance / scanning (as applicable in preflight or flight tasks) — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
 
 ### 11. Notes Log
 
@@ -1368,10 +1368,10 @@ Describe the operation of the glider’s flight instruments and primary systems,
 
 ### 10. References
 
-- GFH (FAA-H-8083-13B) Ch. 2 Components and Systems; Ch. 4 Flight Instruments; Ch. 5 Glider Performance
-- Schweizer 2-33 GFM — ASI markings, dive brakes and wheel brake, trim, release; FLF 2-33 supplement
-- AIM / Pilot handbook notes on oxygen use when applicable
-- FAA-S-8081-22A Preflight Procedures and aircraft systems knowledge
+- GFH (FAA-H-8083-13B) Ch. 2 Components and Systems; Ch. 4 Flight Instruments; Ch. 5 Glider Performance — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_2.pdf
+- Schweizer 2-33 GFM — ASI markings, dive brakes and wheel brake, trim, release; FLF 2-33 supplement — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
+- AIM / Pilot handbook notes on oxygen use when applicable — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html
+- FAA-S-8081-22A Preflight Procedures and aircraft systems knowledge — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
 
 ### 11. Notes Log
 
@@ -1484,10 +1484,10 @@ The kit should fit the season and the terrain, so an off-airport landing or an e
 
 ### 10. References
 
-- GFH (FAA-H-8083-13B) Ch. 8 Abnormal and Emergency Procedures — Emergency Equipment & Survival Gear (~8-25): Survival Gear Checklists, Food & Water, Clothing, Communication, Navigation Equipment, Medical Equipment, Stowage, Parachute
-- 14 CFR §91.207 Emergency locator transmitters (applies to airplanes)
-- 14 CFR §91.307 Parachutes and parachuting
-- AIM emergency procedures and 121.5 MHz distress frequency
+- GFH (FAA-H-8083-13B) Ch. 8 Abnormal and Emergency Procedures — Emergency Equipment & Survival Gear (~8-25): Survival Gear Checklists, Food & Water, Clothing, Communication, Navigation Equipment, Medical Equipment, Stowage, Parachute — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf
+- 14 CFR §91.207 Emergency locator transmitters (applies to airplanes) — https://www.ecfr.gov/current/title-14/section-91.207
+- 14 CFR §91.307 Parachutes and parachuting — https://www.ecfr.gov/current/title-14/section-91.307
+- AIM emergency procedures and 121.5 MHz distress frequency — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_3.html
 - Club procedures for off-airport retrieves and emergency notification
 
 ### 11. Notes Log
@@ -1615,10 +1615,10 @@ Those signals pass between the glider pilot, the wing runner, the tow pilot, and
 
 ### 10. References
 
-- GFH (FAA-H-8083-13B) Ch. 7 Launch and Recovery Procedures — Aerotow prelaunch signals (Figure 7-1); Inflight aerotow visual signals (Figure 7-2); Winch and automobile prelaunch signals; Inflight signals for ground launch
+- GFH (FAA-H-8083-13B) Ch. 7 Launch and Recovery Procedures — Aerotow prelaunch signals (Figure 7-1); Inflight aerotow visual signals (Figure 7-2); Winch and automobile prelaunch signals; Inflight signals for ground launch — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
 - SSA Standard American Soaring Signals
 - Club launch procedures and any local signals
-- FAA-S-8081-22A Launch and Recovery — aerotow signals
+- FAA-S-8081-22A Launch and Recovery — aerotow signals — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
 
 ### 11. Notes Log
 
@@ -1742,11 +1742,11 @@ When the radio is unavailable, the light signals are the remaining way for the t
 
 ### 10. References
 
-- AIM 4-2 Radio Communications Phraseology and Techniques; AIM 4-3-13 Traffic Control Light Signals
-- 14 CFR §91.125 ATC light signals
-- 14 CFR §91.126 Operating on or in the vicinity of an airport in Class G airspace; §91.129 operations in Class D airspace
-- AC 90-66C Non-Towered Airport Flight Operations — communications
-- GFH (FAA-H-8083-13B) Ch. 7 — radio calls in the traffic pattern; Ch. 8 — ATC light signals after a radio failure
+- AIM 4-2 Radio Communications Phraseology and Techniques; AIM 4-3-13 Traffic Control Light Signals — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html
+- 14 CFR §91.125 ATC light signals — https://www.ecfr.gov/current/title-14/section-91.125
+- 14 CFR §91.126 Operating on or in the vicinity of an airport in Class G airspace; §91.129 operations in Class D airspace — https://www.ecfr.gov/current/title-14/section-91.126
+- AC 90-66C Non-Towered Airport Flight Operations — communications — https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_90-66C.pdf
+- GFH (FAA-H-8083-13B) Ch. 7 — radio calls in the traffic pattern; Ch. 8 — ATC light signals after a radio failure — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
 
 ### 11. Notes Log
 
@@ -1871,11 +1871,11 @@ Identify airport, runway, and taxiway signs, markings, and lighting, and explain
 
 ### 10. References
 
-- AIM Chapter 2 — Section 1 Airport Lighting Aids (edge lights, centerline lights, REIL, PAPI/VASI, beacons, LAHSO lights); Section 3 Airport Marking Aids and Signs (2-3-3 through 2-3-14)
-- AC 150/5340-18 Standards for Airport Sign Systems
-- AC 150/5340-1 Standards for Airport Markings
-- FAA Pilot’s Guide to Airport Signs & Markings; private-bank Figures 65 and 66
-- PHAK Chapter 14 Airport Operations — airport signs, markings, and lighting
+- AIM Chapter 2 — Section 1 Airport Lighting Aids (edge lights, centerline lights, REIL, PAPI/VASI, beacons, LAHSO lights); Section 3 Airport Marking Aids and Signs (2-3-3 through 2-3-14) — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html
+- AC 150/5340-18 Standards for Airport Sign Systems — https://www.faa.gov/documentLibrary/media/Advisory_Circular/150_5340_18F.pdf
+- AC 150/5340-1 Standards for Airport Markings — https://www.faa.gov/documentLibrary/media/Advisory_Circular/150_5340_1L.pdf
+- FAA Pilot’s Guide to Airport Signs & Markings; private-bank Figures 65 and 66 — https://www.faa.gov/airports/runway_safety/publications/
+- PHAK Chapter 14 Airport Operations — airport signs, markings, and lighting — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf
 
 ### 11. Notes Log
 
@@ -1974,11 +1974,11 @@ The student will, with the glider configured for aerotow and the crew briefed:
 
 ### 10. References
 
-- GFH (FAA-H-8083-13B) Ch. 7 launch procedures; Ch. 12 aerotow equipment/abort briefing (~12-1 to 12-4)
-- AIH (FAA-H-8083-9) Ch. 7 Planning Instructional Activity — lesson plans (~7-7)
-- Schweizer 2-33 GFM / FLF `schweizer-2-33-supplement.md` (checklist, speeds, weak link)
+- GFH (FAA-H-8083-13B) Ch. 7 launch procedures; Ch. 12 aerotow equipment/abort briefing (~12-1 to 12-4) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
+- AIH (FAA-H-8083-9) Ch. 7 Planning Instructional Activity — lesson plans (~7-7) — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf
+- Schweizer 2-33 GFM / FLF `schweizer-2-33-supplement.md` (checklist, speeds, weak link) — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
 - FLF `commercial-glider-practical-study-guide.md` Aerotow A
-- PTS: FAA-S-8081-8C VII.A; Private FAA-S-8081-22A IV.A
+- PTS: FAA-S-8081-8C VII.A; Private FAA-S-8081-22A IV.A — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -2089,9 +2089,9 @@ Explain the four forces, lift (Bernoulli and Newton), angle of attack, stalls, a
 
 ### 10. References
 
-- PHAK (FAA-H-8083-25) aerodynamics chapters — forces, lift, AoA, stalls, stability
-- GFH (FAA-H-8083-13B) Ch. 3 Aerodynamics of Flight
-- FAA-S-8081-22A / ACS — principles of flight knowledge elements as applicable
+- PHAK (FAA-H-8083-25) aerodynamics chapters — forces, lift, AoA, stalls, stability — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf
+- GFH (FAA-H-8083-13B) Ch. 3 Aerodynamics of Flight — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_3.pdf
+- FAA-S-8081-22A / ACS — principles of flight knowledge elements as applicable — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
 
 ### 11. Notes Log
 
@@ -2204,10 +2204,10 @@ Identify the elevator, ailerons, and rudder as the primary flight controls, expl
 
 ### 10. References
 
-- GFH (FAA-H-8083-13B) Ch. 2 flight controls; Ch. 3 adverse yaw and axes; Ch. 7 effects of controls
-- PHAK principles of flight — primary control effects
-- Schweizer 2-33 GFM control descriptions; FLF 2-33 supplement as applicable
-- FAA-S-8081-22A / related fundamentals knowledge
+- GFH (FAA-H-8083-13B) Ch. 2 flight controls; Ch. 3 adverse yaw and axes; Ch. 7 effects of controls — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_2.pdf
+- PHAK principles of flight — primary control effects — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf
+- Schweizer 2-33 GFM control descriptions; FLF 2-33 supplement as applicable — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
+- FAA-S-8081-22A / related fundamentals knowledge — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
 
 ### 11. Notes Log
 
@@ -2321,10 +2321,10 @@ Explain trim systems and lift/drag devices used on gliders—trim tabs or spring
 
 ### 10. References
 
-- GFH (FAA-H-8083-13B) Ch. 2 — spoilers/dive brakes, flaps, trim
-- PHAK high-lift / drag device concepts as applicable
-- Schweizer 2-33 GFM — dive brakes, trim by serial number; FLF 2-33 supplement
-- FAA-S-8081-22A / related systems and fundamentals knowledge
+- GFH (FAA-H-8083-13B) Ch. 2 — spoilers/dive brakes, flaps, trim — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_2.pdf
+- PHAK high-lift / drag device concepts as applicable — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf
+- Schweizer 2-33 GFM — dive brakes, trim by serial number; FLF 2-33 supplement — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
+- FAA-S-8081-22A / related systems and fundamentals knowledge — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
 
 ### 11. Notes Log
 
@@ -2436,11 +2436,11 @@ Identify the flight controls, explain the effect of each, and use them correctly
 
 ### 10. References
 
-- GFH (FAA-H-8083-13B) Ch. 2 Glider Components — flight controls, spoilers/dive brakes, flaps, trim
-- GFH Ch. 3 Aerodynamics of Flight — axes of rotation, adverse yaw, control effects
-- GFH Ch. 7 Flight Maneuvers — effects of controls
-- Schweizer 2-33 GFM — dive brakes, trim systems by serial number; FLF 2-33 supplement
-- FAA-S-8081-8C Area VIII Fundamentals of Flight (related flight tasks)
+- GFH (FAA-H-8083-13B) Ch. 2 Glider Components — flight controls, spoilers/dive brakes, flaps, trim — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_2.pdf
+- GFH Ch. 3 Aerodynamics of Flight — axes of rotation, adverse yaw, control effects — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_3.pdf
+- GFH Ch. 7 Flight Maneuvers — effects of controls — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
+- Schweizer 2-33 GFM — dive brakes, trim systems by serial number; FLF 2-33 supplement — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
+- FAA-S-8081-8C Area VIII Fundamentals of Flight (related flight tasks) — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -2553,10 +2553,10 @@ Apply the glider’s performance data and operating limitations, including the p
 
 ### 10. References
 
-- GFH (FAA-H-8083-13B) Ch. 5 Glider Performance — polar, L/D, minimum sink, best glide, speed-to-fly, weight, wind
-- Schweizer 2-33 GFM — speed limits, weight and CG, performance notes; FLF 2-33 supplement and polar data
-- 14 CFR §91.9 operating limitations; Flight Limits placards
-- FAA-S-8081-22A Performance and Limitations; related Area IX Performance Airspeeds lessons in this course
+- GFH (FAA-H-8083-13B) Ch. 5 Glider Performance — polar, L/D, minimum sink, best glide, speed-to-fly, weight, wind — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_5.pdf
+- Schweizer 2-33 GFM — speed limits, weight and CG, performance notes; FLF 2-33 supplement and polar data — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
+- 14 CFR §91.9 operating limitations; Flight Limits placards — https://www.ecfr.gov/current/title-14/section-91.9
+- FAA-S-8081-22A Performance and Limitations; related Area IX Performance Airspeeds lessons in this course — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
 
 ### 11. Notes Log
 
@@ -2673,10 +2673,10 @@ Compute and verify glider weight and balance—empty weight, CG, stations, balla
 
 ### 10. References
 
-- GFH weight and balance / performance discussions; PHAK weight and balance chapter
-- 14 CFR §91.9 operating limitations / placards
-- Schweizer 2-33 GFM and Flight Limits placard — CG stations 78.20–86.10 (verify for this ship); FLF 2-33 supplement
-- FAA-S-8081-22A / ACS Preflight Preparation — weight and balance; Performance & Limitations lesson for polar links
+- GFH weight and balance / performance discussions; PHAK weight and balance chapter — https://www.faa.gov/sites/faa.gov/files/Glider-Flying-Handbook.pdf
+- 14 CFR §91.9 operating limitations / placards — https://www.ecfr.gov/current/title-14/section-91.9
+- Schweizer 2-33 GFM and Flight Limits placard — CG stations 78.20–86.10 (verify for this ship); FLF 2-33 supplement — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
+- FAA-S-8081-22A / ACS Preflight Preparation — weight and balance; Performance & Limitations lesson for polar links — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
 
 ### 11. Notes Log
 
@@ -2772,11 +2772,11 @@ The student will perform (or teach) a normal/crosswind aerotow takeoff:
 
 ### 10. References
 
-- GFH Ch. 7 Aerotow Takeoff (~7-1 to 7-11); Ch. 12 Takeoff & Climb
-- AIH Ch. 7 lesson plans; Ch. 5 teaching process
-- 2-33 GFM / FLF 2-33 supplement (liftoff ~35–40 mph; trim)
+- GFH Ch. 7 Aerotow Takeoff (~7-1 to 7-11); Ch. 12 Takeoff & Climb — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
+- AIH Ch. 7 lesson plans; Ch. 5 teaching process — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf
+- 2-33 GFM / FLF 2-33 supplement (liftoff ~35–40 mph; trim) — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
 - FLF commercial study guide Aerotow B
-- PTS: FAA-S-8081-8C VII.B; Private FAA-S-8081-22A IV.B
+- PTS: FAA-S-8081-8C VII.B; Private FAA-S-8081-22A IV.B — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -2871,10 +2871,10 @@ The student will:
 
 ### 10. References
 
-- GFH Ch. 7 Aerotow Climb-Out (~7-11); Ch. 12 Tow Positions, Turns (~12-6 to 12-7)
-- AIH Ch. 7
+- GFH Ch. 7 Aerotow Climb-Out (~7-11); Ch. 12 Tow Positions, Turns (~12-6 to 12-7) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
+- AIH Ch. 7 — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf
 - FLF commercial study guide Aerotow C
-- PTS: FAA-S-8081-8C VII.C; Private FAA-S-8081-22A IV.C
+- PTS: FAA-S-8081-8C VII.C; Private FAA-S-8081-22A IV.C — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -2965,10 +2965,10 @@ The student will:
 
 ### 10. References
 
-- GFH Ch. 7 Slack Line (~7-14)
-- AIH Ch. 7
+- GFH Ch. 7 Slack Line (~7-14) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
+- AIH Ch. 7 — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf
 - FLF commercial study guide Aerotow D
-- PTS: FAA-S-8081-8C VII.D; Private FAA-S-8081-22A IV.D
+- PTS: FAA-S-8081-8C VII.D; Private FAA-S-8081-22A IV.D — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -3069,10 +3069,10 @@ The student will:
 
 ### 10. References
 
-- GFH Ch. 7 Boxing the Wake (~7-15); Slack Line (~7-14); Ch. 8 Slack Line
-- AIH Ch. 7
+- GFH Ch. 7 Boxing the Wake (~7-15); Slack Line (~7-14); Ch. 8 Slack Line — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
+- AIH Ch. 7 — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf
 - FLF commercial study guide Aerotow E
-- PTS: FAA-S-8081-8C VII.E; Private FAA-S-8081-22A IV.E
+- PTS: FAA-S-8081-8C VII.E; Private FAA-S-8081-22A IV.E — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -3163,10 +3163,10 @@ The student will:
 
 ### 10. References
 
-- GFH Ch. 7 Aerotow Release (~7-16); Ch. 12 Release (~12-7)
-- AIH Ch. 7
+- GFH Ch. 7 Aerotow Release (~7-16); Ch. 12 Release (~12-7) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
+- AIH Ch. 7 — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf
 - FLF commercial study guide Aerotow F
-- PTS: FAA-S-8081-8C VII.F; Private FAA-S-8081-22A IV.F
+- PTS: FAA-S-8081-8C VII.F; Private FAA-S-8081-22A IV.F — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -3259,10 +3259,10 @@ The student will describe correct response for:
 
 ### 10. References
 
-- GFH Ch. 8 Aerotow Abnormal & Emergency; Ch. 12 Emergencies (~12-10 to 12-11)
-- AIH Ch. 7; risk management emphasis
+- GFH Ch. 8 Aerotow Abnormal & Emergency; Ch. 12 Emergencies (~12-10 to 12-11) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf
+- AIH Ch. 7; risk management emphasis — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf
 - FLF commercial study guide Aerotow G; session `ppg-06-aerotow-emergencies` in repo content
-- PTS: FAA-S-8081-8C VII.G; Private FAA-S-8081-22A IV.G
+- PTS: FAA-S-8081-8C VII.G; Private FAA-S-8081-22A IV.G — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -3352,10 +3352,10 @@ Same instructional skeleton as aerotow before-takeoff (VII.A), plus ground-tow s
 
 ### 10. References
 
-- GFH Ch. 7 Ground Launch (~7-17 to 7-24)
-- 2-33 GFM / FLF 2-33 supplement (69 mph max; release notes)
+- GFH Ch. 7 Ground Launch (~7-17 to 7-24) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
+- 2-33 GFM / FLF 2-33 supplement (69 mph max; release notes) — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
 - FLF commercial study guide Ground tow H
-- PTS: FAA-S-8081-8C VII.H; Private FAA-S-8081-22A IV.H
+- PTS: FAA-S-8081-8C VII.H; Private FAA-S-8081-22A IV.H — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -3446,9 +3446,9 @@ The student will:
 
 ### 10. References
 
-- GFH Ch. 7 Ground Launch Takeoff & Climb (~7-19 to 7-24)
-- 2-33 GFM speeds; FLF commercial study guide Ground tow I
-- PTS: FAA-S-8081-8C VII.I; Private FAA-S-8081-22A IV.I
+- GFH Ch. 7 Ground Launch Takeoff & Climb (~7-19 to 7-24) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
+- 2-33 GFM speeds; FLF commercial study guide Ground tow I — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
+- PTS: FAA-S-8081-8C VII.I; Private FAA-S-8081-22A IV.I — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -3533,9 +3533,9 @@ Scenario drill with timed answers; whiteboard height bands identical in spirit t
 
 ### 10. References
 
-- GFH Ch. 8 ground-launch emergencies
+- GFH Ch. 8 ground-launch emergencies — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf
 - FLF commercial study guide Ground tow J
-- PTS: FAA-S-8081-8C VII.J; Private FAA-S-8081-22A IV.J
+- PTS: FAA-S-8081-8C VII.J; Private FAA-S-8081-22A IV.J — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -3616,9 +3616,9 @@ Explain checklist discipline → demonstrate clear call → student performs sta
 
 ### 10. References
 
-- GFH Ch. 7 Self-Launch Preparation & Engine Start (~7-25); AC 61-94
-- AIH Ch. 7
-- PTS: FAA-S-8081-8C VII.K; Private FAA-S-8081-22A IV.K
+- GFH Ch. 7 Self-Launch Preparation & Engine Start (~7-25); AC 61-94 — https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/61-94
+- AIH Ch. 7 — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf
+- PTS: FAA-S-8081-8C VII.K; Private FAA-S-8081-22A IV.K — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -3696,8 +3696,8 @@ Explain wind control positions → demonstrate brake check timing → student te
 
 ### 10. References
 
-- GFH Ch. 7 Taxiing (~7-26)
-- PTS: FAA-S-8081-8C VII.L; Private FAA-S-8081-22A IV.L
+- GFH Ch. 7 Taxiing (~7-26) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
+- PTS: FAA-S-8081-8C VII.L; Private FAA-S-8081-22A IV.L — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -3773,8 +3773,8 @@ Student runs checklist aloud; instructor injects a marginal oil-temp or mag issu
 
 ### 10. References
 
-- GFH Ch. 7 Pretakeoff Check (~7-26)
-- PTS: FAA-S-8081-8C VII.M; Private FAA-S-8081-22A IV.M
+- GFH Ch. 7 Pretakeoff Check (~7-26) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
+- PTS: FAA-S-8081-8C VII.M; Private FAA-S-8081-22A IV.M — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -3856,8 +3856,8 @@ Explain power/pitch scan → demonstrate crosswind aileron on roll → student t
 
 ### 10. References
 
-- GFH Ch. 7 Normal/Crosswind Takeoff & Climb (~7-27 to 7-29)
-- PTS: FAA-S-8081-8C VII.N; Private/Commercial self-launch takeoff tasks
+- GFH Ch. 7 Normal/Crosswind Takeoff & Climb (~7-27 to 7-29) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
+- PTS: FAA-S-8081-8C VII.N; Private/Commercial self-launch takeoff tasks — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -3934,8 +3934,8 @@ Teach checklist as a flow with verbal callouts; emphasize positive control throu
 
 ### 10. References
 
-- GFH Ch. 7 Climb-Out & Engine Shutdown (~7-29)
-- PTS: FAA-S-8081-8C VII.O; Private FAA-S-8081-22A IV.O
+- GFH Ch. 7 Climb-Out & Engine Shutdown (~7-29) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
+- PTS: FAA-S-8081-8C VII.O; Private FAA-S-8081-22A IV.O — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -4011,8 +4011,8 @@ Scenario: weak battery vs windmill start; student chooses method from GFM.
 
 ### 10. References
 
-- GFH Ch. 8 self-launch abnormal/restart material
-- PTS: FAA-S-8081-8C VII.P; Private FAA-S-8081-22A IV.P
+- GFH Ch. 8 self-launch abnormal/restart material — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf
+- PTS: FAA-S-8081-8C VII.P; Private FAA-S-8081-22A IV.P — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -4087,8 +4087,8 @@ Tabletop scenarios; student must state “aviate path” before checklist memory
 
 ### 10. References
 
-- GFH Ch. 8 Abnormal & Emergency Procedures
-- PTS: FAA-S-8081-8C VII.Q; Private FAA-S-8081-22A IV.Q
+- GFH Ch. 8 Abnormal & Emergency Procedures — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf
+- PTS: FAA-S-8081-8C VII.Q; Private FAA-S-8081-22A IV.Q — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -4200,11 +4200,11 @@ The pattern should bring the glider to the landing area with a safe margin, clea
 
 ### 10. References
 
-- GFH (FAA-H-8083-13B) Ch. 7 — Gliderport/Airport Traffic Patterns & Operations; Normal Approach & Landing
-- AC 90-66C Non-Towered Airport Flight Operations — traffic pattern direction and glider operations
-- AIM 4-3-3 Traffic Patterns
-- 14 CFR §91.113 Right-of-way rules; §91.126 operating on or in the vicinity of an airport in Class G airspace
-- FAA-S-8081-22A Approach and Landing — traffic pattern
+- GFH (FAA-H-8083-13B) Ch. 7 — Gliderport/Airport Traffic Patterns & Operations; Normal Approach & Landing — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
+- AC 90-66C Non-Towered Airport Flight Operations — traffic pattern direction and glider operations — https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_90-66C.pdf
+- AIM 4-3-3 Traffic Patterns — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html#4-3-3
+- 14 CFR §91.113 Right-of-way rules; §91.126 operating on or in the vicinity of an airport in Class G airspace — https://www.ecfr.gov/current/title-14/section-91.113
+- FAA-S-8081-22A Approach and Landing — traffic pattern — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
 
 ### 11. Notes Log
 
@@ -4303,10 +4303,10 @@ Fly a normal/crosswind approach and landing to a designated area with correct sp
 
 ### 10. References
 
-- GFH Ch. 7 Normal Approach & Landing / Crosswind (~7-33 to 7-37)
-- 2-33 GFM; FLF 2-33 supplement landing section
+- GFH Ch. 7 Normal Approach & Landing / Crosswind (~7-33 to 7-37) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
+- 2-33 GFM; FLF 2-33 supplement landing section — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
 - FLF commercial study guide Landings Q (note: guide’s ±5 / 100 ft reflects commercial; private differs as above)
-- PTS: FAA-S-8081-8C VII.R; Private IV.Q; Commercial landing task
+- PTS: FAA-S-8081-8C VII.R; Private IV.Q; Commercial landing task — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -4391,9 +4391,9 @@ Student must discuss forward, side, and turning slips **with and without** drag 
 
 ### 10. References
 
-- GFH Ch. 3 Slips; Ch. 7 Forward/Side slips (~7-36)
-- 2-33 GFM slip notes; FLF commercial study guide R
-- PTS: FAA-S-8081-8C VII.S; Private IV.R
+- GFH Ch. 3 Slips; Ch. 7 Forward/Side slips (~7-36) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_3.pdf
+- 2-33 GFM slip notes; FLF commercial study guide R — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
+- PTS: FAA-S-8081-8C VII.S; Private IV.R — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -4479,9 +4479,9 @@ Compare into-wind vs downwind pictures at same IAS; student estimates rollout di
 
 ### 10. References
 
-- GFH Ch. 7 Downwind Landing (~7-38)
-- 2-33 GFM; FLF commercial study guide S
-- PTS: FAA-S-8081-8C VII.T; Private IV.S
+- GFH Ch. 7 Downwind Landing (~7-38) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
+- 2-33 GFM; FLF commercial study guide S — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
+- PTS: FAA-S-8081-8C VII.T; Private IV.S — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -4593,11 +4593,11 @@ In training the landing is simulated: the approach is flown to a decision height
 
 ### 10. References
 
-- GFH (FAA-H-8083-13B) Ch. 8 Abnormal and Emergency Procedures — Off-Field Landing Procedures
-- GFH Ch. 8 — Emergency Equipment & Survival Gear
-- FAA-S-8081-22A Area X Off-Airport Landing (simulated)
+- GFH (FAA-H-8083-13B) Ch. 8 Abnormal and Emergency Procedures — Off-Field Landing Procedures — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf
+- GFH Ch. 8 — Emergency Equipment & Survival Gear — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf
+- FAA-S-8081-22A Area X Off-Airport Landing (simulated) — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
 - Club procedures for simulated off-airport landings and retrieves
-- 14 CFR §91.119 minimum safe altitudes, as they apply to the recovery
+- 14 CFR §91.119 minimum safe altitudes, as they apply to the recovery — https://www.ecfr.gov/current/title-14/section-91.119
 
 ### 11. Notes Log
 

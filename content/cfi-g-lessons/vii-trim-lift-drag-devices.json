@@ -56,10 +56,10 @@
   "teaching_aid": "2-33 cockpit trim and dive-brake handle; GFM trim note; photo of a flapped sailplane for contrast.",
   "understanding_check": "“You are high on final at the correct airspeed in the 2-33—what do you move to steepen the path, do you have flaps available, and what happens if you pull the dive-brake handle all the way aft?”",
   "references": [
-    "GFH (FAA-H-8083-13B) Ch. 2 — spoilers/dive brakes, flaps, trim",
-    "PHAK high-lift / drag device concepts as applicable",
-    "Schweizer 2-33 GFM — dive brakes, trim by serial number; FLF 2-33 supplement",
-    "FAA-S-8081-22A / related systems and fundamentals knowledge"
+    "GFH (FAA-H-8083-13B) Ch. 2 — spoilers/dive brakes, flaps, trim — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_2.pdf",
+    "PHAK high-lift / drag device concepts as applicable — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf",
+    "Schweizer 2-33 GFM — dive brakes, trim by serial number; FLF 2-33 supplement — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf",
+    "FAA-S-8081-22A / related systems and fundamentals knowledge — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

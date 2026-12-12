@@ -92,9 +92,9 @@ Teach: thermal production; recognition; entry; structure/turn direction (rising 
 
 ### 10. References
 
-- GFH Ch. 9 Thermals; Ch. 10 Thermal Soaring (~10-1 to 10-12)
+- GFH Ch. 9 Thermals; Ch. 10 Thermal Soaring (~10-1 to 10-12) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_9.pdf
 - FLF weather session / commercial study guide VI.A
-- PTS: FAA-S-8081-8C X.A; Private VI.A
+- PTS: FAA-S-8081-8C X.A; Private VI.A — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -181,9 +181,9 @@ Teach: orographic lift requirements; terrain height estimate; entry; coordinated
 
 ### 10. References
 
-- GFH Ch. 9 Weather for Slope Soaring; Ch. 10 Ridge/Slope (~10-12 to 10-18)
+- GFH Ch. 9 Weather for Slope Soaring; Ch. 10 Ridge/Slope (~10-12 to 10-18) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_9.pdf
 - Commercial study guide VI.B
-- PTS: FAA-S-8081-8C X.B; Private VI.B
+- PTS: FAA-S-8081-8C X.B; Private VI.B — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -270,9 +270,9 @@ Teach CFI-G X.C elements including rotor/wave turbulence recognition and high-al
 
 ### 10. References
 
-- GFH Ch. 9 Mountain Waves; Ch. 10 Wave Soaring (~10-21 to 10-25)
+- GFH Ch. 9 Mountain Waves; Ch. 10 Wave Soaring (~10-21 to 10-25) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_9.pdf
 - Commercial study guide VI.C; FLF weather lesson (lenticulars/rotor)
-- PTS: FAA-S-8081-8C X.C; Private VI.C
+- PTS: FAA-S-8081-8C X.C; Private VI.C — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 

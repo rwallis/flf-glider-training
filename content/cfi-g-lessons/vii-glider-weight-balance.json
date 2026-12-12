@@ -56,10 +56,10 @@
   "teaching_aid": "Flight Limits placard; blank W&B worksheet; ballast examples; polar or handling note for weight change.",
   "understanding_check": "“A light solo pilot sits in the front seat without ballast and the computed CG is aft of 86.10—what do you do before launch, and what handling change would that aft CG have caused if you had flown?”",
   "references": [
-    "GFH weight and balance / performance discussions; PHAK weight and balance chapter",
-    "14 CFR §91.9 operating limitations / placards",
-    "Schweizer 2-33 GFM and Flight Limits placard — CG stations 78.20–86.10 (verify for this ship); FLF 2-33 supplement",
-    "FAA-S-8081-22A / ACS Preflight Preparation — weight and balance; Performance & Limitations lesson for polar links"
+    "GFH weight and balance / performance discussions; PHAK weight and balance chapter — https://www.faa.gov/sites/faa.gov/files/Glider-Flying-Handbook.pdf",
+    "14 CFR §91.9 operating limitations / placards — https://www.ecfr.gov/current/title-14/section-91.9",
+    "Schweizer 2-33 GFM and Flight Limits placard — CG stations 78.20–86.10 (verify for this ship); FLF 2-33 supplement — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf",
+    "FAA-S-8081-22A / ACS Preflight Preparation — weight and balance; Performance & Limitations lesson for polar links — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

@@ -41,9 +41,9 @@
   "teaching_aid": "Model + AOA card; 2-33 stall speed table.",
   "understanding_check": "“Teach a 15° turning stall with dive brakes open—entry, cues, and recovery words.”",
   "references": [
-    "GFH Ch. 3 Stalls; Ch. 7 Stall Recognition & Recovery (~7-46 to 7-50); AC 61-67",
+    "GFH Ch. 3 Stalls; Ch. 7 Stall Recognition & Recovery (~7-46 to 7-50); AC 61-67 — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_3.pdf",
     "FLF commercial study guide IX.B; `ppg-04-aerodynamics-stalls`",
-    "PTS: FAA-S-8081-8C XII.B; Private IX.B; Commercial stall task"
+    "PTS: FAA-S-8081-8C XII.B; Private IX.B; Commercial stall task — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

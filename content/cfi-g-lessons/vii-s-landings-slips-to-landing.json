@@ -36,9 +36,9 @@
   "teaching_aid": "Model glider; yaw string discussion.",
   "understanding_check": "“Teach a no-spoiler forward slip to landing on the 2-33—include ASI caveat and recovery height.”",
   "references": [
-    "GFH Ch. 3 Slips; Ch. 7 Forward/Side slips (~7-36)",
-    "2-33 GFM slip notes; FLF commercial study guide R",
-    "PTS: FAA-S-8081-8C VII.S; Private IV.R"
+    "GFH Ch. 3 Slips; Ch. 7 Forward/Side slips (~7-36) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_3.pdf",
+    "2-33 GFM slip notes; FLF commercial study guide R — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf",
+    "PTS: FAA-S-8081-8C VII.S; Private IV.R — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

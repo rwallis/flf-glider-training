@@ -36,9 +36,9 @@
   "teaching_aid": "Load-factor table sketch; model glider bank demo.",
   "understanding_check": "“Why does stall speed rise in this turn, and what is your first fix if IAS starts racing up?”",
   "references": [
-    "GFH Ch. 3 Load Factor / Turning; Ch. 7 performance maneuvers",
+    "GFH Ch. 3 Load Factor / Turning; Ch. 7 performance maneuvers — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_3.pdf",
     "FLF commercial study guide VII.C Steep Turns; 2-33 supplement Va/stall notes",
-    "PTS: FAA-S-8081-8C XI.A; Private VII.C; Commercial steep turns"
+    "PTS: FAA-S-8081-8C XI.A; Private VII.C; Commercial steep turns — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

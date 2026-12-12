@@ -31,9 +31,9 @@
   "teaching_aid": "Heading bug / DG if installed; otherwise landmark headings + yaw string.",
   "understanding_check": "“Turn right to 090—teach the rollout lead as you demonstrate with the model.”",
   "references": [
-    "GFH Ch. 7 Turns (~7-41); Ch. 3 Turning Flight / adverse yaw",
-    "AIH Ch. 7",
-    "PTS: FAA-S-8081-8C VIII.B; Private VII.B"
+    "GFH Ch. 7 Turns (~7-41); Ch. 3 Turning Flight / adverse yaw — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf",
+    "AIH Ch. 7 — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf",
+    "PTS: FAA-S-8081-8C VIII.B; Private VII.B — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

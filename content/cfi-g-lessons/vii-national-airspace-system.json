@@ -56,11 +56,11 @@
   "teaching_aid": "Current sectional for the home field; §91.155 table; sample TFR; AIM airspace graphics.",
   "understanding_check": "“Thermals take you from Class G into Class E at 1,200 feet AGL with a 2-mile visibility and a broken layer nearby—are you legal for VFR, and what else must you check before climbing toward the nearby Class D?”",
   "references": [
-    "AIM Chapter 3 — Airspace; Chapter 5 — Air Traffic Procedures (as applicable)",
-    "PHAK airspace chapter",
-    "14 CFR §91.126–§91.135 airspace operating rules; §91.155 Basic VFR weather minima",
-    "Sectional Chart / TAC legend; NOTAMs and TFR sources",
-    "FAA-S-8081-22A / ACS Preflight Preparation — national airspace system"
+    "AIM Chapter 3 — Airspace; Chapter 5 — Air Traffic Procedures (as applicable) — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_3.html",
+    "PHAK airspace chapter — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf",
+    "14 CFR §91.126–§91.135 airspace operating rules; §91.155 Basic VFR weather minima — https://www.ecfr.gov/current/title-14/section-91.126",
+    "Sectional Chart / TAC legend; NOTAMs and TFR sources — https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/vfr/",
+    "FAA-S-8081-22A / ACS Preflight Preparation — national airspace system — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

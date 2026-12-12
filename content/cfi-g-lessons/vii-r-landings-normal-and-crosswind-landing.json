@@ -51,10 +51,10 @@
   "teaching_aid": "Aim-point diagram; 2-33 speed card.",
   "understanding_check": "“Your aim point is short and you’re fast—what do you change first, pitch or dive brakes?”",
   "references": [
-    "GFH Ch. 7 Normal Approach & Landing / Crosswind (~7-33 to 7-37)",
-    "2-33 GFM; FLF 2-33 supplement landing section",
+    "GFH Ch. 7 Normal Approach & Landing / Crosswind (~7-33 to 7-37) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf",
+    "2-33 GFM; FLF 2-33 supplement landing section — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf",
     "FLF commercial study guide Landings Q (note: guide’s ±5 / 100 ft reflects commercial; private differs as above)",
-    "PTS: FAA-S-8081-8C VII.R; Private IV.Q; Commercial landing task"
+    "PTS: FAA-S-8081-8C VII.R; Private IV.Q; Commercial landing task — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

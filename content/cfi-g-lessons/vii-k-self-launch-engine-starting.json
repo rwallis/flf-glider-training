@@ -31,9 +31,9 @@
   "teaching_aid": "That aircraft’s GFM start checklist.",
   "understanding_check": "“Teach a cold start on this motorglider as if I’m a first-time transition student.”",
   "references": [
-    "GFH Ch. 7 Self-Launch Preparation & Engine Start (~7-25); AC 61-94",
-    "AIH Ch. 7",
-    "PTS: FAA-S-8081-8C VII.K; Private FAA-S-8081-22A IV.K"
+    "GFH Ch. 7 Self-Launch Preparation & Engine Start (~7-25); AC 61-94 — https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/61-94",
+    "AIH Ch. 7 — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf",
+    "PTS: FAA-S-8081-8C VII.K; Private FAA-S-8081-22A IV.K — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

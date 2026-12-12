@@ -51,11 +51,11 @@
   "teaching_aid": "Model glider with movable surfaces; three-axis diagram; cockpit of the training glider; yaw string.",
   "understanding_check": "“You move the stick to the left to start a turn and the yaw string swings left—what happened, and what do you do with your feet?”",
   "references": [
-    "GFH (FAA-H-8083-13B) Ch. 2 Glider Components — flight controls, spoilers/dive brakes, flaps, trim",
-    "GFH Ch. 3 Aerodynamics of Flight — axes of rotation, adverse yaw, control effects",
-    "GFH Ch. 7 Flight Maneuvers — effects of controls",
-    "Schweizer 2-33 GFM — dive brakes, trim systems by serial number; FLF 2-33 supplement",
-    "FAA-S-8081-8C Area VIII Fundamentals of Flight (related flight tasks)"
+    "GFH (FAA-H-8083-13B) Ch. 2 Glider Components — flight controls, spoilers/dive brakes, flaps, trim — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_2.pdf",
+    "GFH Ch. 3 Aerodynamics of Flight — axes of rotation, adverse yaw, control effects — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_3.pdf",
+    "GFH Ch. 7 Flight Maneuvers — effects of controls — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf",
+    "Schweizer 2-33 GFM — dive brakes, trim systems by serial number; FLF 2-33 supplement — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf",
+    "FAA-S-8081-8C Area VIII Fundamentals of Flight (related flight tasks) — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

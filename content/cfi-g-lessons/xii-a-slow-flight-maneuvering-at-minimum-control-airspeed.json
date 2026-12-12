@@ -36,9 +36,9 @@
   "teaching_aid": "ASI target bug (tape) + yaw string.",
   "understanding_check": "“Right wing drops at MCA—what’s your first control, and why not aileron?”",
   "references": [
-    "GFH Ch. 7 Slow Flight (~7-45)",
+    "GFH Ch. 7 Slow Flight (~7-45) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf",
     "FLF commercial study guide IX.A; session `ppg-04-aerodynamics-stalls`",
-    "PTS: FAA-S-8081-8C XII.A; Private IX.A; Commercial MCA task"
+    "PTS: FAA-S-8081-8C XII.A; Private IX.A; Commercial MCA task — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

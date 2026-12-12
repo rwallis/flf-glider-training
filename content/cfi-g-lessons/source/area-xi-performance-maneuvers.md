@@ -94,9 +94,9 @@ Perform steep turns with understanding of load factor, stall-speed increase, and
 
 ### 10. References
 
-- GFH Ch. 3 Load Factor / Turning; Ch. 7 performance maneuvers
+- GFH Ch. 3 Load Factor / Turning; Ch. 7 performance maneuvers — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_3.pdf
 - FLF commercial study guide VII.C Steep Turns; 2-33 supplement Va/stall notes
-- PTS: FAA-S-8081-8C XI.A; Private VII.C; Commercial steep turns
+- PTS: FAA-S-8081-8C XI.A; Private VII.C; Commercial steep turns — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -188,9 +188,9 @@ Teach: causes (steep turn gone wrong, disorientation, chasing nose with elevator
 
 ### 10. References
 
-- GFH Ch. 8 Spiral Dives (~8-10)
-- AIH Ch. 7
-- PTS: FAA-S-8081-8C XI.B
+- GFH Ch. 8 Spiral Dives (~8-10) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf
+- AIH Ch. 7 — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf
+- PTS: FAA-S-8081-8C XI.B — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 

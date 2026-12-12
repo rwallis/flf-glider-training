@@ -56,11 +56,11 @@
   "teaching_aid": "Private-bank Figure 65 and Figure 66 airport-sign legend (`/figures/private/figure-65.jpg`, `/figures/private/figure-66.jpg`); home-field airport diagram; AIM Chapter 2 sign and marking figures.",
   "understanding_check": "“On the sign legend, which figure is a taxiway location sign, which is a direction sign, and which is a runway holding-position sign—and what do you do at the holding-position marking?”",
   "references": [
-    "AIM Chapter 2 — Section 1 Airport Lighting Aids (edge lights, centerline lights, REIL, PAPI/VASI, beacons, LAHSO lights); Section 3 Airport Marking Aids and Signs (2-3-3 through 2-3-14)",
-    "AC 150/5340-18 Standards for Airport Sign Systems",
-    "AC 150/5340-1 Standards for Airport Markings",
-    "FAA Pilot’s Guide to Airport Signs & Markings; private-bank Figures 65 and 66",
-    "PHAK Chapter 14 Airport Operations — airport signs, markings, and lighting"
+    "AIM Chapter 2 — Section 1 Airport Lighting Aids (edge lights, centerline lights, REIL, PAPI/VASI, beacons, LAHSO lights); Section 3 Airport Marking Aids and Signs (2-3-3 through 2-3-14) — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html",
+    "AC 150/5340-18 Standards for Airport Sign Systems — https://www.faa.gov/documentLibrary/media/Advisory_Circular/150_5340_18F.pdf",
+    "AC 150/5340-1 Standards for Airport Markings — https://www.faa.gov/documentLibrary/media/Advisory_Circular/150_5340_1L.pdf",
+    "FAA Pilot’s Guide to Airport Signs & Markings; private-bank Figures 65 and 66 — https://www.faa.gov/airports/runway_safety/publications/",
+    "PHAK Chapter 14 Airport Operations — airport signs, markings, and lighting — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

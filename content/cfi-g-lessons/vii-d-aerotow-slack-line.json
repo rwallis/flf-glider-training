@@ -36,10 +36,10 @@
   "teaching_aid": "Rope/string on models to show bow vs taut line.",
   "understanding_check": "“Name three causes of slack and your first correction for each—when do you release?”",
   "references": [
-    "GFH Ch. 7 Slack Line (~7-14)",
-    "AIH Ch. 7",
+    "GFH Ch. 7 Slack Line (~7-14) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf",
+    "AIH Ch. 7 — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf",
     "FLF commercial study guide Aerotow D",
-    "PTS: FAA-S-8081-8C VII.D; Private FAA-S-8081-22A IV.D"
+    "PTS: FAA-S-8081-8C VII.D; Private FAA-S-8081-22A IV.D — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

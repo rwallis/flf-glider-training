@@ -2709,6 +2709,31 @@
       return html;
     }
 
+    /** Lesson References: citation label is the link text; URL opens in a new tab. */
+    function formatLessonReferenceHtml(raw) {
+      const text = String(raw || '').trim();
+      const m = text.match(/^(.*?)\s+[—–]\s+((?:https?:\/\/|\/)[^\s]+)\s*$/);
+      if (m) {
+        const label = escapeHtml(m[1].trim());
+        const url = escapeHtml(m[2].replace(/[.,;)]+$/, ''));
+        return `<li><a href="${url}" target="_blank" rel="noopener noreferrer">${label}</a></li>`;
+      }
+      const escaped = escapeHtml(text);
+      const linked = escaped.replace(
+        /(https?:\/\/[^\s<]+)/g,
+        '<a href="$1" target="_blank" rel="noopener noreferrer">$1</a>'
+      );
+      return `<li>${linked}</li>`;
+    }
+
+    /** Linkify bare URLs in escaped quiz/detail text (cheap). */
+    function linkifyEscapedUrls(escapedHtml) {
+      return String(escapedHtml || '').replace(
+        /(https?:\/\/[^\s<]+)/g,
+        '<a href="$1" target="_blank" rel="noopener noreferrer">$1</a>'
+      );
+    }
+
     /** Escape + light markdown: **bold**, bullets/numbers (incl. indented nested lists), paragraphs. */
     function formatLessonText(value) {
       const raw = String(value ?? '').trim();
@@ -3644,16 +3669,7 @@
           </tr>`
         )
         .join('');
-      const refs = (lesson.references || [])
-        .map((r) => {
-          const escaped = escapeHtml(r);
-          const linked = escaped.replace(
-            /(https?:\/\/[^\s<]+)/g,
-            '<a href="$1" target="_blank" rel="noopener noreferrer">$1</a>'
-          );
-          return `<li>${linked}</li>`;
-        })
-        .join('');
+      const refs = (lesson.references || []).map((r) => formatLessonReferenceHtml(r)).join('');
       const statusPills = instructor
         ? `<div class="lesson-status-pills">
             <button type="button" class="${status === 'not_started' ? 'active-not-started' : 'secondary'}" data-lesson-status="not_started" ${state.lessons.statusSaving ? 'disabled' : ''}>Not started</button>
@@ -4703,7 +4719,7 @@
               return `<button type="button" class="${cls}" data-class-choice="${escapeHtml(choice)}" ${frozen ? 'disabled' : ''}>${escapeHtml(choice)}</button>`;
             }).join('')}
           </div>
-          ${showDetail ? `<div class="details-summary" style="margin-top:12px">${escapeHtml(card.details.summary)}</div>` : ''}
+          ${showDetail ? `<div class="details-summary" style="margin-top:12px">${linkifyEscapedUrls(escapeHtml(card.details.summary))}</div>` : ''}
           <div class="study-nav-row">
             <button type="button" class="study-nav-back" id="classQuizBack" ${idx <= 0 ? 'disabled' : ''}>← Back</button>
             <span class="study-nav-pos">${idx + 1} / ${quiz.cards.length}</span>
@@ -5092,7 +5108,7 @@
                 <button type="button" class="calc-pill" id="cardCalcBtn">Calculator</button>
               </div>
               ${state.study.revealed && state.study.lessonQuizId && card.details?.summary ? `
-                <div class="lesson-quiz-feedback">${escapeHtml(card.details.summary)}</div>
+                <div class="lesson-quiz-feedback">${linkifyEscapedUrls(escapeHtml(card.details.summary))}</div>
               ` : ''}
               ${state.study.revealed ? `
                 ${!(Array.isArray(card.choices) && card.choices.length) ? `<div class="a">${escapeHtml(card.answer)}</div>` : ''}
@@ -5241,7 +5257,7 @@
                 </div>
               </div>
             ` : `
-              ${summary ? `<p class="details-summary">${escapeHtml(summary)}</p>` : `<p class="details-empty">${isAdminUser() ? 'No written notes for this question yet. Tap Add to write some.' : 'No written notes for this question yet.'}</p>`}
+              ${summary ? `<p class="details-summary">${linkifyEscapedUrls(escapeHtml(summary))}</p>` : `<p class="details-empty">${isAdminUser() ? 'No written notes for this question yet. Tap Add to write some.' : 'No written notes for this question yet.'}</p>`}
               ${links.length ? `
                 <div class="details-links">
                   ${links.map((link) => `

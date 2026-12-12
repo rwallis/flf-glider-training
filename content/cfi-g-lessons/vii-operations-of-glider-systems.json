@@ -56,10 +56,10 @@
   "teaching_aid": "Training-glider cockpit; ASI marking card; GFM systems pages; yaw string.",
   "understanding_check": "“You are high on final with airspeed already correct—what do you move first, the stick or the dive brakes, and when does the wheel brake come in on the 2-33?”",
   "references": [
-    "GFH (FAA-H-8083-13B) Ch. 2 Components and Systems; Ch. 4 Flight Instruments; Ch. 5 Glider Performance",
-    "Schweizer 2-33 GFM — ASI markings, dive brakes and wheel brake, trim, release; FLF 2-33 supplement",
-    "AIM / Pilot handbook notes on oxygen use when applicable",
-    "FAA-S-8081-22A Preflight Procedures and aircraft systems knowledge"
+    "GFH (FAA-H-8083-13B) Ch. 2 Components and Systems; Ch. 4 Flight Instruments; Ch. 5 Glider Performance — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_2.pdf",
+    "Schweizer 2-33 GFM — ASI markings, dive brakes and wheel brake, trim, release; FLF 2-33 supplement — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf",
+    "AIM / Pilot handbook notes on oxygen use when applicable — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html",
+    "FAA-S-8081-22A Preflight Procedures and aircraft systems knowledge — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf"
   ],
   "schedule_version": 2,
   "section_order": [
