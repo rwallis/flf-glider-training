@@ -42,10 +42,10 @@ async function allLessons() {
   return out;
 }
 
-test('lesson plan index lists 61 Area VII–XIII lessons', async () => {
+test('lesson plan index lists 63 Area VII–XIII lessons', async () => {
   const index = await loadLessonPlanIndex({ force: true });
-  assert.equal(index.count, 61);
-  assert.equal(index.lessons.length, 61);
+  assert.equal(index.count, 63);
+  assert.equal(index.lessons.length, 63);
   assert.equal(index.areas.length, 7);
   assert.ok(index.verification_notes.length >= 8);
   assert.match(index.description || '', /teaching/i);
@@ -55,13 +55,13 @@ test('lesson plan index lists 61 Area VII–XIII lessons', async () => {
 
 test('listLessonPlanSummaries groups by area and exposes task codes', async () => {
   const payload = await listLessonPlanSummaries({ force: true });
-  assert.equal(payload.count, 61);
+  assert.equal(payload.count, 63);
   const vii = payload.areas.find((a) => a.area === 'VII');
   assert.ok(vii);
   assert.equal(vii.lesson_ids.length, 43);
   const xiii = payload.areas.find((a) => a.area === 'XIII');
   assert.ok(xiii);
-  assert.equal(xiii.lesson_ids.length, 6);
+  assert.equal(xiii.lesson_ids.length, 8);
   assert.equal(xiii.area_title, 'Instructor Lessons');
   const first = payload.lessons.find((l) => l.id === 'vii-a-aerotow-before-takeoff-check');
   assert.ok(first);
@@ -79,7 +79,7 @@ test('section titles follow the requested order and naming', () => {
 
 test('every lesson is stored in the eleven-section structure', async () => {
   const lessons = await allLessons();
-  assert.equal(lessons.length, 61);
+  assert.equal(lessons.length, 63);
   for (const lesson of lessons) {
     assert.ok(isRestructuredLesson(lesson), `${lesson.id} not restructured`);
     assert.deepEqual(lesson.section_order, [
@@ -257,7 +257,7 @@ test('lesson sources use the new headings in order', async () => {
       }
     }
   }
-  assert.equal(blocks, 61);
+  assert.equal(blocks, 63);
 });
 
 test('legacy six-section lessons are mapped onto the new structure on read', () => {
@@ -371,7 +371,7 @@ test('content directory has index plus one file per lesson', async () => {
   const files = await listLessonPlanFiles();
   assert.ok(files.includes('index.json'));
   const lessonFiles = files.filter((f) => f !== 'index.json' && f !== 'area-intros.json');
-  assert.equal(lessonFiles.length, 61);
+  assert.equal(lessonFiles.length, 63);
 });
 
 test('new ground lessons sit in Area VII in teaching order and keep existing ids', async () => {
@@ -635,12 +635,14 @@ test('instructor-only Area XIII lessons are marked and filtered for students', a
   const xiii = payload.areas.find((a) => a.area === 'XIII');
   assert.equal(xiii.area_title, 'Instructor Lessons');
   assert.deepEqual(xiii.lesson_ids, [
+    'xiii-the-learning-process',
     'xiii-teaching-methods',
     'xiii-critique-evaluation',
     'xiii-instructor-characteristics-responsibilities',
     'xiii-planning-instructional-activity',
     'xiii-use-of-distracted-during-flight-training',
-    'xiii-logbook-entries-certificate-endorsements'
+    'xiii-logbook-entries-certificate-endorsements',
+    'xiii-cfi-g-currency'
   ]);
   for (const id of xiii.lesson_ids) {
     const summary = payload.lessons.find((l) => l.id === id);
@@ -667,12 +669,24 @@ test('instructor-only Area XIII lessons are marked and filtered for students', a
   assert.ok(endorsements.references.some((r) => /ac_61-65K\.pdf/i.test(r)));
   assert.match(endorsements.objective, /61\.189/);
 
+  const learning = await getLessonPlan('xiii-the-learning-process', { force: true });
+  assert.equal(learning.display_code, 'LP');
+  assert.match(learning.objective, /laws of learning|rote|correlation/i);
+  assert.ok(learning.references.some((r) => /05_aih_chapter_3\.pdf/.test(r)));
+
+  const currency = await getLessonPlan('xiii-cfi-g-currency', { force: true });
+  assert.equal(currency.display_code, 'CC');
+  assert.match(currency.objective, /61\.197/);
+  assert.match(currency.objective, /61\.199/);
+  assert.ok(currency.references.some((r) => /ecfr\.gov.*61\.197/.test(r)));
+  assert.ok(currency.references.some((r) => /AC_61-83K\.pdf/i.test(r)));
+
   const studentView = filterLessonCatalogForViewer(payload, { isInstructor: false });
   assert.equal(studentView.count, 55);
   assert.equal(studentView.areas.some((a) => a.area === 'XIII'), false);
   assert.equal(studentView.lessons.some((l) => l.id.startsWith('xiii-')), false);
   const instructorView = filterLessonCatalogForViewer(payload, { isInstructor: true });
-  assert.equal(instructorView.count, 61);
+  assert.equal(instructorView.count, 63);
   assert.ok(instructorView.areas.some((a) => a.area === 'XIII'));
 });
 

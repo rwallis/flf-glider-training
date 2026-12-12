@@ -24,7 +24,7 @@ test('every lesson has a quiz of 5 to 10 three-choice questions', async () => {
   for (const area of index.areas || []) {
     for (const id of area.lesson_ids || []) order.push(id);
   }
-  assert.equal(order.length, 61);
+  assert.equal(order.length, 63);
   const content = await loadLessonQuizContent();
   assert.equal(content.track.id, 'lessons');
   assert.equal(content.track.title, 'Lessons');
@@ -113,7 +113,7 @@ test('ground handling quiz parks facing the wind with spoilers open and no tie-d
 test('student quiz catalog omits instructor-only lessons', async () => {
   const full = await loadLessonQuizContent({ includeInstructorOnly: true });
   const student = await loadLessonQuizContent({ includeInstructorOnly: false });
-  assert.equal(full.lessonCount, 61);
+  assert.equal(full.lessonCount, 63);
   assert.equal(student.lessonCount, 55);
   assert.equal(student.catalog.some((lesson) => lesson.id.startsWith('xiii-')), false);
   assert.ok(full.catalog.some((lesson) => lesson.id === 'xiii-teaching-methods'));
@@ -123,7 +123,7 @@ test('student quiz catalog omits instructor-only lessons', async () => {
 test('Area XIII quizzes address the instructor, not a trainee actor', async () => {
   const content = await loadLessonQuizContent({ includeInstructorOnly: true });
   const xiiiIds = content.catalog.filter((lesson) => lesson.id.startsWith('xiii-')).map((l) => l.id);
-  assert.equal(xiiiIds.length, 6);
+  assert.equal(xiiiIds.length, 8);
   for (const id of xiiiIds) {
     const cards = content.cards.filter((card) => card.topic_id === lessonQuizTopicId(id));
     assert.ok(cards.length >= 5, `${id} quiz missing`);
@@ -137,12 +137,14 @@ test('Area XIII quizzes address the instructor, not a trainee actor', async () =
 test('new group A and B lesson quizzes each have 5 to 10 questions', async () => {
   const content = await loadLessonQuizContent();
   const ids = [
+    'xiii-the-learning-process',
     'xiii-teaching-methods',
     'xiii-critique-evaluation',
     'xiii-instructor-characteristics-responsibilities',
     'xiii-planning-instructional-activity',
     'xiii-use-of-distracted-during-flight-training',
     'xiii-logbook-entries-certificate-endorsements',
+    'xiii-cfi-g-currency',
     'vii-regulations-publications',
     'vii-national-airspace-system',
     'vii-navigation-flight-planning',
@@ -162,6 +164,16 @@ test('new group A and B lesson quizzes each have 5 to 10 questions', async () =>
     .map((card) => `${card.question} ${card.answer}`)
     .join('\n');
   assert.match(endorsements, /61\.189|61-65K|3 years/i);
+  const currencyQuiz = content.cards
+    .filter((card) => card.topic_id === lessonQuizTopicId('xiii-cfi-g-currency'))
+    .map((card) => `${card.question} ${card.answer}`)
+    .join('\n');
+  assert.match(currencyQuiz, /61\.197|recent experience|FIRC/i);
+  const learningQuiz = content.cards
+    .filter((card) => card.topic_id === lessonQuizTopicId('xiii-the-learning-process'))
+    .map((card) => `${card.question} ${card.answer}`)
+    .join('\n');
+  assert.match(learningQuiz, /rote|primacy|laws of learning/i);
 });
 
 test('lesson quiz deep links parse and rebuild', () => {

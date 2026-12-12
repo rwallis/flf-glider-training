@@ -5,15 +5,130 @@
 
 **Instructor standards.** Completion standards match the knowledge and practical teaching skills expected in the Aviation Instructor’s Handbook (FAA-H-8083-9) and 14 CFR part 61 for flight instructor applicants. Measure yourself against those standards.
 
-**Area XIII note:** Instructor Lessons cover teaching methods, critique and evaluation, instructor characteristics and responsibilities, planning instructional activity, managing distractions during dual instruction, and logbook entries with certificate endorsements. These are ground/FOI lessons; Flight Lesson time is not applicable.
+**Area XIII note:** Instructor Lessons cover the learning process, teaching methods, critique and evaluation, instructor characteristics and responsibilities, planning instructional activity, managing distractions during dual instruction, logbook entries with certificate endorsements, and CFI-G currency. These are ground/FOI lessons; Flight Lesson time is not applicable.
 
 ## Lessons in this file
+- [The Learning Process](#the-learning-process)
 - [Teaching Methods](#teaching-methods)
 - [Critique & Evaluation](#critique--evaluation)
 - [Instructor Characteristics & Responsibilities](#instructor-characteristics--responsibilities)
 - [Planning Instructional Activity](#planning-instructional-activity)
 - [Use of Distracted During Flight Training](#use-of-distracted-during-flight-training)
 - [Logbook Entries & Certificate Endorsements](#logbook-entries--certificate-endorsements)
+- [CFI-G Currency](#cfi-g-currency)
+
+---
+## The Learning Process
+
+> **Affirmation:** I teach so that learning sticks—I use the laws of learning, build insight from perceptions, and move the flight student from rote toward application and correlation.
+
+**Instructor objective:** Apply the Aviation Instructor’s Handbook learning-process concepts (definition and characteristics of learning; laws of learning; perceptions and insights; motivation; memory and forgetting; transfer; habit formation; learning theories; levels and domains of learning) when planning and delivering glider flight instruction.
+
+### 1. Affirmation
+
+I teach so that learning sticks—I use the laws of learning, build insight from perceptions, and move the flight student from rote toward application and correlation.
+
+### 2. Objective
+
+Apply the Aviation Instructor’s Handbook learning-process concepts (definition and characteristics of learning; laws of learning; perceptions and insights; motivation; memory and forgetting; transfer; habit formation; learning theories; levels and domains of learning) when planning and delivering glider flight instruction.
+
+- Define learning as a change in behavior as a result of experience, and recognize that the change may be physical, intellectual, or attitudinal.
+- Use the characteristics of learning: purposeful, based on experience, multifaceted, and an active process—so dual and ground lessons create meaningful experiences, not passive listening.
+- Apply the laws of learning—readiness, exercise, effect, primacy, intensity, and recency—when sequencing glider lessons (for example, teach correct aerotow habits first; rehearse rope-break decisions near the decision altitude while intensity is high).
+- Guide perceptions and build insight so the flight student groups sensations into meaningful wholes (air sounds, sight picture, and feel of the tow) instead of memorizing isolated steps.
+- Use motivation deliberately: keep goals clear, give credit when due, and connect each task to safe solo or practical-test performance.
+- Teach with memory in mind: limit short-term overload, rehearse and encode into long-term memory, and fight forgetting with meaningful practice and retrieval.
+- Promote positive transfer (prior experience that helps) and prevent negative transfer (habits that hurt); insist on correct habit formation from the first dual flight.
+- Distinguish behaviorism (observable stimulus–response practice) from cognitivism (internal thinking, schemas, problem solving) and use both where they fit glider training.
+- Move instruction through levels of learning—rote, understanding, application, correlation—and address cognitive, affective, and psychomotor domains.
+- Link each concept to a concrete glider teaching example (checklist, tow, pattern, stall recognition, or launch abort).
+
+### 3. Schedule
+
+- Discussion 10 minutes — Review the objective, equipment, setup and safety, common errors, and understanding check for The Learning Process.
+- Self-study AIH Chapter 3 (The Learning Process) and note laws, levels, and domains with glider examples 15 minutes
+- Practice mapping one dual lesson (for example aerotow) to laws of learning and levels of learning 10 minutes
+- Practice-teaching a five-minute segment that moves a topic from rote to application 12 minutes
+- Self-check against completion standards and answer the understanding check 5 minutes
+- Flight Lesson 0 minutes — Not applicable — instructor ground/FOI lesson; no student flight.
+- Postflight discussion 5 minutes — Instructor self-review: where primacy or transfer could have been stronger, and what to rehearse next.
+
+**Total:** 57 minutes (flight lesson 0 minutes).
+
+### 4. Equipment, Setup and Safety
+
+**Equipment:**
+- Aviation Instructor’s Handbook (FAA-H-8083-9), Chapter 3 — The Learning Process (current edition PDF)
+- Optional Chapter 2 — Human Behavior for motivation and learner differences context
+- Whiteboard or notepad; sample glider lesson cards (tow, pattern, stall recognition)
+- Quiet briefing area free of launch-line noise when possible
+
+**Setup and safety:**
+- Study from the current AIH PDF; do not invent chapter numbers from memory.
+- Keep practice-teaching short and standards-focused; silence phones during rehearsal.
+- If examples use the hangar or ship, treat them as ground operations: canopy secure, people clear of control surfaces.
+
+### 5. Instructor Actions
+
+1. **Plan:** Restate the definition of learning and list the six laws of learning with one glider example each.
+2. **Demonstrate:** Teach a short segment (positive control check or checklist item) that intentionally moves from rote recall to understanding and a brief application.
+3. **Practice:** Map an aerotow or pattern lesson to levels of learning and identify where primacy and habit formation matter most.
+4. **Self-evaluate:** Check that motivation, transfer, and memory load were addressed—not only content coverage.
+5. **Reinforce:** Restate why correlation (connecting this lesson to other blocks of learning) is the instructional goal for safe glider pilots.
+
+### 6. Instructor Practice Actions
+
+- Review the affirmation, objective, and completion standards before the discussion block.
+- Read AIH Chapter 3 and write one glider example for each law of learning.
+- Sketch sensory / short-term / long-term memory risks in a busy dual pattern briefing.
+- Practice teaching a five-minute segment that requires teach-back beyond rote.
+- Self-check that the planned lesson includes active practice, not lecture alone.
+- Answer the understanding check and record reflections in the Notes Log.
+
+### 7. Completion Standards
+
+- States a working definition of learning and the four characteristics (purposeful, experience-based, multifaceted, active).
+- Names and applies all six laws of learning with at least one correct glider teaching example each.
+- Explains perceptions vs insight and why the instructor must direct early perceptions.
+- Distinguishes sensory, short-term, and long-term memory and names at least two ways to reduce forgetting.
+- Describes positive and negative transfer and why correct habit formation (primacy) matters on the first dual flights.
+- States the four levels of learning (rote → correlation) and the three domains (cognitive, affective, psychomotor).
+- Contrasts behaviorism and cognitivism at a level useful for choosing practice vs problem-solving tasks.
+
+### 8. Common Errors
+
+| Cue you notice | Likely cause | Correction you coach |
+| --- | --- | --- |
+| Stops at rote teach-back | Mistakes recall for readiness | Require understanding and a simple application before releasing the next block |
+| Ignores readiness / teachable moments | Rigid syllabus timing | Pause to capitalize on the moment, then return to the plan |
+| Allows wrong first habits on the tow | Skipping primacy | Stop, correct immediately, and re-demonstrate the correct technique |
+| Overloads the briefing with seven-plus new items | Ignoring short-term memory limits | Chunk, prioritize, and rehearse the critical few |
+| Assumes prior airplane habits always help | Ignoring negative transfer | Explicitly call out what transfers and what must be unlearned in the glider |
+| Lectures without active practice | Instructor-centered habit | Insert questions, teach-back, or do steps every few minutes |
+| Treats motivation as the flight student’s job alone | Incomplete FOI application | Set clear goals, give honest credit, and connect tasks to meaningful outcomes |
+
+### 9. Teaching Aid and Understanding Check
+
+**Aid:** AIH Chapter 3 summary of laws of learning and levels of learning; sample glider lesson cards for mapping examples.
+
+**Check:** “As an instructor, you are introducing aerotow for the first time. Which law of learning most obligates you to demonstrate the correct release and tow position before the flight student practices, and how will you move the lesson beyond rote?”
+
+### 10. References
+
+- AIH (FAA-H-8083-9) Chapter 3 — The Learning Process — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf
+- AIH (FAA-H-8083-9) Chapter 2 — Human Behavior (motivation and learner differences context) — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/04_aih_chapter_2.pdf
+- AIH handbook landing page (confirm current chapter list) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook
+- FAA-S-8081-8C / current CFI PTS or ACS — Fundamentals of Instructing knowledge areas, as applicable — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
+
+### 11. Notes Log
+
+Record what you practiced, what went well, and what to reinforce next time. Entries are saved per instructor and per lesson with the lesson progress notes below.
+
+---
+*Ground lesson: Area XIII, The Learning Process*
+*Lesson id: xiii-the-learning-process*
+*Display code: LP*
+*Instructor only: yes*
 
 ---
 ## Teaching Methods
@@ -685,3 +800,128 @@ Record what you practiced, what went well, and what to reinforce next time. Entr
 *Lesson id: xiii-logbook-entries-certificate-endorsements*
 *Display code: LE*
 *Instructor only: yes*
+
+---
+## CFI-G Currency
+
+> **Affirmation:** I exercise CFI-G privileges only when my recent experience, records, and medical path are legal—and I know how to reinstate if I let currency lapse.
+
+**Instructor objective:** Determine and maintain flight instructor (CFI-G) currency and validity under current 14 CFR part 61—§§61.19, 61.197, 61.199, 61.187, 61.189, 61.195, 61.51, 61.56, 61.57, and medical rules in §61.23—using AC 61-65 and FAA FIRC / recent-experience guidance.
+
+### 1. Affirmation
+
+I exercise CFI-G privileges only when my recent experience, records, and medical path are legal—and I know how to reinstate if I let currency lapse.
+
+### 2. Objective
+
+Determine and maintain flight instructor (CFI-G) currency and validity under current 14 CFR part 61—§§61.19, 61.197, 61.199, 61.187, 61.189, 61.195, 61.51, 61.56, 61.57, and medical rules in §61.23—using AC 61-65 and FAA FIRC / recent-experience guidance.
+
+- Apply §61.19 duration rules: flight instructor certificates issued on or after December 1, 2024, have no expiration date; certificates issued before that date expire 24 calendar months from issue, renewal, or reinstatement until brought under the recent-experience system.
+- Apply §61.197 recent experience: exercise flight instructor privileges only if, within the preceding 24 calendar months, you have established recent experience by an allowed method (practical test for a rating held or an additional rating; or documented paths such as 5 applicants with ≥80% first-attempt pass rate; qualifying evaluation/check-pilot service; approved FIRC completed within the preceding 3 calendar months; qualifying military instructor check; or qualifying FAA-sponsored pilot proficiency program service).
+- Know how the 24-calendar-month period starts (issue month, accomplishment month, or last month of the current period when accomplished in the preceding 3 calendar months) and that documentation must be submitted in a form acceptable to the Administrator (typically FAA Form 8710-1).
+- Apply §61.199 reinstatement when recent experience lapses: FIRC (or other allowed path) if ≤3 calendar months late; otherwise a flight instructor practical test for a rating held or an additional rating (with the military exception as stated in the rule).
+- Relate §61.187 flight proficiency (glider areas of operation) to CFI-G practical-test preparation and to using a practical test as a §61.197 recent-experience method.
+- Cross-reference §61.189 instructor records (retain at least 3 years) as part of currency discipline and endorsement accountability.
+- Apply §61.195 limitations relevant to currency and privileges: 8-hour flight-training limit in 24 consecutive hours; endorsement limitations; qualifications to train initial flight instructor applicants (including the 24-month / 80-hour glider training path); no self-endorsements.
+- Keep §61.51 logging accurate so training, endorsements, and experience used for recent experience are supportable.
+- Separate instructor recent experience (§61.197) from pilot flight review (§61.56) and PIC recent flight experience (§61.57)—you still need those as a pilot when acting as PIC or carrying passengers.
+- Apply medical rules for a CFI-G: §61.23(b)(6)(ii) — no medical certificate required when exercising flight instructor privileges with a glider category rating; BasicMed is not the glider-instructor path. Still apply §61.53(b) self-assessment. Know when a medical would be required if acting as PIC/required crew in an airplane or other non-excepted operation.
+- Use AC 61-65 endorsement samples and AC 61-83 (FIRC) / FAA recent-experience guidance rather than memory or outdated “certificate expiration only” mental models.
+
+### 3. Schedule
+
+- Discussion 10 minutes — Review the objective, equipment, setup and safety, common errors, and understanding check for CFI-G Currency.
+- Self-study §§61.19, 61.197, 61.199, and FIRC/AC guidance; sketch your own currency timeline 15 minutes
+- Practice deciding recent-experience vs reinstatement for two sample date scenarios 10 minutes
+- Practice-teaching a five-minute currency brief covering 61.197 methods, 61.195 limits, and glider medical exception 12 minutes
+- Self-check against completion standards and answer the understanding check 5 minutes
+- Flight Lesson 0 minutes — Not applicable — instructor ground/FOI lesson; no student flight.
+- Postflight discussion 5 minutes — Instructor self-review: your next recent-experience method and due month, plus any record gaps under 61.189.
+
+**Total:** 57 minutes (flight lesson 0 minutes).
+
+### 4. Equipment, Setup and Safety
+
+**Equipment:**
+- Current eCFR access or printouts for §§61.19, 61.23, 61.51, 61.56, 61.57, 61.187, 61.189, 61.195, 61.197, 61.199
+- AC 61-65K endorsement samples; AC 61-83K FIRC guidance
+- Sample FIRC graduation certificate and blank 8710-1 familiarization page (training copy)
+- Personal certificate/logbook samples (or clearly marked training copies)
+
+**Setup and safety:**
+- Verify rules on eCFR dated after the December 1, 2024, flight-instructor recent-experience change; discard pre-2024 “expiration-only” cheat sheets.
+- Practice only on sample forms—never alter a real certificate application during drills.
+- Do not invent medical or currency advice from memory when a live rule link is available.
+
+### 5. Instructor Actions
+
+1. **Plan:** State whether your certificate has an expiration date (§61.19) and when your current §61.197 period ends.
+2. **Demonstrate:** Walk two scenarios—one FIRC within 3 months before period end; one lapse requiring §61.199 reinstatement.
+3. **Practice:** Choose a legal recent-experience method for a CFI-G and list the documents to retain (§61.189 / FIRC / 8710 trail).
+4. **Self-evaluate:** Separate instructor recent experience from your own §61.56 flight review and §61.57 passenger currency as a pilot.
+5. **Reinforce:** Restate the glider-instructor medical exception and the 8-hour / endorsement limits under §61.195.
+
+### 6. Instructor Practice Actions
+
+- Review the affirmation, objective, and completion standards before the discussion block.
+- Read §§61.197 and 61.199 on eCFR and write your next due month and preferred method.
+- Practice explaining why a FIRC graduation certificate alone is not enough without timely submission/documentation acceptable to the Administrator.
+- Draft a short teach-back distinguishing 61.197 from 61.56/61.57.
+- Self-check §61.195 items that affect how many hours you teach in a day and who you may train for an initial CFI.
+- Answer the understanding check and record your currency plan in the Notes Log.
+
+### 7. Completion Standards
+
+- Correctly states post–December 1, 2024, §61.19 rules for flight instructor certificates with and without expiration dates.
+- Lists the §61.197 24-calendar-month recent-experience requirement and at least four acceptable methods, including FIRC timing (preceding 3 calendar months).
+- Explains when §61.199 reinstatement is required and the ≤3-month FIRC path vs practical-test path.
+- Relates §61.187 glider flight-proficiency areas to CFI-G practical-test preparation / recent experience by practical test.
+- States §61.189 record retention (at least 3 years) as it supports endorsements and currency documentation.
+- Applies key §61.195 limits (8 hours / 24 consecutive hours; endorsement limitations; initial CFI-applicant instructor qualifications for glider).
+- Separates instructor recent experience from pilot flight review and PIC recent experience.
+- States the §61.23(b)(6) glider flight-instructor medical exception and why BasicMed is not the normal CFI-G path in a glider.
+
+### 8. Common Errors
+
+| Cue you notice | Likely cause | Correction you coach |
+| --- | --- | --- |
+| Treats CFI certificate as never needing action after Dec 2024 | Confuses “no expiration date” with “no recent experience” | Teach §61.197: privileges still require 24-calendar-month recent experience |
+| Completes FIRC but never submits documentation | Thinks the course alone renews privileges | Submit documentation acceptable to the Administrator (e.g., 8710-1 with FIRC certificate) |
+| Uses FIRC after more than 3 months past the period | Misreads §61.199 timing | If >3 calendar months late, plan a practical test (or other §61.199 path), not FIRC alone |
+| Confuses §61.197 with §61.56 flight review | Similar “24 months” language | Separate instructor recent experience from pilot flight review |
+| Assumes a third-class medical is required to instruct in a glider | Airplane CFI habits | Cite §61.23(b)(6)(ii); still use §61.53(b) self-assessment |
+| Exceeds 8 hours of flight training in 24 consecutive hours | Ignoring §61.195(a) | Stop training and reschedule; protect fatigue and compliance |
+| Cannot show endorsement/training records | No §61.189 system | Build a retain-3-years instructor record for endorsements and related training |
+
+### 9. Teaching Aid and Understanding Check
+
+**Aid:** eCFR bookmarks for §§61.19, 61.197, 61.199; AC 61-83K FIRC notes; personal currency timeline worksheet; AC 61-65K for related endorsement samples.
+
+**Check:** “As an instructor, your CFI-G recent-experience period ends this month. You finished an approved FIRC yesterday. What else must you do under §61.197, and what changes if you wait four calendar months after the period ends?”
+
+### 10. References
+
+- 14 CFR 61.197 Recent experience requirements for flight instructor certification — https://www.ecfr.gov/current/title-14/section-61.197
+- 14 CFR 61.199 Reinstatement of flight instructor privileges — https://www.ecfr.gov/current/title-14/section-61.199
+- 14 CFR 61.19 Duration of pilot and instructor certificates and privileges — https://www.ecfr.gov/current/title-14/section-61.19
+- 14 CFR 61.187 Flight proficiency — https://www.ecfr.gov/current/title-14/section-61.187
+- 14 CFR 61.189 Flight instructor records — https://www.ecfr.gov/current/title-14/section-61.189
+- 14 CFR 61.195 Flight instructor limitations and qualifications — https://www.ecfr.gov/current/title-14/section-61.195
+- 14 CFR 61.51 Pilot logbooks — https://www.ecfr.gov/current/title-14/section-61.51
+- 14 CFR 61.56 Flight review — https://www.ecfr.gov/current/title-14/section-61.56
+- 14 CFR 61.57 Recent flight experience: Pilot in command — https://www.ecfr.gov/current/title-14/section-61.57
+- 14 CFR 61.23 Medical certificates: Requirement and duration (see (b)(6) glider flight instructor) — https://www.ecfr.gov/current/title-14/section-61.23
+- AC 61-65K Certification: Pilots and Flight and Ground Instructors — https://www.faa.gov/documentlibrary/media/advisory_circular/ac_61-65K.pdf
+- AC 61-83K Nationally Scheduled, FAA-Approved, Industry-Conducted Flight Instructor Refresher Course — https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_61-83K.pdf
+- Federal Register final rule (Oct 1, 2024) — Removal of Expiration Date on a Flight Instructor Certificate — https://www.federalregister.gov/documents/2024/10/01/2024-22018/removal-of-expiration-date-on-a-flight-instructor-certificate-additional-qualification-requirements
+
+### 11. Notes Log
+
+Record what you practiced, what went well, and what to reinforce next time. Entries are saved per instructor and per lesson with the lesson progress notes below.
+
+---
+*Ground lesson: Area XIII, CFI-G Currency*
+*Lesson id: xiii-cfi-g-currency*
+*Display code: CC*
+*Instructor only: yes*
+

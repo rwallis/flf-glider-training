@@ -164,12 +164,14 @@
       "area_title": "Instructor Lessons",
       "area_order": 13,
       "lesson_ids": [
+        "xiii-the-learning-process",
         "xiii-teaching-methods",
         "xiii-critique-evaluation",
         "xiii-instructor-characteristics-responsibilities",
         "xiii-planning-instructional-activity",
         "xiii-use-of-distracted-during-flight-training",
-        "xiii-logbook-entries-certificate-endorsements"
+        "xiii-logbook-entries-certificate-endorsements",
+        "xiii-cfi-g-currency"
       ]
     }
   ],
@@ -693,6 +695,17 @@
       "title": "Spins — Entry, Recognition, and Recovery"
     },
     {
+      "id": "xiii-cfi-g-currency",
+      "area": "XIII",
+      "area_title": "Instructor Lessons",
+      "area_order": 13,
+      "task": "CC",
+      "display_code": "CC",
+      "instructor_only": true,
+      "pts_task": "Area XIII instructor lesson",
+      "title": "CFI-G Currency"
+    },
+    {
       "id": "xiii-critique-evaluation",
       "area": "XIII",
       "area_title": "Instructor Lessons",
@@ -737,6 +750,17 @@
       "title": "Logbook Entries & Certificate Endorsements"
     },
     {
+      "id": "xiii-the-learning-process",
+      "area": "XIII",
+      "area_title": "Instructor Lessons",
+      "area_order": 13,
+      "task": "LP",
+      "display_code": "LP",
+      "instructor_only": true,
+      "pts_task": "Area XIII instructor lesson",
+      "title": "The Learning Process"
+    },
+    {
       "id": "xiii-planning-instructional-activity",
       "area": "XIII",
       "area_title": "Instructor Lessons",
@@ -759,5 +783,5 @@
       "title": "Teaching Methods"
     }
   ],
-  "count": 61
+  "count": 63
 }

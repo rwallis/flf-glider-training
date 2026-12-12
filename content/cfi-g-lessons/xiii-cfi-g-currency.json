@@ -1,0 +1,126 @@
+{
+  "id": "xiii-cfi-g-currency",
+  "area": "XIII",
+  "area_order": 13,
+  "area_title": "Instructor Lessons",
+  "task": "CC",
+  "display_code": "CC",
+  "instructor_only": true,
+  "pts_task": "Area XIII instructor lesson",
+  "title": "CFI-G Currency",
+  "instructor_affirmation": "I exercise CFI-G privileges only when my recent experience, records, and medical path are legal—and I know how to reinstate if I let currency lapse.",
+  "student_objective": "Determine and maintain flight instructor (CFI-G) currency and validity under current 14 CFR part 61—§§61.19, 61.197, 61.199, 61.187, 61.189, 61.195, 61.51, 61.56, 61.57, and medical rules in §61.23—using AC 61-65 and FAA FIRC / recent-experience guidance.",
+  "setup_and_safety": "- Verify rules on eCFR dated after the December 1, 2024, flight-instructor recent-experience change; discard pre-2024 “expiration-only” cheat sheets.\n- Practice only on sample forms—never alter a real certificate application during drills.\n- Do not invent medical or currency advice from memory when a live rule link is available.",
+  "teaching_sequence": "1. **Plan:** State whether your certificate has an expiration date (§61.19) and when your current §61.197 period ends.\n2. **Demonstrate:** Walk two scenarios—one FIRC within 3 months before period end; one lapse requiring §61.199 reinstatement.\n3. **Practice:** Choose a legal recent-experience method for a CFI-G and list the documents to retain (§61.189 / FIRC / 8710 trail).\n4. **Self-evaluate:** Separate instructor recent experience from your own §61.56 flight review and §61.57 passenger currency as a pilot.\n5. **Reinforce:** Restate the glider-instructor medical exception and the 8-hour / endorsement limits under §61.195.",
+  "common_errors": [
+    {
+      "cue": "Treats CFI certificate as never needing action after Dec 2024",
+      "cause": "Confuses “no expiration date” with “no recent experience”",
+      "correction": "Teach §61.197: privileges still require 24-calendar-month recent experience"
+    },
+    {
+      "cue": "Completes FIRC but never submits documentation",
+      "cause": "Thinks the course alone renews privileges",
+      "correction": "Submit documentation acceptable to the Administrator (e.g., 8710-1 with FIRC certificate)"
+    },
+    {
+      "cue": "Uses FIRC after more than 3 months past the period",
+      "cause": "Misreads §61.199 timing",
+      "correction": "If >3 calendar months late, plan a practical test (or other §61.199 path), not FIRC alone"
+    },
+    {
+      "cue": "Confuses §61.197 with §61.56 flight review",
+      "cause": "Similar “24 months” language",
+      "correction": "Separate instructor recent experience from pilot flight review"
+    },
+    {
+      "cue": "Assumes a third-class medical is required to instruct in a glider",
+      "cause": "Airplane CFI habits",
+      "correction": "Cite §61.23(b)(6)(ii); still use §61.53(b) self-assessment"
+    },
+    {
+      "cue": "Exceeds 8 hours of flight training in 24 consecutive hours",
+      "cause": "Ignoring §61.195(a)",
+      "correction": "Stop training and reschedule; protect fatigue and compliance"
+    },
+    {
+      "cue": "Cannot show endorsement/training records",
+      "cause": "No §61.189 system",
+      "correction": "Build a retain-3-years instructor record for endorsements and related training"
+    }
+  ],
+  "teaching_aid": "eCFR bookmarks for §§61.19, 61.197, 61.199; AC 61-83K FIRC notes; personal currency timeline worksheet; AC 61-65K for related endorsement samples.",
+  "understanding_check": "“As an instructor, your CFI-G recent-experience period ends this month. You finished an approved FIRC yesterday. What else must you do under §61.197, and what changes if you wait four calendar months after the period ends?”",
+  "references": [
+    "14 CFR 61.197 Recent experience requirements for flight instructor certification — https://www.ecfr.gov/current/title-14/section-61.197",
+    "14 CFR 61.199 Reinstatement of flight instructor privileges — https://www.ecfr.gov/current/title-14/section-61.199",
+    "14 CFR 61.19 Duration of pilot and instructor certificates and privileges — https://www.ecfr.gov/current/title-14/section-61.19",
+    "14 CFR 61.187 Flight proficiency — https://www.ecfr.gov/current/title-14/section-61.187",
+    "14 CFR 61.189 Flight instructor records — https://www.ecfr.gov/current/title-14/section-61.189",
+    "14 CFR 61.195 Flight instructor limitations and qualifications — https://www.ecfr.gov/current/title-14/section-61.195",
+    "14 CFR 61.51 Pilot logbooks — https://www.ecfr.gov/current/title-14/section-61.51",
+    "14 CFR 61.56 Flight review — https://www.ecfr.gov/current/title-14/section-61.56",
+    "14 CFR 61.57 Recent flight experience: Pilot in command — https://www.ecfr.gov/current/title-14/section-61.57",
+    "14 CFR 61.23 Medical certificates: Requirement and duration (see (b)(6) glider flight instructor) — https://www.ecfr.gov/current/title-14/section-61.23",
+    "AC 61-65K Certification: Pilots and Flight and Ground Instructors — https://www.faa.gov/documentlibrary/media/advisory_circular/ac_61-65K.pdf",
+    "AC 61-83K Nationally Scheduled, FAA-Approved, Industry-Conducted Flight Instructor Refresher Course — https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_61-83K.pdf",
+    "Federal Register final rule (Oct 1, 2024) — Removal of Expiration Date on a Flight Instructor Certificate — https://www.federalregister.gov/documents/2024/10/01/2024-22018/removal-of-expiration-date-on-a-flight-instructor-certificate-additional-qualification-requirements"
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I exercise CFI-G privileges only when my recent experience, records, and medical path are legal—and I know how to reinstate if I let currency lapse.",
+  "objective": "Determine and maintain flight instructor (CFI-G) currency and validity under current 14 CFR part 61—§§61.19, 61.197, 61.199, 61.187, 61.189, 61.195, 61.51, 61.56, 61.57, and medical rules in §61.23—using AC 61-65 and FAA FIRC / recent-experience guidance.\n\n- Apply §61.19 duration rules: flight instructor certificates issued on or after December 1, 2024, have no expiration date; certificates issued before that date expire 24 calendar months from issue, renewal, or reinstatement until brought under the recent-experience system.\n- Apply §61.197 recent experience: exercise flight instructor privileges only if, within the preceding 24 calendar months, you have established recent experience by an allowed method (practical test for a rating held or an additional rating; or documented paths such as 5 applicants with ≥80% first-attempt pass rate; qualifying evaluation/check-pilot service; approved FIRC completed within the preceding 3 calendar months; qualifying military instructor check; or qualifying FAA-sponsored pilot proficiency program service).\n- Know how the 24-calendar-month period starts (issue month, accomplishment month, or last month of the current period when accomplished in the preceding 3 calendar months) and that documentation must be submitted in a form acceptable to the Administrator (typically FAA Form 8710-1).\n- Apply §61.199 reinstatement when recent experience lapses: FIRC (or other allowed path) if ≤3 calendar months late; otherwise a flight instructor practical test for a rating held or an additional rating (with the military exception as stated in the rule).\n- Relate §61.187 flight proficiency (glider areas of operation) to CFI-G practical-test preparation and to using a practical test as a §61.197 recent-experience method.\n- Cross-reference §61.189 instructor records (retain at least 3 years) as part of currency discipline and endorsement accountability.\n- Apply §61.195 limitations relevant to currency and privileges: 8-hour flight-training limit in 24 consecutive hours; endorsement limitations; qualifications to train initial flight instructor applicants (including the 24-month / 80-hour glider training path); no self-endorsements.\n- Keep §61.51 logging accurate so training, endorsements, and experience used for recent experience are supportable.\n- Separate instructor recent experience (§61.197) from pilot flight review (§61.56) and PIC recent flight experience (§61.57)—you still need those as a pilot when acting as PIC or carrying passengers.\n- Apply medical rules for a CFI-G: §61.23(b)(6)(ii) — no medical certificate required when exercising flight instructor privileges with a glider category rating; BasicMed is not the glider-instructor path. Still apply §61.53(b) self-assessment. Know when a medical would be required if acting as PIC/required crew in an airplane or other non-excepted operation.\n- Use AC 61-65 endorsement samples and AC 61-83 (FIRC) / FAA recent-experience guidance rather than memory or outdated “certificate expiration only” mental models.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Review the objective, equipment, setup and safety, common errors, and understanding check for CFI-G Currency."
+    },
+    {
+      "item": "Self-study §§61.19, 61.197, 61.199, and FIRC/AC guidance; sketch your own currency timeline",
+      "minutes": 15
+    },
+    {
+      "item": "Practice deciding recent-experience vs reinstatement for two sample date scenarios",
+      "minutes": 10
+    },
+    {
+      "item": "Practice-teaching a five-minute currency brief covering 61.197 methods, 61.195 limits, and glider medical exception",
+      "minutes": 12
+    },
+    {
+      "item": "Self-check against completion standards and answer the understanding check",
+      "minutes": 5
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 0,
+      "detail": "Not applicable — instructor ground/FOI lesson; no student flight."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Instructor self-review: your next recent-experience method and due month, plus any record gaps under 61.189."
+    }
+  ],
+  "schedule_total_minutes": 57,
+  "planned_flight_minutes": 0,
+  "equipment_setup_safety": "**Equipment:**\n- Current eCFR access or printouts for §§61.19, 61.23, 61.51, 61.56, 61.57, 61.187, 61.189, 61.195, 61.197, 61.199\n- AC 61-65K endorsement samples; AC 61-83K FIRC guidance\n- Sample FIRC graduation certificate and blank 8710-1 familiarization page (training copy)\n- Personal certificate/logbook samples (or clearly marked training copies)\n\n**Setup and safety:**\n- Verify rules on eCFR dated after the December 1, 2024, flight-instructor recent-experience change; discard pre-2024 “expiration-only” cheat sheets.\n- Practice only on sample forms—never alter a real certificate application during drills.\n- Do not invent medical or currency advice from memory when a live rule link is available.",
+  "instructor_actions": "1. **Plan:** State whether your certificate has an expiration date (§61.19) and when your current §61.197 period ends.\n2. **Demonstrate:** Walk two scenarios—one FIRC within 3 months before period end; one lapse requiring §61.199 reinstatement.\n3. **Practice:** Choose a legal recent-experience method for a CFI-G and list the documents to retain (§61.189 / FIRC / 8710 trail).\n4. **Self-evaluate:** Separate instructor recent experience from your own §61.56 flight review and §61.57 passenger currency as a pilot.\n5. **Reinforce:** Restate the glider-instructor medical exception and the 8-hour / endorsement limits under §61.195.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion block.\n- Read §§61.197 and 61.199 on eCFR and write your next due month and preferred method.\n- Practice explaining why a FIRC graduation certificate alone is not enough without timely submission/documentation acceptable to the Administrator.\n- Draft a short teach-back distinguishing 61.197 from 61.56/61.57.\n- Self-check §61.195 items that affect how many hours you teach in a day and who you may train for an initial CFI.\n- Answer the understanding check and record your currency plan in the Notes Log.",
+  "student_actions_title": "Instructor Practice Actions",
+  "completion_standards": "- Correctly states post–December 1, 2024, §61.19 rules for flight instructor certificates with and without expiration dates.\n- Lists the §61.197 24-calendar-month recent-experience requirement and at least four acceptable methods, including FIRC timing (preceding 3 calendar months).\n- Explains when §61.199 reinstatement is required and the ≤3-month FIRC path vs practical-test path.\n- Relates §61.187 glider flight-proficiency areas to CFI-G practical-test preparation / recent experience by practical test.\n- States §61.189 record retention (at least 3 years) as it supports endorsements and currency documentation.\n- Applies key §61.195 limits (8 hours / 24 consecutive hours; endorsement limitations; initial CFI-applicant instructor qualifications for glider).\n- Separates instructor recent experience from pilot flight review and PIC recent experience.\n- States the §61.23(b)(6) glider flight-instructor medical exception and why BasicMed is not the normal CFI-G path in a glider.",
+  "notes_log": "Record what you practiced, what went well, and what to reinforce next time. Entries are saved per instructor and per lesson with the lesson progress notes below."
+}

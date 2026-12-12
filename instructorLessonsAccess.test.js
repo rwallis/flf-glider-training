@@ -80,8 +80,14 @@ test('API hides instructor-only lessons and quizzes from students', async () => 
     assert.equal((plans.data.areas || []).some((a) => a.area === 'XIII'), false);
     assert.equal((plans.data.lessons || []).some((l) => String(l.id).startsWith('xiii-')), false);
 
-    const hidden = await jsonRequest(studentSrv.base, '/api/lesson-plans/xiii-teaching-methods');
-    assert.equal(hidden.status, 404);
+    for (const id of [
+      'xiii-teaching-methods',
+      'xiii-the-learning-process',
+      'xiii-cfi-g-currency'
+    ]) {
+      const hidden = await jsonRequest(studentSrv.base, `/api/lesson-plans/${id}`);
+      assert.equal(hidden.status, 404, id);
+    }
 
     const visible = await jsonRequest(studentSrv.base, '/api/lesson-plans/vii-aeromedical-factors');
     assert.equal(visible.status, 200);
@@ -100,7 +106,7 @@ test('API hides instructor-only lessons and quizzes from students', async () => 
   try {
     const plans = await jsonRequest(instructorSrv.base, '/api/lesson-plans');
     assert.equal(plans.status, 200);
-    assert.equal(plans.data.count, 61);
+    assert.equal(plans.data.count, 63);
     assert.ok((plans.data.areas || []).some((a) => a.area === 'XIII'));
 
     const lesson = await jsonRequest(
@@ -111,10 +117,18 @@ test('API hides instructor-only lessons and quizzes from students', async () => 
     assert.equal(lesson.data.lesson.display_code, 'LE');
     assert.ok(lesson.data.lesson.instructor_only);
 
+    for (const id of ['xiii-the-learning-process', 'xiii-cfi-g-currency']) {
+      const row = await jsonRequest(instructorSrv.base, `/api/lesson-plans/${id}`);
+      assert.equal(row.status, 200, id);
+      assert.ok(row.data.lesson.instructor_only);
+    }
+
     const quizzes = await jsonRequest(instructorSrv.base, '/api/lesson-quizzes');
     assert.equal(quizzes.status, 200);
-    assert.equal(quizzes.data.lesson_count, 61);
+    assert.equal(quizzes.data.lesson_count, 63);
     assert.ok((quizzes.data.lessons || []).some((l) => l.id === 'xiii-teaching-methods'));
+    assert.ok((quizzes.data.lessons || []).some((l) => l.id === 'xiii-the-learning-process'));
+    assert.ok((quizzes.data.lessons || []).some((l) => l.id === 'xiii-cfi-g-currency'));
   } finally {
     await instructorSrv.close();
   }

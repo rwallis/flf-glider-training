@@ -494,8 +494,8 @@ async function main() {
   );
 
   console.log(`Wrote ${lessons.length} lessons + index to ${OUT_DIR}`);
-  if (lessons.length !== 61) {
-    console.warn(`Expected 61 lessons, got ${lessons.length}`);
+  if (lessons.length !== 63) {
+    console.warn(`Expected 63 lessons, got ${lessons.length}`);
     process.exitCode = 1;
   }
 }

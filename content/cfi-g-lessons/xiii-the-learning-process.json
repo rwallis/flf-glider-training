@@ -1,0 +1,117 @@
+{
+  "id": "xiii-the-learning-process",
+  "area": "XIII",
+  "area_order": 13,
+  "area_title": "Instructor Lessons",
+  "task": "LP",
+  "display_code": "LP",
+  "instructor_only": true,
+  "pts_task": "Area XIII instructor lesson",
+  "title": "The Learning Process",
+  "instructor_affirmation": "I teach so that learning sticks—I use the laws of learning, build insight from perceptions, and move the flight student from rote toward application and correlation.",
+  "student_objective": "Apply the Aviation Instructor’s Handbook learning-process concepts (definition and characteristics of learning; laws of learning; perceptions and insights; motivation; memory and forgetting; transfer; habit formation; learning theories; levels and domains of learning) when planning and delivering glider flight instruction.",
+  "setup_and_safety": "- Study from the current AIH PDF; do not invent chapter numbers from memory.\n- Keep practice-teaching short and standards-focused; silence phones during rehearsal.\n- If examples use the hangar or ship, treat them as ground operations: canopy secure, people clear of control surfaces.",
+  "teaching_sequence": "1. **Plan:** Restate the definition of learning and list the six laws of learning with one glider example each.\n2. **Demonstrate:** Teach a short segment (positive control check or checklist item) that intentionally moves from rote recall to understanding and a brief application.\n3. **Practice:** Map an aerotow or pattern lesson to levels of learning and identify where primacy and habit formation matter most.\n4. **Self-evaluate:** Check that motivation, transfer, and memory load were addressed—not only content coverage.\n5. **Reinforce:** Restate why correlation (connecting this lesson to other blocks of learning) is the instructional goal for safe glider pilots.",
+  "common_errors": [
+    {
+      "cue": "Stops at rote teach-back",
+      "cause": "Mistakes recall for readiness",
+      "correction": "Require understanding and a simple application before releasing the next block"
+    },
+    {
+      "cue": "Ignores readiness / teachable moments",
+      "cause": "Rigid syllabus timing",
+      "correction": "Pause to capitalize on the moment, then return to the plan"
+    },
+    {
+      "cue": "Allows wrong first habits on the tow",
+      "cause": "Skipping primacy",
+      "correction": "Stop, correct immediately, and re-demonstrate the correct technique"
+    },
+    {
+      "cue": "Overloads the briefing with seven-plus new items",
+      "cause": "Ignoring short-term memory limits",
+      "correction": "Chunk, prioritize, and rehearse the critical few"
+    },
+    {
+      "cue": "Assumes prior airplane habits always help",
+      "cause": "Ignoring negative transfer",
+      "correction": "Explicitly call out what transfers and what must be unlearned in the glider"
+    },
+    {
+      "cue": "Lectures without active practice",
+      "cause": "Instructor-centered habit",
+      "correction": "Insert questions, teach-back, or do steps every few minutes"
+    },
+    {
+      "cue": "Treats motivation as the flight student’s job alone",
+      "cause": "Incomplete FOI application",
+      "correction": "Set clear goals, give honest credit, and connect tasks to meaningful outcomes"
+    }
+  ],
+  "teaching_aid": "AIH Chapter 3 summary of laws of learning and levels of learning; sample glider lesson cards for mapping examples.",
+  "understanding_check": "“As an instructor, you are introducing aerotow for the first time. Which law of learning most obligates you to demonstrate the correct release and tow position before the flight student practices, and how will you move the lesson beyond rote?”",
+  "references": [
+    "AIH (FAA-H-8083-9) Chapter 3 — The Learning Process — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf",
+    "AIH (FAA-H-8083-9) Chapter 2 — Human Behavior (motivation and learner differences context) — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/04_aih_chapter_2.pdf",
+    "AIH handbook landing page (confirm current chapter list) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook",
+    "FAA-S-8081-8C / current CFI PTS or ACS — Fundamentals of Instructing knowledge areas, as applicable — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I teach so that learning sticks—I use the laws of learning, build insight from perceptions, and move the flight student from rote toward application and correlation.",
+  "objective": "Apply the Aviation Instructor’s Handbook learning-process concepts (definition and characteristics of learning; laws of learning; perceptions and insights; motivation; memory and forgetting; transfer; habit formation; learning theories; levels and domains of learning) when planning and delivering glider flight instruction.\n\n- Define learning as a change in behavior as a result of experience, and recognize that the change may be physical, intellectual, or attitudinal.\n- Use the characteristics of learning: purposeful, based on experience, multifaceted, and an active process—so dual and ground lessons create meaningful experiences, not passive listening.\n- Apply the laws of learning—readiness, exercise, effect, primacy, intensity, and recency—when sequencing glider lessons (for example, teach correct aerotow habits first; rehearse rope-break decisions near the decision altitude while intensity is high).\n- Guide perceptions and build insight so the flight student groups sensations into meaningful wholes (air sounds, sight picture, and feel of the tow) instead of memorizing isolated steps.\n- Use motivation deliberately: keep goals clear, give credit when due, and connect each task to safe solo or practical-test performance.\n- Teach with memory in mind: limit short-term overload, rehearse and encode into long-term memory, and fight forgetting with meaningful practice and retrieval.\n- Promote positive transfer (prior experience that helps) and prevent negative transfer (habits that hurt); insist on correct habit formation from the first dual flight.\n- Distinguish behaviorism (observable stimulus–response practice) from cognitivism (internal thinking, schemas, problem solving) and use both where they fit glider training.\n- Move instruction through levels of learning—rote, understanding, application, correlation—and address cognitive, affective, and psychomotor domains.\n- Link each concept to a concrete glider teaching example (checklist, tow, pattern, stall recognition, or launch abort).",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Review the objective, equipment, setup and safety, common errors, and understanding check for The Learning Process."
+    },
+    {
+      "item": "Self-study AIH Chapter 3 (The Learning Process) and note laws, levels, and domains with glider examples",
+      "minutes": 15
+    },
+    {
+      "item": "Practice mapping one dual lesson (for example aerotow) to laws of learning and levels of learning",
+      "minutes": 10
+    },
+    {
+      "item": "Practice-teaching a five-minute segment that moves a topic from rote to application",
+      "minutes": 12
+    },
+    {
+      "item": "Self-check against completion standards and answer the understanding check",
+      "minutes": 5
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 0,
+      "detail": "Not applicable — instructor ground/FOI lesson; no student flight."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Instructor self-review: where primacy or transfer could have been stronger, and what to rehearse next."
+    }
+  ],
+  "schedule_total_minutes": 57,
+  "planned_flight_minutes": 0,
+  "equipment_setup_safety": "**Equipment:**\n- Aviation Instructor’s Handbook (FAA-H-8083-9), Chapter 3 — The Learning Process (current edition PDF)\n- Optional Chapter 2 — Human Behavior for motivation and learner differences context\n- Whiteboard or notepad; sample glider lesson cards (tow, pattern, stall recognition)\n- Quiet briefing area free of launch-line noise when possible\n\n**Setup and safety:**\n- Study from the current AIH PDF; do not invent chapter numbers from memory.\n- Keep practice-teaching short and standards-focused; silence phones during rehearsal.\n- If examples use the hangar or ship, treat them as ground operations: canopy secure, people clear of control surfaces.",
+  "instructor_actions": "1. **Plan:** Restate the definition of learning and list the six laws of learning with one glider example each.\n2. **Demonstrate:** Teach a short segment (positive control check or checklist item) that intentionally moves from rote recall to understanding and a brief application.\n3. **Practice:** Map an aerotow or pattern lesson to levels of learning and identify where primacy and habit formation matter most.\n4. **Self-evaluate:** Check that motivation, transfer, and memory load were addressed—not only content coverage.\n5. **Reinforce:** Restate why correlation (connecting this lesson to other blocks of learning) is the instructional goal for safe glider pilots.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion block.\n- Read AIH Chapter 3 and write one glider example for each law of learning.\n- Sketch sensory / short-term / long-term memory risks in a busy dual pattern briefing.\n- Practice teaching a five-minute segment that requires teach-back beyond rote.\n- Self-check that the planned lesson includes active practice, not lecture alone.\n- Answer the understanding check and record reflections in the Notes Log.",
+  "student_actions_title": "Instructor Practice Actions",
+  "completion_standards": "- States a working definition of learning and the four characteristics (purposeful, experience-based, multifaceted, active).\n- Names and applies all six laws of learning with at least one correct glider teaching example each.\n- Explains perceptions vs insight and why the instructor must direct early perceptions.\n- Distinguishes sensory, short-term, and long-term memory and names at least two ways to reduce forgetting.\n- Describes positive and negative transfer and why correct habit formation (primacy) matters on the first dual flights.\n- States the four levels of learning (rote → correlation) and the three domains (cognitive, affective, psychomotor).\n- Contrasts behaviorism and cognitivism at a level useful for choosing practice vs problem-solving tasks.",
+  "notes_log": "Record what you practiced, what went well, and what to reinforce next time. Entries are saved per instructor and per lesson with the lesson progress notes below."
+}
