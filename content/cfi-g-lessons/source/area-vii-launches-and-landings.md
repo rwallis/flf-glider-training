@@ -7,7 +7,7 @@
 
 **FLF / Schweizer 2-33.** Speeds in mph are from the FLF 2-33 supplement / K&L flight manual (nose static, zero instrument error assumed). Knots are conversions for PTS wording. Fly the mph figure on an mph ASI. Dual column = 1,040 lb unless this ship is placarded 1,080 lb.
 
-**Area VII note:** Covers aerotow, ground tow, self-launch, and landings subgroups. Teach the launch kinds relevant to the aircraft and local ops. Ground lessons that come before the launches — Assembly and Ground Handling — open this area, and Introduction to Flight Controls follows the Aerotow Before Takeoff Check. Cockpit Resource Management, Emergency Equipment & Survival Gear, Visual Signals, and Radio & ATC Light Signals follow Ground Handling and come before the Aerotow Before Takeoff Check. Traffic Pattern comes immediately before the landing lessons, and Simulated Off-Airport Landing follows them.
+**Area VII note:** Covers aerotow, ground tow, self-launch, and landings subgroups. Teach the launch kinds relevant to the aircraft and local ops. Ground lessons that come before the launches — Assembly and Ground Handling — open this area, and Introduction to Flight Controls follows the Aerotow Before Takeoff Check. Cockpit Resource Management, Emergency Equipment & Survival Gear, Visual Signals, Radio & ATC Light Signals, and Airport, Runway, & Taxiway Signs, Lighting, & Markings follow Ground Handling and come before the Aerotow Before Takeoff Check. Traffic Pattern comes immediately before the landing lessons, and Simulated Off-Airport Landing follows them.
 
 ## Lessons in this file
 - [Assembly](#assembly)
@@ -16,6 +16,7 @@
 - [Emergency Equipment & Survival Gear](#emergency-equipment-survival-gear)
 - [Visual Signals](#visual-signals)
 - [Radio & ATC Light Signals](#radio-atc-light-signals)
+- [Airport, Runway, & Taxiway Signs, Lighting, & Markings](#airport-runway--taxiway-signs-lighting--markings)
 - [Aerotow — Before Takeoff Check](#aerotow-before-takeoff-check)
 - [Introduction to Flight Controls](#introduction-to-flight-controls)
 - [Aerotow — Normal and Crosswind Takeoff](#aerotow-normal-and-crosswind-takeoff)
@@ -784,6 +785,135 @@ Record what was covered, what the student did well, and what to repeat next time
 *Lesson id: vii-radio-atc-light-signals*
 *Display code: RA*
 
+
+## Airport, Runway, & Taxiway Signs, Lighting, & Markings
+
+> **Affirmation:** I read the signs and markings on the airport surface and I know what the lights mean, so I hold short when I must, taxi where I am cleared, and land on the runway I intend.
+
+**Student objective:** Identify airport, runway, and taxiway signs, markings, and lighting, and explain what each requires of the pilot.
+
+### 1. Affirmation
+
+I read the signs and markings on the airport surface and I know what the lights mean, so I hold short when I must, taxi where I am cleared, and land on the runway I intend.
+
+### 2. Objective
+
+Identify airport, runway, and taxiway signs, markings, and lighting, and explain what each requires of the pilot.
+
+**Sign color rules (AIM 2-3; AC 150/5340-18)**
+- **Mandatory instruction signs** have a **red** background with **white** inscription. They mark an entrance to a runway or critical area, or an area where aircraft must not enter. A runway holding-position sign shows the runway designation (for example, 15-33), with the numbers arranged so the left number is the threshold to the left. Do not cross the hold-short marking without a clearance at a towered airport, or without ensuring the runway is clear at a non-towered airport.
+- **Direction and destination signs** have a **yellow** background with **black** inscription. Direction signs show the designation of intersecting taxiways with an arrow; destination signs point toward a runway, terminal, or other airport destination.
+- **Location signs** have a **black** background with a **yellow** inscription and yellow border. They identify the taxiway or runway you are on (“you are here”).
+- **Runway distance remaining signs** have a **black** background with **white** numbers. Each number is the runway remaining in thousands of feet.
+- **LAHSO hold-short signs** use the HS marking on a mandatory red/white sign at the land-and-hold-short point when land and hold short operations are in effect. Do not accept a LAHSO clearance unless you can stop by that point.
+
+**Markings (AIM 2-3; AC 150/5340-1)**
+- **Runway markings are white.** Taxiway, holding-position, and closed or hazardous-area markings are **yellow**, even when a holding position is painted on a runway.
+- Runway markings include the designator, centerline, threshold, aiming point (about 1,000 feet from the threshold on many runways), touchdown zone, and side stripes, depending on whether the runway is visual, nonprecision, or precision.
+- A **displaced threshold** shortens the landing distance from that direction; the pavement behind it remains available for takeoff and for landing from the opposite direction. A **relocated threshold** closes a portion of the runway and shortens the opposite direction as well.
+- Taxiway centerline is a continuous yellow line. Enhanced centerlines (yellow dashes beside the centerline) warn that a runway holding position is ahead. Continuous double yellow taxiway edge lines mark pavement not for aircraft; dashed double yellow edge lines mark an edge that may be crossed onto usable pavement such as an apron.
+- **Runway holding position markings** are four yellow lines—two solid and two dashed. The solid lines are on the side where the aircraft must hold. Stop so that no part of the aircraft extends beyond the solid lines. An aircraft exiting a runway is not clear until all parts have crossed the holding position marking.
+- Other yellow markings include ILS critical-area holding positions, taxiway/taxiway holding positions, and the dashed yellow runway safety area / obstacle free zone boundary.
+
+**Lighting (AIM 2-1)**
+- **Runway edge lights** outline the runway; they are white, except that on instrument runways the last 2,000 feet (or half the runway, whichever is less) may be yellow toward the rollout end. Threshold lights are green when viewed from the approach.
+- **Runway centerline lights** are white, then alternate red and white, then red as remaining runway decreases on some instrument runways.
+- **Taxiway edge lights** are blue; taxiway centerline lights, where installed, are green.
+- **REIL** (runway end identifier lights) are a pair of synchronized flashing lights at the threshold, used to identify the approach end.
+- **PAPI** is a row of two or four lights beside the runway: all white is too high, all red is too low, and an equal mix of white and red is on the glide path. **VASI** uses bars of lights with a similar white-over-red on-path picture.
+- **Rotating beacon:** white and green marks a lighted civil land airport; white and yellow a lighted water airport; green, yellow, and white a lighted heliport. A military land airport beacon shows two quick white flashes between the green flashes.
+- **LAHSO lights**, where installed, are a row of pulsing white lights across the runway at the hold-short point and are on when LAHSO is in effect.
+
+**Teaching figure.** Use the private-bank airport-sign legend (FAA Figure 65 / bank Figure 66 at `/figures/private/figure-65.jpg` and `/figures/private/figure-66.jpg`) to match each sign’s color and purpose: red mandatory, yellow direction or destination, black location, black with white numbers for distance remaining.
+
+### 3. Schedule
+
+- Discussion 12 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Airport, Runway, & Taxiway Signs, Lighting, & Markings.
+- Explain sign color rules and each sign type 6 minutes
+- Explain runway and taxiway markings and holding-position markings 6 minutes
+- Explain airport and runway lighting, REIL, PAPI/VASI, and the beacon 5 minutes
+- Student identifies signs and markings on the figure legend and an airport diagram 8 minutes
+- Flight Lesson 0 minutes — Not applicable — this is a ground lesson on airport signs, markings, and lighting; apply the knowledge on later taxi and pattern flights.
+- Postflight discussion 5 minutes — Review missed signs or markings and set practice on the next airport visit.
+
+**Total:** 42 minutes (flight lesson 0 minutes).
+
+### 4. Equipment, Setup and Safety
+
+**Equipment:**
+- Private-bank airport-sign legend: Figure 65 and Figure 66 (`/figures/private/figure-65.jpg`, `/figures/private/figure-66.jpg`)
+- Airport diagram of the home field and a sectional or Chart Supplement entry showing lighting
+- AIM Chapter 2 excerpts or a sign-and-marking study card
+- Optional: a walk of the taxiway and hold-short markings on the field when traffic allows
+
+**Setup and safety:**
+- Teach the figure and diagram indoors or beside the glider before walking the airport surface.
+- On the field, stay clear of the movement area unless escorted and cleared; do not step onto a runway or past a hold-short marking.
+- Emphasize that a red mandatory sign and the solid hold-short lines mean stop until cleared or until the runway is confirmed clear.
+- Relate LAHSO and hold-short signs to the glider’s stopping performance: accept a LAHSO clearance only when a stop by that point is assured.
+
+### 5. Instructor Actions
+
+1. **Explain:** Sign color rules; mandatory, location, direction, destination, and distance-remaining signs; LAHSO HS signs.
+2. **Explain:** Runway and taxiway markings; the four-line hold-short marking; displaced versus relocated thresholds.
+3. **Explain:** Edge and centerline lights; REIL; PAPI/VASI; beacon colors; taxiway blue and green lights.
+4. **Demonstrate:** Point to each type on Figures 65 and 66 and on the home-field diagram; walk selected markings on the field if safe.
+5. **Student does:** Student identifies each sign type by color and purpose, reads a taxi route from the diagram, and answers the understanding check.
+6. **Teach back:** Student teaches the color rules and the hold-short marking to another student.
+
+### 6. Student Actions
+
+- Review the affirmation, objective, and completion standards before the discussion.
+- Study Figures 65 and 66 and name each sign by color and purpose.
+- Trace a taxi route on the airport diagram, calling out hold-short points and destination signs.
+- State the meaning of runway holding-position markings and when the aircraft is clear of the runway.
+- Describe REIL, PAPI or VASI indications, taxiway light colors, and the civil land-airport beacon.
+- Teach the color rules and hold-short marking back, then answer the understanding check.
+- Add questions or reflections to the Notes Log.
+
+### 7. Completion Standards
+
+- Each major sign type identified by color and purpose: mandatory (red/white), location (black/yellow), direction and destination (yellow/black), distance remaining (black/white), and LAHSO HS.
+- Runway markings identified as white and taxiway/holding markings as yellow.
+- Runway holding-position markings explained, including which side holds and when the aircraft is clear of the runway.
+- REIL, PAPI or VASI, runway and taxiway edge lighting, and the civil land-airport beacon described correctly.
+- Student can read a simple taxi clearance against the airport diagram using the signs and markings.
+
+### 8. Common Errors
+
+| Cue you notice | Likely cause | Correction you coach |
+| --- | --- | --- |
+| Treats a yellow direction sign as a location sign | Color rules not memorized | Location is black with yellow letters; direction and destination are yellow with black letters and usually an arrow |
+| Crosses the hold-short lines without a clearance | Focused on the runway sign only | Stop before the solid yellow lines; the sign and the marking work together |
+| Confuses displaced and relocated thresholds | Similar words | Displaced: pavement behind remains usable for takeoff; relocated: that portion is closed and the opposite runway is shortened |
+| Reads a distance-remaining sign as a runway designator | White numbers on black look like a runway number | Distance remaining is thousands of feet left on the runway, not the runway heading |
+| Descends on a PAPI showing all red | Assumes any red means continue | All red is below path; add altitude or go around and rejoin a stabilized approach |
+| Accepts LAHSO without checking stopping distance | Clearance sounds routine | Decline LAHSO unless a stop by the HS point is assured in this glider and these conditions |
+| Walks or taxis past a red mandatory sign | Sign treated as advisory | Red/white is mandatory; hold or stay out until cleared or until the surface is confirmed clear |
+| Looks for green taxiway edge lights | Mixed with runway colors | Taxiway edge lights are blue; centerline lights, where installed, are green |
+
+### 9. Teaching Aid and Understanding Check
+
+**Aid:** Private-bank Figure 65 and Figure 66 airport-sign legend (`/figures/private/figure-65.jpg`, `/figures/private/figure-66.jpg`); home-field airport diagram; AIM Chapter 2 sign and marking figures.
+
+**Check:** “On the sign legend, which figure is a taxiway location sign, which is a direction sign, and which is a runway holding-position sign—and what do you do at the holding-position marking?”
+
+### 10. References
+
+- AIM Chapter 2 — Section 1 Airport Lighting Aids (edge lights, centerline lights, REIL, PAPI/VASI, beacons, LAHSO lights); Section 3 Airport Marking Aids and Signs (2-3-3 through 2-3-14)
+- AC 150/5340-18 Standards for Airport Sign Systems
+- AC 150/5340-1 Standards for Airport Markings
+- FAA Pilot’s Guide to Airport Signs & Markings; private-bank Figures 65 and 66
+- PHAK Chapter 14 Airport Operations — airport signs, markings, and lighting
+
+### 11. Notes Log
+
+Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+
+---
+*Ground lesson: Area VII, Airport, Runway, & Taxiway Signs, Lighting, & Markings*
+*Lesson id: vii-airport-signs-lighting-markings*
+*Display code: SM*
 
 ## Aerotow — Before Takeoff Check
 

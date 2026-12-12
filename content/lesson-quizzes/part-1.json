@@ -214,7 +214,7 @@
           "Within the preceding 12 months, by the pilot who will wear it"
         ],
         "answer": "Within the preceding 180 days, by a certificated and appropriately rated rigger",
-        "why": "Under 14 CFR §91.307, a parachute made of nylon or a similar synthetic fiber must have been packed within the preceding 180 days by a certificated and appropriately rated rigger; the interval is 60 days if any part is silk or another natural fiber. A parachute past its date is replaced with one packed within the interval."
+        "why": "Under 14 CFR \u00a791.307, a parachute made of nylon or a similar synthetic fiber must have been packed within the preceding 180 days by a certificated and appropriately rated rigger; the interval is 60 days if any part is silk or another natural fiber. A parachute past its date is replaced with one packed within the interval."
       },
       {
         "q": "What is the bailout sequence briefed with a parachute?",
@@ -229,12 +229,12 @@
       {
         "q": "Who briefs each occupant on fastening and unfastening the belt and shoulder harness?",
         "choices": [
-          "The pilot in command, who also ensures each person is notified to fasten them (14 CFR §91.107)",
+          "The pilot in command, who also ensures each person is notified to fasten them (14 CFR \u00a791.107)",
           "The ground crew, after the canopy is closed",
           "The passenger, who reads the placard before boarding"
         ],
-        "answer": "The pilot in command, who also ensures each person is notified to fasten them (14 CFR §91.107)",
-        "why": "Under §91.107 the pilot in command briefs each person on how to fasten and unfasten the belt and, if installed, the shoulder harness, and ensures each person is notified to fasten them. Each occupant uses an approved seat with the belt and harness secured during surface movement, takeoff, and landing."
+        "answer": "The pilot in command, who also ensures each person is notified to fasten them (14 CFR \u00a791.107)",
+        "why": "Under \u00a791.107 the pilot in command briefs each person on how to fasten and unfasten the belt and, if installed, the shoulder harness, and ensures each person is notified to fasten them. Each occupant uses an approved seat with the belt and harness secured during surface movement, takeoff, and landing."
       },
       {
         "q": "When and how are the seat, cushions, and rudder pedals adjusted?",
@@ -301,11 +301,11 @@
       {
         "q": "Which statement about an emergency locator transmitter in a glider is accurate?",
         "choices": [
-          "An ELT is not required equipment in a glider under 14 CFR §91.207, which applies to airplanes, but carrying a locator is good practice away from the field",
+          "An ELT is not required equipment in a glider under 14 CFR \u00a791.207, which applies to airplanes, but carrying a locator is good practice away from the field",
           "An ELT is required in every glider flown more than 25 miles from its base",
           "An ELT is required in a glider whenever a parachute is carried"
         ],
-        "answer": "An ELT is not required equipment in a glider under 14 CFR §91.207, which applies to airplanes, but carrying a locator is good practice away from the field",
+        "answer": "An ELT is not required equipment in a glider under 14 CFR \u00a791.207, which applies to airplanes, but carrying a locator is good practice away from the field",
         "why": "Section 91.207 applies to airplanes. A 406 MHz ELT or personal locator beacon sends a digital identity, and position when GPS is available, through the search-and-rescue system, which helps a crew find a pilot who lands away from the field."
       },
       {
@@ -551,6 +551,108 @@
         ],
         "answer": "The call can cut off another pilot's transmission, so listen first and transmit when the frequency is clear",
         "why": "Only one transmission at a time is heard on a frequency. Listening first avoids blocking another call, such as a traffic or emergency call. Calls are kept short, and the pilot keeps looking outside while communicating."
+      }
+    ],
+    "vii-airport-signs-lighting-markings": [
+      {
+        "q": "A sign with a red background and white runway numbers is which type, and what does it require?",
+        "choices": [
+          "A mandatory instruction (holding-position) sign; hold short of the runway until cleared or until the runway is confirmed clear",
+          "A destination sign; follow the arrow to that runway for departure",
+          "A location sign; it confirms you are already on that runway"
+        ],
+        "answer": "A mandatory instruction (holding-position) sign; hold short of the runway until cleared or until the runway is confirmed clear",
+        "why": "Mandatory instruction signs are red with white inscriptions. A runway holding-position sign marks where you must stop before entering or crossing the runway. At a towered airport you need a clearance past that point; at a non-towered airport you still stop and ensure the runway is clear."
+      },
+      {
+        "q": "Which color combination identifies a taxiway location sign?",
+        "choices": [
+          "Yellow background with black letters and an arrow",
+          "Black background with yellow letters and a yellow border",
+          "Red background with white letters"
+        ],
+        "answer": "Black background with yellow letters and a yellow border",
+        "why": "Location signs tell you where you are. They use a black background with a yellow inscription and yellow border. Yellow with black letters is a direction or destination sign, and red with white is mandatory."
+      },
+      {
+        "q": "What do yellow signs with black letters and arrows usually show?",
+        "choices": [
+          "The runway remaining in thousands of feet",
+          "A closed or hazardous area that must not be entered",
+          "Direction to intersecting taxiways or destination guidance on the airport"
+        ],
+        "answer": "Direction to intersecting taxiways or destination guidance on the airport",
+        "why": "Direction and destination signs are yellow with black inscriptions. Direction signs name intersecting taxiways with arrows; destination signs point toward a runway, terminal, or other airport destination."
+      },
+      {
+        "q": "A black sign with a white number \u201c3\u201d beside the runway means what?",
+        "choices": [
+          "You are on runway 3",
+          "About 3,000 feet of runway remain",
+          "Hold short of taxiway 3"
+        ],
+        "answer": "About 3,000 feet of runway remain",
+        "why": "Runway distance remaining signs are black with white numbers. Each number is thousands of feet of runway remaining, not the runway designator."
+      },
+      {
+        "q": "How are runway holding-position markings painted, and where must you stop?",
+        "choices": [
+          "Four yellow lines, two solid and two dashed; stop on the solid-line side so no part of the aircraft extends beyond them",
+          "A single white dashed line across the taxiway; stop with the nosewheel on the line",
+          "Two red lines painted on the runway centerline; stop between them"
+        ],
+        "answer": "Four yellow lines, two solid and two dashed; stop on the solid-line side so no part of the aircraft extends beyond them",
+        "why": "Holding-position markings are yellow: two solid and two dashed lines. The solid lines face the holding aircraft. Stop before the solid lines so no part of the aircraft crosses them until you are cleared or the runway is clear."
+      },
+      {
+        "q": "When is an aircraft clear of the runway after landing or exiting?",
+        "choices": [
+          "When the nosewheel has crossed the hold-short marking",
+          "When all parts of the aircraft have crossed the applicable holding-position marking",
+          "When the aircraft is past the runway edge lights, even if still short of the marking"
+        ],
+        "answer": "When all parts of the aircraft have crossed the applicable holding-position marking",
+        "why": "AIM guidance is that an aircraft exiting a runway is not clear until every part of the aircraft has crossed the holding-position marking. Stopping with the tail still short of the marking leaves the aircraft on the runway."
+      },
+      {
+        "q": "Taxiway edge lights and taxiway centerline lights are which colors?",
+        "choices": [
+          "Edge lights blue; centerline lights green where installed",
+          "Edge lights white; centerline lights blue",
+          "Edge lights green; centerline lights white"
+        ],
+        "answer": "Edge lights blue; centerline lights green where installed",
+        "why": "Taxiway edge lights are blue. Taxiway centerline lights, where installed, are green. White edge lights outline runways, not taxiways."
+      },
+      {
+        "q": "What does a white-and-green rotating beacon indicate?",
+        "choices": [
+          "A lighted water airport",
+          "A lighted civil land airport",
+          "A lighted heliport"
+        ],
+        "answer": "A lighted civil land airport",
+        "why": "A white-and-green beacon marks a lighted civil land airport. White and yellow mark a lighted water airport, and green-yellow-white marks a lighted heliport. Military land airports add two quick white flashes between the green flashes."
+      },
+      {
+        "q": "On a four-light PAPI, two white and two red means what?",
+        "choices": [
+          "On the glide path",
+          "Well below the glide path",
+          "Well above the glide path"
+        ],
+        "answer": "On the glide path",
+        "why": "PAPI shows path with the mix of white and red lights. An equal number of white and red lights means on path. More white means high; more red means low; all red means well below path."
+      },
+      {
+        "q": "A LAHSO hold-short (HS) sign and pulsing white lights across the runway are in use. What must you do before accepting the clearance?",
+        "choices": [
+          "Accept it whenever the tower offers LAHSO, because the lights mark a safe stop for every aircraft",
+          "Confirm you can stop by the hold-short point in this aircraft and these conditions; decline if you cannot",
+          "Plan to stop past the HS point if needed, since the remaining runway is still available for rollout"
+        ],
+        "answer": "Confirm you can stop by the hold-short point in this aircraft and these conditions; decline if you cannot",
+        "why": "LAHSO requires stopping by the designated hold-short point. The HS sign and, where installed, the pulsing white lights mark that point when LAHSO is in effect. Accept the clearance only when a stop by that point is assured; otherwise decline and ask for a full-length landing."
       }
     ]
   }

@@ -40,10 +40,10 @@ async function allLessons() {
   return out;
 }
 
-test('lesson plan index lists 41 Area VII–XII lessons', async () => {
+test('lesson plan index lists 42 Area VII–XII lessons', async () => {
   const index = await loadLessonPlanIndex({ force: true });
-  assert.equal(index.count, 41);
-  assert.equal(index.lessons.length, 41);
+  assert.equal(index.count, 42);
+  assert.equal(index.lessons.length, 42);
   assert.equal(index.areas.length, 6);
   assert.ok(index.verification_notes.length >= 8);
   assert.match(index.description || '', /teaching/i);
@@ -53,10 +53,10 @@ test('lesson plan index lists 41 Area VII–XII lessons', async () => {
 
 test('listLessonPlanSummaries groups by area and exposes task codes', async () => {
   const payload = await listLessonPlanSummaries({ force: true });
-  assert.equal(payload.count, 41);
+  assert.equal(payload.count, 42);
   const vii = payload.areas.find((a) => a.area === 'VII');
   assert.ok(vii);
-  assert.equal(vii.lesson_ids.length, 29);
+  assert.equal(vii.lesson_ids.length, 30);
   const first = payload.lessons.find((l) => l.id === 'vii-a-aerotow-before-takeoff-check');
   assert.ok(first);
   assert.equal(first.task, 'A');
@@ -73,7 +73,7 @@ test('section titles follow the requested order and naming', () => {
 
 test('every lesson is stored in the eleven-section structure', async () => {
   const lessons = await allLessons();
-  assert.equal(lessons.length, 41);
+  assert.equal(lessons.length, 42);
   for (const lesson of lessons) {
     assert.ok(isRestructuredLesson(lesson), `${lesson.id} not restructured`);
     assert.deepEqual(lesson.section_order, [
@@ -113,7 +113,12 @@ test('every schedule is timed, sums to its total, and ends with flight and postf
     assert.equal(s[s.length - 1].item, 'Postflight discussion', `${lesson.id} ends with postflight`);
     for (const item of s) {
       const groundBlock =
-        ['vii-assembly', 'vii-cockpit-resource-management', 'vii-emergency-equipment-survival-gear'].includes(lesson.id) &&
+        [
+          'vii-assembly',
+          'vii-cockpit-resource-management',
+          'vii-emergency-equipment-survival-gear',
+          'vii-airport-signs-lighting-markings'
+        ].includes(lesson.id) &&
         item.item === 'Flight Lesson';
       assert.ok(
         Number.isInteger(item.minutes) && (item.minutes > 0 || (groundBlock && item.minutes === 0)),
@@ -124,7 +129,14 @@ test('every schedule is timed, sums to its total, and ends with flight and postf
     const sum = s.reduce((acc, item) => acc + item.minutes, 0);
     assert.equal(sum, lesson.schedule_total_minutes, `${lesson.id} total`);
     assert.equal(s[s.length - 2].minutes, lesson.planned_flight_minutes, `${lesson.id} flight time`);
-    if (['vii-assembly', 'vii-cockpit-resource-management', 'vii-emergency-equipment-survival-gear'].includes(lesson.id)) {
+    if (
+      [
+        'vii-assembly',
+        'vii-cockpit-resource-management',
+        'vii-emergency-equipment-survival-gear',
+        'vii-airport-signs-lighting-markings'
+      ].includes(lesson.id)
+    ) {
       assert.equal(lesson.planned_flight_minutes, 0);
       assert.match(s[s.length - 2].detail || '', /Not applicable/);
     } else if (lesson.id === 'vii-ground-handling') {
@@ -242,7 +254,7 @@ test('lesson sources use the new headings in order', async () => {
       assert.ok(isRestructuredLesson(lesson));
     }
   }
-  assert.equal(blocks, 41);
+  assert.equal(blocks, 42);
 });
 
 test('legacy six-section lessons are mapped onto the new structure on read', () => {
@@ -356,19 +368,20 @@ test('content directory has index plus one file per lesson', async () => {
   const files = await listLessonPlanFiles();
   assert.ok(files.includes('index.json'));
   const lessonFiles = files.filter((f) => f !== 'index.json' && f !== 'area-intros.json');
-  assert.equal(lessonFiles.length, 41);
+  assert.equal(lessonFiles.length, 42);
 });
 
 test('new ground lessons sit in Area VII in teaching order and keep existing ids', async () => {
   const payload = await listLessonPlanSummaries({ force: true });
   const vii = payload.areas.find((a) => a.area === 'VII');
-  assert.deepEqual(vii.lesson_ids.slice(0, 9), [
+  assert.deepEqual(vii.lesson_ids.slice(0, 10), [
     'vii-assembly',
     'vii-ground-handling',
     'vii-cockpit-resource-management',
     'vii-emergency-equipment-survival-gear',
     'vii-visual-signals',
     'vii-radio-atc-light-signals',
+    'vii-airport-signs-lighting-markings',
     'vii-a-aerotow-before-takeoff-check',
     'vii-introduction-to-flight-controls',
     'vii-b-aerotow-normal-and-crosswind-takeoff'
@@ -438,7 +451,8 @@ test('six added lessons sit in teaching order with stable display codes', async 
   assert.equal(at('vii-emergency-equipment-survival-gear'), at('vii-cockpit-resource-management') + 1);
   assert.equal(at('vii-visual-signals'), at('vii-emergency-equipment-survival-gear') + 1);
   assert.equal(at('vii-radio-atc-light-signals'), at('vii-visual-signals') + 1);
-  assert.equal(at('vii-a-aerotow-before-takeoff-check'), at('vii-radio-atc-light-signals') + 1);
+  assert.equal(at('vii-airport-signs-lighting-markings'), at('vii-radio-atc-light-signals') + 1);
+  assert.equal(at('vii-a-aerotow-before-takeoff-check'), at('vii-airport-signs-lighting-markings') + 1);
   assert.equal(at('vii-traffic-pattern') + 1, at('vii-r-landings-normal-and-crosswind-landing'));
   assert.equal(at('vii-q-self-launch-abnormal-occurrences') + 1, at('vii-traffic-pattern'));
   assert.equal(at('vii-t-landings-downwind-landing') + 1, at('vii-simulated-off-airport-landing'));
@@ -449,6 +463,7 @@ test('six added lessons sit in teaching order with stable display codes', async 
     'vii-emergency-equipment-survival-gear': 'EE',
     'vii-visual-signals': 'VS',
     'vii-radio-atc-light-signals': 'RA',
+    'vii-airport-signs-lighting-markings': 'SM',
     'vii-traffic-pattern': 'TP',
     'vii-simulated-off-airport-landing': 'OA'
   };
@@ -509,4 +524,33 @@ test('six added lessons sit in teaching order with stable display codes', async 
   const gear = await getLessonPlan('vii-emergency-equipment-survival-gear', { force: true });
   assert.match(gear.objective, /121\.5/);
   assert.match(gear.objective, /water/i);
+});
+
+test('airport signs lighting markings lesson sits after radio and covers AIM sign colors', async () => {
+  const payload = await listLessonPlanSummaries({ force: true });
+  const vii = payload.areas.find((a) => a.area === 'VII');
+  const at = (id) => vii.lesson_ids.indexOf(id);
+  assert.equal(at('vii-airport-signs-lighting-markings'), at('vii-radio-atc-light-signals') + 1);
+  assert.equal(at('vii-a-aerotow-before-takeoff-check'), at('vii-airport-signs-lighting-markings') + 1);
+  const lesson = await getLessonPlan('vii-airport-signs-lighting-markings', { force: true });
+  assert.equal(lesson.display_code, 'SM');
+  assert.equal(lesson.area, 'VII');
+  assert.match(lesson.affirmation, /^I /);
+  assert.match(lesson.objective, /Mandatory instruction signs/i);
+  assert.match(lesson.objective, /red/i);
+  assert.match(lesson.objective, /Location signs/i);
+  assert.match(lesson.objective, /black/i);
+  assert.match(lesson.objective, /yellow/i);
+  assert.match(lesson.objective, /distance remaining/i);
+  assert.match(lesson.objective, /LAHSO/i);
+  assert.match(lesson.objective, /REIL/i);
+  assert.match(lesson.objective, /PAPI/i);
+  assert.match(lesson.objective, /white and green/i);
+  assert.match(lesson.teaching_aid, /figure-65\.jpg/);
+  assert.match(lesson.teaching_aid, /figure-66\.jpg/);
+  assert.equal(lesson.planned_flight_minutes, 0);
+  assert.match(lesson.schedule.at(-2).detail || '', /Not applicable/);
+  assert.ok(lesson.references.some((r) => /AIM Chapter 2/.test(r)));
+  assert.ok(lesson.references.some((r) => /150\/5340-18/.test(r)));
+  assert.ok(lesson.references.some((r) => /150\/5340-1/.test(r)));
 });

@@ -73,6 +73,7 @@
         "vii-emergency-equipment-survival-gear",
         "vii-visual-signals",
         "vii-radio-atc-light-signals",
+        "vii-airport-signs-lighting-markings",
         "vii-a-aerotow-before-takeoff-check",
         "vii-introduction-to-flight-controls",
         "vii-b-aerotow-normal-and-crosswind-takeoff",
@@ -389,6 +390,16 @@
       "title": "Landings — Slips to Landing"
     },
     {
+      "id": "vii-airport-signs-lighting-markings",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "SM",
+      "display_code": "SM",
+      "pts_task": "Area VII ground lesson",
+      "title": "Airport, Runway, & Taxiway Signs, Lighting, & Markings"
+    },
+    {
       "id": "vii-t-landings-downwind-landing",
       "area": "VII",
       "area_title": "Launches and Landings",
@@ -526,5 +537,5 @@
       "title": "Spins — Entry, Recognition, and Recovery"
     }
   ],
-  "count": 41
+  "count": 42
 }
