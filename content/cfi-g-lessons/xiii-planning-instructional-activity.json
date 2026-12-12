@@ -10,8 +10,8 @@
   "title": "Planning Instructional Activity",
   "instructor_affirmation": "I plan before I teach—objectives, blocks of learning, materials, and evaluation—so every lesson fits a course of training and ends with a measurable result.",
   "student_objective": "Plan instructional activity using lesson plans, blocks of learning, and a course of training so each period of instruction has clear objectives, content, schedule, and evaluation.",
-  "setup_and_safety": "- Plans must include safety setup for any ground or flight activity described—not only academic content.\n- Do not schedule dual flight elements that exceed aircraft, weather, or trainee qualifications for the imagined lesson.\n- Keep regulatory and handbook cites accurate; verify before putting them in a plan the student will use.\n- Store completed plans with the trainee’s training record as the school procedure requires.",
-  "teaching_sequence": "1. **Explain:** Course of training, blocks of learning, syllabus use, and required parts of a lesson plan.\n2. **Demonstrate:** Convert a syllabus block into a timed lesson plan with objectives and evaluation.\n3. **Student does:** Trainee drafts a complete lesson plan for the assigned objective, including schedule totals that add up.\n4. **Verify:** Check objectives, standards, equipment/safety, teaching sequence, and evaluation alignment.\n5. **Teach back:** Trainee explains how the lesson fits the larger course and what evidence ends the lesson.",
+  "setup_and_safety": "- Plans must include safety setup for any ground or flight activity described—not only academic content.\n- Do not schedule dual flight elements that exceed aircraft, weather, or learner qualifications for the imagined lesson.\n- Keep regulatory and handbook cites accurate; verify before putting them in a plan a flight student will use.\n- Store completed plans with the training record as the school procedure requires.",
+  "teaching_sequence": "1. **Plan:** Identify the syllabus block, prerequisites, objective, and evaluation method before writing timed lines.\n2. **Demonstrate:** Convert a syllabus block into a timed lesson plan with objectives and evaluation.\n3. **Practice:** Draft a complete lesson plan for the assigned objective, including schedule totals that add up.\n4. **Self-evaluate:** Check objectives, standards, equipment/safety, teaching sequence, and evaluation alignment.\n5. **Reinforce:** Explain how the lesson fits the larger course and what evidence ends the lesson.",
   "common_errors": [
     {
       "cue": "Objective is vague (“learn aerotow”)",
@@ -50,7 +50,7 @@
     }
   ],
   "teaching_aid": "AIH lesson-plan outline; sample syllabus block; blank eleven-section or school lesson-plan template; timer.",
-  "understanding_check": "“You must teach ‘Ground Handling’ as the next block. What belongs in the objective, the schedule, and the evaluation so the lesson is complete before anyone moves a glider?”",
+  "understanding_check": "“As an instructor, you must teach ‘Ground Handling’ as the next block. What belongs in the objective, the schedule, and the evaluation so the lesson is complete before anyone moves a glider?”",
   "references": [
     "AIH (FAA-H-8083-9) — Planning Instructional Activity; Lesson Plans; blocks of learning; course of training / training syllabus concepts — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf",
     "AIH — Teaching Methods (integration of methods into the plan) — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf",
@@ -72,45 +72,46 @@
     "notes_log"
   ],
   "affirmation": "I plan before I teach—objectives, blocks of learning, materials, and evaluation—so every lesson fits a course of training and ends with a measurable result.",
-  "objective": "Plan instructional activity using lesson plans, blocks of learning, and a course of training so each period of instruction has clear objectives, content, schedule, and evaluation.\n\n- Define a course of training: organized lessons leading to a certificate, rating, or defined competency.\n- Organize content into blocks of learning that build from simple to complex and from known to unknown.\n- Write lesson plans that include objectives, content outline, schedule, equipment, instructor and student actions, completion standards, and evaluation.\n- Use a training syllabus or equivalent outline so lessons do not drift and prerequisites are respected.\n- Select scenario-based elements when decision-making is part of the objective, not only isolated maneuvers.\n- Plan time realistically: discussion, demonstration, practice, critique, and contingency for weather or interruptions.\n- Prepare materials and the training environment before the student arrives.\n- After the lesson, update the plan and student record so the next block continues from evidence, not guesswork.",
+  "objective": "Plan instructional activity using lesson plans, blocks of learning, and a course of training so each period of instruction has clear objectives, content, schedule, and evaluation.\n\n- Define a course of training: organized lessons leading to a certificate, rating, or defined competency.\n- Organize content into blocks of learning that build from simple to complex and from known to unknown.\n- Write lesson plans that include objectives, content outline, schedule, equipment, instructor and student actions, completion standards, and evaluation.\n- Use a training syllabus or equivalent outline so lessons do not drift and prerequisites are respected.\n- Select scenario-based elements when decision-making is part of the objective, not only isolated maneuvers.\n- Plan time realistically: discussion, demonstration, practice, critique, and contingency for weather or interruptions.\n- Prepare materials and the training environment before the flight student arrives.\n- After the lesson, update the plan and student record so the next block continues from evidence, not guesswork.",
   "schedule": [
     {
       "item": "Discussion",
       "minutes": 10,
-      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Planning Instructional Activity."
+      "detail": "Review the objective, equipment, setup and safety, common errors, and understanding check for Planning Instructional Activity."
     },
     {
-      "item": "Explain course of training, blocks of learning, syllabi, and lesson-plan elements",
+      "item": "Self-study AIH planning material: course of training, blocks of learning, and lesson-plan elements",
       "minutes": 12
     },
     {
-      "item": "Demonstrate building a one-period lesson plan from a syllabus block",
-      "minutes": 10
-    },
-    {
-      "item": "Student writes a lesson plan for an assigned glider ground or dual objective",
+      "item": "Planning practice: convert a syllabus block into a timed one-period lesson plan",
       "minutes": 15
     },
     {
-      "item": "Student teaches the plan structure back and answers the understanding check",
+      "item": "Practice-teaching the plan structure and how evaluation closes the objective",
+      "minutes": 10
+    },
+    {
+      "item": "Self-check schedule totals and evaluation alignment; answer the understanding check",
       "minutes": 5
     },
     {
       "item": "Flight Lesson",
       "minutes": 0,
-      "detail": "Not applicable — ground lesson"
+      "detail": "Not applicable — instructor ground/FOI lesson; no student flight."
     },
     {
       "item": "Postflight discussion",
       "minutes": 5,
-      "detail": "Review the written plan against completion standards and assign revisions if needed."
+      "detail": "Instructor self-review: revise weak plan elements and set the next planning practice goal."
     }
   ],
   "schedule_total_minutes": 57,
   "planned_flight_minutes": 0,
-  "equipment_setup_safety": "**Equipment:**\n- AIH chapter on planning instructional activity / lesson plans\n- Sample syllabus or club training outline; blank lesson-plan template matching the eleven-section club format when used\n- References for the assigned objective (GFM, GFH, PTS/ACS excerpts)\n- Clock or timer for realistic schedule planning\n\n**Setup and safety:**\n- Plans must include safety setup for any ground or flight activity described—not only academic content.\n- Do not schedule dual flight elements that exceed aircraft, weather, or trainee qualifications for the imagined lesson.\n- Keep regulatory and handbook cites accurate; verify before putting them in a plan the student will use.\n- Store completed plans with the trainee’s training record as the school procedure requires.",
-  "instructor_actions": "1. **Explain:** Course of training, blocks of learning, syllabus use, and required parts of a lesson plan.\n2. **Demonstrate:** Convert a syllabus block into a timed lesson plan with objectives and evaluation.\n3. **Student does:** Trainee drafts a complete lesson plan for the assigned objective, including schedule totals that add up.\n4. **Verify:** Check objectives, standards, equipment/safety, teaching sequence, and evaluation alignment.\n5. **Teach back:** Trainee explains how the lesson fits the larger course and what evidence ends the lesson.",
-  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Study AIH planning material and bring a syllabus excerpt or prior lesson plan to improve.\n- Follow the demonstration of building a plan from a block of learning.\n- Write a lesson plan with timed schedule items that total correctly, including Flight Lesson 0 minutes when the plan is ground-only.\n- Align evaluation with the stated objective and completion standards.\n- Answer the understanding check and note revisions in the Notes Log.",
+  "equipment_setup_safety": "**Equipment:**\n- AIH chapter on planning instructional activity / lesson plans\n- Sample syllabus or club training outline; blank lesson-plan template matching the eleven-section club format when used\n- References for the assigned objective (GFM, GFH, PTS/ACS excerpts)\n- Clock or timer for realistic schedule planning\n\n**Setup and safety:**\n- Plans must include safety setup for any ground or flight activity described—not only academic content.\n- Do not schedule dual flight elements that exceed aircraft, weather, or learner qualifications for the imagined lesson.\n- Keep regulatory and handbook cites accurate; verify before putting them in a plan a flight student will use.\n- Store completed plans with the training record as the school procedure requires.",
+  "instructor_actions": "1. **Plan:** Identify the syllabus block, prerequisites, objective, and evaluation method before writing timed lines.\n2. **Demonstrate:** Convert a syllabus block into a timed lesson plan with objectives and evaluation.\n3. **Practice:** Draft a complete lesson plan for the assigned objective, including schedule totals that add up.\n4. **Self-evaluate:** Check objectives, standards, equipment/safety, teaching sequence, and evaluation alignment.\n5. **Reinforce:** Explain how the lesson fits the larger course and what evidence ends the lesson.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion block.\n- Study AIH planning material and bring a syllabus excerpt or prior lesson plan to improve.\n- Follow the demonstration of building a plan from a block of learning.\n- Practice writing a lesson plan with timed schedule items that total correctly, including Flight Lesson 0 minutes when the plan is ground-only.\n- Self-check that evaluation matches the stated objective and completion standards.\n- Answer the understanding check and note revisions in the Notes Log.",
+  "student_actions_title": "Instructor Practice Actions",
   "completion_standards": "- Produces a lesson plan with clear objective, content, schedule, equipment/safety, teaching actions, and evaluation.\n- Explains blocks of learning and how the lesson fits a course of training or syllabus.\n- Schedule times add to the stated total; ground-only plans show Flight Lesson 0 minutes.\n- Evaluation method matches the objective (knowledge, skill, or decision).\n- Can teach back why unplanned “wing it” instruction fails primacy, standards, and safety.",
-  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+  "notes_log": "Record what you practiced, what went well, and what to reinforce next time. Entries are saved per instructor and per lesson with the lesson progress notes below."
 }

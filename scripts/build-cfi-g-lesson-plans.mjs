@@ -46,7 +46,7 @@ const LEGACY_SECTION_KEYS = [
 ];
 
 export const INDEX_DESCRIPTION =
-  'Maneuver lesson plans for teaching a student — Areas VII–XII, plus Instructor Lessons (Area XIII, instructors only). Each lesson follows the same sections: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Student Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log.';
+  'Maneuver lesson plans for teaching a student — Areas VII–XII, plus Instructor Lessons (Area XIII, instructors only). Each lesson follows the same sections: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Student Actions (Instructor Practice Actions for Area XIII), Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log.';
 
 /** Local teaching notes — numbers/hardware to verify against ship GFM / field SOP. */
 const VERIFICATION_NOTES = [
@@ -169,9 +169,11 @@ function lessonHeader(block) {
   const titleMatch = block.match(/^##\s+(.+)$/m);
   const title = titleMatch ? titleMatch[1].trim() : 'Untitled';
   const affirmationMatch = block.match(
-    />\s*\*\*Affirmation:\*\*\s*([\s\S]*?)(?=\n\n|\n\*\*Student objective)/i
+    />\s*\*\*Affirmation:\*\*\s*([\s\S]*?)(?=\n\n|\n\*\*(?:Student|Instructor) objective)/i
   );
-  const objectiveMatch = block.match(/\*\*Student objective:\*\*\s*([\s\S]*?)(?=\n###|\n---)/i);
+  const objectiveMatch = block.match(
+    /\*\*(?:Student|Instructor) objective:\*\*\s*([\s\S]*?)(?=\n###|\n---)/i
+  );
   const ptsTask = parsePtsFooter(block);
   const ground = ptsTask ? null : parseGroundFooter(block);
   const { area, task } = ground ? { area: ground.area, task: ground.code } : parseAreaTask(ptsTask);
@@ -258,8 +260,23 @@ function parseLegacyLesson(block) {
 
 function parseStructuredLesson(block) {
   const head = lessonHeader(block);
-  const keys = LESSON_SECTION_ORDER.map((s) => [`${s.number}. ${s.title}`, s.key]);
+  const keys = LESSON_SECTION_ORDER.map((s) => {
+    // Instructor-only FOI lessons use the same slot with an instructor practice title.
+    if (s.key === 'student_actions' && head.instructorOnly) {
+      return ['6. Instructor Practice Actions', s.key];
+    }
+    return [`${s.number}. ${s.title}`, s.key];
+  });
+  // Also accept the shared "Student Actions" heading if the source was not retitled yet.
   const sections = sectionBodies(block, keys, /\n---\s*\n\*(?:PTS task|Ground lesson):/);
+  if (!sections.student_actions && head.instructorOnly) {
+    const fallback = sectionBodies(
+      block,
+      LESSON_SECTION_ORDER.map((s) => [`${s.number}. ${s.title}`, s.key]),
+      /\n---\s*\n\*(?:PTS task|Ground lesson):/
+    );
+    sections.student_actions = fallback.student_actions;
+  }
   for (const [heading, key] of keys) {
     if (!sections[key] && key !== 'notes_log') {
       throw new Error(`${head.title}: missing section "${heading}"`);
@@ -311,8 +328,15 @@ function parseStructuredLesson(block) {
     equipment_setup_safety: setup,
     instructor_actions: sections.instructor_actions || '',
     student_actions: sections.student_actions || '',
+    ...(head.instructorOnly
+      ? { student_actions_title: 'Instructor Practice Actions' }
+      : {}),
     completion_standards: sections.completion_standards || '',
-    notes_log: sections.notes_log || NOTES_LOG_TEXT
+    notes_log:
+      sections.notes_log ||
+      (head.instructorOnly
+        ? 'Record what you practiced, what went well, and what to reinforce next time. Entries are saved per instructor and per lesson with the lesson progress notes below.'
+        : NOTES_LOG_TEXT)
   };
 }
 
@@ -366,6 +390,7 @@ function lessonJson(lesson, previous) {
     'equipment_setup_safety',
     'instructor_actions',
     'student_actions',
+    'student_actions_title',
     'completion_standards',
     'notes_log'
   ];

@@ -244,9 +244,17 @@ test('lesson sources use the new headings in order', async () => {
     for (const block of md.split(/\n(?=## )/).filter((b) => b.startsWith('## ') && !b.startsWith('## Lessons'))) {
       blocks += 1;
       const headings = [...block.matchAll(/^### (.+)$/gm)].map((m) => m[1].trim());
-      assert.deepEqual(headings, EXPECTED_TITLES, `${name}: ${block.slice(0, 60)}`);
       const lesson = parseLesson(block.trim());
+      const expectedTitles = lesson.instructor_only
+        ? EXPECTED_TITLES.map((t) =>
+            t === '6. Student Actions' ? '6. Instructor Practice Actions' : t
+          )
+        : EXPECTED_TITLES;
+      assert.deepEqual(headings, expectedTitles, `${name}: ${block.slice(0, 60)}`);
       assert.ok(isRestructuredLesson(lesson));
+      if (lesson.instructor_only) {
+        assert.equal(lesson.student_actions_title, 'Instructor Practice Actions');
+      }
     }
   }
   assert.equal(blocks, 61);
@@ -641,8 +649,16 @@ test('instructor-only Area XIII lessons are marked and filtered for students', a
     assert.ok(isInstructorOnlyLesson(lesson));
     assert.equal(lesson.instructor_only, true);
     assert.match(lesson.affirmation, /^I /);
+    assert.equal(lesson.student_actions_title, 'Instructor Practice Actions');
+    assert.doesNotMatch(
+      [lesson.affirmation, lesson.objective, lesson.student_actions, lesson.instructor_actions].join(
+        '\n'
+      ),
+      /\btrainee\b/i
+    );
     assert.equal(lesson.planned_flight_minutes, 0);
     assert.equal(lesson.schedule.at(-2).item, 'Flight Lesson');
+    assert.match(lesson.schedule.at(-2).detail || '', /not applicable|instructor/i);
   }
   const endorsements = await getLessonPlan('xiii-logbook-entries-certificate-endorsements', {
     force: true

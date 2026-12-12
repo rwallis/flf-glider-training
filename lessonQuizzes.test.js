@@ -120,6 +120,20 @@ test('student quiz catalog omits instructor-only lessons', async () => {
   assert.ok(student.catalog.some((lesson) => lesson.id === 'vii-aeromedical-factors'));
 });
 
+test('Area XIII quizzes address the instructor, not a trainee actor', async () => {
+  const content = await loadLessonQuizContent({ includeInstructorOnly: true });
+  const xiiiIds = content.catalog.filter((lesson) => lesson.id.startsWith('xiii-')).map((l) => l.id);
+  assert.equal(xiiiIds.length, 6);
+  for (const id of xiiiIds) {
+    const cards = content.cards.filter((card) => card.topic_id === lessonQuizTopicId(id));
+    assert.ok(cards.length >= 5, `${id} quiz missing`);
+    for (const card of cards) {
+      assert.match(card.question, /^As an instructor/i, `${id}: ${card.question}`);
+      assert.doesNotMatch(`${card.question}\n${card.answer}`, /\btrainee\b/i);
+    }
+  }
+});
+
 test('new group A and B lesson quizzes each have 5 to 10 questions', async () => {
   const content = await loadLessonQuizContent();
   const ids = [

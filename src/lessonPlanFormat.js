@@ -345,8 +345,22 @@ export function toRestructuredLesson(lesson) {
   };
 }
 
+/** Display title for section 6 (Student Actions vs Instructor Practice Actions). */
+export function sectionSixTitle(lesson) {
+  if (lesson?.student_actions_title) return String(lesson.student_actions_title);
+  if (lesson?.instructor_only || String(lesson?.area || '') === 'XIII') {
+    return 'Instructor Practice Actions';
+  }
+  return 'Student Actions';
+}
+
 /** Ordered sections for rendering or export: [{ number, key, title, ... }]. */
 export function lessonSections(lesson) {
   const l = toRestructuredLesson(lesson);
-  return LESSON_SECTION_ORDER.map((s) => ({ ...s, lesson: l }));
+  return LESSON_SECTION_ORDER.map((s) => {
+    if (s.key === 'student_actions') {
+      return { ...s, title: sectionSixTitle(l), lesson: l };
+    }
+    return { ...s, lesson: l };
+  });
 }

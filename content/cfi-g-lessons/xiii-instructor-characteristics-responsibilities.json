@@ -8,10 +8,10 @@
   "instructor_only": true,
   "pts_task": "Area XIII instructor lesson",
   "title": "Instructor Characteristics & Responsibilities",
-  "instructor_affirmation": "I teach as a professional—sincere, consistent, and ethically accountable to the student and to aviation—and I demand standards while helping the student succeed.",
+  "instructor_affirmation": "I teach as a professional—sincere, consistent, and ethically accountable to my flight students and to aviation—and I demand standards while helping each student succeed.",
   "student_objective": "Demonstrate the personal characteristics and professional responsibilities of an aviation instructor, including duties to the student, to aviation safety, and to an ethical code of conduct.",
-  "setup_and_safety": "- Scenario practice must not normalize unsafe flying or falsified records—even as a joke.\n- Discuss real club incidents only with identifying details removed unless authorized.\n- Emphasize that ethics and safety override schedule pressure on the flight line.\n- If a scenario triggers genuine distress for the trainee, pause and debrief supportively.",
-  "teaching_sequence": "1. **Explain:** Professional characteristics; responsibilities to student and aviation; ethics; minimizing frustrations; dangerous attitudes.\n2. **Demonstrate:** Walk through two scenarios with model instructor language and decision points.\n3. **Student does:** Trainee role-plays instructor responses and explains the duty owed in each case.\n4. **Verify:** Check that answers protect safety, honesty of records, and student dignity while still holding standards.\n5. **Teach back:** Trainee lists responsibilities and one concrete habit that will embody professionalism on the line.",
+  "setup_and_safety": "- Scenario practice must not normalize unsafe flying or falsified records—even as a joke.\n- Discuss real club incidents only with identifying details removed unless authorized.\n- Emphasize that ethics and safety override schedule pressure on the flight line.\n- If a scenario triggers genuine distress, pause and debrief supportively.",
+  "teaching_sequence": "1. **Plan:** List the professional characteristics and duties owed to the student and to aviation for today’s scenarios.\n2. **Demonstrate:** Walk through two scenarios with model instructor language and decision points.\n3. **Practice:** Role-play instructor responses and explain the duty owed in each case.\n4. **Self-evaluate:** Check that answers protect safety, honesty of records, and student dignity while still holding standards.\n5. **Reinforce:** State one concrete habit that will embody professionalism on the line this week.",
   "common_errors": [
     {
       "cue": "Lowers standards to keep the student happy",
@@ -50,7 +50,7 @@
     }
   ],
   "teaching_aid": "AIH professionalism and responsibilities summary; scenario cards; optional club ethics/SOP excerpt.",
-  "understanding_check": "“A student wants a solo endorsement today, but the last pattern was unsafe. What responsibilities do you owe the student and aviation, and what do you say?”",
+  "understanding_check": "“As an instructor, a flight student wants a solo endorsement today, but the last pattern was unsafe. What responsibilities do you owe the student and aviation, and what do you say?”",
   "references": [
     "AIH (FAA-H-8083-9) — The Instructor as a Professional; Responsibilities of Aviation Instructors; Professionalism and ethics guidance as presented in the handbook — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/10_aih_chapter_8.pdf",
     "AIH — Human Behavior / student reactions and barriers as they affect instruction — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf",
@@ -71,46 +71,47 @@
     "references",
     "notes_log"
   ],
-  "affirmation": "I teach as a professional—sincere, consistent, and ethically accountable to the student and to aviation—and I demand standards while helping the student succeed.",
+  "affirmation": "I teach as a professional—sincere, consistent, and ethically accountable to my flight students and to aviation—and I demand standards while helping each student succeed.",
   "objective": "Demonstrate the personal characteristics and professional responsibilities of an aviation instructor, including duties to the student, to aviation safety, and to an ethical code of conduct.\n\n- Model professionalism: sincerity, acceptance of the student, personal appearance and conduct, and high safety standards.\n- Accept responsibility to help students learn, provide adequate instruction, demand adequate standards, emphasize the positive, and ensure the student is prepared for unsupervised flight or the practical test.\n- Minimize student frustrations: motivate, keep the student informed, treat students as individuals, give credit when due, criticize constructively, be consistent, and admit errors.\n- Recognize responsibilities to aviation: develop safe pilots, discourage unsafe attitudes (anti-authority, impulsivity, invulnerability, macho, resignation), and protect the reputation of flight instruction.\n- Apply a practical code of ethics: honest records and endorsements, no pressure to fly when unfit, no cutting corners for convenience or revenue, and respect for privacy and dignity.\n- Manage normal vs abnormal student reactions to stress; know when to slow, stop, or refer.\n- Maintain personal currency and knowledge so instruction stays accurate and current with regulations and aircraft.",
   "schedule": [
     {
       "item": "Discussion",
       "minutes": 10,
-      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Instructor Characteristics & Responsibilities."
+      "detail": "Review the objective, equipment, setup and safety, common errors, and understanding check for Instructor Characteristics & Responsibilities."
     },
     {
-      "item": "Explain professionalism, student/aviation responsibilities, ethics, and frustration reducers",
+      "item": "Self-study AIH professionalism, responsibilities, ethics, and frustration reducers",
       "minutes": 12
     },
     {
-      "item": "Demonstrate responses to two scenario prompts (frustrated student; pressure to endorse early)",
-      "minutes": 8
+      "item": "Practice written responses to two scenario prompts (frustrated student; pressure to endorse early)",
+      "minutes": 10
     },
     {
-      "item": "Student role-plays instructor responses and teaches professionalism points back",
+      "item": "Practice-teaching professionalism points and rehearse spoken responses to the scenarios",
       "minutes": 15
     },
     {
-      "item": "Student answers the understanding check and commits to one personal improvement action",
+      "item": "Self-check decisions against ethical and safety standards and answer the understanding check",
       "minutes": 5
     },
     {
       "item": "Flight Lesson",
       "minutes": 0,
-      "detail": "Not applicable — ground lesson"
+      "detail": "Not applicable — instructor ground/FOI lesson; no student flight."
     },
     {
       "item": "Postflight discussion",
       "minutes": 5,
-      "detail": "Review scenario decisions against ethical and safety standards and plan follow-up mentoring."
+      "detail": "Instructor self-review: scenario choices, one habit to strengthen, and follow-up mentoring goals."
     }
   ],
-  "schedule_total_minutes": 55,
+  "schedule_total_minutes": 57,
   "planned_flight_minutes": 0,
-  "equipment_setup_safety": "**Equipment:**\n- AIH material on instructor responsibilities, professionalism, and human behavior as it affects instruction\n- Scenario cards (endorsement pressure, student frustration, unsafe attitude, personal error)\n- Club or school code of conduct / SOP excerpts if available\n- Private briefing space for candid discussion\n\n**Setup and safety:**\n- Scenario practice must not normalize unsafe flying or falsified records—even as a joke.\n- Discuss real club incidents only with identifying details removed unless authorized.\n- Emphasize that ethics and safety override schedule pressure on the flight line.\n- If a scenario triggers genuine distress for the trainee, pause and debrief supportively.",
-  "instructor_actions": "1. **Explain:** Professional characteristics; responsibilities to student and aviation; ethics; minimizing frustrations; dangerous attitudes.\n2. **Demonstrate:** Walk through two scenarios with model instructor language and decision points.\n3. **Student does:** Trainee role-plays instructor responses and explains the duty owed in each case.\n4. **Verify:** Check that answers protect safety, honesty of records, and student dignity while still holding standards.\n5. **Teach back:** Trainee lists responsibilities and one concrete habit that will embody professionalism on the line.",
-  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Read AIH instructor-responsibility material and note personal strengths and gaps.\n- Participate in scenario discussion without dismissing “soft” skills as optional.\n- Role-play instructor responses that are firm on standards and fair to the student.\n- Identify one frustration reducer to practice on the next dual lesson.\n- Answer the understanding check and record commitments in the Notes Log.",
+  "equipment_setup_safety": "**Equipment:**\n- AIH material on instructor responsibilities, professionalism, and human behavior as it affects instruction\n- Scenario cards (endorsement pressure, student frustration, unsafe attitude, personal error)\n- Club or school code of conduct / SOP excerpts if available\n- Private briefing space for candid discussion\n\n**Setup and safety:**\n- Scenario practice must not normalize unsafe flying or falsified records—even as a joke.\n- Discuss real club incidents only with identifying details removed unless authorized.\n- Emphasize that ethics and safety override schedule pressure on the flight line.\n- If a scenario triggers genuine distress, pause and debrief supportively.",
+  "instructor_actions": "1. **Plan:** List the professional characteristics and duties owed to the student and to aviation for today’s scenarios.\n2. **Demonstrate:** Walk through two scenarios with model instructor language and decision points.\n3. **Practice:** Role-play instructor responses and explain the duty owed in each case.\n4. **Self-evaluate:** Check that answers protect safety, honesty of records, and student dignity while still holding standards.\n5. **Reinforce:** State one concrete habit that will embody professionalism on the line this week.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion block.\n- Read AIH instructor-responsibility material and note personal strengths and gaps.\n- Participate in scenario study without dismissing “soft” skills as optional.\n- Rehearse instructor responses that are firm on standards and fair to the flight student.\n- Self-check by naming one frustration reducer to practice on the next dual lesson.\n- Answer the understanding check and record commitments in the Notes Log.",
+  "student_actions_title": "Instructor Practice Actions",
   "completion_standards": "- States the core professional characteristics expected of an aviation instructor.\n- Explains responsibilities to the student and to aviation with concrete examples.\n- Applies ethical reasoning to endorsement, scheduling, and safety-pressure scenarios.\n- Lists practical ways to minimize student frustration without lowering standards.\n- Recognizes unsafe attitudes and describes an appropriate instructional response.",
-  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+  "notes_log": "Record what you practiced, what went well, and what to reinforce next time. Entries are saved per instructor and per lesson with the lesson progress notes below."
 }

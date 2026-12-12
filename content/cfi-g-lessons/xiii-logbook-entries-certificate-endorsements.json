@@ -11,7 +11,7 @@
   "instructor_affirmation": "I make logbook entries and endorsements that are complete, honest, and regulation-correct—and I retain the flight instructor records the rules require—because a signature is a safety decision, not paperwork.",
   "student_objective": "Complete required pilot logbook entries and flight instructor certificate endorsements in accordance with 14 CFR part 61 and current FAA endorsement guidance, and maintain the instructor records required by §61.189.",
   "setup_and_safety": "- Practice only on sample pages or clearly marked training copies—never alter a real pilot’s logbook during drills.\n- Verify the AC revision in use is current before teaching sample language.\n- Emphasize that endorsing without required training or proficiency is both a regulatory violation and a safety failure.\n- Secure personally identifiable student data in instructor records per school privacy practice.",
-  "teaching_sequence": "1. **Explain:** Logging under 61.51; endorsement families for solo, additional training, tests, and reviews; AC 61-65K as the wording source; 61.189 retention (3 years) and required records.\n2. **Demonstrate:** Fill sample endorsements with correct dates, aircraft, limitations, certificate numbers, and signature blocks.\n3. **Student does:** Trainee writes endorsements for assigned scenarios and completes a matching instructor record entry.\n4. **Verify:** Check regulatory basis, AC alignment, completeness, and refusal of undeserved endorsements.\n5. **Teach back:** Trainee lists what must be retained under 61.189 and which rule supports each sample endorsement.",
+  "teaching_sequence": "1. **Plan:** Identify the endorsement family, governing rule, AC 61-65K sample, and 61.189 record fields before writing.\n2. **Demonstrate:** Fill sample endorsements with correct dates, aircraft, limitations, certificate numbers, and signature blocks.\n3. **Practice:** Write endorsements for assigned scenarios and complete a matching instructor record entry.\n4. **Self-evaluate:** Check regulatory basis, AC alignment, completeness, and refusal of undeserved endorsements.\n5. **Reinforce:** List what must be retained under 61.189 and which rule supports each sample endorsement.",
   "common_errors": [
     {
       "cue": "Missing aircraft make/model or airport limitations on solo endorsements",
@@ -50,7 +50,7 @@
     }
   ],
   "teaching_aid": "AC 61-65K PDF sample endorsements; blank sample log pages; eCFR part 61 printouts or bookmarks; instructor record retention checklist for §61.189.",
-  "understanding_check": "“A private pilot glider applicant asks for a practical-test endorsement. Which logbook and instructor-record items must be correct under part 61 and AC 61-65K before you sign, and how long do you keep your instructor record of that endorsement?”",
+  "understanding_check": "“As an instructor, a private pilot glider applicant asks for a practical-test endorsement. Which logbook and instructor-record items must be correct under part 61 and AC 61-65K before you sign, and how long do you keep your instructor record of that endorsement?”",
   "references": [
     "14 CFR 61.189 Flight instructor records (logbook/endorsement records; retain at least 3 years) — https://www.ecfr.gov/current/title-14/section-61.189",
     "14 CFR 61.51 Pilot logbooks — https://www.ecfr.gov/current/title-14/section-61.51",
@@ -83,45 +83,46 @@
     "notes_log"
   ],
   "affirmation": "I make logbook entries and endorsements that are complete, honest, and regulation-correct—and I retain the flight instructor records the rules require—because a signature is a safety decision, not paperwork.",
-  "objective": "Complete required pilot logbook entries and flight instructor certificate endorsements in accordance with 14 CFR part 61 and current FAA endorsement guidance, and maintain the instructor records required by §61.189.\n\n- Log training time and required data under 14 CFR 61.51 so entries support currency, aeronautical experience, and practical-test eligibility.\n- Apply student pilot solo and cross-country endorsement rules under §§61.87 and 61.93 with aircraft, airport, and limitation accuracy.\n- Know additional type/complex/high-performance and related training endorsement frameworks under §61.31(d) and associated paragraphs as they apply to the aircraft and operation being taught.\n- Prepare applicants with knowledge-test and practical-test endorsements and prerequisites under §§61.35/61.39 and private pilot eligibility/aeronautical knowledge/flight proficiency/experience under §§61.103, 61.105, 61.107, and 61.109 (glider as applicable).\n- Address flight review, instrument proficiency, and PIC recent-experience concepts under §§61.56 and 61.57, and type-rating/SIC contexts under §61.55 when relevant to the trainee’s teaching environment.\n- Use AC 61-65K (current) sample endorsement wording as the practical template; adapt only as the AC and rule allow.\n- Comply with §61.189: flight instructor records of endorsements and related training, retained for at least 3 years, and other record duties stated in the section.\n- Refuse incomplete, backdated, or undeserved endorsements; correct errors transparently.",
+  "objective": "Complete required pilot logbook entries and flight instructor certificate endorsements in accordance with 14 CFR part 61 and current FAA endorsement guidance, and maintain the instructor records required by §61.189.\n\n- Log training time and required data under 14 CFR 61.51 so entries support currency, aeronautical experience, and practical-test eligibility.\n- Apply student pilot solo and cross-country endorsement rules under §§61.87 and 61.93 with aircraft, airport, and limitation accuracy.\n- Know additional type/complex/high-performance and related training endorsement frameworks under §61.31(d) and associated paragraphs as they apply to the aircraft and operation being taught.\n- Prepare applicants with knowledge-test and practical-test endorsements and prerequisites under §§61.35/61.39 and private pilot eligibility/aeronautical knowledge/flight proficiency/experience under §§61.103, 61.105, 61.107, and 61.109 (glider as applicable).\n- Address flight review, instrument proficiency, and PIC recent-experience concepts under §§61.56 and 61.57, and type-rating/SIC contexts under §61.55 when relevant to the teaching environment.\n- Use AC 61-65K (current) sample endorsement wording as the practical template; adapt only as the AC and rule allow.\n- Comply with §61.189: flight instructor records of endorsements and related training, retained for at least 3 years, and other record duties stated in the section.\n- Refuse incomplete, backdated, or undeserved endorsements; correct errors transparently.",
   "schedule": [
     {
       "item": "Discussion",
       "minutes": 10,
-      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Logbook Entries & Certificate Endorsements."
+      "detail": "Review the objective, equipment, setup and safety, common errors, and understanding check for Logbook Entries & Certificate Endorsements."
     },
     {
-      "item": "Explain 61.51 logging, key endorsement rules, AC 61-65K samples, and 61.189 record retention",
+      "item": "Self-study 61.51 logging, key endorsement rules, AC 61-65K samples, and 61.189 retention",
       "minutes": 15
     },
     {
-      "item": "Demonstrate correct solo, training, and practical-test endorsement entries using sample log pages",
+      "item": "Practice filling sample solo, training, and practical-test endorsement entries",
+      "minutes": 15
+    },
+    {
+      "item": "Practice-teaching the endorsement checklist and a matching 61.189 record entry",
       "minutes": 10
     },
     {
-      "item": "Student completes sample endorsements and a 61.189 record entry for a scenario student",
-      "minutes": 15
-    },
-    {
-      "item": "Student teaches the endorsement checklist back and answers the understanding check",
+      "item": "Self-check entries against the regulations and AC wording; answer the understanding check",
       "minutes": 5
     },
     {
       "item": "Flight Lesson",
       "minutes": 0,
-      "detail": "Not applicable — ground lesson"
+      "detail": "Not applicable — instructor ground/FOI lesson; no student flight."
     },
     {
       "item": "Postflight discussion",
       "minutes": 5,
-      "detail": "Review sample work against the regulations and AC wording; assign any corrections."
+      "detail": "Instructor self-review: corrections needed, weak endorsement families, and retention checklist."
     }
   ],
   "schedule_total_minutes": 60,
   "planned_flight_minutes": 0,
   "equipment_setup_safety": "**Equipment:**\n- Current 14 CFR part 61 excerpts or eCFR access for §§61.51, 61.55–61.57, 61.87, 61.93, 61.31(d), 61.39, 61.103, 61.105, 61.107, 61.109, and 61.189\n- AC 61-65K endorsement samples (PDF)\n- Sample pilot logbook pages and instructor record forms; black/blue pen; endorsement stamp if used by the school\n- PTS/ACS and knowledge-test authorization references for the certificate discussed\n\n**Setup and safety:**\n- Practice only on sample pages or clearly marked training copies—never alter a real pilot’s logbook during drills.\n- Verify the AC revision in use is current before teaching sample language.\n- Emphasize that endorsing without required training or proficiency is both a regulatory violation and a safety failure.\n- Secure personally identifiable student data in instructor records per school privacy practice.",
-  "instructor_actions": "1. **Explain:** Logging under 61.51; endorsement families for solo, additional training, tests, and reviews; AC 61-65K as the wording source; 61.189 retention (3 years) and required records.\n2. **Demonstrate:** Fill sample endorsements with correct dates, aircraft, limitations, certificate numbers, and signature blocks.\n3. **Student does:** Trainee writes endorsements for assigned scenarios and completes a matching instructor record entry.\n4. **Verify:** Check regulatory basis, AC alignment, completeness, and refusal of undeserved endorsements.\n5. **Teach back:** Trainee lists what must be retained under 61.189 and which rule supports each sample endorsement.",
-  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Read the cited part 61 sections and AC 61-65K samples before class; bring questions on glider-specific cases.\n- Watch the demonstration without copying errors from old personal habits.\n- Complete sample logbook and endorsement entries that match the scenario facts exactly.\n- Build a 61.189-style record noting the endorsement and retention reminder.\n- Answer the understanding check and log personal weak spots in the Notes Log.",
+  "instructor_actions": "1. **Plan:** Identify the endorsement family, governing rule, AC 61-65K sample, and 61.189 record fields before writing.\n2. **Demonstrate:** Fill sample endorsements with correct dates, aircraft, limitations, certificate numbers, and signature blocks.\n3. **Practice:** Write endorsements for assigned scenarios and complete a matching instructor record entry.\n4. **Self-evaluate:** Check regulatory basis, AC alignment, completeness, and refusal of undeserved endorsements.\n5. **Reinforce:** List what must be retained under 61.189 and which rule supports each sample endorsement.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion block.\n- Read the cited part 61 sections and AC 61-65K samples before class; bring questions on glider-specific cases.\n- Watch or rehearse the demonstration without copying errors from old personal habits.\n- Practice writing sample logbook and endorsement entries that match the scenario facts exactly.\n- Self-check by building a 61.189-style record noting the endorsement and retention reminder.\n- Answer the understanding check and log personal weak spots in the Notes Log.",
+  "student_actions_title": "Instructor Practice Actions",
   "completion_standards": "- Produces correct sample logbook training entries consistent with §61.51 requirements discussed in the lesson.\n- Writes solo / training / test endorsements that match AC 61-65K sample structure and the governing rule for the scenario.\n- States the §61.189 duty to maintain records of endorsements and retain them for 3 years (and any other record elements taught from that section).\n- Identifies when an endorsement must be refused or limited.\n- Cites the correct regulatory section for the endorsement types covered in the scenarios.",
-  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+  "notes_log": "Record what you practiced, what went well, and what to reinforce next time. Entries are saved per instructor and per lesson with the lesson progress notes below."
 }

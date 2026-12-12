@@ -8,10 +8,10 @@
   "instructor_only": true,
   "pts_task": "Area XIII instructor lesson",
   "title": "Teaching Methods",
-  "instructor_affirmation": "I choose the teaching method that fits the objective—lecture for facts, discussion for understanding, demonstration–performance for skills—and I keep the student active so learning sticks.",
+  "instructor_affirmation": "I choose the teaching method that fits the objective—lecture for facts, discussion for understanding, demonstration–performance for skills—and I keep the learner active so learning sticks.",
   "student_objective": "Select and apply appropriate teaching methods (lecture, discussion, guided discussion, demonstration–performance, e-learning, and related techniques) for a given aviation instructional objective.",
-  "setup_and_safety": "- Seat the trainee where they can see aids and take notes; keep phones silenced during practice teaching.\n- Use only instructional materials cleared for training; do not invent regulatory quotes from memory.\n- If a live demonstration uses the glider or hangar, treat it as a ground operation: canopy secure, people clear of control surfaces, and no movement of the ship without a briefed crew.\n- Keep practice teaching segments short enough that attention and standards stay high.",
-  "teaching_sequence": "1. **Explain:** Why method selection matters; when lecture, guided discussion, demonstration–performance, and e-learning each fit; how aids support—not replace—instruction.\n2. **Demonstrate:** Lead a brief guided discussion with planned questions; then run a tell/show/do/review sequence on a simple ground task (for example a checklist item).\n3. **Student does:** Trainee picks a method for two assigned objectives and delivers a short teaching segment using that method.\n4. **Verify:** Check that the method matched the objective, that the trainee kept the learner active, and that transitions and aids were purposeful.\n5. **Teach back:** Trainee explains why each method was chosen and what would change for a different student or objective.",
+  "setup_and_safety": "- Set up so you can see your aids and take notes; silence phones during practice-teaching.\n- Use only instructional materials cleared for training; do not invent regulatory quotes from memory.\n- If a live demonstration uses the glider or hangar, treat it as a ground operation: canopy secure, people clear of control surfaces, and no movement of the ship without a briefed crew.\n- Keep practice-teaching segments short enough that attention and standards stay high.",
+  "teaching_sequence": "1. **Plan:** State the objective first, then choose the method that produces that outcome; list planned questions or tell/show/do/review steps.\n2. **Demonstrate:** Deliver a brief guided-discussion lead-in and a tell/show/do/review sequence on a sample ground topic (for example a checklist item).\n3. **Practice:** Select methods for two assigned objectives and teach a short segment without reading the handbook aloud.\n4. **Self-evaluate:** Check that each method matched the objective, that the learner stayed active, and that transitions and aids were purposeful.\n5. **Reinforce:** Restate why each method was chosen and what would change for a different learner or objective.",
   "common_errors": [
     {
       "cue": "Lectures a skill that needs hands-on practice",
@@ -24,9 +24,9 @@
       "correction": "Prepare open questions that force explanation and judgment"
     },
     {
-      "cue": "Reads slides or the handbook to the student",
+      "cue": "Reads slides or the handbook aloud",
       "cause": "Over-reliance on lecture aids",
-      "correction": "Use the aid as a prompt; require the student to explain and apply"
+      "correction": "Use the aid as a prompt; require explanation and application"
     },
     {
       "cue": "Skips the “do” and “review” after a demo",
@@ -50,7 +50,7 @@
     }
   ],
   "teaching_aid": "AIH teaching-methods summary table; sample objective cards; optional short checklist or model for a demo–performance practice.",
-  "understanding_check": "“You must teach a new student how to perform a positive control check. Which method do you lead with, and what does the student do in the ‘do’ and ‘review’ steps?”",
+  "understanding_check": "“As an instructor, you must teach a new flight student how to perform a positive control check. Which method do you lead with, and what happens in the ‘do’ and ‘review’ steps?”",
   "references": [
     "AIH (FAA-H-8083-9) — Teaching Methods (lecture, discussion, guided discussion, demonstration–performance, e-learning / computer-assisted instruction) — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf",
     "AIH — Instructional Aids and Training Technologies — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf",
@@ -71,46 +71,47 @@
     "references",
     "notes_log"
   ],
-  "affirmation": "I choose the teaching method that fits the objective—lecture for facts, discussion for understanding, demonstration–performance for skills—and I keep the student active so learning sticks.",
-  "objective": "Select and apply appropriate teaching methods (lecture, discussion, guided discussion, demonstration–performance, e-learning, and related techniques) for a given aviation instructional objective.\n\n- Match method to domain: cognitive (knowledge), affective (attitudes/safety culture), or psychomotor (flight skills).\n- Use the lecture method efficiently for organized facts, then follow with questions or practice so the student does more than listen.\n- Lead a guided discussion with planned questions that move the student from rote recall toward understanding, application, and correlation.\n- Use demonstration–performance (tell / show / do / review) as the primary method for maneuvers and ground procedures that require hands-on skill.\n- Integrate e-learning and computer-assisted materials when they support the objective—self-paced knowledge, scenarios, or review—without replacing dual instruction or supervision.\n- Use instructional aids that clarify a teaching point (model, chart, checklist, video), not as decoration.\n- Adapt delivery for individual differences: experience, learning style preferences, anxiety, and readiness.\n- Plan transitions between methods in one lesson so the student always knows what to do next.",
+  "affirmation": "I choose the teaching method that fits the objective—lecture for facts, discussion for understanding, demonstration–performance for skills—and I keep the learner active so learning sticks.",
+  "objective": "Select and apply appropriate teaching methods (lecture, discussion, guided discussion, demonstration–performance, e-learning, and related techniques) for a given aviation instructional objective.\n\n- Match method to domain: cognitive (knowledge), affective (attitudes/safety culture), or psychomotor (flight skills).\n- Use the lecture method efficiently for organized facts, then follow with questions or practice so the learner does more than listen.\n- Lead a guided discussion with planned questions that move learning from rote recall toward understanding, application, and correlation.\n- Use demonstration–performance (tell / show / do / review) as the primary method for maneuvers and ground procedures that require hands-on skill.\n- Integrate e-learning and computer-assisted materials when they support the objective—self-paced knowledge, scenarios, or review—without replacing dual instruction or supervision.\n- Use instructional aids that clarify a teaching point (model, chart, checklist, video), not as decoration.\n- Adapt delivery for individual differences: experience, learning preferences, anxiety, and readiness.\n- Plan transitions between methods in one lesson so the next step is always clear.",
   "schedule": [
     {
       "item": "Discussion",
       "minutes": 10,
-      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Teaching Methods."
+      "detail": "Review the objective, equipment, setup and safety, common errors, and understanding check for Teaching Methods."
     },
     {
-      "item": "Explain lecture, discussion, guided discussion, demonstration–performance, and e-learning with examples",
+      "item": "Self-study AIH teaching-methods material and note method-to-objective matches",
       "minutes": 12
     },
     {
-      "item": "Demonstrate a short guided-discussion lead-in and a tell/show/do/review sequence on a sample ground topic",
+      "item": "Practice selecting a method for two sample objectives and outline the transitions",
       "minutes": 10
     },
     {
-      "item": "Student selects a method for two sample objectives and teaches a five-minute segment",
+      "item": "Practice-teaching a five-minute segment using the chosen method",
       "minutes": 15
     },
     {
-      "item": "Student teaches the method choice back and answers the understanding check",
+      "item": "Self-check method choices against completion standards and answer the understanding check",
       "minutes": 5
     },
     {
       "item": "Flight Lesson",
       "minutes": 0,
-      "detail": "Not applicable — ground lesson"
+      "detail": "Not applicable — instructor ground/FOI lesson; no student flight."
     },
     {
       "item": "Postflight discussion",
       "minutes": 5,
-      "detail": "Review method choices against the completion standards, note gaps, and plan the next FOI lesson."
+      "detail": "Instructor self-review: which methods fit, where delivery went passive, and what to rehearse next."
     }
   ],
   "schedule_total_minutes": 57,
   "planned_flight_minutes": 0,
-  "equipment_setup_safety": "**Equipment:**\n- Aviation Instructor’s Handbook (FAA-H-8083-9), teaching methods chapters\n- Sample lesson objective cards (knowledge, attitude, and skill examples)\n- Whiteboard or notepad; optional model glider, checklist, or short e-learning clip for demonstration\n- Quiet classroom or briefing area free of launch-line noise when possible\n\n**Setup and safety:**\n- Seat the trainee where they can see aids and take notes; keep phones silenced during practice teaching.\n- Use only instructional materials cleared for training; do not invent regulatory quotes from memory.\n- If a live demonstration uses the glider or hangar, treat it as a ground operation: canopy secure, people clear of control surfaces, and no movement of the ship without a briefed crew.\n- Keep practice teaching segments short enough that attention and standards stay high.",
-  "instructor_actions": "1. **Explain:** Why method selection matters; when lecture, guided discussion, demonstration–performance, and e-learning each fit; how aids support—not replace—instruction.\n2. **Demonstrate:** Lead a brief guided discussion with planned questions; then run a tell/show/do/review sequence on a simple ground task (for example a checklist item).\n3. **Student does:** Trainee picks a method for two assigned objectives and delivers a short teaching segment using that method.\n4. **Verify:** Check that the method matched the objective, that the trainee kept the learner active, and that transitions and aids were purposeful.\n5. **Teach back:** Trainee explains why each method was chosen and what would change for a different student or objective.",
-  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Read the AIH teaching-methods material before the lesson and bring questions.\n- Participate in the guided discussion and demonstration sequence.\n- Select methods for assigned objectives and teach a short segment without reading the handbook aloud.\n- Keep the “student” (role-play learner) engaged with questions, practice, or teach-back.\n- Answer the understanding check and record reflections in the Notes Log.",
+  "equipment_setup_safety": "**Equipment:**\n- Aviation Instructor’s Handbook (FAA-H-8083-9), teaching methods chapters\n- Sample lesson objective cards (knowledge, attitude, and skill examples)\n- Whiteboard or notepad; optional model glider, checklist, or short e-learning clip for demonstration practice\n- Quiet classroom or briefing area free of launch-line noise when possible\n\n**Setup and safety:**\n- Set up so you can see your aids and take notes; silence phones during practice-teaching.\n- Use only instructional materials cleared for training; do not invent regulatory quotes from memory.\n- If a live demonstration uses the glider or hangar, treat it as a ground operation: canopy secure, people clear of control surfaces, and no movement of the ship without a briefed crew.\n- Keep practice-teaching segments short enough that attention and standards stay high.",
+  "instructor_actions": "1. **Plan:** State the objective first, then choose the method that produces that outcome; list planned questions or tell/show/do/review steps.\n2. **Demonstrate:** Deliver a brief guided-discussion lead-in and a tell/show/do/review sequence on a sample ground topic (for example a checklist item).\n3. **Practice:** Select methods for two assigned objectives and teach a short segment without reading the handbook aloud.\n4. **Self-evaluate:** Check that each method matched the objective, that the learner stayed active, and that transitions and aids were purposeful.\n5. **Reinforce:** Restate why each method was chosen and what would change for a different learner or objective.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion block.\n- Read the AIH teaching-methods material and bring written questions.\n- Rehearse planned questions for a guided discussion and the tell/show/do/review steps for a skill topic.\n- Practice writing two method-to-objective matches and teach a five-minute segment.\n- Self-check that every few minutes include a question, teach-back, or practice step.\n- Answer the understanding check and record reflections in the Notes Log.",
+  "student_actions_title": "Instructor Practice Actions",
   "completion_standards": "- Correctly matches at least three different teaching methods to appropriate objectives (knowledge, discussion/understanding, and skill).\n- Delivers a short demonstration–performance or guided-discussion segment with clear steps and learner activity.\n- Explains the strengths and limits of lecture and e-learning for aviation instruction.\n- Uses at least one instructional aid that clarifies a specific teaching point.\n- Can teach back why method choice affects retention, transfer, and safety culture.",
-  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+  "notes_log": "Record what you practiced, what went well, and what to reinforce next time. Entries are saved per instructor and per lesson with the lesson progress notes below."
 }

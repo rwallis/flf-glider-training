@@ -1,7 +1,7 @@
 # CFI-G Lesson Plans — Area XIII: Instructor Lessons
 
 
-**How to use.** These are instructor-only Fundamentals of Instruction (FOI) lessons for the instructor or instructor candidate. You are the learner: study and practice each FOI topic yourself. Follow each lesson’s sections in order: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Student Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log. (Section 6 keeps the shared heading for the lesson builder; its body is your own practice and self-check work—there is no trainee actor in these lessons.)
+**How to use.** These are instructor-only Fundamentals of Instruction (FOI) lessons for the instructor or instructor candidate. You are the learner: study and practice each FOI topic yourself. Follow each lesson’s sections in order: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Instructor Practice Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log. (Section 6 is Instructor Practice Actions: your own practice and self-check work—there is no trainee actor in these lessons.)
 
 **Instructor standards.** Completion standards match the knowledge and practical teaching skills expected in the Aviation Instructor’s Handbook (FAA-H-8083-9) and 14 CFR part 61 for flight instructor applicants. Measure yourself against those standards.
 
@@ -20,7 +20,7 @@
 
 > **Affirmation:** I choose the teaching method that fits the objective—lecture for facts, discussion for understanding, demonstration–performance for skills—and I keep the learner active so learning sticks.
 
-**Student objective:** Select and apply appropriate teaching methods (lecture, discussion, guided discussion, demonstration–performance, e-learning, and related techniques) for a given aviation instructional objective.
+**Instructor objective:** Select and apply appropriate teaching methods (lecture, discussion, guided discussion, demonstration–performance, e-learning, and related techniques) for a given aviation instructional objective.
 
 ### 1. Affirmation
 
@@ -73,7 +73,7 @@ Select and apply appropriate teaching methods (lecture, discussion, guided discu
 4. **Self-evaluate:** Check that each method matched the objective, that the learner stayed active, and that transitions and aids were purposeful.
 5. **Reinforce:** Restate why each method was chosen and what would change for a different learner or objective.
 
-### 6. Student Actions
+### 6. Instructor Practice Actions
 
 - Review the affirmation, objective, and completion standards before the discussion block.
 - Read the AIH teaching-methods material and bring written questions.
@@ -130,7 +130,7 @@ Record what you practiced, what went well, and what to reinforce next time. Entr
 
 > **Affirmation:** I critique to improve the next performance—specific, constructive, and fair—and I evaluate against clear standards, not against my mood or memory of other performances.
 
-**Student objective:** Deliver effective critiques and select appropriate evaluation techniques (oral quiz, written test, and performance assessment) that measure progress against stated objectives.
+**Instructor objective:** Deliver effective critiques and select appropriate evaluation techniques (oral quiz, written test, and performance assessment) that measure progress against stated objectives.
 
 ### 1. Affirmation
 
@@ -183,7 +183,7 @@ Deliver effective critiques and select appropriate evaluation techniques (oral q
 4. **Self-evaluate:** Confirm the critique was objective and specific, tied to standards, and balanced with recognition of correct performance.
 5. **Reinforce:** Restate the critique characteristics and when to choose oral, written, or performance evaluation.
 
-### 6. Student Actions
+### 6. Instructor Practice Actions
 
 - Review the affirmation, objective, and completion standards before the discussion block.
 - Study AIH critique/evaluation material and rewrite one weak critique example.
@@ -240,7 +240,7 @@ Record what you practiced, what went well, and what to reinforce next time. Entr
 
 > **Affirmation:** I teach as a professional—sincere, consistent, and ethically accountable to my flight students and to aviation—and I demand standards while helping each student succeed.
 
-**Student objective:** Demonstrate the personal characteristics and professional responsibilities of an aviation instructor, including duties to the student, to aviation safety, and to an ethical code of conduct.
+**Instructor objective:** Demonstrate the personal characteristics and professional responsibilities of an aviation instructor, including duties to the student, to aviation safety, and to an ethical code of conduct.
 
 ### 1. Affirmation
 
@@ -292,7 +292,7 @@ Demonstrate the personal characteristics and professional responsibilities of an
 4. **Self-evaluate:** Check that answers protect safety, honesty of records, and student dignity while still holding standards.
 5. **Reinforce:** State one concrete habit that will embody professionalism on the line this week.
 
-### 6. Student Actions
+### 6. Instructor Practice Actions
 
 - Review the affirmation, objective, and completion standards before the discussion block.
 - Read AIH instructor-responsibility material and note personal strengths and gaps.
@@ -349,7 +349,7 @@ Record what you practiced, what went well, and what to reinforce next time. Entr
 
 > **Affirmation:** I plan before I teach—objectives, blocks of learning, materials, and evaluation—so every lesson fits a course of training and ends with a measurable result.
 
-**Student objective:** Plan instructional activity using lesson plans, blocks of learning, and a course of training so each period of instruction has clear objectives, content, schedule, and evaluation.
+**Instructor objective:** Plan instructional activity using lesson plans, blocks of learning, and a course of training so each period of instruction has clear objectives, content, schedule, and evaluation.
 
 ### 1. Affirmation
 
@@ -402,7 +402,7 @@ Plan instructional activity using lesson plans, blocks of learning, and a course
 4. **Self-evaluate:** Check objectives, standards, equipment/safety, teaching sequence, and evaluation alignment.
 5. **Reinforce:** Explain how the lesson fits the larger course and what evidence ends the lesson.
 
-### 6. Student Actions
+### 6. Instructor Practice Actions
 
 - Review the affirmation, objective, and completion standards before the discussion block.
 - Study AIH planning material and bring a syllabus excerpt or prior lesson plan to improve.
@@ -459,7 +459,7 @@ Record what you practiced, what went well, and what to reinforce next time. Entr
 
 > **Affirmation:** I manage distractions so my flight student can learn—and I take the controls the moment safety requires it—because dual instruction is never a time to divide attention from the flight path.
 
-**Student objective:** Recognize, introduce, and manage distractions during dual flight training; apply sterile-cockpit principles; and take control promptly when safety or teaching effectiveness requires it.
+**Instructor objective:** Recognize, introduce, and manage distractions during dual flight training; apply sterile-cockpit principles; and take control promptly when safety or teaching effectiveness requires it.
 
 ### 1. Affirmation
 
@@ -512,7 +512,7 @@ Recognize, introduce, and manage distractions during dual flight training; apply
 4. **Self-evaluate:** Confirm sterile-cockpit phases are named correctly and that take-over criteria are safety-first, not ego-first.
 5. **Reinforce:** Restate when distractions are appropriate and when they are forbidden.
 
-### 6. Student Actions
+### 6. Instructor Practice Actions
 
 - Review the affirmation, objective, and completion standards before the discussion block.
 - Read AFH/GFH/AIM distraction and sterile-cockpit material and bring field-SOP questions.
@@ -570,7 +570,7 @@ Record what you practiced, what went well, and what to reinforce next time. Entr
 
 > **Affirmation:** I make logbook entries and endorsements that are complete, honest, and regulation-correct—and I retain the flight instructor records the rules require—because a signature is a safety decision, not paperwork.
 
-**Student objective:** Complete required pilot logbook entries and flight instructor certificate endorsements in accordance with 14 CFR part 61 and current FAA endorsement guidance, and maintain the instructor records required by §61.189.
+**Instructor objective:** Complete required pilot logbook entries and flight instructor certificate endorsements in accordance with 14 CFR part 61 and current FAA endorsement guidance, and maintain the instructor records required by §61.189.
 
 ### 1. Affirmation
 
@@ -623,7 +623,7 @@ Complete required pilot logbook entries and flight instructor certificate endors
 4. **Self-evaluate:** Check regulatory basis, AC alignment, completeness, and refusal of undeserved endorsements.
 5. **Reinforce:** List what must be retained under 61.189 and which rule supports each sample endorsement.
 
-### 6. Student Actions
+### 6. Instructor Practice Actions
 
 - Review the affirmation, objective, and completion standards before the discussion block.
 - Read the cited part 61 sections and AC 61-65K samples before class; bring questions on glider-specific cases.
