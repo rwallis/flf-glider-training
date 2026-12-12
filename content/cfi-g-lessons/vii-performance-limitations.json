@@ -1,0 +1,120 @@
+{
+  "id": "vii-performance-limitations",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "PL",
+  "display_code": "PL",
+  "pts_task": "Area VII ground lesson",
+  "title": "Performance & Limitations",
+  "instructor_affirmation": "I fly inside the placarded speeds and weight-and-balance limits, and I choose best glide, minimum sink, or speed-to-fly from the polar for the task in front of me.",
+  "student_objective": "Apply the glider’s performance data and operating limitations, including the polar, weight and balance, and placarded airspeeds.",
+  "setup_and_safety": "- Stay well below Vne and within Va when demonstrating speed changes.\n- Clear the area before speed or configuration changes.\n- Instructor follows through and keeps the demonstration at a safe altitude.",
+  "teaching_sequence": "1. **Explain:** Polar, L/D, minimum sink, best glide, speed-to-fly, weight, wind, and density altitude.\n2. **Explain:** Va, Vne, Vfe if applicable, aerotow and ground-launch speed limits, CG and weight limits, placards.\n3. **Demonstrate:** On the board, pick speeds from the polar; in the cockpit, show placards and ASI marks.\n4. **Flight Lesson:** Fly minimum sink and best glide; student holds each speed and describes the difference.\n5. **Teach back:** Student explains when to use each speed and what happens if CG or Vne is exceeded.",
+  "common_errors": [
+    {
+      "cue": "Uses best-glide speed when trying to stay in a weak thermal",
+      "cause": "Speeds memorized without purpose",
+      "correction": "Use minimum sink to minimize descent rate in weak lift; use best glide to go far"
+    },
+    {
+      "cue": "Plans a final glide with still-air L/D into a headwind",
+      "cause": "Wind ignored",
+      "correction": "Increase speed-to-fly and expect less ground distance into a headwind"
+    },
+    {
+      "cue": "Makes abrupt full deflections above Va",
+      "cause": "Startle or steep turn habit",
+      "correction": "Limit control inputs above Va; slow to Va or below before full deflection"
+    },
+    {
+      "cue": "Exceeds max aerotow or ground-launch speed",
+      "cause": "Chasing the towplane",
+      "correction": "Release or signal as briefed; stay at or below the placarded tow speed"
+    },
+    {
+      "cue": "Flies below placard minimum pilot weight without ballast",
+      "cause": "Weight-and-balance skipped",
+      "correction": "Add seat or removable ballast and recompute before launch"
+    },
+    {
+      "cue": "Treats yellow arc as normal cruise in turbulence",
+      "cause": "ASI colors misunderstood",
+      "correction": "Yellow arc is caution range in smooth air; slow toward Va or below in turbulence"
+    },
+    {
+      "cue": "Ignores density altitude on a hot day",
+      "cause": "Elevation only considered",
+      "correction": "Expect weaker tow climb and plan accordingly"
+    },
+    {
+      "cue": "Quotes a polar number without naming weight or configuration",
+      "cause": "Single magic L/D",
+      "correction": "State the weight and configuration that go with the performance number"
+    }
+  ],
+  "teaching_aid": "Polar chart; Flight Limits placard; weight-and-balance worksheet; ASI marking card.",
+  "understanding_check": "“You are between thermals with a headwind and a MacCready setting for moderate lift—do you fly minimum sink, best still-air glide, or a higher speed-to-fly, and why?”",
+  "references": [
+    "GFH (FAA-H-8083-13B) Ch. 5 Glider Performance — polar, L/D, minimum sink, best glide, speed-to-fly, weight, wind",
+    "Schweizer 2-33 GFM — speed limits, weight and CG, performance notes; FLF 2-33 supplement and polar data",
+    "14 CFR §91.9 operating limitations; Flight Limits placards",
+    "FAA-S-8081-22A Performance and Limitations; related Area IX Performance Airspeeds lessons in this course"
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I fly inside the placarded speeds and weight-and-balance limits, and I choose best glide, minimum sink, or speed-to-fly from the polar for the task in front of me.",
+  "objective": "Apply the glider’s performance data and operating limitations, including the polar, weight and balance, and placarded airspeeds.\n\n**Performance (GFH Ch. 5)**\n- **Polar curve:** sink rate versus airspeed. From it come **minimum sink** (least descent rate, used to stay up in weak lift) and **best glide / maximum L/D** (farthest distance through the air for altitude lost).\n- **L/D:** lift-to-drag ratio. Published L/D is for a stated weight and configuration; the 2-33 GFM states about 23:1, while some digitized polars peak near 22 dual—**brief the figure you will teach and verify in this ship’s data.**\n- **Speed-to-fly:** airspeed chosen between thermals for a given MacCready setting, wind, and lift; faster in strong lift expectancy or headwind, slower in weak conditions or tailwind, within safe margins.\n- **Weight:** higher wing loading usually means a higher best-glide speed and a polar shifted toward higher speeds; water ballast is used on some sailplanes for that purpose. The 2-33 does not carry water ballast.\n- **Density altitude:** high density altitude reduces climb performance of the towplane and changes true airspeed for a given indicated airspeed; plan longer tows or shorter flights when hot and high.\n- **Wind:** headwind reduces glide distance over the ground; tailwind increases it. Plan final glides with wind, not still-air L/D alone.\n\n**Limitations**\n- **Va (maneuvering speed):** do not make full or abrupt control deflections above Va. On the 2-33, Va is 65 mph at typical training weights—**verify in this ship’s GFM.**\n- **Vne (never exceed):** red line. On the 2-33, 98 mph at 1,040 lb.\n- **Vfe (flap extension):** maximum with flaps extended, if flaps are fitted.\n- **Vw / ground-launch and Vt / aerotow limits:** maximum aerotow and auto/winch tow speeds from the GFM (2-33: max aerotow 98 mph; max auto/winch 69 mph at 1,040 lb).\n- **Weight and CG limits:** stay within maximum gross weight and the published CG range (2-33 stations 78.20 to 86.10). Solo from the front seat only on the 2-33; use seat or removable ballast when below the placard minimum.\n- **Placards:** Flight Limits, speeds, and solo-front-seat placards are operating limitations under §91.9.\n\n**ACS/PTS:** determine takeoff, climb, glide, and landing performance from available data; compute or verify weight and balance; identify the consequences of exceeding limitations.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Performance & Limitations."
+    },
+    {
+      "item": "Explain the polar, minimum sink, best glide, and speed-to-fly",
+      "minutes": 7
+    },
+    {
+      "item": "Explain Va, Vne, tow-speed limits, and placards for this glider",
+      "minutes": 5
+    },
+    {
+      "item": "Work a weight-and-balance example and a density-altitude / wind glide problem",
+      "minutes": 8
+    },
+    {
+      "item": "Student teaches best glide versus minimum sink and states the placard speeds",
+      "minutes": 5
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 25,
+      "detail": "Demonstrate minimum sink and best-glide airspeeds; student flies each and notes sink and distance cues, staying within limitations."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Compare flown speeds with the polar and review any limit that was approached."
+    }
+  ],
+  "schedule_total_minutes": 65,
+  "planned_flight_minutes": 25,
+  "equipment_setup_safety": "**Equipment:**\n- Polar chart or GFM performance data for the training glider; Flight Limits placard; ASI marking card\n- Weight-and-balance worksheet; density-altitude and wind examples\n\n**Setup and safety:**\n- Stay well below Vne and within Va when demonstrating speed changes.\n- Clear the area before speed or configuration changes.\n- Instructor follows through and keeps the demonstration at a safe altitude.",
+  "instructor_actions": "1. **Explain:** Polar, L/D, minimum sink, best glide, speed-to-fly, weight, wind, and density altitude.\n2. **Explain:** Va, Vne, Vfe if applicable, aerotow and ground-launch speed limits, CG and weight limits, placards.\n3. **Demonstrate:** On the board, pick speeds from the polar; in the cockpit, show placards and ASI marks.\n4. **Flight Lesson:** Fly minimum sink and best glide; student holds each speed and describes the difference.\n5. **Teach back:** Student explains when to use each speed and what happens if CG or Vne is exceeded.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Point to minimum-sink and best-glide speeds on the polar or data card.\n- Compute or verify a sample weight and CG for today’s flight.\n- State Va, Vne, and tow-speed limits for this glider.\n- In flight, fly minimum sink and best glide as directed and stay within limitations.\n- Teach the polar speeds and placard limits back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "- Minimum sink, best glide / max L/D, and speed-to-fly explained and related to the polar.\n- Effect of weight, wind, and density altitude stated correctly.\n- Va, Vne, and applicable tow-speed limits stated for this glider.\n- Weight and CG shown within limits for a sample loading.\n- Student flies the demonstrated performance speeds without exceeding limitations.",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+}

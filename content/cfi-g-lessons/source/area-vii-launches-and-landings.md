@@ -7,18 +7,22 @@
 
 **FLF / Schweizer 2-33.** Speeds in mph are from the FLF 2-33 supplement / K&L flight manual (nose static, zero instrument error assumed). Knots are conversions for PTS wording. Fly the mph figure on an mph ASI. Dual column = 1,040 lb unless this ship is placarded 1,080 lb.
 
-**Area VII note:** Covers aerotow, ground tow, self-launch, and landings subgroups. Teach the launch kinds relevant to the aircraft and local ops. Ground lessons that come before the launches — Assembly and Ground Handling — open this area, and Introduction to Flight Controls follows the Aerotow Before Takeoff Check. Cockpit Resource Management, Emergency Equipment & Survival Gear, Visual Signals, Radio & ATC Light Signals, and Airport, Runway, & Taxiway Signs, Lighting, & Markings follow Ground Handling and come before the Aerotow Before Takeoff Check. Traffic Pattern comes immediately before the landing lessons, and Simulated Off-Airport Landing follows them.
+**Area VII note:** Covers aerotow, ground tow, self-launch, and landings subgroups. Teach the launch kinds relevant to the aircraft and local ops. Ground lessons that come before the launches — Assembly and Ground Handling — open this area, and Introduction to Flight Controls follows the Aerotow Before Takeoff Check. Certificates & Documentation and Obtaining Weather Information follow Ground Handling. Cockpit Resource Management and Operations of Glider Systems come next, then Emergency Equipment & Survival Gear, Visual Signals, Radio & ATC Light Signals, and Airport, Runway, & Taxiway Signs, Lighting, & Markings, before the Aerotow Before Takeoff Check. Performance & Limitations follows Introduction to Flight Controls. Traffic Pattern comes immediately before the landing lessons, and Simulated Off-Airport Landing follows them.
 
 ## Lessons in this file
 - [Assembly](#assembly)
 - [Ground Handling](#ground-handling)
+- [Certificates & Documentation](#certificates--documentation)
+- [Obtaining Weather Information](#obtaining-weather-information)
 - [Cockpit Resource Management](#cockpit-resource-management)
+- [Operations of Glider Systems](#operations-of-glider-systems)
 - [Emergency Equipment & Survival Gear](#emergency-equipment-survival-gear)
 - [Visual Signals](#visual-signals)
 - [Radio & ATC Light Signals](#radio-atc-light-signals)
 - [Airport, Runway, & Taxiway Signs, Lighting, & Markings](#airport-runway--taxiway-signs-lighting--markings)
 - [Aerotow — Before Takeoff Check](#aerotow-before-takeoff-check)
 - [Introduction to Flight Controls](#introduction-to-flight-controls)
+- [Performance & Limitations](#performance--limitations)
 - [Aerotow — Normal and Crosswind Takeoff](#aerotow-normal-and-crosswind-takeoff)
 - [Aerotow — Maintaining Tow Positions](#aerotow-maintaining-tow-positions)
 - [Aerotow — Slack Line](#aerotow-slack-line)
@@ -284,6 +288,245 @@ Record what was covered, what the student did well, and what to repeat next time
 *Display code: GH*
 
 
+## Certificates & Documentation
+
+> **Affirmation:** I fly only when my pilot certificate, photo identification, logbook currency, and the glider’s required documents are in order, and I know which medical rules apply to glider flight.
+
+**Student objective:** Identify the pilot and aircraft documents required for glider flight, and apply the medical, flight-review, and passenger-currency rules that apply to a glider pilot.
+
+### 1. Affirmation
+
+I fly only when my pilot certificate, photo identification, logbook currency, and the glider’s required documents are in order, and I know which medical rules apply to glider flight.
+
+### 2. Objective
+
+Identify the pilot and aircraft documents required for glider flight, and apply the medical, flight-review, and passenger-currency rules that apply to a glider pilot.
+
+**Pilot documents (14 CFR part 61)**
+- **Pilot certificate.** Under §61.3, a required pilot flight crewmember must have a pilot certificate (or temporary authority) in physical possession or readily accessible in the aircraft, and a government-issued photo identification.
+- **Logbook (§61.51).** Log training and aeronautical experience used for certificates, ratings, flight reviews, and recent flight experience. Required entries include date, total time, departure and arrival (or lesson location), aircraft type and identification, type of experience (solo, PIC, training), and conditions of flight.
+- **Flight review (§61.56).** No person may act as PIC unless a flight review has been completed since the beginning of the 24th calendar month before the month of the flight, with a logbook endorsement. A flight review is normally at least 1 hour of flight training and 1 hour of ground training covering part 91 and selected maneuvers. **Glider pilots may substitute a minimum of three instructional flights in a glider, each including a flight to traffic-pattern altitude, for the 1 hour of flight training** (§61.56(b)).
+- **Passenger currency (§61.57).** To act as PIC of an aircraft carrying passengers, the pilot must have made at least three takeoffs and three landings as sole manipulator of the controls within the preceding 90 days in an aircraft of the same category (and class/type if required). For glider passenger flights, those takeoffs and landings are in a glider.
+- **Medical certificate (§61.23(b)(3)).** A person is **not required to hold a medical certificate when exercising the privileges of a pilot certificate with a glider category rating in a glider.** Student pilots seeking a glider rating, sport pilots in a glider, and flight instructors with a glider category rating also have medical exceptions under §61.23(b). BasicMed is not required for glider privileges that already fall under this exception. Under §61.53(b), a pilot who does not hold a medical certificate may not act as PIC while that person knows or has reason to know of a medical condition that would make the person unable to operate the aircraft in a safe manner.
+
+**Aircraft documents (14 CFR part 91)**
+- **Airworthiness certificate (§91.203).** Current and appropriate; displayed at the cabin or cockpit entrance so it is legible to passengers or crew.
+- **Registration (§91.203).** Effective U.S. registration (or the interim registration copy allowed by the regulation) on board.
+- **Operating limitations / GFM/POH (§91.9).** No person may operate without complying with the operating limitations in the approved Airplane or Rotorcraft Flight Manual, markings, and placards. For a glider, that is the Glider Flight Manual / POH and the placards in the cockpit.
+- **Weight and balance data.** The current empty weight, empty CG, and loading information used with the Flight Limits placard so the flight stays within approved weight and CG limits.
+- **Radio station license.** Required for some international operations; not required for most domestic VFR glider flying. Use ARROW as a teaching memory aid, then name what actually applies to this glider: Airworthiness, Registration, Radio station license if required, Operating limitations (GFM/POH and placards), and Weight and balance data.
+
+**2-33 note:** Confirm the airworthiness certificate is displayed, the registration is current, the GFM and Flight Limits placard are on board, and today’s weight and balance (including ballast) stay inside stations 78.20 to 86.10. Verify in this ship’s GFM.
+
+### 3. Schedule
+
+- Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Certificates & Documentation.
+- Explain pilot certificate, photo ID, logbook, flight review, and passenger currency 8 minutes
+- Explain the glider medical exception and §61.53(b) 5 minutes
+- Explain aircraft documents: airworthiness, registration, GFM/POH, weight and balance 6 minutes
+- Student audits a sample pilot and aircraft document set 8 minutes
+- Flight Lesson 0 minutes — Not applicable — this is a ground documentation lesson; apply the checklist before the next flight.
+- Postflight discussion 5 minutes — Review any missing documents or expired endorsements and set corrections.
+
+**Total:** 42 minutes (flight lesson 0 minutes).
+
+### 4. Equipment, Setup and Safety
+
+**Equipment:**
+- Sample pilot certificate, photo ID, and logbook with a flight-review endorsement
+- Sample airworthiness certificate, registration, GFM/POH, Flight Limits placard, and weight-and-balance sheet
+- Printed excerpts of §§61.3, 61.23(b), 61.51, 61.56, 61.57, 91.9, and 91.203
+
+**Setup and safety:**
+- Use samples or copies; do not remove original aircraft documents from the glider for classroom use unless the aircraft is grounded and the club procedure allows it.
+- Emphasize that an expired flight review or missing aircraft document grounds the flight, even if the weather and the glider otherwise look ready.
+- Keep personal data from real certificates private when teaching from examples.
+
+### 5. Instructor Actions
+
+1. **Explain:** Pilot certificate and photo ID under §61.3; what must be readily accessible in the aircraft.
+2. **Explain:** Logbook contents under §61.51; flight review under §61.56, including the three-flight glider substitute; passenger currency under §61.57.
+3. **Explain:** Medical exception §61.23(b)(3) for a pilot certificate with a glider category rating in a glider; related student, sport, and CFI-G exceptions; §61.53(b) self-assessment.
+4. **Explain:** Aircraft documents under §§91.203 and 91.9; weight and balance; when a radio station license is required.
+5. **Student does:** Student audits a document set and states go/no-go for a dual flight with a passenger.
+6. **Teach back:** Student teaches the glider medical rule and the flight-review substitute.
+
+### 6. Student Actions
+
+- Review the affirmation, objective, and completion standards before the discussion.
+- List the pilot documents and aircraft documents required for a local dual flight.
+- State the flight-review interval and the glider three-flight substitute.
+- State the passenger takeoff-and-landing currency rule for gliders.
+- Explain §61.23(b)(3) and §61.53(b) in your own words.
+- Locate the airworthiness certificate, registration, GFM, and Flight Limits placard on the training glider.
+- Teach the document set back and answer the understanding check.
+- Add questions or reflections to the Notes Log.
+
+### 7. Completion Standards
+
+- Pilot certificate and photo ID requirements stated correctly under §61.3.
+- Logbook, flight-review (including the glider substitute), and passenger-currency rules stated correctly.
+- Glider medical exception stated as §61.23(b)(3), with §61.53(b) self-assessment.
+- Aircraft documents identified: airworthiness (displayed), registration, GFM/POH and placards, weight and balance; radio station license only when required.
+- Student can give a go/no-go decision from a sample document set.
+
+### 8. Common Errors
+
+| Cue you notice | Likely cause | Correction you coach |
+| --- | --- | --- |
+| Assumes a third-class medical is required to fly a glider privately | Airplane habit | Cite §61.23(b)(3): no medical certificate is required when exercising a pilot certificate with a glider category rating in a glider |
+| Treats BasicMed as the glider medical path | Confused with airplane BasicMed | BasicMed is not needed for glider privileges already excepted under §61.23(b); still apply §61.53(b) |
+| Cannot find a flight-review endorsement in the logbook | Endorsement not logged or review overdue | Do not act as PIC until a current §61.56 endorsement is in the logbook |
+| Plans passenger flights with no recent takeoffs and landings | Currency forgotten | Complete three takeoffs and three landings in a glider within 90 days before carrying passengers |
+| Airworthiness certificate is in a bag, not displayed | Display rule unknown | Display it at the cabin or cockpit entrance so it is legible (§91.203(b)) |
+| Flies without the GFM or with an outdated weight-and-balance sheet | Documents treated as optional | Comply with §91.9 and use the current loading data before launch |
+| Uses ARROW without naming what applies to this glider | Memory aid treated as the regulation | Name airworthiness, registration, radio license only if required, GFM/placards, and weight and balance |
+| Student pilot solo without checking endorsements | Focus only on the certificate card | Confirm the required solo endorsements and student limitations before solo |
+
+### 9. Teaching Aid and Understanding Check
+
+**Aid:** Sample pilot and aircraft document kit; §§61.23(b) and 61.56 excerpts; training-glider document locations.
+
+**Check:** “A private pilot with a glider rating has no medical certificate, a flight-review endorsement dated 20 months ago, and two landings in the last 90 days—may that pilot carry a passenger today, and why?”
+
+### 10. References
+
+- 14 CFR §61.3 Requirement for certificates, ratings, and authorizations; §61.51 Pilot logbooks
+- 14 CFR §61.23(b)(3) Operations not requiring a medical certificate — glider category rating in a glider; §61.53(b)
+- 14 CFR §61.56 Flight review (including §61.56(b) glider substitute); §61.57 Recent flight experience
+- 14 CFR §91.9 Civil aircraft flight manual, marking, and placard requirements; §91.203 Civil aircraft: certifications required
+- FAA-S-8081-22A / ACS Preflight Preparation — certificates and documents; Schweizer 2-33 GFM document and Flight Limits placard notes
+
+### 11. Notes Log
+
+Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+
+---
+*Ground lesson: Area VII, Certificates & Documentation*
+*Lesson id: vii-certificates-documentation*
+*Display code: CD*
+
+## Obtaining Weather Information
+
+> **Affirmation:** I get a weather briefing before I fly, I read the METARs, TAFs, winds, and soaring forecast for my route, and I do not launch into weather I have not briefed.
+
+**Student objective:** Obtain and interpret aviation weather information for a glider flight, including METARs, TAFs, winds aloft, AIRMETs/SIGMETs, and soaring forecasts.
+
+### 1. Affirmation
+
+I get a weather briefing before I fly, I read the METARs, TAFs, winds, and soaring forecast for my route, and I do not launch into weather I have not briefed.
+
+### 2. Objective
+
+Obtain and interpret aviation weather information for a glider flight, including METARs, TAFs, winds aloft, AIRMETs/SIGMETs, and soaring forecasts.
+
+**Sources (AIM 7-1)**
+- **Flight Service / 1-800-WX-BRIEF (1-800-992-7433):** standard, abbreviated, or outlook briefing by phone. Provide aircraft identification, type, departure point and time, altitude, route, and destination.
+- **aviationweather.gov** and other FAA-approved or commercially available aviation weather services for METARs, TAFs, winds and temperatures aloft, AIRMETs, SIGMETs, Convective SIGMETs, Center Weather Advisories, and graphical products.
+- **Local soaring forecasts:** soaring site forecasts, Skew-T / sounding data, thermal-index or soarable-height products, and club or SSA soaring forecasts when available. Use them with, not instead of, the official aviation products.
+- Brief early enough to plan, then update before launch. An outlook briefing is for flights more than six hours away; get a standard or abbreviated briefing closer to departure.
+
+**Products to read for a glider flight**
+- **METAR / SPECI:** current surface weather at reporting airports — wind, visibility, weather, ceiling, temperature/dew point, altimeter. Watch for gusts, thunderstorms, and low ceilings.
+- **TAF:** forecast for selected airports, typically 24 or 30 hours. Use the TAF nearest the launch and landing sites, and read tempo and probability groups.
+- **Winds and temperatures aloft:** wind direction and speed by altitude; needed for tow, cruise, and final-glide planning.
+- **AIRMET / SIGMET / Convective SIGMET:** significant weather for light aircraft and severe weather. Do not launch into convective SIGMET conditions or into AIRMETs that make the flight unsafe for this glider and this pilot.
+- **Area forecast / graphical forecasts:** ceiling and visibility trends along the route when TAFs do not cover the soaring area.
+- **Soaring-specific information:** expected thermal strength and height, wind shear, wave potential, dust-devil risk, and overdevelopment. Cross-check with soundings and surface heating.
+
+**Go/no-go for glider flight**
+- Ceiling and visibility must support VFR and the planned pattern and retrieve. Thermals or wave must match the lesson or cross-country plan. Surface wind and gusts must be within the glider’s and the pilot’s limits for launch and landing. Know the club wind limits and the 2-33 crosswind comfort for training.
+- ACS/PTS expectation: obtain weather information and analyze how it affects the planned glider flight; state a sound go/no-go decision.
+
+**2-33 / FLF note:** Brief surface wind against the planned runway and launch type. Strong or gusty crosswinds and thunderstorms in the vicinity are common no-go items for training flights. Verify club weather minima.
+
+### 3. Schedule
+
+- Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Obtaining Weather Information.
+- Explain briefing sources: Flight Service, aviationweather.gov, and soaring forecasts 6 minutes
+- Decode a METAR, TAF, and winds-aloft sample for today’s field 8 minutes
+- Review AIRMETs, SIGMETs, and soaring products for a sample route 6 minutes
+- Student gives a go/no-go brief for a dual training flight 6 minutes
+- Flight Lesson 0 minutes — Not applicable — weather briefing is completed on the ground before launch; apply it on the next scheduled flight.
+- Postflight discussion 5 minutes — Compare the briefed weather with what was observed and note products to check next time.
+
+**Total:** 41 minutes (flight lesson 0 minutes).
+
+### 4. Equipment, Setup and Safety
+
+**Equipment:**
+- Phone access to 1-800-WX-BRIEF or a Flight Service briefing; computer or tablet open to aviationweather.gov
+- Sample METAR, TAF, winds-aloft, AIRMET/SIGMET, and a local soaring forecast
+- Airport diagram and sectional for the planned flight
+
+**Setup and safety:**
+- Brief before the launch window; update if the flight is delayed.
+- Do not launch on an outdated briefing when weather is changing.
+- Treat convective activity, strong gusts, and low ceilings as hard stops for training flights unless the instructor and club procedure clearly allow otherwise.
+
+### 5. Instructor Actions
+
+1. **Explain:** Standard, abbreviated, and outlook briefings; how to call Flight Service; what to provide.
+2. **Demonstrate:** Pull METARs, TAFs, winds aloft, and hazards from aviationweather.gov for the home field.
+3. **Explain:** Soaring forecasts and soundings, and how they supplement official products.
+4. **Student does:** Student obtains or reads a briefing and states a go/no-go with reasons.
+5. **Teach back:** Student explains which product answers wind, ceiling, convection, and thermal height.
+
+### 6. Student Actions
+
+- Review the affirmation, objective, and completion standards before the discussion.
+- Call or simulate a Flight Service briefing request with the required elements.
+- Decode a METAR and TAF for the departure airport.
+- Read winds aloft for tow and cruise altitudes.
+- Check AIRMETs/SIGMETs and the soaring forecast.
+- Give a go/no-go decision for a dual training flight and defend it.
+- Teach the briefing sequence back and answer the understanding check.
+- Add questions or reflections to the Notes Log.
+
+### 7. Completion Standards
+
+- Briefing sources named: Flight Service / 1-800-WX-BRIEF, aviationweather.gov, and soaring forecasts.
+- METAR, TAF, winds aloft, and hazard products interpreted for the planned flight.
+- Soaring-specific weather considered with the official products.
+- Clear go/no-go decision given with weather reasons.
+- Student can update the briefing when departure is delayed.
+
+### 8. Common Errors
+
+| Cue you notice | Likely cause | Correction you coach |
+| --- | --- | --- |
+| Launches on yesterday’s briefing | Weather looked stable | Get a current briefing; update if the flight is delayed |
+| Reads only the METAR and ignores the TAF and hazards | Surface observation treated as enough | Read forecast and AIRMET/SIGMET products for the flight period |
+| Ignores the soaring forecast on a cross-country day | Official products treated as complete for soaring | Add thermal height, wind shear, and overdevelopment from soaring products |
+| Misreads gusts or thunder in the METAR/TAF | Decoding incomplete | Parse gust groups and weather codes before the go/no-go call |
+| Plans a wave flight without checking winds aloft | Surface wind used alone | Check winds and temperatures aloft at the altitudes to be flown |
+| Calls Flight Service without route or time | Unprepared request | Give aircraft, departure, time, altitude, route, and destination |
+| Launches with a Convective SIGMET over the field | Optimism bias | Stay on the ground until the convective threat has passed |
+| Cannot explain density-altitude effect on tow and climb | Temperature ignored | Use temperature and elevation from the briefing in the performance discussion |
+
+### 9. Teaching Aid and Understanding Check
+
+**Aid:** aviationweather.gov; sample METAR/TAF/winds card; local soaring forecast; Flight Service briefing checklist.
+
+**Check:** “The METAR is VFR, but a Convective SIGMET covers the area for the next two hours and the soaring forecast shows overdevelopment by noon—what is your go/no-go for a local dual flight, and which products decided it?”
+
+### 10. References
+
+- AIM Chapter 7 — Safety of Flight; Section 7-1 Meteorology (briefings, METAR, TAF, winds aloft, AIRMET/SIGMET)
+- aviationweather.gov; Flight Service 1-800-WX-BRIEF (1-800-992-7433)
+- PHAK (FAA-H-8083-25) weather theory and aviation weather services chapters
+- SSA / local soaring forecasts and Skew-T products as teaching aids
+- FAA-S-8081-22A / ACS Preflight Preparation — weather information; club weather minima
+
+### 11. Notes Log
+
+Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+
+---
+*Ground lesson: Area VII, Obtaining Weather Information*
+*Lesson id: vii-obtaining-weather-information*
+*Display code: WX*
+
 ## Cockpit Resource Management
 
 > **Affirmation:** I set up the cockpit before I launch—seat and pedals adjusted, belts and harness fastened, canopy closed and latched, ballast as the placard requires, and every loose item stowed—so nothing in the cockpit can distract me or jam a control.
@@ -407,6 +650,125 @@ Record what was covered, what the student did well, and what to repeat next time
 *Lesson id: vii-cockpit-resource-management*
 *Display code: CR*
 
+
+## Operations of Glider Systems
+
+> **Affirmation:** I know what each cockpit instrument and system does—variometer, altimeter, airspeed, release, spoilers, trim, and the rest—and I check them before I fly.
+
+**Student objective:** Describe the operation of the glider’s flight instruments and primary systems, and use each correctly on the ground and in flight.
+
+### 1. Affirmation
+
+I know what each cockpit instrument and system does—variometer, altimeter, airspeed, release, spoilers, trim, and the rest—and I check them before I fly.
+
+### 2. Objective
+
+Describe the operation of the glider’s flight instruments and primary systems, and use each correctly on the ground and in flight.
+
+**Flight instruments**
+- **Airspeed indicator (ASI):** indicates indicated airspeed. Know the color markings for this glider: green arc (normal range), yellow arc (caution, smooth air), red line (Vne). On the 2-33 at 1,040 lb the green arc is about 38–65 mph, yellow 65–98 mph, red line 98 mph—**verify in this ship’s GFM.**
+- **Altimeter:** set to field elevation or the local altimeter setting before launch; read height for pattern and decision altitudes.
+- **Variometer:** shows climb and sink; used for thermal centering and final-glide energy. Mechanical and electric varios both need a correct static source; total-energy compensation reduces stick-thermal false readings when installed.
+- **Yaw string / slip-skid:** primary coordination cue in a glider.
+- **Magnetic compass and optional GPS/electronic variometer:** use as installed and briefed.
+
+**Primary systems**
+- **Tow release:** forward (aerotow) and, where fitted, CG (ground launch) hooks. Check release under tension during the before-takeoff check. Know which hook is used for today’s launch.
+- **Spoilers / dive brakes:** add drag and reduce lift for path control. On many trainers, including the 2-33, the dive-brake handle also applies the **wheel brake** at the end of its travel. Do not confuse path control with pitch for airspeed.
+- **Trim:** relieves pitch pressure. Bungee or ratchet-lock systems both must be set for takeoff as the GFM specifies.
+- **Flaps:** where fitted, change camber for climb, cruise, or landing. The 2-33 has no flaps.
+- **Ballast:** seat or removable nose ballast for CG and minimum pilot weight; **water ballast** on some sailplanes to increase wing loading for cross-country speed, with dump procedures in the GFM. The 2-33 has no water ballast.
+- **Radio:** set to the CTAF or tower frequency; volume and squelch usable in flight.
+- **Oxygen:** required for prolonged flight at higher altitudes under part 91; know the system, masks, and quantity if this glider is oxygen-equipped.
+
+**Checks:** Instruments reading sense during preflight; controls free; spoilers open and close and lock; release operates; trim set; radio checked; no loose items that can jam systems. Parking and holding the glider on the ground are covered in Ground Handling, not in this lesson.
+
+### 3. Schedule
+
+- Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Operations of Glider Systems.
+- Explain ASI markings, altimeter, variometer, and yaw string 6 minutes
+- Explain release, spoilers/wheel brake, trim, flaps, and ballast systems 7 minutes
+- Demonstrate each system in the cockpit 6 minutes
+- Student operates and explains each system on the ground 6 minutes
+- Flight Lesson 20 minutes — In flight, student calls out instrument indications and uses trim, spoilers, and the yaw string under instructor coaching.
+- Postflight discussion 5 minutes — Review system use against the completion standards and note any instrument or spoiler technique to practice.
+
+**Total:** 60 minutes (flight lesson 20 minutes).
+
+### 4. Equipment, Setup and Safety
+
+**Equipment:**
+- Training glider with GFM; ASI, altimeter, variometer, yaw string, release, spoilers, trim, radio
+- Placard speed card for this ship; optional oxygen system demonstration if available
+
+**Setup and safety:**
+- Cockpit demonstration with the glider secured on the ground.
+- Do not release a hooked towline except during a proper launch check with the crew ready.
+- Move spoilers and trim through full travel only when clear of people.
+- Instructor follows through in flight and takes over if airspeed or path becomes unsafe.
+
+### 5. Instructor Actions
+
+1. **Explain:** Each instrument and its use in soaring and pattern flight.
+2. **Explain:** Release hooks, spoilers and wheel brake, trim, flaps if fitted, ballast including water ballast where applicable, radio, oxygen.
+3. **Demonstrate:** Operate each control and show the matching surface or instrument response on the ground.
+4. **Flight Lesson:** Student uses instruments, trim, and spoilers in flight and narrates what each shows.
+5. **Teach back:** Student teaches the ASI color arcs and the spoiler/wheel-brake relationship.
+
+### 6. Student Actions
+
+- Review the affirmation, objective, and completion standards before the discussion.
+- Point to each instrument and state what it displays.
+- Open and close the spoilers and state when the wheel brake engages on this glider.
+- Set trim for takeoff as the GFM requires.
+- Identify the release handle and the hook used for today’s launch type.
+- In flight, call airspeed, climb/sink, and coordination, and use spoilers for path without chasing airspeed with the dive brakes.
+- Teach the systems back and answer the understanding check.
+- Add questions or reflections to the Notes Log.
+
+### 7. Completion Standards
+
+- ASI color markings and Vne stated for this glider.
+- Altimeter, variometer, and yaw string used correctly.
+- Release, spoilers (including wheel-brake relationship on this ship), and trim operated and explained.
+- Ballast and water-ballast concepts stated; 2-33 has no water ballast.
+- Radio set and checked; oxygen rules stated if the equipment is used.
+- Student separates pitch-for-speed from spoilers-for-path.
+
+### 8. Common Errors
+
+| Cue you notice | Likely cause | Correction you coach |
+| --- | --- | --- |
+| Uses spoilers to correct airspeed instead of pitch | Airplane throttle habit | Pitch for airspeed; use spoilers for descent path |
+| Applies the wheel brake on short final unintentionally | Dive-brake handle pulled to the stop | Use only the spoiler range needed for path; feel for the brake at the end of travel |
+| Cannot state the yellow-arc and red-line speeds | Placard not reviewed | Read the ASI markings and the GFM speed limits before flight |
+| Trim left at the cruise setting for takeoff | Habit from the last flight | Set takeoff trim as the GFM specifies before launch |
+| Opens the wrong release or cannot find the handle | Hook briefing skipped | Brief nose versus CG hook and the release path before takeup |
+| Ignores a stuck or noisy variometer | Instrument treated as optional | Note the discrepancy on preflight; do not rely on a failed vario for energy management |
+| Adds water-ballast procedures to the 2-33 briefing | Generic sailplane habit | The 2-33 has no water ballast; brief seat or nose ballast only |
+| Radio left on the wrong frequency | Setup rushed | Set and check the CTAF or tower frequency before launch |
+
+### 9. Teaching Aid and Understanding Check
+
+**Aid:** Training-glider cockpit; ASI marking card; GFM systems pages; yaw string.
+
+**Check:** “You are high on final with airspeed already correct—what do you move first, the stick or the dive brakes, and when does the wheel brake come in on the 2-33?”
+
+### 10. References
+
+- GFH (FAA-H-8083-13B) Ch. 2 Components and Systems; Ch. 4 Flight Instruments; Ch. 5 Glider Performance
+- Schweizer 2-33 GFM — ASI markings, dive brakes and wheel brake, trim, release; FLF 2-33 supplement
+- AIM / Pilot handbook notes on oxygen use when applicable
+- FAA-S-8081-22A Preflight Procedures and aircraft systems knowledge
+
+### 11. Notes Log
+
+Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+
+---
+*Ground lesson: Area VII, Operations of Glider Systems*
+*Lesson id: vii-operations-of-glider-systems*
+*Display code: GS*
 
 ## Emergency Equipment & Survival Gear
 
@@ -1133,6 +1495,122 @@ Record what was covered, what the student did well, and what to repeat next time
 *Lesson id: vii-introduction-to-flight-controls*
 *Display code: FC*
 
+
+## Performance & Limitations
+
+> **Affirmation:** I fly inside the placarded speeds and weight-and-balance limits, and I choose best glide, minimum sink, or speed-to-fly from the polar for the task in front of me.
+
+**Student objective:** Apply the glider’s performance data and operating limitations, including the polar, weight and balance, and placarded airspeeds.
+
+### 1. Affirmation
+
+I fly inside the placarded speeds and weight-and-balance limits, and I choose best glide, minimum sink, or speed-to-fly from the polar for the task in front of me.
+
+### 2. Objective
+
+Apply the glider’s performance data and operating limitations, including the polar, weight and balance, and placarded airspeeds.
+
+**Performance (GFH Ch. 5)**
+- **Polar curve:** sink rate versus airspeed. From it come **minimum sink** (least descent rate, used to stay up in weak lift) and **best glide / maximum L/D** (farthest distance through the air for altitude lost).
+- **L/D:** lift-to-drag ratio. Published L/D is for a stated weight and configuration; the 2-33 GFM states about 23:1, while some digitized polars peak near 22 dual—**brief the figure you will teach and verify in this ship’s data.**
+- **Speed-to-fly:** airspeed chosen between thermals for a given MacCready setting, wind, and lift; faster in strong lift expectancy or headwind, slower in weak conditions or tailwind, within safe margins.
+- **Weight:** higher wing loading usually means a higher best-glide speed and a polar shifted toward higher speeds; water ballast is used on some sailplanes for that purpose. The 2-33 does not carry water ballast.
+- **Density altitude:** high density altitude reduces climb performance of the towplane and changes true airspeed for a given indicated airspeed; plan longer tows or shorter flights when hot and high.
+- **Wind:** headwind reduces glide distance over the ground; tailwind increases it. Plan final glides with wind, not still-air L/D alone.
+
+**Limitations**
+- **Va (maneuvering speed):** do not make full or abrupt control deflections above Va. On the 2-33, Va is 65 mph at typical training weights—**verify in this ship’s GFM.**
+- **Vne (never exceed):** red line. On the 2-33, 98 mph at 1,040 lb.
+- **Vfe (flap extension):** maximum with flaps extended, if flaps are fitted.
+- **Vw / ground-launch and Vt / aerotow limits:** maximum aerotow and auto/winch tow speeds from the GFM (2-33: max aerotow 98 mph; max auto/winch 69 mph at 1,040 lb).
+- **Weight and CG limits:** stay within maximum gross weight and the published CG range (2-33 stations 78.20 to 86.10). Solo from the front seat only on the 2-33; use seat or removable ballast when below the placard minimum.
+- **Placards:** Flight Limits, speeds, and solo-front-seat placards are operating limitations under §91.9.
+
+**ACS/PTS:** determine takeoff, climb, glide, and landing performance from available data; compute or verify weight and balance; identify the consequences of exceeding limitations.
+
+### 3. Schedule
+
+- Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Performance & Limitations.
+- Explain the polar, minimum sink, best glide, and speed-to-fly 7 minutes
+- Explain Va, Vne, tow-speed limits, and placards for this glider 5 minutes
+- Work a weight-and-balance example and a density-altitude / wind glide problem 8 minutes
+- Student teaches best glide versus minimum sink and states the placard speeds 5 minutes
+- Flight Lesson 25 minutes — Demonstrate minimum sink and best-glide airspeeds; student flies each and notes sink and distance cues, staying within limitations.
+- Postflight discussion 5 minutes — Compare flown speeds with the polar and review any limit that was approached.
+
+**Total:** 65 minutes (flight lesson 25 minutes).
+
+### 4. Equipment, Setup and Safety
+
+**Equipment:**
+- Polar chart or GFM performance data for the training glider; Flight Limits placard; ASI marking card
+- Weight-and-balance worksheet; density-altitude and wind examples
+
+**Setup and safety:**
+- Stay well below Vne and within Va when demonstrating speed changes.
+- Clear the area before speed or configuration changes.
+- Instructor follows through and keeps the demonstration at a safe altitude.
+
+### 5. Instructor Actions
+
+1. **Explain:** Polar, L/D, minimum sink, best glide, speed-to-fly, weight, wind, and density altitude.
+2. **Explain:** Va, Vne, Vfe if applicable, aerotow and ground-launch speed limits, CG and weight limits, placards.
+3. **Demonstrate:** On the board, pick speeds from the polar; in the cockpit, show placards and ASI marks.
+4. **Flight Lesson:** Fly minimum sink and best glide; student holds each speed and describes the difference.
+5. **Teach back:** Student explains when to use each speed and what happens if CG or Vne is exceeded.
+
+### 6. Student Actions
+
+- Review the affirmation, objective, and completion standards before the discussion.
+- Point to minimum-sink and best-glide speeds on the polar or data card.
+- Compute or verify a sample weight and CG for today’s flight.
+- State Va, Vne, and tow-speed limits for this glider.
+- In flight, fly minimum sink and best glide as directed and stay within limitations.
+- Teach the polar speeds and placard limits back and answer the understanding check.
+- Add questions or reflections to the Notes Log.
+
+### 7. Completion Standards
+
+- Minimum sink, best glide / max L/D, and speed-to-fly explained and related to the polar.
+- Effect of weight, wind, and density altitude stated correctly.
+- Va, Vne, and applicable tow-speed limits stated for this glider.
+- Weight and CG shown within limits for a sample loading.
+- Student flies the demonstrated performance speeds without exceeding limitations.
+
+### 8. Common Errors
+
+| Cue you notice | Likely cause | Correction you coach |
+| --- | --- | --- |
+| Uses best-glide speed when trying to stay in a weak thermal | Speeds memorized without purpose | Use minimum sink to minimize descent rate in weak lift; use best glide to go far |
+| Plans a final glide with still-air L/D into a headwind | Wind ignored | Increase speed-to-fly and expect less ground distance into a headwind |
+| Makes abrupt full deflections above Va | Startle or steep turn habit | Limit control inputs above Va; slow to Va or below before full deflection |
+| Exceeds max aerotow or ground-launch speed | Chasing the towplane | Release or signal as briefed; stay at or below the placarded tow speed |
+| Flies below placard minimum pilot weight without ballast | Weight-and-balance skipped | Add seat or removable ballast and recompute before launch |
+| Treats yellow arc as normal cruise in turbulence | ASI colors misunderstood | Yellow arc is caution range in smooth air; slow toward Va or below in turbulence |
+| Ignores density altitude on a hot day | Elevation only considered | Expect weaker tow climb and plan accordingly |
+| Quotes a polar number without naming weight or configuration | Single magic L/D | State the weight and configuration that go with the performance number |
+
+### 9. Teaching Aid and Understanding Check
+
+**Aid:** Polar chart; Flight Limits placard; weight-and-balance worksheet; ASI marking card.
+
+**Check:** “You are between thermals with a headwind and a MacCready setting for moderate lift—do you fly minimum sink, best still-air glide, or a higher speed-to-fly, and why?”
+
+### 10. References
+
+- GFH (FAA-H-8083-13B) Ch. 5 Glider Performance — polar, L/D, minimum sink, best glide, speed-to-fly, weight, wind
+- Schweizer 2-33 GFM — speed limits, weight and CG, performance notes; FLF 2-33 supplement and polar data
+- 14 CFR §91.9 operating limitations; Flight Limits placards
+- FAA-S-8081-22A Performance and Limitations; related Area IX Performance Airspeeds lessons in this course
+
+### 11. Notes Log
+
+Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+
+---
+*Ground lesson: Area VII, Performance & Limitations*
+*Lesson id: vii-performance-limitations*
+*Display code: PL*
 
 ## Aerotow — Normal and Crosswind Takeoff
 

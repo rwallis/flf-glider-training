@@ -69,13 +69,17 @@
       "lesson_ids": [
         "vii-assembly",
         "vii-ground-handling",
+        "vii-certificates-documentation",
+        "vii-obtaining-weather-information",
         "vii-cockpit-resource-management",
+        "vii-operations-of-glider-systems",
         "vii-emergency-equipment-survival-gear",
         "vii-visual-signals",
         "vii-radio-atc-light-signals",
         "vii-airport-signs-lighting-markings",
         "vii-a-aerotow-before-takeoff-check",
         "vii-introduction-to-flight-controls",
+        "vii-performance-limitations",
         "vii-b-aerotow-normal-and-crosswind-takeoff",
         "vii-c-aerotow-maintaining-tow-positions",
         "vii-d-aerotow-slack-line",
@@ -186,6 +190,16 @@
       "title": "Aerotow — Maintaining Tow Positions"
     },
     {
+      "id": "vii-certificates-documentation",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "CD",
+      "display_code": "CD",
+      "pts_task": "Area VII ground lesson",
+      "title": "Certificates & Documentation"
+    },
+    {
       "id": "vii-cockpit-resource-management",
       "area": "VII",
       "area_title": "Launches and Landings",
@@ -260,6 +274,16 @@
       "display_code": "GH",
       "pts_task": "Area VII ground lesson",
       "title": "Ground Handling"
+    },
+    {
+      "id": "vii-operations-of-glider-systems",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "GS",
+      "display_code": "GS",
+      "pts_task": "Area VII ground lesson",
+      "title": "Operations of Glider Systems"
     },
     {
       "id": "vii-h-ground-tow-before-takeoff-check",
@@ -353,6 +377,16 @@
       "title": "Self-Launch — Engine Restart In Flight"
     },
     {
+      "id": "vii-performance-limitations",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "PL",
+      "display_code": "PL",
+      "pts_task": "Area VII ground lesson",
+      "title": "Performance & Limitations"
+    },
+    {
       "id": "vii-q-self-launch-abnormal-occurrences",
       "area": "VII",
       "area_title": "Launches and Landings",
@@ -427,6 +461,16 @@
       "display_code": "VS",
       "pts_task": "Area VII ground lesson",
       "title": "Visual Signals"
+    },
+    {
+      "id": "vii-obtaining-weather-information",
+      "area": "VII",
+      "area_title": "Launches and Landings",
+      "area_order": 7,
+      "task": "WX",
+      "display_code": "WX",
+      "pts_task": "Area VII ground lesson",
+      "title": "Obtaining Weather Information"
     },
     {
       "id": "viii-a-fundamentals-straight-glides",
@@ -537,5 +581,5 @@
       "title": "Spins — Entry, Recognition, and Recovery"
     }
   ],
-  "count": 42
+  "count": 46
 }

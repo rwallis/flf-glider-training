@@ -24,7 +24,7 @@ test('every lesson has a quiz of 5 to 10 three-choice questions', async () => {
   for (const area of index.areas || []) {
     for (const id of area.lesson_ids || []) order.push(id);
   }
-  assert.equal(order.length, 42);
+  assert.equal(order.length, 46);
   const content = await loadLessonQuizContent();
   assert.equal(content.track.id, 'lessons');
   assert.equal(content.track.title, 'Lessons');
@@ -47,6 +47,41 @@ test('every lesson has a quiz of 5 to 10 three-choice questions', async () => {
   assert.equal(content.questionCount, content.cards.length);
   const ids = new Set(content.cards.map((card) => card.id));
   assert.equal(ids.size, content.cards.length);
+});
+
+test('four knowledge lesson quizzes each have 5 to 10 questions', async () => {
+  const content = await loadLessonQuizContent();
+  const ids = [
+    'vii-certificates-documentation',
+    'vii-obtaining-weather-information',
+    'vii-operations-of-glider-systems',
+    'vii-performance-limitations'
+  ];
+  for (const id of ids) {
+    const cards = content.cards.filter((card) => card.topic_id === lessonQuizTopicId(id));
+    assert.ok(cards.length >= 5 && cards.length <= 10, `${id} has ${cards.length}`);
+  }
+  const docs = content.cards
+    .filter((card) => card.topic_id === lessonQuizTopicId('vii-certificates-documentation'))
+    .map((card) => `${card.question} ${card.answer}`)
+    .join('\n');
+  assert.match(docs, /61\.23\(b\)\(3\)/);
+  assert.match(docs, /medical/i);
+  const wx = content.cards
+    .filter((card) => card.topic_id === lessonQuizTopicId('vii-obtaining-weather-information'))
+    .map((card) => `${card.question} ${card.answer}`)
+    .join('\n');
+  assert.match(wx, /WX-BRIEF|aviationweather/i);
+  const systems = content.cards
+    .filter((card) => card.topic_id === lessonQuizTopicId('vii-operations-of-glider-systems'))
+    .map((card) => `${card.question} ${card.answer}`)
+    .join('\n');
+  assert.match(systems, /wheel brake/i);
+  const perf = content.cards
+    .filter((card) => card.topic_id === lessonQuizTopicId('vii-performance-limitations'))
+    .map((card) => `${card.question} ${card.answer}`)
+    .join('\n');
+  assert.match(perf, /minimum sink/i);
 });
 
 test('airport signs lighting markings quiz has ten questions on colors and hold short', async () => {

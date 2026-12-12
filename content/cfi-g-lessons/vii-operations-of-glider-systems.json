@@ -1,0 +1,120 @@
+{
+  "id": "vii-operations-of-glider-systems",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "GS",
+  "display_code": "GS",
+  "pts_task": "Area VII ground lesson",
+  "title": "Operations of Glider Systems",
+  "instructor_affirmation": "I know what each cockpit instrument and system does—variometer, altimeter, airspeed, release, spoilers, trim, and the rest—and I check them before I fly.",
+  "student_objective": "Describe the operation of the glider’s flight instruments and primary systems, and use each correctly on the ground and in flight.",
+  "setup_and_safety": "- Cockpit demonstration with the glider secured on the ground.\n- Do not release a hooked towline except during a proper launch check with the crew ready.\n- Move spoilers and trim through full travel only when clear of people.\n- Instructor follows through in flight and takes over if airspeed or path becomes unsafe.",
+  "teaching_sequence": "1. **Explain:** Each instrument and its use in soaring and pattern flight.\n2. **Explain:** Release hooks, spoilers and wheel brake, trim, flaps if fitted, ballast including water ballast where applicable, radio, oxygen.\n3. **Demonstrate:** Operate each control and show the matching surface or instrument response on the ground.\n4. **Flight Lesson:** Student uses instruments, trim, and spoilers in flight and narrates what each shows.\n5. **Teach back:** Student teaches the ASI color arcs and the spoiler/wheel-brake relationship.",
+  "common_errors": [
+    {
+      "cue": "Uses spoilers to correct airspeed instead of pitch",
+      "cause": "Airplane throttle habit",
+      "correction": "Pitch for airspeed; use spoilers for descent path"
+    },
+    {
+      "cue": "Applies the wheel brake on short final unintentionally",
+      "cause": "Dive-brake handle pulled to the stop",
+      "correction": "Use only the spoiler range needed for path; feel for the brake at the end of travel"
+    },
+    {
+      "cue": "Cannot state the yellow-arc and red-line speeds",
+      "cause": "Placard not reviewed",
+      "correction": "Read the ASI markings and the GFM speed limits before flight"
+    },
+    {
+      "cue": "Trim left at the cruise setting for takeoff",
+      "cause": "Habit from the last flight",
+      "correction": "Set takeoff trim as the GFM specifies before launch"
+    },
+    {
+      "cue": "Opens the wrong release or cannot find the handle",
+      "cause": "Hook briefing skipped",
+      "correction": "Brief nose versus CG hook and the release path before takeup"
+    },
+    {
+      "cue": "Ignores a stuck or noisy variometer",
+      "cause": "Instrument treated as optional",
+      "correction": "Note the discrepancy on preflight; do not rely on a failed vario for energy management"
+    },
+    {
+      "cue": "Adds water-ballast procedures to the 2-33 briefing",
+      "cause": "Generic sailplane habit",
+      "correction": "The 2-33 has no water ballast; brief seat or nose ballast only"
+    },
+    {
+      "cue": "Radio left on the wrong frequency",
+      "cause": "Setup rushed",
+      "correction": "Set and check the CTAF or tower frequency before launch"
+    }
+  ],
+  "teaching_aid": "Training-glider cockpit; ASI marking card; GFM systems pages; yaw string.",
+  "understanding_check": "“You are high on final with airspeed already correct—what do you move first, the stick or the dive brakes, and when does the wheel brake come in on the 2-33?”",
+  "references": [
+    "GFH (FAA-H-8083-13B) Ch. 2 Components and Systems; Ch. 4 Flight Instruments; Ch. 5 Glider Performance",
+    "Schweizer 2-33 GFM — ASI markings, dive brakes and wheel brake, trim, release; FLF 2-33 supplement",
+    "AIM / Pilot handbook notes on oxygen use when applicable",
+    "FAA-S-8081-22A Preflight Procedures and aircraft systems knowledge"
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I know what each cockpit instrument and system does—variometer, altimeter, airspeed, release, spoilers, trim, and the rest—and I check them before I fly.",
+  "objective": "Describe the operation of the glider’s flight instruments and primary systems, and use each correctly on the ground and in flight.\n\n**Flight instruments**\n- **Airspeed indicator (ASI):** indicates indicated airspeed. Know the color markings for this glider: green arc (normal range), yellow arc (caution, smooth air), red line (Vne). On the 2-33 at 1,040 lb the green arc is about 38–65 mph, yellow 65–98 mph, red line 98 mph—**verify in this ship’s GFM.**\n- **Altimeter:** set to field elevation or the local altimeter setting before launch; read height for pattern and decision altitudes.\n- **Variometer:** shows climb and sink; used for thermal centering and final-glide energy. Mechanical and electric varios both need a correct static source; total-energy compensation reduces stick-thermal false readings when installed.\n- **Yaw string / slip-skid:** primary coordination cue in a glider.\n- **Magnetic compass and optional GPS/electronic variometer:** use as installed and briefed.\n\n**Primary systems**\n- **Tow release:** forward (aerotow) and, where fitted, CG (ground launch) hooks. Check release under tension during the before-takeoff check. Know which hook is used for today’s launch.\n- **Spoilers / dive brakes:** add drag and reduce lift for path control. On many trainers, including the 2-33, the dive-brake handle also applies the **wheel brake** at the end of its travel. Do not confuse path control with pitch for airspeed.\n- **Trim:** relieves pitch pressure. Bungee or ratchet-lock systems both must be set for takeoff as the GFM specifies.\n- **Flaps:** where fitted, change camber for climb, cruise, or landing. The 2-33 has no flaps.\n- **Ballast:** seat or removable nose ballast for CG and minimum pilot weight; **water ballast** on some sailplanes to increase wing loading for cross-country speed, with dump procedures in the GFM. The 2-33 has no water ballast.\n- **Radio:** set to the CTAF or tower frequency; volume and squelch usable in flight.\n- **Oxygen:** required for prolonged flight at higher altitudes under part 91; know the system, masks, and quantity if this glider is oxygen-equipped.\n\n**Checks:** Instruments reading sense during preflight; controls free; spoilers open and close and lock; release operates; trim set; radio checked; no loose items that can jam systems. Parking and holding the glider on the ground are covered in Ground Handling, not in this lesson.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Operations of Glider Systems."
+    },
+    {
+      "item": "Explain ASI markings, altimeter, variometer, and yaw string",
+      "minutes": 6
+    },
+    {
+      "item": "Explain release, spoilers/wheel brake, trim, flaps, and ballast systems",
+      "minutes": 7
+    },
+    {
+      "item": "Demonstrate each system in the cockpit",
+      "minutes": 6
+    },
+    {
+      "item": "Student operates and explains each system on the ground",
+      "minutes": 6
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 20,
+      "detail": "In flight, student calls out instrument indications and uses trim, spoilers, and the yaw string under instructor coaching."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Review system use against the completion standards and note any instrument or spoiler technique to practice."
+    }
+  ],
+  "schedule_total_minutes": 60,
+  "planned_flight_minutes": 20,
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with GFM; ASI, altimeter, variometer, yaw string, release, spoilers, trim, radio\n- Placard speed card for this ship; optional oxygen system demonstration if available\n\n**Setup and safety:**\n- Cockpit demonstration with the glider secured on the ground.\n- Do not release a hooked towline except during a proper launch check with the crew ready.\n- Move spoilers and trim through full travel only when clear of people.\n- Instructor follows through in flight and takes over if airspeed or path becomes unsafe.",
+  "instructor_actions": "1. **Explain:** Each instrument and its use in soaring and pattern flight.\n2. **Explain:** Release hooks, spoilers and wheel brake, trim, flaps if fitted, ballast including water ballast where applicable, radio, oxygen.\n3. **Demonstrate:** Operate each control and show the matching surface or instrument response on the ground.\n4. **Flight Lesson:** Student uses instruments, trim, and spoilers in flight and narrates what each shows.\n5. **Teach back:** Student teaches the ASI color arcs and the spoiler/wheel-brake relationship.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Point to each instrument and state what it displays.\n- Open and close the spoilers and state when the wheel brake engages on this glider.\n- Set trim for takeoff as the GFM requires.\n- Identify the release handle and the hook used for today’s launch type.\n- In flight, call airspeed, climb/sink, and coordination, and use spoilers for path without chasing airspeed with the dive brakes.\n- Teach the systems back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "- ASI color markings and Vne stated for this glider.\n- Altimeter, variometer, and yaw string used correctly.\n- Release, spoilers (including wheel-brake relationship on this ship), and trim operated and explained.\n- Ballast and water-ballast concepts stated; 2-33 has no water ballast.\n- Radio set and checked; oxygen rules stated if the equipment is used.\n- Student separates pitch-for-speed from spoilers-for-path.",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+}

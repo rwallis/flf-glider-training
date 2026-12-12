@@ -1,0 +1,121 @@
+{
+  "id": "vii-obtaining-weather-information",
+  "area": "VII",
+  "area_order": 7,
+  "area_title": "Launches and Landings",
+  "task": "WX",
+  "display_code": "WX",
+  "pts_task": "Area VII ground lesson",
+  "title": "Obtaining Weather Information",
+  "instructor_affirmation": "I get a weather briefing before I fly, I read the METARs, TAFs, winds, and soaring forecast for my route, and I do not launch into weather I have not briefed.",
+  "student_objective": "Obtain and interpret aviation weather information for a glider flight, including METARs, TAFs, winds aloft, AIRMETs/SIGMETs, and soaring forecasts.",
+  "setup_and_safety": "- Brief before the launch window; update if the flight is delayed.\n- Do not launch on an outdated briefing when weather is changing.\n- Treat convective activity, strong gusts, and low ceilings as hard stops for training flights unless the instructor and club procedure clearly allow otherwise.",
+  "teaching_sequence": "1. **Explain:** Standard, abbreviated, and outlook briefings; how to call Flight Service; what to provide.\n2. **Demonstrate:** Pull METARs, TAFs, winds aloft, and hazards from aviationweather.gov for the home field.\n3. **Explain:** Soaring forecasts and soundings, and how they supplement official products.\n4. **Student does:** Student obtains or reads a briefing and states a go/no-go with reasons.\n5. **Teach back:** Student explains which product answers wind, ceiling, convection, and thermal height.",
+  "common_errors": [
+    {
+      "cue": "Launches on yesterday’s briefing",
+      "cause": "Weather looked stable",
+      "correction": "Get a current briefing; update if the flight is delayed"
+    },
+    {
+      "cue": "Reads only the METAR and ignores the TAF and hazards",
+      "cause": "Surface observation treated as enough",
+      "correction": "Read forecast and AIRMET/SIGMET products for the flight period"
+    },
+    {
+      "cue": "Ignores the soaring forecast on a cross-country day",
+      "cause": "Official products treated as complete for soaring",
+      "correction": "Add thermal height, wind shear, and overdevelopment from soaring products"
+    },
+    {
+      "cue": "Misreads gusts or thunder in the METAR/TAF",
+      "cause": "Decoding incomplete",
+      "correction": "Parse gust groups and weather codes before the go/no-go call"
+    },
+    {
+      "cue": "Plans a wave flight without checking winds aloft",
+      "cause": "Surface wind used alone",
+      "correction": "Check winds and temperatures aloft at the altitudes to be flown"
+    },
+    {
+      "cue": "Calls Flight Service without route or time",
+      "cause": "Unprepared request",
+      "correction": "Give aircraft, departure, time, altitude, route, and destination"
+    },
+    {
+      "cue": "Launches with a Convective SIGMET over the field",
+      "cause": "Optimism bias",
+      "correction": "Stay on the ground until the convective threat has passed"
+    },
+    {
+      "cue": "Cannot explain density-altitude effect on tow and climb",
+      "cause": "Temperature ignored",
+      "correction": "Use temperature and elevation from the briefing in the performance discussion"
+    }
+  ],
+  "teaching_aid": "aviationweather.gov; sample METAR/TAF/winds card; local soaring forecast; Flight Service briefing checklist.",
+  "understanding_check": "“The METAR is VFR, but a Convective SIGMET covers the area for the next two hours and the soaring forecast shows overdevelopment by noon—what is your go/no-go for a local dual flight, and which products decided it?”",
+  "references": [
+    "AIM Chapter 7 — Safety of Flight; Section 7-1 Meteorology (briefings, METAR, TAF, winds aloft, AIRMET/SIGMET)",
+    "aviationweather.gov; Flight Service 1-800-WX-BRIEF (1-800-992-7433)",
+    "PHAK (FAA-H-8083-25) weather theory and aviation weather services chapters",
+    "SSA / local soaring forecasts and Skew-T products as teaching aids",
+    "FAA-S-8081-22A / ACS Preflight Preparation — weather information; club weather minima"
+  ],
+  "schedule_version": 2,
+  "section_order": [
+    "affirmation",
+    "objective",
+    "schedule",
+    "equipment_setup_safety",
+    "instructor_actions",
+    "student_actions",
+    "completion_standards",
+    "common_errors",
+    "teaching_aid_and_understanding_check",
+    "references",
+    "notes_log"
+  ],
+  "affirmation": "I get a weather briefing before I fly, I read the METARs, TAFs, winds, and soaring forecast for my route, and I do not launch into weather I have not briefed.",
+  "objective": "Obtain and interpret aviation weather information for a glider flight, including METARs, TAFs, winds aloft, AIRMETs/SIGMETs, and soaring forecasts.\n\n**Sources (AIM 7-1)**\n- **Flight Service / 1-800-WX-BRIEF (1-800-992-7433):** standard, abbreviated, or outlook briefing by phone. Provide aircraft identification, type, departure point and time, altitude, route, and destination.\n- **aviationweather.gov** and other FAA-approved or commercially available aviation weather services for METARs, TAFs, winds and temperatures aloft, AIRMETs, SIGMETs, Convective SIGMETs, Center Weather Advisories, and graphical products.\n- **Local soaring forecasts:** soaring site forecasts, Skew-T / sounding data, thermal-index or soarable-height products, and club or SSA soaring forecasts when available. Use them with, not instead of, the official aviation products.\n- Brief early enough to plan, then update before launch. An outlook briefing is for flights more than six hours away; get a standard or abbreviated briefing closer to departure.\n\n**Products to read for a glider flight**\n- **METAR / SPECI:** current surface weather at reporting airports — wind, visibility, weather, ceiling, temperature/dew point, altimeter. Watch for gusts, thunderstorms, and low ceilings.\n- **TAF:** forecast for selected airports, typically 24 or 30 hours. Use the TAF nearest the launch and landing sites, and read tempo and probability groups.\n- **Winds and temperatures aloft:** wind direction and speed by altitude; needed for tow, cruise, and final-glide planning.\n- **AIRMET / SIGMET / Convective SIGMET:** significant weather for light aircraft and severe weather. Do not launch into convective SIGMET conditions or into AIRMETs that make the flight unsafe for this glider and this pilot.\n- **Area forecast / graphical forecasts:** ceiling and visibility trends along the route when TAFs do not cover the soaring area.\n- **Soaring-specific information:** expected thermal strength and height, wind shear, wave potential, dust-devil risk, and overdevelopment. Cross-check with soundings and surface heating.\n\n**Go/no-go for glider flight**\n- Ceiling and visibility must support VFR and the planned pattern and retrieve. Thermals or wave must match the lesson or cross-country plan. Surface wind and gusts must be within the glider’s and the pilot’s limits for launch and landing. Know the club wind limits and the 2-33 crosswind comfort for training.\n- ACS/PTS expectation: obtain weather information and analyze how it affects the planned glider flight; state a sound go/no-go decision.\n\n**2-33 / FLF note:** Brief surface wind against the planned runway and launch type. Strong or gusty crosswinds and thunderstorms in the vicinity are common no-go items for training flights. Verify club weather minima.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Obtaining Weather Information."
+    },
+    {
+      "item": "Explain briefing sources: Flight Service, aviationweather.gov, and soaring forecasts",
+      "minutes": 6
+    },
+    {
+      "item": "Decode a METAR, TAF, and winds-aloft sample for today’s field",
+      "minutes": 8
+    },
+    {
+      "item": "Review AIRMETs, SIGMETs, and soaring products for a sample route",
+      "minutes": 6
+    },
+    {
+      "item": "Student gives a go/no-go brief for a dual training flight",
+      "minutes": 6
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 0,
+      "detail": "Not applicable — weather briefing is completed on the ground before launch; apply it on the next scheduled flight."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Compare the briefed weather with what was observed and note products to check next time."
+    }
+  ],
+  "schedule_total_minutes": 41,
+  "planned_flight_minutes": 0,
+  "equipment_setup_safety": "**Equipment:**\n- Phone access to 1-800-WX-BRIEF or a Flight Service briefing; computer or tablet open to aviationweather.gov\n- Sample METAR, TAF, winds-aloft, AIRMET/SIGMET, and a local soaring forecast\n- Airport diagram and sectional for the planned flight\n\n**Setup and safety:**\n- Brief before the launch window; update if the flight is delayed.\n- Do not launch on an outdated briefing when weather is changing.\n- Treat convective activity, strong gusts, and low ceilings as hard stops for training flights unless the instructor and club procedure clearly allow otherwise.",
+  "instructor_actions": "1. **Explain:** Standard, abbreviated, and outlook briefings; how to call Flight Service; what to provide.\n2. **Demonstrate:** Pull METARs, TAFs, winds aloft, and hazards from aviationweather.gov for the home field.\n3. **Explain:** Soaring forecasts and soundings, and how they supplement official products.\n4. **Student does:** Student obtains or reads a briefing and states a go/no-go with reasons.\n5. **Teach back:** Student explains which product answers wind, ceiling, convection, and thermal height.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Call or simulate a Flight Service briefing request with the required elements.\n- Decode a METAR and TAF for the departure airport.\n- Read winds aloft for tow and cruise altitudes.\n- Check AIRMETs/SIGMETs and the soaring forecast.\n- Give a go/no-go decision for a dual training flight and defend it.\n- Teach the briefing sequence back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "completion_standards": "- Briefing sources named: Flight Service / 1-800-WX-BRIEF, aviationweather.gov, and soaring forecasts.\n- METAR, TAF, winds aloft, and hazard products interpreted for the planned flight.\n- Soaring-specific weather considered with the official products.\n- Clear go/no-go decision given with weather reasons.\n- Student can update the briefing when departure is delayed.",
+  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+}

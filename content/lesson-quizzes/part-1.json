@@ -654,6 +654,334 @@
         "answer": "Confirm you can stop by the hold-short point in this aircraft and these conditions; decline if you cannot",
         "why": "LAHSO requires stopping by the designated hold-short point. The HS sign and, where installed, the pulsing white lights mark that point when LAHSO is in effect. Accept the clearance only when a stop by that point is assured; otherwise decline and ask for a full-length landing."
       }
+    ],
+    "vii-certificates-documentation": [
+      {
+        "q": "When exercising a pilot certificate with a glider category rating in a glider, is a medical certificate required?",
+        "choices": [
+          "Yes, at least a third-class medical or BasicMed",
+          "No; \u00a761.23(b)(3) excepts that operation from holding a medical certificate",
+          "Only if carrying passengers"
+        ],
+        "answer": "No; \u00a761.23(b)(3) excepts that operation from holding a medical certificate",
+        "why": "Section 61.23(b)(3) states that a person is not required to hold a medical certificate when exercising the privileges of a pilot certificate with a glider category rating in a glider. BasicMed is not the path for that already-excepted privilege. Section 61.53(b) still prohibits acting as PIC with a known unsafe medical condition."
+      },
+      {
+        "q": "What must a required pilot flight crewmember have readily accessible when flying?",
+        "choices": [
+          "Only a government photo ID",
+          "A pilot certificate (or temporary authority) and a government-issued photo identification",
+          "The aircraft registration and a medical certificate"
+        ],
+        "answer": "A pilot certificate (or temporary authority) and a government-issued photo identification",
+        "why": "Section 61.3 requires the pilot certificate (or authorized temporary document) in physical possession or readily accessible in the aircraft, plus government-issued photo identification."
+      },
+      {
+        "q": "How may a glider pilot meet the flight portion of a flight review under \u00a761.56?",
+        "choices": [
+          "Only with 1 hour of flight training in an airplane",
+          "With a minimum of three instructional flights in a glider, each including a flight to traffic-pattern altitude, in lieu of the 1 hour of flight training",
+          "By logging three solo flights to pattern altitude without an instructor"
+        ],
+        "answer": "With a minimum of three instructional flights in a glider, each including a flight to traffic-pattern altitude, in lieu of the 1 hour of flight training",
+        "why": "Section 61.56(b) lets glider pilots substitute at least three instructional glider flights to traffic-pattern altitude for the usual 1 hour of flight training. The review still needs the ground training and a logbook endorsement, and the flights are instructional, not solo."
+      },
+      {
+        "q": "Before carrying a passenger in a glider, what recent experience is required?",
+        "choices": [
+          "Three takeoffs and three landings in a glider within the preceding 90 days as sole manipulator of the controls",
+          "One landing in any aircraft within 90 days",
+          "A flight review within the preceding 90 days"
+        ],
+        "answer": "Three takeoffs and three landings in a glider within the preceding 90 days as sole manipulator of the controls",
+        "why": "Section 61.57 requires three takeoffs and three landings within 90 days as sole manipulator in the same category (glider) before acting as PIC carrying passengers."
+      },
+      {
+        "q": "Which aircraft documents must be on board and how must the airworthiness certificate be treated?",
+        "choices": [
+          "Registration only, kept in the trailer",
+          "Current airworthiness certificate displayed so it is legible, plus effective registration, and compliance with the GFM/placards",
+          "Only the GFM, because gliders are excepted from \u00a791.203"
+        ],
+        "answer": "Current airworthiness certificate displayed so it is legible, plus effective registration, and compliance with the GFM/placards",
+        "why": "Section 91.203 requires a current airworthiness certificate and effective registration on board, with the airworthiness certificate displayed at the cabin or cockpit entrance. Section 91.9 requires compliance with the flight manual, markings, and placards."
+      },
+      {
+        "q": "What does ARROW help you remember for a glider, carefully applied?",
+        "choices": [
+          "Always Release Rope On Winch",
+          "Airworthiness, Registration, Radio station license if required, Operating limitations (GFM/placards), Weight and balance data",
+          "Altitude, Runway, Radio, Oxygen, Wind"
+        ],
+        "answer": "Airworthiness, Registration, Radio station license if required, Operating limitations (GFM/placards), Weight and balance data",
+        "why": "ARROW is a teaching aid for required aircraft documents. For most domestic VFR glider flights the radio station license is not required, but airworthiness, registration, GFM/placards, and weight and balance data are."
+      },
+      {
+        "q": "A flight-review endorsement is dated at the beginning of March. Through when may you act as PIC without another review?",
+        "choices": [
+          "Through the end of February two years later, under the 24-calendar-month rule",
+          "Only for 12 calendar months",
+          "Until the same calendar day two years later"
+        ],
+        "answer": "Through the end of February two years later, under the 24-calendar-month rule",
+        "why": "Section 61.56 uses 24 calendar months measured from the beginning of the month before the month of the flight. A review in March remains valid through the end of February two years later, provided the endorsement is in the logbook."
+      },
+      {
+        "q": "If you hold no medical certificate and fly a glider under \u00a761.23(b), what does \u00a761.53(b) still require?",
+        "choices": [
+          "Nothing; the medical exception removes all medical duties",
+          "That you not act as PIC if you know or have reason to know of a condition that would make you unable to operate safely",
+          "That you carry a physician\u2019s note in the glider"
+        ],
+        "answer": "That you not act as PIC if you know or have reason to know of a condition that would make you unable to operate safely",
+        "why": "Even without a medical certificate, \u00a761.53(b) prohibits acting as PIC when you know or have reason to know of a medical condition that would make safe operation impossible."
+      }
+    ],
+    "vii-obtaining-weather-information": [
+      {
+        "q": "Which phone number reaches Flight Service for a weather briefing?",
+        "choices": [
+          "1-800-WX-BRIEF (1-800-992-7433)",
+          "911",
+          "1-800-FLY-BRIEF"
+        ],
+        "answer": "1-800-WX-BRIEF (1-800-992-7433)",
+        "why": "Flight Service weather briefings are available at 1-800-WX-BRIEF (1-800-992-7433). Provide aircraft identification, type, departure point and time, altitude, route, and destination."
+      },
+      {
+        "q": "A METAR primarily provides what?",
+        "choices": [
+          "A 24-hour forecast for the airport",
+          "A current surface weather observation at a reporting airport",
+          "Winds and temperatures aloft only"
+        ],
+        "answer": "A current surface weather observation at a reporting airport",
+        "why": "METARs (and SPECIs) are surface observations: wind, visibility, weather, sky condition, temperature/dew point, and altimeter. Forecasts for the airport are in the TAF."
+      },
+      {
+        "q": "When is an outlook briefing the right first product?",
+        "choices": [
+          "For a flight departing in less than an hour",
+          "For a flight planned more than about six hours away, with a standard or abbreviated briefing closer to departure",
+          "Whenever soaring forecasts are unavailable"
+        ],
+        "answer": "For a flight planned more than about six hours away, with a standard or abbreviated briefing closer to departure",
+        "why": "Outlook briefings help early planning for flights more than about six hours away. Closer to departure, obtain a standard or abbreviated briefing so the information is current."
+      },
+      {
+        "q": "What should you do with a Convective SIGMET over your soaring area during a planned dual flight?",
+        "choices": [
+          "Launch if the METAR is still VFR",
+          "Treat it as a serious hazard and stay on the ground until the convective threat has passed",
+          "Ignore it if the club soaring forecast still shows thermals"
+        ],
+        "answer": "Treat it as a serious hazard and stay on the ground until the convective threat has passed",
+        "why": "Convective SIGMETs indicate thunderstorms and related severe weather. A local dual training flight should not launch into that threat even if the current METAR is VFR."
+      },
+      {
+        "q": "Winds and temperatures aloft are most useful for which planning tasks?",
+        "choices": [
+          "Only for choosing the runway",
+          "Tow, cruise between thermals, wave, and final-glide planning by altitude",
+          "Replacing the METAR surface wind"
+        ],
+        "answer": "Tow, cruise between thermals, wave, and final-glide planning by altitude",
+        "why": "Winds aloft give direction and speed by altitude. Glider pilots use them for tow drift, inter-thermal cruise, wave, and final-glide groundspeed, in addition to the surface wind from the METAR."
+      },
+      {
+        "q": "How should soaring forecasts be used with official aviation weather?",
+        "choices": [
+          "As a replacement for METARs and TAFs",
+          "Together with official products, to add thermal height, wind shear, and overdevelopment information",
+          "Only after landing to explain the flight"
+        ],
+        "answer": "Together with official products, to add thermal height, wind shear, and overdevelopment information",
+        "why": "Soaring forecasts and soundings add lift and overdevelopment detail that METARs and TAFs do not provide. They supplement, and do not replace, Flight Service and aviationweather.gov products."
+      },
+      {
+        "q": "Which website is the primary FAA aviation weather portal named in this lesson?",
+        "choices": [
+          "aviationweather.gov",
+          "weather.com",
+          "gliderweather.net"
+        ],
+        "answer": "aviationweather.gov",
+        "why": "aviationweather.gov is the FAA aviation weather site used for METARs, TAFs, winds aloft, and hazard products referenced in AIM weather guidance."
+      },
+      {
+        "q": "What belongs in a go/no-go weather decision for a training glider flight?",
+        "choices": [
+          "Only whether thermals will be strong",
+          "Ceiling and visibility, wind and gusts, convection, and whether conditions match the lesson plan and club limits",
+          "Only the TAF probability group"
+        ],
+        "answer": "Ceiling and visibility, wind and gusts, convection, and whether conditions match the lesson plan and club limits",
+        "why": "A sound glider go/no-go weighs VFR ceiling and visibility, surface wind and gusts for launch and landing, convective hazards, and whether the soaring conditions match the planned lesson and club minima."
+      }
+    ],
+    "vii-operations-of-glider-systems": [
+      {
+        "q": "On many trainers including the 2-33, what happens at the end of dive-brake travel?",
+        "choices": [
+          "The flaps deploy",
+          "The wheel brake is applied",
+          "The tow release opens"
+        ],
+        "answer": "The wheel brake is applied",
+        "why": "On the 2-33 and many similar trainers, the dive-brake handle applies the wheel brake at the extreme end of its travel. Use spoilers for path control and avoid unintended braking on short final."
+      },
+      {
+        "q": "What does the yellow arc on the ASI mean?",
+        "choices": [
+          "Normal operating range",
+          "Caution range, smooth air only",
+          "Never-exceed speed"
+        ],
+        "answer": "Caution range, smooth air only",
+        "why": "The yellow arc is the caution range for smooth air. The green arc is the normal range, and the red line is Vne. In turbulence, slow toward Va or below rather than cruising in the yellow arc."
+      },
+      {
+        "q": "Which instrument is the primary coordination reference in a glider?",
+        "choices": [
+          "The turn coordinator alone",
+          "The yaw string (and slip-skid if installed)",
+          "The heading indicator"
+        ],
+        "answer": "The yaw string (and slip-skid if installed)",
+        "why": "Glider pilots primarily use the yaw string to see slip or skid and to coordinate aileron and rudder. It is simple and remains useful when electronic instruments fail."
+      },
+      {
+        "q": "What is the correct relationship between pitch and spoilers on approach?",
+        "choices": [
+          "Spoilers control airspeed; pitch controls path",
+          "Pitch controls airspeed; spoilers control descent path",
+          "Either control may be used interchangeably for airspeed"
+        ],
+        "answer": "Pitch controls airspeed; spoilers control descent path",
+        "why": "Pitch sets angle of attack and airspeed. Spoilers add drag and reduce lift to steepen the path without using pitch as a speed brake."
+      },
+      {
+        "q": "Does the Schweizer 2-33 carry water ballast?",
+        "choices": [
+          "Yes, in the wings for cross-country flights",
+          "No; it uses seat or removable nose ballast only when required for weight and CG",
+          "Yes, but only for dual flights"
+        ],
+        "answer": "No; it uses seat or removable nose ballast only when required for weight and CG",
+        "why": "The 2-33 has no water ballast. Ballast, when used, is seat ballast or a removable nose weight to meet the Flight Limits placard and CG limits."
+      },
+      {
+        "q": "Before an aerotow, which release is normally used on a 2-33?",
+        "choices": [
+          "The CG hook only",
+          "The nose/aerotow hook",
+          "Either hook interchangeably without briefing"
+        ],
+        "answer": "The nose/aerotow hook",
+        "why": "Aerotow uses the nose hook. A CG-only habit can kite the glider on aerotow. Confirm the hook and a release check under tension during the before-takeoff check."
+      },
+      {
+        "q": "What should you do with the altimeter before launch?",
+        "choices": [
+          "Leave it as set from the last flight",
+          "Set it to field elevation or the local altimeter setting",
+          "Set it to zero regardless of field elevation"
+        ],
+        "answer": "Set it to field elevation or the local altimeter setting",
+        "why": "Setting the altimeter to field elevation or the current setting gives meaningful pattern and decision altitudes. An unset altimeter leads to false height awareness."
+      },
+      {
+        "q": "A total-energy compensated variometer is meant to reduce which false cue?",
+        "choices": [
+          "Compass turning errors",
+          "Stick-thermal indications when the pilot pitches without a change in air mass lift",
+          "ASI lag on tow"
+        ],
+        "answer": "Stick-thermal indications when the pilot pitches without a change in air mass lift",
+        "why": "Total-energy compensation reduces climb/sink readings caused only by exchanging speed and height with the stick, so the vario better reflects real lift and sink in the air mass."
+      }
+    ],
+    "vii-performance-limitations": [
+      {
+        "q": "Minimum sink speed is best used for which task?",
+        "choices": [
+          "Flying final glides between airports",
+          "Staying up as long as possible in weak lift",
+          "High-speed dashes in strong streets"
+        ],
+        "answer": "Staying up as long as possible in weak lift",
+        "why": "Minimum sink is the speed for the least descent rate. It helps remain in weak lift. Best glide / max L/D is for distance; speed-to-fly is for cruise between thermals given expected lift and wind."
+      },
+      {
+        "q": "Best glide (maximum L/D) speed is primarily for what?",
+        "choices": [
+          "Maximum distance through the air for altitude lost, in the stated configuration and weight",
+          "Minimum circle radius in a thermal",
+          "Never-exceed speed minus 10 percent"
+        ],
+        "answer": "Maximum distance through the air for altitude lost, in the stated configuration and weight",
+        "why": "Maximum L/D gives the farthest distance through the air for a given altitude loss at that weight and configuration. Wind and MacCready values change the speed-to-fly used over the ground."
+      },
+      {
+        "q": "What does Va limit?",
+        "choices": [
+          "Only flap operation",
+          "Full or abrupt control deflections; above Va, limit control inputs",
+          "Tow rope strength"
+        ],
+        "answer": "Full or abrupt control deflections; above Va, limit control inputs",
+        "why": "Maneuvering speed Va is the maximum speed for full or abrupt control deflection. Above Va, large abrupt inputs can overstress the glider. On the 2-33, Va is typically 65 mph\u2014verify in the GFM."
+      },
+      {
+        "q": "How does a headwind affect a final glide compared with still air?",
+        "choices": [
+          "Ground distance increases for the same altitude",
+          "Ground distance decreases; a higher speed-to-fly is usually appropriate",
+          "The polar L/D number increases"
+        ],
+        "answer": "Ground distance decreases; a higher speed-to-fly is usually appropriate",
+        "why": "A headwind reduces distance over the ground for a given altitude. Pilots increase speed-to-fly into a headwind (within safe limits) rather than flying still-air best glide."
+      },
+      {
+        "q": "What is the 2-33 never-exceed speed at the usual 1,040 lb column?",
+        "choices": [
+          "65 mph",
+          "98 mph",
+          "69 mph"
+        ],
+        "answer": "98 mph",
+        "why": "The 2-33 GFM placards Vne / max glide or dive at 98 mph for the 1,040 lb column (and max aerotow 98 mph). Verify the placard for this ship."
+      },
+      {
+        "q": "Why does density altitude matter on a glider training day?",
+        "choices": [
+          "It changes only the altimeter setting scale",
+          "High density altitude weakens towplane climb and changes true airspeed for a given IAS",
+          "It has no effect because the glider has no engine"
+        ],
+        "answer": "High density altitude weakens towplane climb and changes true airspeed for a given IAS",
+        "why": "Hot, high, or low-pressure days raise density altitude. The towplane climbs less well, and true airspeed is higher for the same indicated airspeed, which affects planning even though the glider is unpowered after release."
+      },
+      {
+        "q": "Before solo in a 2-33, which weight-and-balance rule applies?",
+        "choices": [
+          "Solo from either seat if CG is in limits",
+          "Solo from the front seat only, within the Flight Limits placard weights and CG stations 78.20 to 86.10",
+          "No CG check is required under 1,040 lb"
+        ],
+        "answer": "Solo from the front seat only, within the Flight Limits placard weights and CG stations 78.20 to 86.10",
+        "why": "The 2-33 is placarded solo front seat only. Weight and CG must stay within the Flight Limits placard and the published CG range (stations 78.20 to 86.10). Add ballast if below the minimum."
+      },
+      {
+        "q": "Speed-to-fly between thermals depends on what?",
+        "choices": [
+          "Only the published best L/D speed, always",
+          "Expected lift (MacCready), wind, and a safe margin from the polar",
+          "Only the surface METAR wind"
+        ],
+        "answer": "Expected lift (MacCready), wind, and a safe margin from the polar",
+        "why": "Speed-to-fly rises with stronger expected lift or headwind and falls with weaker lift or tailwind, always constrained by safe operating speeds from the polar and the GFM."
+      }
     ]
   }
 }
