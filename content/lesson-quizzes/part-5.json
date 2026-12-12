@@ -1,0 +1,497 @@
+{
+  "note": "Lesson quiz questions, part 5: Area XIII instructor-only FOI lessons (teaching methods, critique and evaluation, instructor characteristics, planning instructional activity, distractions during flight training, and logbook entries with certificate endorsements).",
+  "lessons": {
+    "xiii-teaching-methods": [
+      {
+        "q": "A CFI trainee must teach a new student how to perform a positive control check. Which teaching method should lead the lesson?",
+        "choices": [
+          "Lecture alone, so the student hears every step before touching the glider",
+          "Demonstration–performance (tell, show, do, review), so the student practices the skill with coaching",
+          "E-learning only, so the student can repeat a video until ready"
+        ],
+        "answer": "Demonstration–performance (tell, show, do, review), so the student practices the skill with coaching",
+        "why": "A positive control check is a psychomotor procedure. Demonstration–performance lets the instructor explain and show the task, then the student performs it and receives a review, which builds the skill rather than only listening or watching."
+      },
+      {
+        "q": "When is the lecture method most appropriate in aviation instruction?",
+        "choices": [
+          "When the objective is organized presentation of facts that will be followed by questions or practice",
+          "When the objective is a new flight maneuver that the student has never flown",
+          "When the student already knows the material and only needs a signature"
+        ],
+        "answer": "When the objective is organized presentation of facts that will be followed by questions or practice",
+        "why": "Lecture efficiently delivers organized knowledge. It works best when the instructor follows it with activity that moves the student beyond rote listening into understanding or application."
+      },
+      {
+        "q": "What makes a guided discussion different from a simple lecture with occasional questions?",
+        "choices": [
+          "The instructor avoids preparing questions so the discussion stays spontaneous",
+          "The instructor leads with planned questions so students discover or articulate ideas themselves",
+          "Students talk among themselves with no instructor involvement"
+        ],
+        "answer": "The instructor leads with planned questions so students discover or articulate ideas themselves",
+        "why": "Guided discussion uses prepared questions to pull understanding from the learner. The instructor still leads, but the student must think and explain rather than only receive information."
+      },
+      {
+        "q": "How should e-learning fit into a flight instructor’s plan?",
+        "choices": [
+          "As a full substitute for dual instruction whenever the student prefers screens",
+          "Only after the practical test, as optional enrichment",
+          "As support for knowledge, scenarios, or self-paced review when integrated into supervised instruction"
+        ],
+        "answer": "As support for knowledge, scenarios, or self-paced review when integrated into supervised instruction",
+        "why": "Computer-assisted and e-learning tools strengthen knowledge and review when they serve the lesson objective. They do not replace supervised skill practice or the instructor’s responsibility for standards."
+      },
+      {
+        "q": "What should drive the choice of teaching method for a lesson segment?",
+        "choices": [
+          "The instructor’s favorite method from last season",
+          "The instructional objective and the learning domain involved",
+          "Whatever method fills the schedule with the least preparation"
+        ],
+        "answer": "The instructional objective and the learning domain involved",
+        "why": "Method selection starts with the outcome. Knowledge, attitude, and skill objectives call for different methods, so matching method to objective produces learning that transfers to the flight line."
+      },
+      {
+        "q": "In the tell / show / do / review pattern, what is the purpose of the review step?",
+        "choices": [
+          "To fill remaining time after the student has already left the aircraft",
+          "To reinforce correct technique and correct errors while the performance is fresh",
+          "To replace the demonstration so the next student can skip the show step"
+        ],
+        "answer": "To reinforce correct technique and correct errors while the performance is fresh",
+        "why": "Review closes the demonstration–performance cycle. Immediate, specific feedback strengthens correct habits and prevents practice from locking in errors."
+      },
+      {
+        "q": "When is an instructional aid worth using?",
+        "choices": [
+          "When it clarifies a specific teaching point the student might otherwise miss",
+          "Whenever the classroom looks empty without posters",
+          "Only if the aid can replace the instructor’s explanation entirely"
+        ],
+        "answer": "When it clarifies a specific teaching point the student might otherwise miss",
+        "why": "Aids exist to make a teaching point clearer—models, checklists, charts, or short clips. Decoration that do not serve the objective distract rather than teach."
+      },
+      {
+        "q": "A trainee teaches an entire ground block by reading the handbook aloud. What should change?",
+        "choices": [
+          "Nothing, because reading the source guarantees accuracy",
+          "The trainee should assign the reading as homework and use class time for questions, discussion, or practice",
+          "The trainee should speak faster so the lecture finishes on time"
+        ],
+        "answer": "The trainee should assign the reading as homework and use class time for questions, discussion, or practice",
+        "why": "Reading the book aloud keeps the learner passive. Active methods—questions, guided discussion, or practice—use limited lesson time to build understanding and application."
+      }
+    ],
+    "xiii-critique-evaluation": [
+      {
+        "q": "What is the primary purpose of a critique after a practice activity?",
+        "choices": [
+          "To rank the student against other students in the club",
+          "To improve the next performance with specific, constructive analysis",
+          "To replace evaluation so standards no longer matter"
+        ],
+        "answer": "To improve the next performance with specific, constructive analysis",
+        "why": "Critique analyzes what just happened so the student can improve. It is forward-looking and tied to the performance, not a personality judgment or a substitute for measuring standards."
+      },
+      {
+        "q": "Which set best matches the characteristics of an effective critique in the Aviation Instructor’s Handbook?",
+        "choices": [
+          "Objective, flexible, acceptable, comprehensive, constructive, organized, thoughtful, and specific",
+          "Subjective, rigid, surprising, brief, punitive, random, emotional, and general",
+          "Public, humorous, comparative, delayed, anonymous, optional, vague, and competitive"
+        ],
+        "answer": "Objective, flexible, acceptable, comprehensive, constructive, organized, thoughtful, and specific",
+        "why": "Effective critique stays factual and usable. Those eight characteristics keep feedback fair, complete enough to matter, and clear enough for the student to act on."
+      },
+      {
+        "q": "How does evaluation differ from critique?",
+        "choices": [
+          "Evaluation measures progress against objectives; critique analyzes a performance to guide improvement",
+          "Evaluation is only written; critique is only spoken",
+          "Evaluation is optional; critique is required by every FAR"
+        ],
+        "answer": "Evaluation measures progress against objectives; critique analyzes a performance to guide improvement",
+        "why": "Both tools serve instruction, but they answer different questions. Evaluation asks whether standards were met; critique explains how to improve the next attempt."
+      },
+      {
+        "q": "What kind of oral question best checks understanding rather than rote memory?",
+        "choices": [
+          "A yes/no item that restates a handbook sentence",
+          "A question that asks the student to explain why a procedure is used or what to do if conditions change",
+          "A question that asks only for a memorized speed number"
+        ],
+        "answer": "A question that asks the student to explain why a procedure is used or what to do if conditions change",
+        "why": "Understanding and application show up when the student must explain relationships or decide in a new situation. Pure recall items alone do not prove the student can use the knowledge."
+      },
+      {
+        "q": "Which qualities should a good written test aim for?",
+        "choices": [
+          "Reliability, validity, comprehensiveness, discrimination, objectivity, and usability",
+          "Surprise topics, trick wording, and unlimited length",
+          "Only questions the instructor can grade without a key"
+        ],
+        "answer": "Reliability, validity, comprehensiveness, discrimination, objectivity, and usability",
+        "why": "Those characteristics keep a written test fair and useful. The items should measure the intended knowledge, separate who knows it from who does not, and be practical to administer and score."
+      },
+      {
+        "q": "A trainee’s critique says only, “That was fine.” What is missing?",
+        "choices": [
+          "Nothing, because praise always motivates",
+          "Specific reference to what met the standard and what to change next",
+          "A comparison to the best student in the school"
+        ],
+        "answer": "Specific reference to what met the standard and what to change next",
+        "why": "Vague praise does not guide the next flight. Specific, standard-based comments tell the student what to keep and what to fix."
+      },
+      {
+        "q": "When is authentic assessment especially useful?",
+        "choices": [
+          "When the instructor wants a quick true/false quiz between tows",
+          "When judgment must be measured in a realistic context that mirrors how the skill will be used",
+          "When paperwork must be avoided entirely"
+        ],
+        "answer": "When judgment must be measured in a realistic context that mirrors how the skill will be used",
+        "why": "Authentic assessment places the student in a realistic scenario or task. It reveals decision-making and applied skill that a narrow knowledge sample may miss."
+      },
+      {
+        "q": "How should an instructor open a critique of a mixed performance?",
+        "choices": [
+          "List every error first so the student feels the stakes",
+          "Recognize what was done well, then address priority corrections tied to standards",
+          "Compare the student unfavorably to a commercial pilot on the field"
+        ],
+        "answer": "Recognize what was done well, then address priority corrections tied to standards",
+        "why": "Credit for correct performance keeps the critique acceptable and accurate. Priority corrections then focus attention on safety-critical and standard-related fixes."
+      }
+    ],
+    "xiii-instructor-characteristics-responsibilities": [
+      {
+        "q": "Which statement best reflects aviation instructor professionalism?",
+        "choices": [
+          "Sincerity, acceptance of the student, personal conduct, and high safety standards",
+          "Strictness without explanation and indifference to the student’s dignity",
+          "Friendship that excuses unmet standards to keep lessons booked"
+        ],
+        "answer": "Sincerity, acceptance of the student, personal conduct, and high safety standards",
+        "why": "Professional instructors combine respect for the student with uncompromising safety and standards. Manner and integrity are part of the teaching environment."
+      },
+      {
+        "q": "A student wants a solo endorsement after an unsafe pattern. What responsibility comes first?",
+        "choices": [
+          "Sign today to protect the student’s confidence and the day’s schedule",
+          "Withhold the endorsement until standards are met, and explain the safety reasons clearly",
+          "Have another student countersign so responsibility is shared"
+        ],
+        "answer": "Withhold the endorsement until standards are met, and explain the safety reasons clearly",
+        "why": "Responsibilities to the student and to aviation both require honest standards. An undeserved solo endorsement transfers risk to the student and everyone sharing the airfield."
+      },
+      {
+        "q": "Which actions help minimize student frustration without lowering standards?",
+        "choices": [
+          "Keep students informed, treat them as individuals, give credit when due, criticize constructively, and stay consistent",
+          "Change rules each lesson so students stay alert",
+          "Withhold all feedback until the practical test"
+        ],
+        "answer": "Keep students informed, treat them as individuals, give credit when due, criticize constructively, and stay consistent",
+        "why": "Frustration often comes from confusion, unfairness, or silence. Clear information, individual attention, fair credit, constructive critique, and consistency keep motivation high while standards remain intact."
+      },
+      {
+        "q": "Why must an instructor address unsafe attitudes such as anti-authority or impulsivity?",
+        "choices": [
+          "Because they are only etiquette issues with no safety effect",
+          "Because those attitudes predict risk-taking that instruction must correct for aviation safety",
+          "Because the practical test oral ignores attitude entirely"
+        ],
+        "answer": "Because those attitudes predict risk-taking that instruction must correct for aviation safety",
+        "why": "Instructor responsibility extends to aviation safety culture. Dangerous attitudes shape decisions; leaving them unchallenged produces pilots who know maneuvers but choose poorly."
+      },
+      {
+        "q": "What does an ethical instructor do when personal error affects a lesson?",
+        "choices": [
+          "Admit the error, correct the information or plan, and protect the student’s learning",
+          "Blame the student to preserve authority",
+          "Ignore it because instructors are not graded"
+        ],
+        "answer": "Admit the error, correct the information or plan, and protect the student’s learning",
+        "why": "Admitting errors models integrity and prevents the student from learning a falsehood. Ethics and teaching effectiveness both require the correction."
+      },
+      {
+        "q": "Which duty is part of providing adequate instruction?",
+        "choices": [
+          "Ensuring the student is prepared for unsupervised flight or the practical test before signing off",
+          "Teaching only what fits in the shortest possible slot regardless of readiness",
+          "Leaving standards to the examiner so instruction can stay casual"
+        ],
+        "answer": "Ensuring the student is prepared for unsupervised flight or the practical test before signing off",
+        "why": "Adequate instruction includes end-of-course readiness. The instructor’s signature affirms that preparation, so teaching must actually produce it."
+      },
+      {
+        "q": "How should an instructor respond to a normal stress reaction in training?",
+        "choices": [
+          "Stop all training permanently at the first sign of nerves",
+          "Recognize mild anxiety as common, support the student, and adjust pace while keeping safety first",
+          "Increase pressure immediately so the student toughens up"
+        ],
+        "answer": "Recognize mild anxiety as common, support the student, and adjust pace while keeping safety first",
+        "why": "Normal nerves often coexist with learning. The instructor manages workload and support so the student can perform safely, and watches for abnormal reactions that require a stronger intervention."
+      },
+      {
+        "q": "Why is instructor personal currency part of professional responsibility?",
+        "choices": [
+          "Because outdated knowledge and rusty skills get passed to students as if they were standards",
+          "Because currency matters only for airline jobs",
+          "Because students prefer instructors who never study"
+        ],
+        "answer": "Because outdated knowledge and rusty skills get passed to students as if they were standards",
+        "why": "Students inherit the instructor’s habits and facts. Maintaining personal knowledge and proficiency keeps instruction accurate and models the professionalism expected of pilots."
+      }
+    ],
+    "xiii-planning-instructional-activity": [
+      {
+        "q": "What is a course of training in the Aviation Instructor’s Handbook sense?",
+        "choices": [
+          "A single unplanned dual flight that happens to go well",
+          "An organized program of lessons leading to a certificate, rating, or defined competency",
+          "A collection of random maneuvers flown whenever weather allows"
+        ],
+        "answer": "An organized program of lessons leading to a certificate, rating, or defined competency",
+        "why": "A course of training sequences instruction toward a defined outcome. Organization keeps prerequisites, standards, and evaluation aligned across many lessons."
+      },
+      {
+        "q": "Why organize content into blocks of learning?",
+        "choices": [
+          "To build from simple to complex and from known to unknown in manageable units",
+          "To hide weak areas until the checkride",
+          "To avoid writing objectives"
+        ],
+        "answer": "To build from simple to complex and from known to unknown in manageable units",
+        "why": "Blocks of learning chunk the course so each period has a coherent focus. Sequencing from known to unknown and simple to complex supports retention and transfer."
+      },
+      {
+        "q": "Which elements belong in a complete lesson plan?",
+        "choices": [
+          "Objectives, content, schedule, equipment and safety, teaching actions, completion standards, and evaluation",
+          "Only a title and an estimated flight time",
+          "Only references, with methods chosen during the brief"
+        ],
+        "answer": "Objectives, content, schedule, equipment and safety, teaching actions, completion standards, and evaluation",
+        "why": "A lesson plan is the working outline for a period of instruction. Those elements tell the instructor what to teach, how, with what gear, and how success will be judged."
+      },
+      {
+        "q": "A ground-only FOI lesson plan should show which flight time?",
+        "choices": [
+          "Flight Lesson equal to the discussion time so the total looks balanced",
+          "Flight Lesson 0 minutes, because no flight block applies",
+          "Flight Lesson left blank so the builder can decide later"
+        ],
+        "answer": "Flight Lesson 0 minutes, because no flight block applies",
+        "why": "Ground lessons still use the common schedule format. Recording Flight Lesson as 0 minutes keeps totals honest and marks that no dual flight block is part of the period."
+      },
+      {
+        "q": "What should happen if schedule line times do not equal the stated total?",
+        "choices": [
+          "Leave it; students never notice timing",
+          "Adjust content or times until the total equals the sum of the timed lines",
+          "Add a fictional flight block to force the numbers"
+        ],
+        "answer": "Adjust content or times until the total equals the sum of the timed lines",
+        "why": "A schedule that does not add up cannot guide real instruction. Fixing the arithmetic forces a realistic plan for discussion, practice, and critique."
+      },
+      {
+        "q": "How should evaluation relate to the lesson objective?",
+        "choices": [
+          "It should measure the same outcome the objective promised, using oral, written, or performance tools as appropriate",
+          "It should always be a surprise topic unrelated to the lesson",
+          "It can be skipped if the instructor liked the student’s attitude"
+        ],
+        "answer": "It should measure the same outcome the objective promised, using oral, written, or performance tools as appropriate",
+        "why": "Evaluation closes the plan. If the objective promised a skill or knowledge result, the check must look for that result rather than for unrelated impressions."
+      },
+      {
+        "q": "When is scenario-based training a good addition to a lesson plan?",
+        "choices": [
+          "When decision-making is part of the objective, not only isolated maneuver repetition",
+          "Whenever the instructor wants to avoid teaching basic skills",
+          "Only for airline transport applicants"
+        ],
+        "answer": "When decision-making is part of the objective, not only isolated maneuver repetition",
+        "why": "Scenarios exercise judgment in context. They belong in the plan when the outcome includes decisions, while basic skills still need deliberate practice."
+      },
+      {
+        "q": "Why prepare materials and the training environment before the student arrives?",
+        "choices": [
+          "Because rushed setup during the brief wastes learning time and invites missed safety steps",
+          "Because FAA inspectors grade classroom décor",
+          "Because students should never see instructional aids"
+        ],
+        "answer": "Because rushed setup during the brief wastes learning time and invites missed safety steps",
+        "why": "Preparation is part of instructional planning. Ready materials and a safe setup let the period start on the objective instead of hunting gear or improvising safety."
+      }
+    ],
+    "xiii-use-of-distracted-during-flight-training": [
+      {
+        "q": "What is the sterile-cockpit concept during dual glider instruction?",
+        "choices": [
+          "No conversation of any kind from takeoff briefing until shutdown, ever",
+          "Nonessential talk and tasks wait during critical phases such as launch, tow, pattern, and landing",
+          "Only the student may speak; the instructor stays silent"
+        ],
+        "answer": "Nonessential talk and tasks wait during critical phases such as launch, tow, pattern, and landing",
+        "why": "Sterile-cockpit discipline protects attention when workload and risk are high. Essential safety communication continues; nonessential teaching and chatter wait."
+      },
+      {
+        "q": "When may an instructor introduce a training distraction?",
+        "choices": [
+          "During the landing flare, to build toughness",
+          "At safe altitude and workload, after the basic task is established, with a clear learning purpose and a debrief",
+          "Anytime the instructor is bored on tow"
+        ],
+        "answer": "At safe altitude and workload, after the basic task is established, with a clear learning purpose and a debrief",
+        "why": "Managed distractions teach prioritization only when the flight is already under control. Critical phases and unready students are the wrong place for extra tasks."
+      },
+      {
+        "q": "What control-transfer practice should dual crews use?",
+        "choices": [
+          "Silent assumption that whoever moves first owns the glider",
+          "Clear spoken transfer such as “I have the aircraft” / “You have the aircraft,” with confirmation",
+          "Hand signals only, even when both pilots can hear each other"
+        ],
+        "answer": "Clear spoken transfer such as “I have the aircraft” / “You have the aircraft,” with confirmation",
+        "why": "Ambiguity about who is flying is itself a hazard. Explicit transfer and confirmation keep authority clear before and after an intervention."
+      },
+      {
+        "q": "When should the instructor take the controls during dual instruction?",
+        "choices": [
+          "Only after the student asks three times",
+          "At the first unsafe trend or whenever doubt exists about who is flying or whether the path is safe",
+          "Never, because taking controls damages confidence permanently"
+        ],
+        "answer": "At the first unsafe trend or whenever doubt exists about who is flying or whether the path is safe",
+        "why": "Safety outranks continuing a struggling practice. Prompt take-over stops an unsafe path; teaching points wait until the aircraft is secure."
+      },
+      {
+        "q": "A student reaches for a dropped water bottle on downwind. What should the instructor do first?",
+        "choices": [
+          "Ignore it and keep briefing the next lesson’s theory",
+          "Protect the flight path—stop the reach if needed, take controls if safety requires, and debrief priorities later",
+          "Laugh and add more objects for the student to retrieve"
+        ],
+        "answer": "Protect the flight path—stop the reach if needed, take controls if safety requires, and debrief priorities later",
+        "why": "Aviate comes first. A loose object is a distraction to manage, not a game, and any threat to the pattern warrants immediate intervention."
+      },
+      {
+        "q": "Why debrief every intentional distraction exercise?",
+        "choices": [
+          "To turn the event into entertainment for the clubhouse",
+          "To connect the scan break to priority rules the student will use next time",
+          "Debrief is unnecessary if the student survived"
+        ],
+        "answer": "To connect the scan break to priority rules the student will use next time",
+        "why": "The learning is in the recovery and the rule. Without debrief, a distraction is only interruption, not instruction."
+      },
+      {
+        "q": "Which guidance sources frame distraction and sterile-cockpit teaching for this lesson?",
+        "choices": [
+          "AFH/GFH dual-instruction and ADM material, plus AIM sterile-cockpit guidance, applied to glider operations",
+          "Social media tip threads only",
+          "Manufacturer paint schemes and trailer manuals"
+        ],
+        "answer": "AFH/GFH dual-instruction and ADM material, plus AIM sterile-cockpit guidance, applied to glider operations",
+        "why": "Distraction management and sterile-cockpit discipline are operational teaching topics. AFH, GFH, and AIM provide the authority frame that instructors adapt to glider dual work."
+      },
+      {
+        "q": "What distinguishes a harmful interruption from a productive training distraction?",
+        "choices": [
+          "Harmful interruptions steal attention from aviate/navigate/communicate priorities; productive ones are briefed, brief, purposeful, and debriefed",
+          "Any surprise in the cockpit is productive by definition",
+          "Only radio calls are harmful; everything else helps"
+        ],
+        "answer": "Harmful interruptions steal attention from aviate/navigate/communicate priorities; productive ones are briefed, brief, purposeful, and debriefed",
+        "why": "Intent and management matter. Training distractions are designed learning tools; random interruptions that break critical attention are hazards to remove."
+      }
+    ],
+    "xiii-logbook-entries-certificate-endorsements": [
+      {
+        "q": "What does 14 CFR 61.189 require of flight instructors regarding records of endorsements?",
+        "choices": [
+          "Keep required instructor records of endorsements/training and retain them for at least 3 years",
+          "Destroy endorsement notes the same day to protect privacy",
+          "Store records only until the student leaves the airport"
+        ],
+        "answer": "Keep required instructor records of endorsements/training and retain them for at least 3 years",
+        "why": "Section 61.189 places recordkeeping duties on the flight instructor, including retention for at least three years. The signature trail supports accountability for what was endorsed."
+      },
+      {
+        "q": "Where should an instructor look first for standard endorsement sample wording?",
+        "choices": [
+          "An old personal notebook from a different AC revision",
+          "AC 61-65 (current version, such as 61-65H) endorsement samples",
+          "Whatever the student drafts in pencil"
+        ],
+        "answer": "AC 61-65 (current version, such as 61-65H) endorsement samples",
+        "why": "AC 61-65 publishes the FAA sample endorsement language instructors use as the practical template. Current wording prevents drifted or incomplete entries."
+      },
+      {
+        "q": "Which rule primarily governs what training time and data belong in a pilot logbook?",
+        "choices": [
+          "14 CFR 61.51",
+          "14 CFR 91.103 only",
+          "14 CFR 43.13"
+        ],
+        "answer": "14 CFR 61.51",
+        "why": "Section 61.51 sets pilot logbook requirements that support experience, currency, and test eligibility. Accurate logging is the foundation under endorsements."
+      },
+      {
+        "q": "Before signing a student pilot solo endorsement, which regulations must the instructor satisfy for the operation?",
+        "choices": [
+          "Only the club’s informal tradition",
+          "The applicable solo requirements such as 14 CFR 61.87, and 61.93 when solo cross-country is involved",
+          "Only 61.57 recent flight experience for the instructor"
+        ],
+        "answer": "The applicable solo requirements such as 14 CFR 61.87, and 61.93 when solo cross-country is involved",
+        "why": "Solo endorsements are regulation-driven. Section 61.87 covers solo requirements; 61.93 adds solo cross-country requirements, including limitations that must appear in the endorsement."
+      },
+      {
+        "q": "A private pilot applicant seeks a practical-test endorsement. What must the instructor verify among part 61 prerequisites?",
+        "choices": [
+          "That eligibility, knowledge, proficiency, experience, and practical-test prerequisites such as 61.103, 61.105, 61.107, 61.109, and 61.39 are met as applicable",
+          "Only that the applicant owns a headset",
+          "Only that the weather is flyable on test day"
+        ],
+        "answer": "That eligibility, knowledge, proficiency, experience, and practical-test prerequisites such as 61.103, 61.105, 61.107, 61.109, and 61.39 are met as applicable",
+        "why": "The endorsement affirms regulatory readiness. Checking the eligibility, knowledge, proficiency, experience, and practical-test prerequisite sections prevents signing an incomplete applicant onto the test."
+      },
+      {
+        "q": "How do 14 CFR 61.56 and 61.57 differ in purpose?",
+        "choices": [
+          "61.56 addresses flight review; 61.57 addresses recent flight experience for acting as PIC",
+          "They are identical rules published twice",
+          "61.56 is only for gliders; 61.57 is only for airplanes"
+        ],
+        "answer": "61.56 addresses flight review; 61.57 addresses recent flight experience for acting as PIC",
+        "why": "Instructors often endorse or advise on both topics. Keeping flight review separate from recent experience prevents the wrong endorsement or the wrong advice."
+      },
+      {
+        "q": "What should an instructor do if asked to backdate training that was not given?",
+        "choices": [
+          "Refuse, enter only training actually provided, and keep honest records",
+          "Backdate to help the student meet a deadline",
+          "Initial a blank line and let the student fill dates later"
+        ],
+        "answer": "Refuse, enter only training actually provided, and keep honest records",
+        "why": "Falsified entries corrupt both the pilot logbook and the instructor’s 61.189 record. Honest logging is a safety and regulatory duty."
+      },
+      {
+        "q": "Why include the full eCFR or FAA URL when teaching endorsement references in this course?",
+        "choices": [
+          "So the study app can linkify the citation and the trainee can open the current rule or AC text",
+          "Because handwritten FAR/AIM books are prohibited",
+          "Because URLs replace the need to understand the rule"
+        ],
+        "answer": "So the study app can linkify the citation and the trainee can open the current rule or AC text",
+        "why": "Clickable https references let the trainee verify the live regulatory or advisory text. Understanding still matters; the link simply removes friction to the source."
+      }
+    ]
+  }
+}
