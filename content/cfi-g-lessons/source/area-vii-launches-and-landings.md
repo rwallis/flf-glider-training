@@ -3200,7 +3200,7 @@ Record what was covered, what the learner did well, and what to repeat next time
 
 > **Affirmation:** I decide the low-altitude plan on the ground—so when the rope breaks, I only execute.
 
-**Learner objective:** Explain and, where simulated, fly correct responses to towplane power loss, towline break, power failure at altitude, glider release failure, and dual release failure (oral).
+**Learner objective:** Explain and, where simulated, fly correct responses to towplane power loss, towline break, power failure at altitude, glider release failure, and dual release failure (oral)—including rehearsing a below-200-foot rope break in the simulator.
 
 ### 1. Affirmation
 
@@ -3208,7 +3208,7 @@ I decide the low-altitude plan on the ground—so when the rope breaks, I only e
 
 ### 2. Objective
 
-Explain and, where simulated, fly correct responses to towplane power loss, towline break, power failure at altitude, glider release failure, and dual release failure (oral).
+Explain and, where simulated, fly correct responses to towplane power loss, towline break, power failure at altitude, glider release failure, and dual release failure (oral)—including rehearsing a below-200-foot rope break in the simulator.
 
 The learner will describe correct response for:
 
@@ -3220,48 +3220,60 @@ The learner will describe correct response for:
 
 **Height framework (teach as judgment, not a single magic number):** runway remaining → land ahead; too low to turn → land ahead under control; when height/field allow → abbreviated pattern / briefed return. GFH discusses planning altitudes (often cited ~200 ft as a teaching planning number)—**use field SOP and proficiency.**
 
+**FLF practice:** A rope break / tow failure **below about 200 feet** is practiced in a **simulator**, not in the glider, so the lowered-nose-and-land-ahead response can be repeated safely until it is automatic.
+
 ### 3. Schedule
 
 - Discussion 12 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Aerotow — Abnormal Occurrences.
 - Explain: Shared mental model with towplane 3 minutes
 - Demonstrate: Whiteboard heights vs options 3 minutes
+- Simulator: below-~200 ft rope-break drill 5 minutes — FLF: rehearse release/tow failure below about 200 feet in the simulator (not the glider). Repeat nose-to-approach-speed and land-ahead until the response is automatic.
 - Practice: Rapid-fire scenarios 3 minutes
-- Flight Lesson 30 minutes — Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed.
+- Flight Lesson 30 minutes — Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed. No deliberate below-~200 ft rope-break practice in the glider.
 - Postflight discussion 7 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
-**Total:** 58 minutes (flight lesson 30 minutes).
+**Total:** 63 minutes (flight lesson 30 minutes).
 
 ### 4. Equipment, Setup and Safety
 
 **Equipment:**
 - Training glider with its flight manual (GFM), checklist, and airspeed/limit placards
 - Towplane, towline with the correct weak link, and a briefed wing runner / tow pilot
-- Teaching aid: Field diagram with height bands; emergency signal card.
+- Teaching aid: Field diagram with height bands; emergency signal card; simulator for below-~200 ft rope-break drills.
 
 **Setup and safety:**
 - Brief with towplane pilot before flight; simulate only as the instructor directs.
+- **Do not practice a deliberate rope break / tow failure below about 200 feet in the glider**—use the simulator for that drill.
 - Intervene immediately on any low-altitude turn that is unsafe; take controls.
 - 2-33: after break, establish approach attitude/speed (normal approach 55 mph + wind factor per GFM).
 
 ### 5. Instructor Actions
 
 1. **Explain:** Shared mental model with towplane (towplane moves left on abort; glider lands ahead/right as briefed).
-2. **Demonstrate:** Whiteboard heights vs options; rope-still-on-hook after break.
-3. **Practice:** Rapid-fire scenarios; learner must answer in ≤10 seconds with first action.
+2. **Demonstrate:** Whiteboard heights vs options; rope-still-on-hook after break. Emphasize GFH land-ahead when too low to turn (~200 ft as a planning cue).
+3. **Simulator practice (below ~200 ft):** Rehearse release/tow failure below about 200 feet **in the simulator**, not in the glider. Repeat: nose to approach attitude/speed → land ahead. Repetition builds the automatic response for a real low break.
+4. **Practice:** Rapid-fire oral scenarios; learner must answer in ≤10 seconds with first action.
 
 ### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Practice: Rapid-fire scenarios; learner must answer in ≤10 seconds with first action.
-- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
+  - State the height plan: land ahead when too low to turn; return only when height and the field allow.
+  - Complete (or schedule) **simulator** drills for a rope break **below about 200 feet**—repeat nose down to approach speed and land ahead.
+  - Practice: Rapid-fire scenarios; answer in ≤10 seconds with the first action.
+- In flight, fly only the briefed practice the instructor directs (no deliberate below-~200 ft break in the glider), apply corrections, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
 
 ### 7. Completion Standards
 
-**Completion:** Agreed preflight plan; correct priority (fly the glider, nose down to approach speed before turning); dual release failure explained orally. (CFI-G VII.G.)
+**Completion:**
+- Agreed preflight plan; correct priority (fly the glider, nose down to approach speed before turning).
+- Dual release failure explained orally.
+- States that a rope break / tow failure **below about 200 feet** is rehearsed in the **simulator** (not in the glider) so the land-ahead response can be repeated safely.
+
+(CFI-G VII.G.)
 
 ### 8. Common Errors
 
@@ -3271,16 +3283,19 @@ The learner will describe correct response for:
 | Pulls up after break | Startle / energy misconception | Nose to approach attitude first |
 | Follows disabled towplane | Formation habit | Separate; fly own landing plan |
 | Cannot state dual-release plan | Skipped oral item | Teach high-tow left of towplane / wing rock / oral procedures from GFH & signals lesson |
+| Wants a below-200-foot practice break in the glider | Thinks every height band must be drilled in flight | FLF: rehearse below ~200 ft in the simulator with repetition; keep glider practice for briefed, safer heights |
 
 ### 9. Teaching Aid and Understanding Check
 
-**Aid:** Field diagram with height bands; emergency signal card.
+**Aid:** Field diagram with height bands; emergency signal card; simulator session plan for below-~200 ft rope-break drills (nose down, land ahead).
 
-**Check:** “Rope breaks at 80 feet over the runway—first three actions. Same break at 500 feet—first three actions.”
+**Check:** “Rope breaks at 80 feet over the runway—first three actions. Where do we practice that low break—and why? Same break at 500 feet—first three actions.”
 
 ### 10. References
 
-- GFH Ch. 8 Aerotow Abnormal & Emergency; Ch. 12 Emergencies (~12-10 to 12-11) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf
+- GFH Ch. 8 Aerotow Abnormal & Emergency (land ahead when too low to turn; typically ~200 ft AGL as a planning cue; nose/approach speed priority) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf
+- GFH Ch. 12 Emergencies (~12-10 to 12-11) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_12.pdf
+- SSF — Increasing PTL success rates (R. Carlson): begin launch-failure training in a simulator (e.g. Condor); practice land-ahead from multiple heights; avoid starting risky low practice breaks too near the ground — https://www.soaringsafety.org/publications/Mar-2026-Increasing-PTL-success-rates.pdf
 - AIH Ch. 7; risk management emphasis — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf
 - FLF commercial study guide Aerotow G; session `ppg-06-aerotow-emergencies` in repo content
 - PTS: FAA-S-8081-8C VII.G; Private FAA-S-8081-22A IV.G — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf

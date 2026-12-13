@@ -84,6 +84,20 @@ test('four knowledge lesson quizzes each have 5 to 10 questions', async () => {
   assert.match(perf, /minimum sink/i);
 });
 
+test('aerotow abnormal occurrences quiz covers simulator rope-break practice', async () => {
+  const content = await loadLessonQuizContent();
+  const cards = content.cards.filter(
+    (card) => card.topic_id === lessonQuizTopicId('vii-g-aerotow-abnormal-occurrences')
+  );
+  assert.ok(cards.length >= 5 && cards.length <= 10);
+  const text = cards.map((card) => `${card.question} ${card.answer} ${card.details.summary}`).join('\n');
+  assert.match(text, /simulator/i);
+  assert.match(text, /200/);
+  assert.match(text, /land ahead|land-ahead/i);
+  assert.match(text, /nose|approach/i);
+  assert.equal(/\b(is correct|is wrong|incorrect)\b/i.test(text), false);
+});
+
 test('aerotow slack line quiz covers outside rudder technique', async () => {
   const content = await loadLessonQuizContent();
   const cards = content.cards.filter(

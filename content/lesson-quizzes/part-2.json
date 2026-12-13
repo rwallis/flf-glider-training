@@ -587,6 +587,16 @@
         "why": "The handbook discusses planning altitudes, often cited around 200 feet, as a way to think about the decision. The choice is judgment based on height, wind, runway, field procedure, and the pilot's skill, not a single fixed number."
       },
       {
+        "q": "Where does FLF practice a rope break or tow failure below about 200 feet?",
+        "choices": [
+          "In the training glider on every early lesson, without a briefing",
+          "In a simulator, with repeated drills of nose-to-approach-speed and land-ahead—not as a deliberate low break in the glider",
+          "Only as an oral question; no practice of any kind"
+        ],
+        "answer": "In a simulator, with repeated drills of nose-to-approach-speed and land-ahead—not as a deliberate low break in the glider",
+        "why": "A real break below about 200 feet leaves little time: lower the nose to approach speed and land ahead. FLF rehearses that sequence in a simulator so it can be repeated safely until it is automatic. The Glider Flying Handbook teaches the land-ahead response; it does not require a simulator. Soaring Safety Foundation guidance also supports starting launch-failure training in a simulator."
+      },
+      {
         "q": "After a rope break, the pilot pulls up to hold height. What is the danger?",
         "choices": [
           "The glider loses airspeed and can stall; the nose goes to the approach attitude first",

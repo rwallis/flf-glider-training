@@ -200,6 +200,26 @@ test('getLessonPlan returns structured sections and common errors', async () => 
   assert.match(lesson.pts_task, /VIII Task A/);
 });
 
+test('aerotow abnormal occurrences teaches simulator practice below 200 feet', async () => {
+  const lesson = await getLessonPlan('vii-g-aerotow-abnormal-occurrences', { force: true });
+  const text = [
+    lesson.instructor_actions,
+    lesson.student_actions,
+    lesson.completion_standards,
+    lesson.teaching_aid,
+    lesson.understanding_check,
+    lesson.setup_and_safety,
+    ...(lesson.references || [])
+  ].join('\n');
+  assert.match(text, /simulator/i);
+  assert.match(text, /below about 200|below-~200|below ~200/i);
+  assert.match(text, /land ahead/i);
+  assert.match(text, /nose/i);
+  assert.ok(
+    (lesson.schedule || []).some((row) => /Simulator/i.test(row.item || ''))
+  );
+});
+
 test('aerotow slack line lesson teaches outside rudder recovery', async () => {
   const slack = await getLessonPlan('vii-d-aerotow-slack-line', { force: true });
   const text = [
