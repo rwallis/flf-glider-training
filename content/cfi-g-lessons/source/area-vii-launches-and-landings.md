@@ -197,6 +197,7 @@ Move, position, and park the glider safely by hand or with a tow vehicle, includ
 - In strong wind, two or more helpers hold the wingtips and a pilot sits at the controls, holds them appropriately for the wind, and uses the spoilers/dive brakes as needed.
 - Park facing into the wind. Open the spoilers/dive brakes fully. On these gliders, including the 2-33, the spoilers actuate the wheel brake at the end of their travel, so opening them holds the glider. Keep the upwind wing up, with the downwind tip resting on the ground, so a gust cannot lift the lowered upwind tip and slam the other wing. Close and latch the canopy.
 - Never leave the glider unattended unless it is parked facing the wind, the spoilers are open so the wheel brake is engaged, and the upwind wing is up (downwind tip on the ground). In gusts, a wing runner or wingtip holder stays with the glider or returns before the wind can move it. Do not walk away from a glider that is free to roll or whose upwind tip is lowered so a gust can lift it.
+- **SSA note (contrast with FLF practice):** SSA Ground Handling recommends parking with the upwind wing on the ground (upwind tip lowered) and holding the upwind wing low while moving the glider. FLF keeps the upwind wing up when the glider is left unattended: if the upwind tip is down and nobody is holding it, the wind can lift that wing and slam the downwind wing into the ground. Follow FLF parking for unattended gliders on this field; know that SSA’s written guidance differs.
 - Position the glider on the launch line without blocking other launches, and keep the tail or nose oriented as the club procedure requires while waiting.
 
 **2-33 ground handling (verify in this ship’s GFM and club procedure):** Tow the glider by the nose hook, with at least the upwind wing walked; downhill, add a person at the nose or on the other wing. In a high wind, put a person on each tip and a pilot in the seat to hold the nose down and run the dive brakes, and move the glider backward by hand if the wind is strong. Empty, the 2-33 sits tail-down; with a pilot in the seat it sits nose-down. When climbing out, keep weight on the cockpit side until the tail can be lowered gently. For parking during ground handling, face the glider into the wind, open the dive brakes so the wheel brake holds it, and keep the upwind wing up (downwind tip on the ground). Leaving the dive brakes open also reduces the lifting force on the wing. In a strong or gusty wind, keep a wingtip holder with the glider and do not leave it unattended unless it is parked this way.
@@ -230,7 +231,7 @@ Move, position, and park the glider safely by hand or with a tow vehicle, includ
 
 ### 5. Instructor Actions
 
-1. **Explain:** Why ground damage happens; strong points for pushing; canopy latch; tow-line length and speed; signals; parking facing the wind with the spoilers open and the upwind wing up; gusts and wingtip holders.
+1. **Explain:** Why ground damage happens; strong points for pushing; canopy latch; tow-line length and speed; signals; parking facing the wind with the spoilers open and the upwind wing up; SSA’s upwind-tip-low guidance versus FLF unattended parking; gusts and wingtip holders.
 2. **Demonstrate:** Signals and wing-walker positions; correct push points on the glider; parking facing the wind, opening the spoilers so the wheel brake engages, and keeping the upwind wing up (downwind tip on the ground); how the glider sits empty and with a pilot aboard.
 3. **Learner does:** Learner briefs a helper, moves the glider by hand along a planned route, positions it on the line, then parks it facing the wind, opens the spoilers to engage the wheel brake, and keeps the upwind wing up (downwind tip on the ground); instructor supervises clearances and signals.
 4. **Wind scenario:** Discuss or, if conditions allow, practice moving with helpers on the wingtips and a pilot at the controls; cover vehicle towing roles.
@@ -283,6 +284,7 @@ Move, position, and park the glider safely by hand or with a tow vehicle, includ
 ### 10. References
 
 - GFH (FAA-H-8083-13B) Ch. 6 Preflight and Ground Operations — Ground Handling (~6-3); Launch Equipment Inspection (~6-4) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_6.pdf
+- SSA Ground Handling (Wing Runner Training) — parking with the upwind wing on the ground; upwind wing held low while moving — https://www.ssa.org/ground-handling/
 - Schweizer 2-33 GFM ground handling notes; dive brakes and wheel brake; FLF 2-33 supplement, On the ground — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
 - FLF field procedures for moving, the launching line, and parking with spoilers open (club SOP)
 - FAA-S-8081-8C Area IV Preflight Lesson on a Maneuver to be Performed in Flight (lesson presentation) — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
@@ -950,7 +952,7 @@ The glider is then safe to launch, and nothing in the cockpit can interfere with
 - Water bottle, charts, and a stowage bag or pocket; the items a learner might otherwise leave loose
 
 **Setup and safety:**
-- Set up the cockpit with the glider parked facing the wind, spoilers open so the wheel brake holds it, and the upwind wing up; canopy supported when open.
+- Set up the cockpit with the glider parked facing the wind, spoilers open so the wheel brake holds it, and the upwind wing up; canopy supported when open. (FLF unattended parking keeps the upwind wing up. SSA Ground Handling instead parks with the upwind wing on the ground and holds it low while moving; if that tip is left down unattended, the wind can lift it and slam the downwind wing into the ground—see Ground Handling.)
 - Keep hands clear of the canopy frame and latch; lower the canopy, do not drop it.
 - Do not place loose objects on the glare shield, seat, or floor.
 - Confirm full control movement with the belts fastened and the seat and pedals adjusted.
@@ -1011,6 +1013,7 @@ The glider is then safe to launch, and nothing in the cockpit can interfere with
 - GFH (FAA-H-8083-13B) Ch. 5 Preflight and Ground Operations context and Ch. 6 Preflight — cockpit checks; Ch. 8 Emergency Equipment & Survival Gear — Stowage; Parachute — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_5.pdf
 - 14 CFR §91.107 Use of safety belts, shoulder harnesses, and child restraint systems — https://www.ecfr.gov/current/title-14/section-91.107
 - 14 CFR §91.307 Parachutes and parachuting — https://www.ecfr.gov/current/title-14/section-91.307
+- SSA Ground Handling (Wing Runner Training) — parking with the upwind wing on the ground; upwind wing held low while moving — https://www.ssa.org/ground-handling/
 - Schweizer 2-33 GFM — cockpit checks, Flight Limits placard, seat and removable ballast; FLF 2-33 supplement — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
 - FAA-S-8081-22A Preflight Preparation — cockpit management, weight and balance — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
 

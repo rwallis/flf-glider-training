@@ -103,13 +103,20 @@ test('airport signs lighting markings quiz has ten questions on colors and hold 
 test('ground handling quiz parks facing the wind with spoilers open and no tie-down', async () => {
   const content = await loadLessonQuizContent();
   const cards = content.cards.filter((card) => card.topic_id === lessonQuizTopicId('vii-ground-handling'));
+  const parking = cards.find((card) => /how is it parked/i.test(card.question));
+  assert.ok(parking);
+  assert.match(parking.answer, /upwind wing up/i);
+  assert.match(parking.answer, /facing into the wind/i);
+  assert.match(parking.answer, /wheel brake/i);
   const text = cards.map((card) => `${card.question} ${card.answer} ${card.details.summary}`).join('\n').toLowerCase();
   assert.match(text, /facing into the wind|facing the wind/);
   assert.match(text, /spoiler/);
   assert.match(text, /wheel brake/);
   assert.match(text, /upwind wing up/);
   assert.match(text, /downwind tip/);
-  assert.doesNotMatch(text, /upwind wing lowered|lower the upwind wing|lowering the upwind wing/);
+  assert.match(parking.details.summary, /SSA Ground Handling/i);
+  assert.match(parking.details.summary, /upwind wing on the ground/i);
+  assert.doesNotMatch(parking.answer, /upwind wing lowered|upwind wing on the ground/i);
   assert.equal(/tie[- ]?down/.test(text), false);
 });
 
