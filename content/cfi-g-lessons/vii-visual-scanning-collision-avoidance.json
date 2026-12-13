@@ -10,7 +10,7 @@
   "instructor_affirmation": "I keep my eyes outside, I use a deliberate scan and clearing turns, and I yield according to right-of-way rules so I see and avoid other traffic.",
   "student_objective": "Apply see-and-avoid technique with effective scan patterns and clearing turns, and state right-of-way rules under 14 CFR §91.113 and AIM collision-avoidance guidance—distinct from tow and launch visual signals.",
   "setup_and_safety": "- Separate this content explicitly from tow Visual Signals to avoid mixing the two skill sets.\n- Emphasize that being “right” under §91.113 still requires avoiding the collision.\n- Use local traffic examples (towplane returning, second glider in the thermal, powered traffic in the pattern).",
-  "teaching_sequence": "1. **Explain:** Midair risk near airports; empty-field myopia; structured scan versus staring.\n2. **Demonstrate:** Sector scan and the lookout sequence before a clearing turn.\n3. **Explain:** §91.113 category priority, converging, overtaking, and landing rules with glider examples.\n4. **Student does:** Student narrates scan and right-of-way decisions for three scenarios.\n5. **Teach back:** Student explains how this lesson differs from Visual Signals, then teaches one right-of-way case.",
+  "teaching_sequence": "1. **Explain:** Midair risk near airports; empty-field myopia; structured scan versus staring.\n2. **Demonstrate:** Sector scan and the lookout sequence before a clearing turn.\n3. **Explain:** §91.113 category priority, converging, overtaking, and landing rules with glider examples.\n4. **Learner does:** Learner narrates scan and right-of-way decisions for three scenarios.\n5. **Teach back:** Learner explains how this lesson differs from Visual Signals, then teaches one right-of-way case.",
   "common_errors": [
     {
       "cue": "Stares at the yaw string or vario for long stretches",
@@ -97,7 +97,7 @@
       "minutes": 8
     },
     {
-      "item": "Student works three traffic scenarios and states who yields and how to scan",
+      "item": "Learner works three traffic scenarios and states who yields and how to scan",
       "minutes": 6
     },
     {
@@ -114,8 +114,9 @@
   "schedule_total_minutes": 42,
   "planned_flight_minutes": 0,
   "equipment_setup_safety": "**Equipment:**\n- AIM collision-avoidance excerpts; §91.113 text\n- Model aircraft or whiteboard traffic diagrams; airport diagram of the home field\n- Optional: canopy photo showing posts/blind spots\n\n**Setup and safety:**\n- Separate this content explicitly from tow Visual Signals to avoid mixing the two skill sets.\n- Emphasize that being “right” under §91.113 still requires avoiding the collision.\n- Use local traffic examples (towplane returning, second glider in the thermal, powered traffic in the pattern).",
-  "instructor_actions": "1. **Explain:** Midair risk near airports; empty-field myopia; structured scan versus staring.\n2. **Demonstrate:** Sector scan and the lookout sequence before a clearing turn.\n3. **Explain:** §91.113 category priority, converging, overtaking, and landing rules with glider examples.\n4. **Student does:** Student narrates scan and right-of-way decisions for three scenarios.\n5. **Teach back:** Student explains how this lesson differs from Visual Signals, then teaches one right-of-way case.",
+  "instructor_actions": "1. **Explain:** Midair risk near airports; empty-field myopia; structured scan versus staring.\n2. **Demonstrate:** Sector scan and the lookout sequence before a clearing turn.\n3. **Explain:** §91.113 category priority, converging, overtaking, and landing rules with glider examples.\n4. **Learner does:** Learner narrates scan and right-of-way decisions for three scenarios.\n5. **Teach back:** Learner explains how this lesson differs from Visual Signals, then teaches one right-of-way case.",
   "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Describe a scan pattern you will use in cruise and in the pattern.\n- List blind spots created by the canopy structure and how you move your head to clear them.\n- State right-of-way outcomes for glider-versus-airplane and two-glider converging cases.\n- Explain overtaking and final-approach right-of-way rules.\n- Teach the scan and one right-of-way rule back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
-  "completion_standards": "- See-and-avoid and structured scan described correctly; clearing-turn lookout stated.\n- §91.113 right-of-way rules applied correctly to glider-relevant scenarios.\n- Student distinguishes this lesson from tow/launch Visual Signals.\n- Wake awareness near towplanes stated.\n- Student accepts that right-of-way does not replace collision avoidance.",
-  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+  "student_actions_title": "Learner Actions",
+  "completion_standards": "- See-and-avoid and structured scan described correctly; clearing-turn lookout stated.\n- §91.113 right-of-way rules applied correctly to glider-relevant scenarios.\n- Learner distinguishes this lesson from tow/launch Visual Signals.\n- Wake awareness near towplanes stated.\n- Learner accepts that right-of-way does not replace collision avoidance.",
+  "notes_log": "Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below."
 }

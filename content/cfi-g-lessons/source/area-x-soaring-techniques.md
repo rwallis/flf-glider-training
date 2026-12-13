@@ -1,9 +1,9 @@
 # CFI-G Lesson Plans — Area X: Soaring Techniques
 
 
-**How to use.** These are maneuver lesson plans for teaching a student. Follow each lesson’s sections in order: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Student Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log.
+**How to use.** These are maneuver lesson plans for teaching a learner. Follow each lesson’s sections in order: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Learner Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log.
 
-**Student standards.** Completion standards use **Private Pilot Glider (FAA-S-8081-22A)** tolerances for a primary student. Where **Commercial Glider (FAA-S-8081-23B)** is tighter, that difference is noted.
+**Learner standards.** Completion standards use **Private Pilot Glider (FAA-S-8081-22A)** tolerances for a primary learner. Where **Commercial Glider (FAA-S-8081-23B)** is tighter, that difference is noted.
 
 **FLF / Schweizer 2-33.** Speeds in mph are from the FLF 2-33 supplement / K&L flight manual (nose static, zero instrument error assumed). Knots are conversions for PTS wording. Fly the mph figure on an mph ASI. Dual column = 1,040 lb unless this ship is placarded 1,080 lb.
 
@@ -19,7 +19,7 @@
 
 > **Affirmation:** I clear the thermal before I own it—see, enter, center, and always leave a landable field under the circle.
 
-**Student objective:** Find, enter, center, and remain in a thermal with coordinated flight, orientation, traffic scan, and proper speeds—or demonstrate full instructional knowledge orally if conditions do not permit.
+**Learner objective:** Find, enter, center, and remain in a thermal with coordinated flight, orientation, traffic scan, and proper speeds—or demonstrate full instructional knowledge orally if conditions do not permit.
 
 ### 1. Affirmation
 
@@ -54,7 +54,7 @@ Teach: thermal production; recognition; entry; structure/turn direction (rising 
 
 **Setup and safety:**
 - Collision avoidance primary; circle with traffic direction already established.
-- Intervene if student thermals beyond glide of landable fields or into traffic conflict.
+- Intervene if learner thermals beyond glide of landable fields or into traffic conflict.
 
 ### 5. Instructor Actions
 
@@ -62,7 +62,7 @@ Teach: thermal production; recognition; entry; structure/turn direction (rising 
 2. Entry: tighten toward core when lift peaks.
 3. Lookout cadence; leave-early decision for overdevelopment (link weather lesson).
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
@@ -98,7 +98,7 @@ Teach: thermal production; recognition; entry; structure/turn direction (rising 
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area X Task A*
@@ -108,7 +108,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I keep the ridge on a safe side—extra speed, turns away, and a field that still works if the wind dies.
 
-**Student objective:** Explain and (when available) demonstrate safe ridge/slope soaring: entry, lateral terrain clearance, ridge-crossing technique, and landing options.
+**Learner objective:** Explain and (when available) demonstrate safe ridge/slope soaring: entry, lateral terrain clearance, ridge-crossing technique, and landing options.
 
 ### 1. Affirmation
 
@@ -151,7 +151,7 @@ Teach: orographic lift requirements; terrain height estimate; entry; coordinated
 2. Passing traffic: ridge-on-right continues (teach standard ridge etiquette).
 3. Crossing ridge: angle, speed, far-side landing plan.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
@@ -187,7 +187,7 @@ Teach: orographic lift requirements; terrain height estimate; entry; coordinated
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area X Task B*
@@ -197,7 +197,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I treat rotor as a wall—I enter the wave only where the smooth lift lives, with oxygen and airspace planned.
 
-**Student objective:** Explain wave formation, entry, smooth-lift flying, rotor avoidance, airspeeds, ATC/airspace, and high-altitude equipment/training needs.
+**Learner objective:** Explain wave formation, entry, smooth-lift flying, rotor avoidance, airspeeds, ATC/airspace, and high-altitude equipment/training needs.
 
 ### 1. Affirmation
 
@@ -240,7 +240,7 @@ Teach CFI-G X.C elements including rotor/wave turbulence recognition and high-al
 3. Airspace (Class A) and oxygen planning.
 4. Descent planning with daylight/fields.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
@@ -276,7 +276,7 @@ Teach CFI-G X.C elements including rotor/wave turbulence recognition and high-al
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area X Task C*

@@ -25,7 +25,7 @@ const EXPECTED_TITLES = [
   '3. Schedule',
   '4. Equipment, Setup and Safety',
   '5. Instructor Actions',
-  '6. Student Actions',
+  '6. Learner Actions',
   '7. Completion Standards',
   '8. Common Errors',
   '9. Teaching Aid and Understanding Check',
@@ -146,7 +146,7 @@ test('every schedule is timed, sums to its total, and ends with flight and postf
   }
 });
 
-test('Objective sections carry no "Student objective" label or repeated paragraphs', async () => {
+test('Objective sections carry no "Learner/Student objective" label or repeated paragraphs', async () => {
   for (const lesson of await allLessons()) {
     assert.doesNotMatch(lesson.objective, /student objective/i, `${lesson.id} label removed`);
     assert.doesNotMatch(lesson.objective, /^\s*(?:\*\*)?(?:lesson |learning )?objective\s*:/im, `${lesson.id}`);
@@ -156,6 +156,7 @@ test('Objective sections carry no "Student objective" label or repeated paragrap
   }
   const html = await readFile(new URL('./public/index.html', import.meta.url), 'utf8');
   assert.doesNotMatch(html, /Student objective:/);
+  assert.doesNotMatch(html, /Learner objective:/);
 });
 
 test('cleanObjectiveText removes labels, heading lines, and duplicate paragraphs', () => {
@@ -247,7 +248,7 @@ test('lesson sources use the new headings in order', async () => {
       const lesson = parseLesson(block.trim());
       const expectedTitles = lesson.instructor_only
         ? EXPECTED_TITLES.map((t) =>
-            t === '6. Student Actions' ? '6. Instructor Practice Actions' : t
+            t === '6. Learner Actions' ? '6. Instructor Practice Actions' : t
           )
         : EXPECTED_TITLES;
       assert.deepEqual(headings, expectedTitles, `${name}: ${block.slice(0, 60)}`);

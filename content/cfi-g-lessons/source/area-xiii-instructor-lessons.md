@@ -1,7 +1,7 @@
 # CFI-G Lesson Plans — Area XIII: Instructor Lessons
 
 
-**How to use.** These are instructor-only Fundamentals of Instruction (FOI) lessons for the instructor or instructor candidate. You are the learner: study and practice each FOI topic yourself. Follow each lesson’s sections in order: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Instructor Practice Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log. (Section 6 is Instructor Practice Actions: your own practice and self-check work—there is no trainee actor in these lessons.)
+**How to use.** These are instructor-only Fundamentals of Instruction (FOI) lessons for the instructor or instructor candidate. You are the learner: study and practice each FOI topic yourself. Follow each lesson’s sections in order: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Instructor Practice Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log. (Section 6 is Instructor Practice Actions: your own practice and self-check work—there is no learner actor in these lessons.)
 
 **Instructor standards.** Completion standards match the knowledge and practical teaching skills expected in the Aviation Instructor’s Handbook (FAA-H-8083-9) and 14 CFR part 61 for flight instructor applicants. Measure yourself against those standards.
 
@@ -20,13 +20,13 @@
 ---
 ## The Learning Process
 
-> **Affirmation:** I teach so that learning sticks—I use the laws of learning, build insight from perceptions, and move the flight student from rote toward application and correlation.
+> **Affirmation:** I teach so that learning sticks—I use the laws of learning, build insight from perceptions, and move the learner from rote toward application and correlation.
 
 **Instructor objective:** Apply the Aviation Instructor’s Handbook learning-process concepts (definition and characteristics of learning; laws of learning; perceptions and insights; motivation; memory and forgetting; transfer; habit formation; learning theories; levels and domains of learning) when planning and delivering glider flight instruction.
 
 ### 1. Affirmation
 
-I teach so that learning sticks—I use the laws of learning, build insight from perceptions, and move the flight student from rote toward application and correlation.
+I teach so that learning sticks—I use the laws of learning, build insight from perceptions, and move the learner from rote toward application and correlation.
 
 ### 2. Objective
 
@@ -35,7 +35,7 @@ Apply the Aviation Instructor’s Handbook learning-process concepts (definition
 - Define learning as a change in behavior as a result of experience, and recognize that the change may be physical, intellectual, or attitudinal.
 - Use the characteristics of learning: purposeful, based on experience, multifaceted, and an active process—so dual and ground lessons create meaningful experiences, not passive listening.
 - Apply the laws of learning—readiness, exercise, effect, primacy, intensity, and recency—when sequencing glider lessons (for example, teach correct aerotow habits first; rehearse rope-break decisions near the decision altitude while intensity is high).
-- Guide perceptions and build insight so the flight student groups sensations into meaningful wholes (air sounds, sight picture, and feel of the tow) instead of memorizing isolated steps.
+- Guide perceptions and build insight so the learner groups sensations into meaningful wholes (air sounds, sight picture, and feel of the tow) instead of memorizing isolated steps.
 - Use motivation deliberately: keep goals clear, give credit when due, and connect each task to safe solo or practical-test performance.
 - Teach with memory in mind: limit short-term overload, rehearse and encode into long-term memory, and fight forgetting with meaningful practice and retrieval.
 - Promote positive transfer (prior experience that helps) and prevent negative transfer (habits that hurt); insist on correct habit formation from the first dual flight.
@@ -50,7 +50,7 @@ Apply the Aviation Instructor’s Handbook learning-process concepts (definition
 - Practice mapping one dual lesson (for example aerotow) to laws of learning and levels of learning 10 minutes
 - Practice-teaching a five-minute segment that moves a topic from rote to application 12 minutes
 - Self-check against completion standards and answer the understanding check 5 minutes
-- Flight Lesson 0 minutes — Not applicable — instructor ground/FOI lesson; no student flight.
+- Flight Lesson 0 minutes — Not applicable — instructor ground/FOI lesson; no learner flight.
 - Postflight discussion 5 minutes — Instructor self-review: where primacy or transfer could have been stronger, and what to rehearse next.
 
 **Total:** 57 minutes (flight lesson 0 minutes).
@@ -105,13 +105,13 @@ Apply the Aviation Instructor’s Handbook learning-process concepts (definition
 | Overloads the briefing with seven-plus new items | Ignoring short-term memory limits | Chunk, prioritize, and rehearse the critical few |
 | Assumes prior airplane habits always help | Ignoring negative transfer | Explicitly call out what transfers and what must be unlearned in the glider |
 | Lectures without active practice | Instructor-centered habit | Insert questions, teach-back, or do steps every few minutes |
-| Treats motivation as the flight student’s job alone | Incomplete FOI application | Set clear goals, give honest credit, and connect tasks to meaningful outcomes |
+| Treats motivation as the learner’s job alone | Incomplete FOI application | Set clear goals, give honest credit, and connect tasks to meaningful outcomes |
 
 ### 9. Teaching Aid and Understanding Check
 
 **Aid:** AIH Chapter 3 summary of laws of learning and levels of learning; sample glider lesson cards for mapping examples.
 
-**Check:** “As an instructor, you are introducing aerotow for the first time. Which law of learning most obligates you to demonstrate the correct release and tow position before the flight student practices, and how will you move the lesson beyond rote?”
+**Check:** “As an instructor, you are introducing aerotow for the first time. Which law of learning most obligates you to demonstrate the correct release and tow position before the learner practices, and how will you move the lesson beyond rote?”
 
 ### 10. References
 
@@ -161,7 +161,7 @@ Select and apply appropriate teaching methods (lecture, discussion, guided discu
 - Practice selecting a method for two sample objectives and outline the transitions 10 minutes
 - Practice-teaching a five-minute segment using the chosen method 15 minutes
 - Self-check method choices against completion standards and answer the understanding check 5 minutes
-- Flight Lesson 0 minutes — Not applicable — instructor ground/FOI lesson; no student flight.
+- Flight Lesson 0 minutes — Not applicable — instructor ground/FOI lesson; no learner flight.
 - Postflight discussion 5 minutes — Instructor self-review: which methods fit, where delivery went passive, and what to rehearse next.
 
 **Total:** 57 minutes (flight lesson 0 minutes).
@@ -221,7 +221,7 @@ Select and apply appropriate teaching methods (lecture, discussion, guided discu
 
 **Aid:** AIH teaching-methods summary table; sample objective cards; optional short checklist or model for a demo–performance practice.
 
-**Check:** “As an instructor, you must teach a new flight student how to perform a positive control check. Which method do you lead with, and what happens in the ‘do’ and ‘review’ steps?”
+**Check:** “As an instructor, you must teach a new learner how to perform a positive control check. Which method do you lead with, and what happens in the ‘do’ and ‘review’ steps?”
 
 ### 10. References
 
@@ -271,7 +271,7 @@ Deliver effective critiques and select appropriate evaluation techniques (oral q
 - Practice writing a post-activity critique from sample performance notes 10 minutes
 - Practice-teaching the critique aloud and drafting three oral-quiz questions 15 minutes
 - Self-check critique quality against completion standards and answer the understanding check 5 minutes
-- Flight Lesson 0 minutes — Not applicable — instructor ground/FOI lesson; no student flight.
+- Flight Lesson 0 minutes — Not applicable — instructor ground/FOI lesson; no learner flight.
 - Postflight discussion 5 minutes — Instructor self-review: specificity, balance, and evaluation method choice for the next dual lesson.
 
 **Total:** 57 minutes (flight lesson 0 minutes).
@@ -286,7 +286,7 @@ Deliver effective critiques and select appropriate evaluation techniques (oral q
 
 **Setup and safety:**
 - Critique practice must remain professional; no mocking language or public embarrassment of any learner.
-- When discussing real student records, protect privacy and use only authorized training files.
+- When discussing real learner records, protect privacy and use only authorized training files.
 - Keep evaluation scenarios realistic for glider training; do not invent unsafe “gotchas” that teach the wrong habit.
 - If the sample performance involves a flight video, pause discussion for any actual safety concern raised.
 
@@ -331,7 +331,7 @@ Deliver effective critiques and select appropriate evaluation techniques (oral q
 
 **Aid:** AIH critique-characteristics list; sample performance notes; oral-question worksheet tied to a lesson completion standard.
 
-**Check:** “As an instructor, after a flight student’s first aerotow release was late and high, how do you structure the critique so it is specific, constructive, and useful for the next tow?”
+**Check:** “As an instructor, after a learner’s first aerotow release was late and high, how do you structure the critique so it is specific, constructive, and useful for the next tow?”
 
 ### 10. References
 
@@ -353,34 +353,34 @@ Record what you practiced, what went well, and what to reinforce next time. Entr
 
 ## Instructor Characteristics & Responsibilities
 
-> **Affirmation:** I teach as a professional—sincere, consistent, and ethically accountable to my flight students and to aviation—and I demand standards while helping each student succeed.
+> **Affirmation:** I teach as a professional—sincere, consistent, and ethically accountable to my learners and to aviation—and I demand standards while helping each learner succeed.
 
-**Instructor objective:** Demonstrate the personal characteristics and professional responsibilities of an aviation instructor, including duties to the student, to aviation safety, and to an ethical code of conduct.
+**Instructor objective:** Demonstrate the personal characteristics and professional responsibilities of an aviation instructor, including duties to the learner, to aviation safety, and to an ethical code of conduct.
 
 ### 1. Affirmation
 
-I teach as a professional—sincere, consistent, and ethically accountable to my flight students and to aviation—and I demand standards while helping each student succeed.
+I teach as a professional—sincere, consistent, and ethically accountable to my learners and to aviation—and I demand standards while helping each learner succeed.
 
 ### 2. Objective
 
-Demonstrate the personal characteristics and professional responsibilities of an aviation instructor, including duties to the student, to aviation safety, and to an ethical code of conduct.
+Demonstrate the personal characteristics and professional responsibilities of an aviation instructor, including duties to the learner, to aviation safety, and to an ethical code of conduct.
 
-- Model professionalism: sincerity, acceptance of the student, personal appearance and conduct, and high safety standards.
-- Accept responsibility to help students learn, provide adequate instruction, demand adequate standards, emphasize the positive, and ensure the student is prepared for unsupervised flight or the practical test.
-- Minimize student frustrations: motivate, keep the student informed, treat students as individuals, give credit when due, criticize constructively, be consistent, and admit errors.
+- Model professionalism: sincerity, acceptance of the learner, personal appearance and conduct, and high safety standards.
+- Accept responsibility to help learners learn, provide adequate instruction, demand adequate standards, emphasize the positive, and ensure the learner is prepared for unsupervised flight or the practical test.
+- Minimize learner frustrations: motivate, keep the learner informed, treat learners as individuals, give credit when due, criticize constructively, be consistent, and admit errors.
 - Recognize responsibilities to aviation: develop safe pilots, discourage unsafe attitudes (anti-authority, impulsivity, invulnerability, macho, resignation), and protect the reputation of flight instruction.
 - Apply a practical code of ethics: honest records and endorsements, no pressure to fly when unfit, no cutting corners for convenience or revenue, and respect for privacy and dignity.
-- Manage normal vs abnormal student reactions to stress; know when to slow, stop, or refer.
+- Manage normal vs abnormal learner reactions to stress; know when to slow, stop, or refer.
 - Maintain personal currency and knowledge so instruction stays accurate and current with regulations and aircraft.
 
 ### 3. Schedule
 
 - Discussion 10 minutes — Review the objective, equipment, setup and safety, common errors, and understanding check for Instructor Characteristics & Responsibilities.
 - Self-study AIH professionalism, responsibilities, ethics, and frustration reducers 12 minutes
-- Practice written responses to two scenario prompts (frustrated student; pressure to endorse early) 10 minutes
+- Practice written responses to two scenario prompts (frustrated learner; pressure to endorse early) 10 minutes
 - Practice-teaching professionalism points and rehearse spoken responses to the scenarios 15 minutes
 - Self-check decisions against ethical and safety standards and answer the understanding check 5 minutes
-- Flight Lesson 0 minutes — Not applicable — instructor ground/FOI lesson; no student flight.
+- Flight Lesson 0 minutes — Not applicable — instructor ground/FOI lesson; no learner flight.
 - Postflight discussion 5 minutes — Instructor self-review: scenario choices, one habit to strengthen, and follow-up mentoring goals.
 
 **Total:** 57 minutes (flight lesson 0 minutes).
@@ -389,7 +389,7 @@ Demonstrate the personal characteristics and professional responsibilities of an
 
 **Equipment:**
 - AIH material on instructor responsibilities, professionalism, and human behavior as it affects instruction
-- Scenario cards (endorsement pressure, student frustration, unsafe attitude, personal error)
+- Scenario cards (endorsement pressure, learner frustration, unsafe attitude, personal error)
 - Club or school code of conduct / SOP excerpts if available
 - Private briefing space for candid discussion
 
@@ -401,10 +401,10 @@ Demonstrate the personal characteristics and professional responsibilities of an
 
 ### 5. Instructor Actions
 
-1. **Plan:** List the professional characteristics and duties owed to the student and to aviation for today’s scenarios.
+1. **Plan:** List the professional characteristics and duties owed to the learner and to aviation for today’s scenarios.
 2. **Demonstrate:** Walk through two scenarios with model instructor language and decision points.
 3. **Practice:** Role-play instructor responses and explain the duty owed in each case.
-4. **Self-evaluate:** Check that answers protect safety, honesty of records, and student dignity while still holding standards.
+4. **Self-evaluate:** Check that answers protect safety, honesty of records, and learner dignity while still holding standards.
 5. **Reinforce:** State one concrete habit that will embody professionalism on the line this week.
 
 ### 6. Instructor Practice Actions
@@ -412,27 +412,27 @@ Demonstrate the personal characteristics and professional responsibilities of an
 - Review the affirmation, objective, and completion standards before the discussion block.
 - Read AIH instructor-responsibility material and note personal strengths and gaps.
 - Participate in scenario study without dismissing “soft” skills as optional.
-- Rehearse instructor responses that are firm on standards and fair to the flight student.
+- Rehearse instructor responses that are firm on standards and fair to the learner.
 - Self-check by naming one frustration reducer to practice on the next dual lesson.
 - Answer the understanding check and record commitments in the Notes Log.
 
 ### 7. Completion Standards
 
 - States the core professional characteristics expected of an aviation instructor.
-- Explains responsibilities to the student and to aviation with concrete examples.
+- Explains responsibilities to the learner and to aviation with concrete examples.
 - Applies ethical reasoning to endorsement, scheduling, and safety-pressure scenarios.
-- Lists practical ways to minimize student frustration without lowering standards.
+- Lists practical ways to minimize learner frustration without lowering standards.
 - Recognizes unsafe attitudes and describes an appropriate instructional response.
 
 ### 8. Common Errors
 
 | Cue you notice | Likely cause | Correction you coach |
 | --- | --- | --- |
-| Lowers standards to keep the student happy | Fear of conflict or lost business | Separate encouragement from standards; document progress honestly |
+| Lowers standards to keep the learner happy | Fear of conflict or lost business | Separate encouragement from standards; document progress honestly |
 | Inconsistent rules from day to day | Mood-based instruction | Publish expectations; apply them the same way each lesson |
-| Blames the student for every delay | Defense against feeling inadequate | Admit instructional gaps; adjust the plan |
+| Blames the learner for every delay | Defense against feeling inadequate | Admit instructional gaps; adjust the plan |
 | Talks about ethics but rushes an endorsement | Schedule or peer pressure | Refuse endorsement until standards are met; explain why |
-| Publicly embarrasses a student | Poor emotional control | Critique privately; protect dignity while correcting |
+| Publicly embarrasses a learner | Poor emotional control | Critique privately; protect dignity while correcting |
 | Ignores unsafe attitudes as “personality” | Underestimates risk to aviation | Address anti-authority, impulsivity, and related attitudes early |
 | Neglects own currency or knowledge | Overconfidence after certification | Schedule personal study and proficiency; teach only what is current |
 
@@ -440,12 +440,12 @@ Demonstrate the personal characteristics and professional responsibilities of an
 
 **Aid:** AIH professionalism and responsibilities summary; scenario cards; optional club ethics/SOP excerpt.
 
-**Check:** “As an instructor, a flight student wants a solo endorsement today, but the last pattern was unsafe. What responsibilities do you owe the student and aviation, and what do you say?”
+**Check:** “As an instructor, a learner wants a solo endorsement today, but the last pattern was unsafe. What responsibilities do you owe the learner and aviation, and what do you say?”
 
 ### 10. References
 
 - AIH (FAA-H-8083-9) — The Instructor as a Professional; Responsibilities of Aviation Instructors; Professionalism and ethics guidance as presented in the handbook — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/10_aih_chapter_8.pdf
-- AIH — Human Behavior / student reactions and barriers as they affect instruction — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf
+- AIH — Human Behavior / learner reactions and barriers as they affect instruction — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf
 - 14 CFR part 61 — flight instructor privileges, limitations, and endorsement duties (overview; detailed logbook work in Logbook Entries & Certificate Endorsements) — https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61
 - FAA-S-8081-8C / current CFI PTS or ACS — instructor responsibilities knowledge, as applicable — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
@@ -476,12 +476,12 @@ Plan instructional activity using lesson plans, blocks of learning, and a course
 
 - Define a course of training: organized lessons leading to a certificate, rating, or defined competency.
 - Organize content into blocks of learning that build from simple to complex and from known to unknown.
-- Write lesson plans that include objectives, content outline, schedule, equipment, instructor and student actions, completion standards, and evaluation.
+- Write lesson plans that include objectives, content outline, schedule, equipment, instructor and learner actions, completion standards, and evaluation.
 - Use a training syllabus or equivalent outline so lessons do not drift and prerequisites are respected.
 - Select scenario-based elements when decision-making is part of the objective, not only isolated maneuvers.
 - Plan time realistically: discussion, demonstration, practice, critique, and contingency for weather or interruptions.
-- Prepare materials and the training environment before the flight student arrives.
-- After the lesson, update the plan and student record so the next block continues from evidence, not guesswork.
+- Prepare materials and the training environment before the learner arrives.
+- After the lesson, update the plan and learner record so the next block continues from evidence, not guesswork.
 
 ### 3. Schedule
 
@@ -490,7 +490,7 @@ Plan instructional activity using lesson plans, blocks of learning, and a course
 - Planning practice: convert a syllabus block into a timed one-period lesson plan 15 minutes
 - Practice-teaching the plan structure and how evaluation closes the objective 10 minutes
 - Self-check schedule totals and evaluation alignment; answer the understanding check 5 minutes
-- Flight Lesson 0 minutes — Not applicable — instructor ground/FOI lesson; no student flight.
+- Flight Lesson 0 minutes — Not applicable — instructor ground/FOI lesson; no learner flight.
 - Postflight discussion 5 minutes — Instructor self-review: revise weak plan elements and set the next planning practice goal.
 
 **Total:** 57 minutes (flight lesson 0 minutes).
@@ -506,7 +506,7 @@ Plan instructional activity using lesson plans, blocks of learning, and a course
 **Setup and safety:**
 - Plans must include safety setup for any ground or flight activity described—not only academic content.
 - Do not schedule dual flight elements that exceed aircraft, weather, or learner qualifications for the imagined lesson.
-- Keep regulatory and handbook cites accurate; verify before putting them in a plan a flight student will use.
+- Keep regulatory and handbook cites accurate; verify before putting them in a plan a learner will use.
 - Store completed plans with the training record as the school procedure requires.
 
 ### 5. Instructor Actions
@@ -542,8 +542,8 @@ Plan instructional activity using lesson plans, blocks of learning, and a course
 | Schedule times do not add up | Rushed planning | Total every timed line; adjust content to fit |
 | No evaluation step | Treats teaching as presentation only | Add oral, written, or performance check tied to the objective |
 | Skips prerequisites from the syllabus | Pressure to “get flying” | Enforce block order; remediate missing foundations |
-| Materials gathered after the student arrives | Poor preparation habit | Complete setup checklist before the brief |
-| Lesson plan copied without adapting to the student | One-size-fits-all habit | Adjust for experience, recent errors, and weather |
+| Materials gathered after the learner arrives | Poor preparation habit | Complete setup checklist before the brief |
+| Lesson plan copied without adapting to the learner | One-size-fits-all habit | Adjust for experience, recent errors, and weather |
 | Ignores safety setup in a “ground” plan | Assumes ground equals low risk | Include equipment, environment, and stop rules |
 
 ### 9. Teaching Aid and Understanding Check
@@ -572,13 +572,13 @@ Record what you practiced, what went well, and what to reinforce next time. Entr
 
 ## Use of Distracted During Flight Training
 
-> **Affirmation:** I manage distractions so my flight student can learn—and I take the controls the moment safety requires it—because dual instruction is never a time to divide attention from the flight path.
+> **Affirmation:** I manage distractions so my learner can learn—and I take the controls the moment safety requires it—because dual instruction is never a time to divide attention from the flight path.
 
 **Instructor objective:** Recognize, introduce, and manage distractions during dual flight training; apply sterile-cockpit principles; and take control promptly when safety or teaching effectiveness requires it.
 
 ### 1. Affirmation
 
-I manage distractions so my flight student can learn—and I take the controls the moment safety requires it—because dual instruction is never a time to divide attention from the flight path.
+I manage distractions so my learner can learn—and I take the controls the moment safety requires it—because dual instruction is never a time to divide attention from the flight path.
 
 ### 2. Objective
 
@@ -587,11 +587,11 @@ Recognize, introduce, and manage distractions during dual flight training; apply
 - Distinguish productive training distractions (deliberate, brief, and debriefed) from harmful interruptions that steal attention from aviate/navigate/communicate priorities.
 - Apply sterile-cockpit concept during critical phases: launch, tow, pattern, landing, and any low-altitude or high-workload segment—nonessential talk and tasks wait.
 - Brief who has the controls, how transfer is spoken (“I have the aircraft” / “You have the aircraft”), and when the instructor will intervene.
-- Introduce distractions only at safe altitude and workload, after the student can perform the basic task, and always with a clear learning purpose (for example scan discipline or task prioritization).
-- Monitor student workload; stop the distraction and simplify when fixation, confusion, or unsafe trends appear.
+- Introduce distractions only at safe altitude and workload, after the learner can perform the basic task, and always with a clear learning purpose (for example scan discipline or task prioritization).
+- Monitor learner workload; stop the distraction and simplify when fixation, confusion, or unsafe trends appear.
 - Take the controls immediately for conflicting traffic, loss of positional awareness, unsafe airspeed/attitude, tow emergencies, or any doubt about who is flying.
 - Use AFH/GFH and AIM guidance on distractions, sterile cockpit, and see-and-avoid as the authority frame for glider dual instruction.
-- Debrief every intentional distraction: what happened to the scan, what priority rule applies next time, and how the student should self-manage interruptions.
+- Debrief every intentional distraction: what happened to the scan, what priority rule applies next time, and how the learner should self-manage interruptions.
 
 ### 3. Schedule
 
@@ -600,7 +600,7 @@ Recognize, introduce, and manage distractions during dual flight training; apply
 - Practice a dual-seat brief and a scripted distraction scenario on the ground (cockpit mockup or parked glider) 10 minutes
 - Practice-teaching: manage a safe training distraction in role-play, then rehearse taking the controls 15 minutes
 - Self-check priority rules and intervention timing; answer the understanding check 5 minutes
-- Flight Lesson 0 minutes — Not applicable — instructor ground/FOI lesson; no student flight.
+- Flight Lesson 0 minutes — Not applicable — instructor ground/FOI lesson; no learner flight.
 - Postflight discussion 5 minutes — Instructor self-review: sterile-cockpit discipline, take-over timing, and planned supervised in-flight practice on a later dual lesson.
 
 **Total:** 57 minutes (flight lesson 0 minutes).
@@ -615,7 +615,7 @@ Recognize, introduce, and manage distractions during dual flight training; apply
 
 **Setup and safety:**
 - This lesson’s practice is on the ground; any later in-flight distraction training is dual only, at safe altitude, with you ready to take control instantly.
-- Never introduce distractions during launch, low tow, pattern, or landing while the student is sole manipulator without immediate instructor backup already briefed.
+- Never introduce distractions during launch, low tow, pattern, or landing while the learner is sole manipulator without immediate instructor backup already briefed.
 - Confirm dual controls are free and you can override before any distraction role-play in the ship.
 - Stop the exercise for any real traffic, weather, or mechanical concern—training scenarios never outrank actual safety.
 
@@ -650,9 +650,9 @@ Recognize, introduce, and manage distractions during dual flight training; apply
 | --- | --- | --- |
 | Continues teaching talk through the flare | No sterile-cockpit discipline | Enforce quiet, essential calls only in the pattern and landing |
 | Ambiguous who is flying | Weak transfer phraseology | Use clear “I have / you have” and confirm control feel |
-| Delays taking the controls | Hope the student will fix it | Take over at the first unsafe trend; teach later |
+| Delays taking the controls | Hope the learner will fix it | Take over at the first unsafe trend; teach later |
 | Drops a map or phone as a “distraction” on tow | Poor scenario design | Use only briefed, safe distractions at appropriate altitude |
-| Overloads a primary student with multitasking | Misjudged readiness | Master the basic task first; add distractions gradually |
+| Overloads a primary learner with multitasking | Misjudged readiness | Master the basic task first; add distractions gradually |
 | Treats every radio call as optional noise | Incomplete scan priorities | Integrate ATC/CTA calls without abandoning aviate first |
 | No debrief after a distraction exercise | Sees distraction as entertainment | Always debrief scan breaks and priority recovery |
 
@@ -660,14 +660,14 @@ Recognize, introduce, and manage distractions during dual flight training; apply
 
 **Aid:** Sterile-cockpit phase card for glider ops; control-transfer phrase card; distraction scenario cards; AFH/GFH/AIM excerpt on distractions.
 
-**Check:** “As an instructor, on downwind your flight student drops a water bottle and reaches for it. What do you do immediately, what do you say about controls if needed, and when—if ever—do you use that event as a teaching distraction?”
+**Check:** “As an instructor, on downwind your learner drops a water bottle and reaches for it. What do you do immediately, what do you say about controls if needed, and when—if ever—do you use that event as a teaching distraction?”
 
 ### 10. References
 
 - Airplane Flying Handbook (FAA-H-8083-3) — instructor responsibilities / distractions during flight training (as applicable to dual instruction technique) — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf
 - Glider Flying Handbook (FAA-H-8083-13B) — aeronautical decision-making, CRM, and high-workload phases as they apply to glider dual instruction — https://www.faa.gov/sites/faa.gov/files/Glider-Flying-Handbook.pdf
 - AIM — sterile cockpit / sterile flight deck concept and related operational guidance — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html
-- AIH (FAA-H-8083-9) — teaching methods and student supervision during practice — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf
+- AIH (FAA-H-8083-9) — teaching methods and learner supervision during practice — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf
 - Local dual-instruction SOP for control transfer and pattern sterility
 
 ### 11. Notes Log
@@ -711,7 +711,7 @@ Complete required pilot logbook entries and flight instructor certificate endors
 - Practice filling sample solo, training, and practical-test endorsement entries 15 minutes
 - Practice-teaching the endorsement checklist and a matching 61.189 record entry 10 minutes
 - Self-check entries against the regulations and AC wording; answer the understanding check 5 minutes
-- Flight Lesson 0 minutes — Not applicable — instructor ground/FOI lesson; no student flight.
+- Flight Lesson 0 minutes — Not applicable — instructor ground/FOI lesson; no learner flight.
 - Postflight discussion 5 minutes — Instructor self-review: corrections needed, weak endorsement families, and retention checklist.
 
 **Total:** 60 minutes (flight lesson 0 minutes).
@@ -728,7 +728,7 @@ Complete required pilot logbook entries and flight instructor certificate endors
 - Practice only on sample pages or clearly marked training copies—never alter a real pilot’s logbook during drills.
 - Verify the AC revision in use is current before teaching sample language.
 - Emphasize that endorsing without required training or proficiency is both a regulatory violation and a safety failure.
-- Secure personally identifiable student data in instructor records per school privacy practice.
+- Secure personally identifiable learner data in instructor records per school privacy practice.
 
 ### 5. Instructor Actions
 
@@ -835,7 +835,7 @@ Determine and maintain flight instructor (CFI-G) currency and validity under cur
 - Practice deciding recent-experience vs reinstatement for two sample date scenarios 10 minutes
 - Practice-teaching a five-minute currency brief covering 61.197 methods, 61.195 limits, and glider medical exception 12 minutes
 - Self-check against completion standards and answer the understanding check 5 minutes
-- Flight Lesson 0 minutes — Not applicable — instructor ground/FOI lesson; no student flight.
+- Flight Lesson 0 minutes — Not applicable — instructor ground/FOI lesson; no learner flight.
 - Postflight discussion 5 minutes — Instructor self-review: your next recent-experience method and due month, plus any record gaps under 61.189.
 
 **Total:** 57 minutes (flight lesson 0 minutes).

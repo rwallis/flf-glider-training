@@ -66,7 +66,7 @@ function resolveLessonProgressTarget(req, res, config) {
     return { ...actor, targetUserKey: actor.userKey };
   }
   if (!actor.isInstructor) {
-    res.status(403).json({ error: 'Students can only access their own lesson progress' });
+    res.status(403).json({ error: 'Learners can only access their own lesson progress' });
     return null;
   }
   if (!isValidUserKey(requested)) {
@@ -257,7 +257,7 @@ export function registerGliderApi(app, { store, config }) {
       const actor = actorIdentity(req, config);
       const authorRole = actor.isInstructor ? 'instructor' : 'student';
       if (!actor.isInstructor && target.targetUserKey !== actor.userKey) {
-        res.status(403).json({ error: 'Students can only add notes on their own lessons' });
+        res.status(403).json({ error: 'Learners can only add notes on their own lessons' });
         return;
       }
       const note = await store.addLessonNote(target.targetUserKey, req.params.lessonId, {

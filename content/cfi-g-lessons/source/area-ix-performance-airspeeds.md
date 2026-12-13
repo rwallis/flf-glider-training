@@ -1,9 +1,9 @@
 # CFI-G Lesson Plans — Area IX: Performance Airspeeds
 
 
-**How to use.** These are maneuver lesson plans for teaching a student. Follow each lesson’s sections in order: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Student Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log.
+**How to use.** These are maneuver lesson plans for teaching a learner. Follow each lesson’s sections in order: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Learner Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log.
 
-**Student standards.** Completion standards use **Private Pilot Glider (FAA-S-8081-22A)** tolerances for a primary student. Where **Commercial Glider (FAA-S-8081-23B)** is tighter, that difference is noted.
+**Learner standards.** Completion standards use **Private Pilot Glider (FAA-S-8081-22A)** tolerances for a primary learner. Where **Commercial Glider (FAA-S-8081-23B)** is tighter, that difference is noted.
 
 **FLF / Schweizer 2-33.** Speeds in mph are from the FLF 2-33 supplement / K&L flight manual (nose static, zero instrument error assumed). Knots are conversions for PTS wording. Fly the mph figure on an mph ASI. Dual column = 1,040 lb unless this ship is placarded 1,080 lb.
 
@@ -16,7 +16,7 @@
 
 > **Affirmation:** I fly the polar peak—minimum sink is a speed I choose on purpose when lift is paying me.
 
-**Student objective:** Determine minimum-sink airspeed for the situation and maintain it within tolerance.
+**Learner objective:** Determine minimum-sink airspeed for the situation and maintain it within tolerance.
 
 ### 1. Affirmation
 
@@ -36,7 +36,7 @@ Determine minimum-sink airspeed for the situation and maintain it within toleran
 
 - Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Performance Airspeeds — Minimum Sink.
 - Show polar: peak sink vs tangent best L/D 3 minutes
-- Student picks today’s weight column from speed card 3 minutes
+- Learner picks today’s weight column from speed card 3 minutes
 - Hold speed ±5 kt equivalent 3 minutes
 - Flight Lesson 30 minutes — Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed.
 - Postflight discussion 5 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
@@ -51,20 +51,20 @@ Determine minimum-sink airspeed for the situation and maintain it within toleran
 
 **Setup and safety:**
 - Smooth air preferred for precise hold; add margin in turbulence.
-- Intervene near buffet if student over-slows.
+- Intervene near buffet if learner over-slows.
 
 ### 5. Instructor Actions
 
 1. Show polar: peak sink vs tangent best L/D.
-2. Student picks today’s weight column from speed card.
+2. Learner picks today’s weight column from speed card.
 3. Hold speed ±5 kt equivalent (~±6 mph) while describing vario behavior.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Student picks today’s weight column from speed card.
+  - Learner picks today’s weight column from speed card.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -95,7 +95,7 @@ Determine minimum-sink airspeed for the situation and maintain it within toleran
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area IX Task A*
@@ -105,7 +105,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I treat speed-to-fly as a decision—not a single magic number stamped on the panel.
 
-**Student objective:** Determine an appropriate speed-to-fly for a given situation and maintain it within tolerance.
+**Learner objective:** Determine an appropriate speed-to-fly for a given situation and maintain it within tolerance.
 
 ### 1. Affirmation
 
@@ -125,7 +125,7 @@ Teach factors: sink between thermals → faster than best L/D; expected next cli
 
 - Discussion 12 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Performance Airspeeds — Speed-to-Fly.
 - Polar tangent constructions 3 minutes
-- Student computes/selects a speed for your scenario and… 3 minutes
+- Learner computes/selects a speed for your scenario and… 3 minutes
 - Contrast “pretty vario” vs correct cruise decision 3 minutes
 - Flight Lesson 30 minutes — Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed.
 - Postflight discussion 5 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
@@ -140,20 +140,20 @@ Teach factors: sink between thermals → faster than best L/D; expected next cli
 
 **Setup and safety:**
 - Give a concrete scenario (e.g., 3 kt sink, next thermal expected weak/strong).
-- Intervene if student pushes toward Vne unnecessarily.
+- Intervene if learner pushes toward Vne unnecessarily.
 
 ### 5. Instructor Actions
 
 1. Polar tangent constructions (sink / headwind).
-2. Student computes/selects a speed for your scenario and flies/holds it.
+2. Learner computes/selects a speed for your scenario and flies/holds it.
 3. Contrast “pretty vario” vs correct cruise decision.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Student computes/selects a speed for your scenario and flies/holds it.
+  - Learner computes/selects a speed for your scenario and flies/holds it.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -184,7 +184,7 @@ Teach factors: sink between thermals → faster than best L/D; expected next cli
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area IX Task B*

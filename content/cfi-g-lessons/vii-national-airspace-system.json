@@ -10,7 +10,7 @@
   "instructor_affirmation": "I know which airspace I am about to enter, I brief the weather minima and any special use or TFR restrictions, and I stay clear of airspace I am not authorized to use.",
   "student_objective": "Identify Classes A through G airspace, special-use airspace, and TFRs relevant to glider operations, and state the VFR weather minima that apply, using AIM and PHAK references.",
   "setup_and_safety": "- Use a current chart; outdated airspace depictions are unsafe teaching tools.\n- Stress that entering Class B/C/D without the required communication or clearance is a violation and a collision risk.\n- Treat active TFRs and hot restricted areas as hard no-go boundaries for training flights.",
-  "teaching_sequence": "1. **Explain:** Each class with entry requirements and typical glider exposure.\n2. **Demonstrate:** Trace local Class D/E/G boundaries and any nearby Class B/C or SUA on the sectional.\n3. **Explain:** TFR/NOTAM briefing habit; special-use status checks.\n4. **Student does:** Student states weather minima and entry rules for a sample route that clips two airspace classes.\n5. **Teach back:** Student teaches Class E versus G near the home field and the applicable visibility/cloud clearances.",
+  "teaching_sequence": "1. **Explain:** Each class with entry requirements and typical glider exposure.\n2. **Demonstrate:** Trace local Class D/E/G boundaries and any nearby Class B/C or SUA on the sectional.\n3. **Explain:** TFR/NOTAM briefing habit; special-use status checks.\n4. **Learner does:** Learner states weather minima and entry rules for a sample route that clips two airspace classes.\n5. **Teach back:** Learner teaches Class E versus G near the home field and the applicable visibility/cloud clearances.",
   "common_errors": [
     {
       "cue": "Treats all airspace outside the pattern as “uncontrolled”",
@@ -97,7 +97,7 @@
       "minutes": 7
     },
     {
-      "item": "Student briefs a local dual flight’s airspace and minima",
+      "item": "Learner briefs a local dual flight’s airspace and minima",
       "minutes": 6
     },
     {
@@ -114,8 +114,9 @@
   "schedule_total_minutes": 45,
   "planned_flight_minutes": 0,
   "equipment_setup_safety": "**Equipment:**\n- Current sectional (and TAC if used) covering the home field\n- AIM airspace chapter excerpts; §91.155 table; sample TFR NOTAM\n- Local SUA / MOA status printout if available\n\n**Setup and safety:**\n- Use a current chart; outdated airspace depictions are unsafe teaching tools.\n- Stress that entering Class B/C/D without the required communication or clearance is a violation and a collision risk.\n- Treat active TFRs and hot restricted areas as hard no-go boundaries for training flights.",
-  "instructor_actions": "1. **Explain:** Each class with entry requirements and typical glider exposure.\n2. **Demonstrate:** Trace local Class D/E/G boundaries and any nearby Class B/C or SUA on the sectional.\n3. **Explain:** TFR/NOTAM briefing habit; special-use status checks.\n4. **Student does:** Student states weather minima and entry rules for a sample route that clips two airspace classes.\n5. **Teach back:** Student teaches Class E versus G near the home field and the applicable visibility/cloud clearances.",
+  "instructor_actions": "1. **Explain:** Each class with entry requirements and typical glider exposure.\n2. **Demonstrate:** Trace local Class D/E/G boundaries and any nearby Class B/C or SUA on the sectional.\n3. **Explain:** TFR/NOTAM briefing habit; special-use status checks.\n4. **Learner does:** Learner states weather minima and entry rules for a sample route that clips two airspace classes.\n5. **Teach back:** Learner teaches Class E versus G near the home field and the applicable visibility/cloud clearances.",
   "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Identify the airspace over and around the home field on the sectional.\n- State entry/communication requirements for Classes B, C, and D.\n- State VFR weather minima for the altitudes and classes used in local training.\n- Check for TFRs and special-use status for today’s date in a practice brief.\n- Teach the local airspace picture back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
-  "completion_standards": "- Classes A–G identified with basic entry/communication requirements.\n- Special-use airspace types recognized on the chart; TFR briefing habit stated.\n- Applicable §91.155 VFR weather minima stated for typical glider training altitudes and classes.\n- Student can brief airspace and minima for a local dual flight using the sectional.\n- Student applies the more restrictive of FAR or club minima.",
-  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+  "student_actions_title": "Learner Actions",
+  "completion_standards": "- Classes A–G identified with basic entry/communication requirements.\n- Special-use airspace types recognized on the chart; TFR briefing habit stated.\n- Applicable §91.155 VFR weather minima stated for typical glider training altitudes and classes.\n- Learner can brief airspace and minima for a local dual flight using the sectional.\n- Learner applies the more restrictive of FAR or club minima.",
+  "notes_log": "Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below."
 }

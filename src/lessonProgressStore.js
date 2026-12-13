@@ -243,7 +243,7 @@ export function createMemoryLessonProgressMethods(state) {
       const row = state.lessonNotes.find((n) => Number(n.id) === id);
       if (!row) return null;
       if (row.author_role === 'student') {
-        const err = new Error('Student notes are always visible');
+        const err = new Error('Learner notes are always visible');
         err.status = 400;
         throw err;
       }
@@ -520,7 +520,7 @@ export function createPgLessonProgressMethods(db) {
       );
       if (!existing[0]) return null;
       if (existing[0].author_role === 'student') {
-        const err = new Error('Student notes are always visible');
+        const err = new Error('Learner notes are always visible');
         err.status = 400;
         throw err;
       }

@@ -128,7 +128,7 @@
     },
     {
       "card_id": "cfi_g_bank_009",
-      "summary": "By definition, lift is the net aerodynamic force perpendicular to the relative wind; drag is parallel to the relative wind. Weight and thrust (or tow force) are separate. Teach students to resolve forces in the relative-wind axes, not the horizon axes, when analyzing climbs and glides.",
+      "summary": "By definition, lift is the net aerodynamic force perpendicular to the relative wind; drag is parallel to the relative wind. Weight and thrust (or tow force) are separate. Teach learners to resolve forces in the relative-wind axes, not the horizon axes, when analyzing climbs and glides.",
       "links": [
         {
           "label": "PHAK — Four Forces / Lift",
@@ -2120,7 +2120,7 @@
     },
     {
       "card_id": "cfi_g_bank_216",
-      "summary": "Bank stem text looks mis-pasted (mentions thermal indices), but the choices/key test dust-devil technique: avoid the clear area at the outside edge of the dust column because of severe downdrafts. Dust marks the rising core; the clear rim is often where air sinks hard. Teach students to treat that clear collar as a no-go, not a “cleaner” entry.",
+      "summary": "Bank stem text looks mis-pasted (mentions thermal indices), but the choices/key test dust-devil technique: avoid the clear area at the outside edge of the dust column because of severe downdrafts. Dust marks the rising core; the clear rim is often where air sinks hard. Teach learners to treat that clear collar as a no-go, not a “cleaner” entry.",
       "links": [
         {
           "label": "Glider Flying Handbook",
@@ -2196,7 +2196,7 @@
     },
     {
       "card_id": "cfi_g_bank_227",
-      "summary": "METAR Figure 3: calm wind is coded 00000KT. On the supplement, KDAL reports 00000KT — that is the calm station. Teach students to read wind group first in every METAR.",
+      "summary": "METAR Figure 3: calm wind is coded 00000KT. On the supplement, KDAL reports 00000KT — that is the calm station. Teach learners to read wind group first in every METAR.",
       "links": [
         {
           "label": "AIM 7-1-30 — METAR/SPECI",
@@ -2330,7 +2330,7 @@
     },
     {
       "card_id": "cfi_g_bank_300",
-      "summary": "VFR operations in Class B are allowed for solo student pilots if they meet the specific Part 61 training/endorsement requirements for that Class B airspace. Class B is not “instructors only” — students can go with the right endorsement and equipment/clearance rules.",
+      "summary": "VFR operations in Class B are allowed for solo student pilots if they meet the specific Part 61 training/endorsement requirements for that Class B airspace. Class B is not “instructors only” — learners can go with the right endorsement and equipment/clearance rules.",
       "links": [
         {
           "label": "14 CFR § 61.95 — Operations in Class B airspace / at airports",
@@ -3120,7 +3120,7 @@
     },
     {
       "card_id": "cfi_g_bank_415",
-      "summary": "The student’s authorized instructor administers the required pre-solo knowledge test (not a DPE or FSDO by default). Document the test and training before the solo endorsement.",
+      "summary": "The learner’s authorized instructor administers the required pre-solo knowledge test (not a DPE or FSDO by default). Document the test and training before the solo endorsement.",
       "links": [
         {
           "label": "14 CFR § 61.87 — Solo requirements for student pilots",
@@ -3244,7 +3244,7 @@
     },
     {
       "card_id": "cfi_g_bank_431",
-      "summary": "Each flight instructor must retain a record of the type and date of each student-pilot endorsement given for 3 years (§ 61.189).",
+      "summary": "Each flight instructor must retain a record of the type and date of each learner-pilot endorsement given for 3 years (§ 61.189).",
       "links": [
         {
           "label": "14 CFR § 61.189 — Flight instructor records",
@@ -3278,7 +3278,7 @@
     },
     {
       "card_id": "cfi_g_bank_434",
-      "summary": "To endorse solo XC privileges, the instructor must determine that the student’s preparation, planning, and procedures are adequate for the proposed flight under existing conditions (§ 61.93).",
+      "summary": "To endorse solo XC privileges, the instructor must determine that the learner’s preparation, planning, and procedures are adequate for the proposed flight under existing conditions (§ 61.93).",
       "links": [
         {
           "label": "14 CFR § 61.93 — Solo cross-country flight requirements",
@@ -3288,7 +3288,7 @@
     },
     {
       "card_id": "cfi_g_bank_435",
-      "summary": "To endorse a student for solo, the instructor must have given that student flight training in the type (make/model as required) of aircraft involved — you cannot endorse a ship you have not trained them in (§ 61.87).",
+      "summary": "To endorse a learner for solo, the instructor must have given that learner flight training in the type (make/model as required) of aircraft involved — you cannot endorse a ship you have not trained them in (§ 61.87).",
       "links": [
         {
           "label": "14 CFR § 61.87 — Solo requirements for student pilots",
@@ -3866,7 +3866,7 @@
     },
     {
       "card_id": "cfi_g_bank_529",
-      "summary": "Students round out high when they focus on references that are too close or look directly down. Teach aiming-point / peripheral ground-rush references farther ahead.",
+      "summary": "Learners round out high when they focus on references that are too close or look directly down. Teach aiming-point / peripheral ground-rush references farther ahead.",
       "links": [
         {
           "label": "Aviation Instructor’s Handbook — Landing common errors",
@@ -4026,7 +4026,7 @@
     },
     {
       "card_id": "cfi_g_bank_550",
-      "summary": "Releasing from aerotow while still in the low-tow position risks the tow ring / rope striking and damaging the glider after release (the rope can slap up into the nose or canopy area). Teach normal release from high-tow (or the POH-approved position), confirm clear, then release — and brief abort/rope-break procedures so students never “dive off” low-tow as a habit.",
+      "summary": "Releasing from aerotow while still in the low-tow position risks the tow ring / rope striking and damaging the glider after release (the rope can slap up into the nose or canopy area). Teach normal release from high-tow (or the POH-approved position), confirm clear, then release — and brief abort/rope-break procedures so learners never “dive off” low-tow as a habit.",
       "links": [
         {
           "label": "Glider Flying Handbook — Launches and Landing (Ch 7)",
@@ -4238,7 +4238,7 @@
     },
     {
       "card_id": "cfi_g_bank_571",
-      "summary": "Haze makes traffic and terrain appear farther away than they really are — so you can be closer than your eyes suggest. Teach students to slow the scan assumptions and use ADS-B/radio as backups, not substitutes for seeing.",
+      "summary": "Haze makes traffic and terrain appear farther away than they really are — so you can be closer than your eyes suggest. Teach learners to slow the scan assumptions and use ADS-B/radio as backups, not substitutes for seeing.",
       "links": [
         {
           "label": "AIM 8-1-6 — Vision / Haze",
@@ -4308,7 +4308,7 @@
     },
     {
       "card_id": "cfi_g_bank_576",
-      "summary": "Hypoxic hypoxia at altitude is caused by reduced barometric (atmospheric) pressure, which lowers the partial pressure of oxygen available to the lungs — even though the percentage of oxygen in air stays about 21%. The trap choice “decreasing amount of oxygen with altitude” confuses percentage with partial pressure. Teach students: same mix, less pressure, less O₂ molecules per breath.",
+      "summary": "Hypoxic hypoxia at altitude is caused by reduced barometric (atmospheric) pressure, which lowers the partial pressure of oxygen available to the lungs — even though the percentage of oxygen in air stays about 21%. The trap choice “decreasing amount of oxygen with altitude” confuses percentage with partial pressure. Teach learners: same mix, less pressure, less O₂ molecules per breath.",
       "links": [
         {
           "label": "AIM 8-1-2 — Hypoxia",
@@ -4350,7 +4350,7 @@
     },
     {
       "card_id": "cfi_g_bank_579",
-      "summary": "Rapid or overly deep breathing while on oxygen commonly causes hyperventilation. Students may over-breathe when anxious or when first using a mask/cannula. Watch for lightheadedness and tingling; coach calm, normal-rate breathing rather than “more oxygen.”",
+      "summary": "Rapid or overly deep breathing while on oxygen commonly causes hyperventilation. Learners may over-breathe when anxious or when first using a mask/cannula. Watch for lightheadedness and tingling; coach calm, normal-rate breathing rather than “more oxygen.”",
       "links": [
         {
           "label": "AIM 8-1-3 — Hyperventilation",
@@ -4406,14 +4406,14 @@
     },
     {
       "card_id": "cfi_g_bank_583",
-      "summary": "For motion sickness in training: have the student minimize unnecessary head movement and keep eyes on a fixed outside reference (horizon). Closing eyes or looking down often worsens it. Avoid recommending medication that is not approved / that impairs performance; many anti-motion-sickness drugs are sedating.",
+      "summary": "For motion sickness in training: have the learner minimize unnecessary head movement and keep eyes on a fixed outside reference (horizon). Closing eyes or looking down often worsens it. Avoid recommending medication that is not approved / that impairs performance; many anti-motion-sickness drugs are sedating.",
       "links": [
         {
           "label": "AIM 8-1-8 — Motion Sickness",
           "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html"
         },
         {
-          "label": "Aviation Instructor’s Handbook — Student emotional reactions",
+          "label": "Aviation Instructor’s Handbook — Learner emotional reactions",
           "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook"
         }
       ]
@@ -4434,7 +4434,7 @@
     },
     {
       "card_id": "cfi_g_bank_585",
-      "summary": "ADM frames every aviation situation with four fundamental risk elements: Pilot, Aircraft, Environment, and External pressures (often taught as mission / external pressures — PAVE: Pilot, Aircraft, enVironment, External pressures). Instructors should have students score each element on every flight.",
+      "summary": "ADM frames every aviation situation with four fundamental risk elements: Pilot, Aircraft, Environment, and External pressures (often taught as mission / external pressures — PAVE: Pilot, Aircraft, enVironment, External pressures). Instructors should have learners score each element on every flight.",
       "links": [
         {
           "label": "Risk Management Handbook (FAA-H-8083-2A)",
@@ -4448,7 +4448,7 @@
     },
     {
       "card_id": "cfi_g_bank_586",
-      "summary": "Introduce aeronautical decision making (ADM) as soon as the student can control the aircraft in basic maneuvers — not after solo, and not delayed until cross-country. Early ADM builds risk awareness while the student still has cognitive bandwidth once basic control is established. Keep ADM practical: identify hazards, assess risk, and mitigate during normal lesson tasks.",
+      "summary": "Introduce aeronautical decision making (ADM) as soon as the learner can control the aircraft in basic maneuvers — not after solo, and not delayed until cross-country. Early ADM builds risk awareness while the learner still has cognitive bandwidth once basic control is established. Keep ADM practical: identify hazards, assess risk, and mitigate during normal lesson tasks.",
       "links": [
         {
           "label": "Aviation Instructor’s Handbook — ADM / Risk Management teaching",
@@ -4466,7 +4466,7 @@
     },
     {
       "card_id": "cfi_g_bank_587",
-      "summary": "Realistic distractions during training flights check whether the student can maintain aircraft control while attention is diverted — a core divide-attention / workload skill. Distractions should be intentional teaching tools (radio calls, checklist interruptions, “passenger” questions), not unsafe overload. The goal is safe control first, then resume the interrupted task.",
+      "summary": "Realistic distractions during training flights check whether the learner can maintain aircraft control while attention is diverted — a core divide-attention / workload skill. Distractions should be intentional teaching tools (radio calls, checklist interruptions, “passenger” questions), not unsafe overload. The goal is safe control first, then resume the interrupted task.",
       "links": [
         {
           "label": "Aviation Instructor’s Handbook — Teaching Methods / Flight Instruction",
@@ -4582,7 +4582,7 @@
     },
     {
       "card_id": "cfi_g_bank_595",
-      "summary": "Risk management within ADM reduces flight risk through situational awareness, problem recognition, and good judgment. Teach students to notice change early (SA), name the problem, then apply sound judgment and mitigation — not just memorize procedures after the fact.",
+      "summary": "Risk management within ADM reduces flight risk through situational awareness, problem recognition, and good judgment. Teach learners to notice change early (SA), name the problem, then apply sound judgment and mitigation — not just memorize procedures after the fact.",
       "links": [
         {
           "label": "Risk Management Handbook (FAA-H-8083-2A)",
@@ -5478,7 +5478,7 @@
     },
     {
       "card_id": "cfi_g_bank_679",
-      "summary": "Student pilot certificate applications are submitted to an FSDO, an authorized flight instructor, or a designated pilot examiner (IACRA / in-person process as currently published). Plastic student certificates are issued by the FAA after processing.",
+      "summary": "Student Pilot Certificate applications are submitted to an FSDO, an authorized flight instructor, or a designated pilot examiner (IACRA / in-person process as currently published). Plastic learner certificates are issued by the FAA after processing.",
       "links": [
         {
           "label": "14 CFR § 61.85 — Application (student pilots)",
@@ -5586,7 +5586,7 @@
     },
     {
       "card_id": "cfi_g_bank_687",
-      "summary": "Same solo-XC endorsement idea as bank_420: logbook endorsement that preflight planning/preparation was reviewed and the student is prepared to make the flight safely.",
+      "summary": "Same solo-XC endorsement idea as bank_420: logbook endorsement that preflight planning/preparation was reviewed and the learner is prepared to make the flight safely.",
       "links": [
         {
           "label": "14 CFR § 61.93 — Solo cross-country flight requirements",
@@ -11794,7 +11794,7 @@
     },
     {
       "card_id": "foi_written_011",
-      "summary": "Perception is the starting gate — all higher learning builds on how the student senses and interprets the situation.",
+      "summary": "Perception is the starting gate — all higher learning builds on how the learner senses and interprets the situation.",
       "links": [
         {
           "label": "AIH — Learning Process",
@@ -11902,7 +11902,7 @@
     },
     {
       "card_id": "foi_written_017",
-      "summary": "Insights are grouped perceptions that suddenly “fit” — help students assemble the pieces, do not just pile facts.",
+      "summary": "Insights are grouped perceptions that suddenly “fit” — help learners assemble the pieces, do not just pile facts.",
       "links": [
         {
           "label": "AIH — Learning Process",
@@ -11992,7 +11992,7 @@
     },
     {
       "card_id": "foi_written_022",
-      "summary": "Motivations may be subtle and hard to spot; negative fear-based pushes are poor tools compared with positive, tangible (concrete and definite — student can see the reward) ones.",
+      "summary": "Motivations may be subtle and hard to spot; negative fear-based pushes are poor tools compared with positive, tangible (concrete and definite — learner can see the reward) ones.",
       "links": [
         {
           "label": "AIH — Human Behavior & Effective Communication",
@@ -12028,7 +12028,7 @@
     },
     {
       "card_id": "foi_written_024",
-      "summary": "When students must believe effort brings a definite reward, that motivation is tangible (positive and concrete).",
+      "summary": "When learners must believe effort brings a definite reward, that motivation is tangible (positive and concrete).",
       "links": [
         {
           "label": "AIH — Human Behavior & Effective Communication",
@@ -12064,7 +12064,7 @@
     },
     {
       "card_id": "foi_written_026",
-      "summary": "Reproof (harsh criticism/scolding) and threats are almost always wrong; the rare exception is the overconfident, impulsive student — still use carefully.",
+      "summary": "Reproof (harsh criticism/scolding) and threats are almost always wrong; the rare exception is the overconfident, impulsive learner — still use carefully.",
       "links": [
         {
           "label": "AIH — Planning Instructional Activity",
@@ -12150,7 +12150,7 @@
     },
     {
       "card_id": "foi_written_031",
-      "summary": "Show a clear step-by-step example before the student tries — purpose talks and bare outlines leave the how-to fuzzy.",
+      "summary": "Show a clear step-by-step example before the learner tries — purpose talks and bare outlines leave the how-to fuzzy.",
       "links": [
         {
           "label": "Aviation Instructor’s Handbook (FAA-H-8083-9)",
@@ -12380,7 +12380,7 @@
     },
     {
       "card_id": "foi_written_044",
-      "summary": "Instruction happened only when explanation plus the desired student response occurred — talking at someone is not enough.",
+      "summary": "Instruction happened only when explanation plus the desired learner response occurred — talking at someone is not enough.",
       "links": [
         {
           "label": "Aviation Instructor’s Handbook (FAA-H-8083-9)",
@@ -12430,7 +12430,7 @@
     },
     {
       "card_id": "foi_written_047",
-      "summary": "The affective domain is what the student feels, believes, and is willing to act on. Knowing the go-around procedure is knowledge, the cognitive domain. Flying the go-around with hands and feet is a physical skill, the psychomotor domain. Choosing to go around on an unstable approach, because the student values the standard more than saving the landing, is affective. Attitudes, beliefs, and values are that third piece: motivation, respect for the checklist, and whether safety is something they actually hold. The domain runs from merely hearing the instructor, up through responding and valuing, to the point where the value is part of who the pilot is. A student can recite the rule and fly the maneuver and still treat the standard as optional. That gap is affective, and more practice of the stick does not close it.",
+      "summary": "The affective domain is what the learner feels, believes, and is willing to act on. Knowing the go-around procedure is knowledge, the cognitive domain. Flying the go-around with hands and feet is a physical skill, the psychomotor domain. Choosing to go around on an unstable approach, because the learner values the standard more than saving the landing, is affective. Attitudes, beliefs, and values are that third piece: motivation, respect for the checklist, and whether safety is something they actually hold. The domain runs from merely hearing the instructor, up through responding and valuing, to the point where the value is part of who the pilot is. A learner can recite the rule and fly the maneuver and still treat the standard as optional. That gap is affective, and more practice of the stick does not close it.",
       "links": [
         {
           "label": "AIH — Learning Process",
@@ -12480,7 +12480,7 @@
     },
     {
       "card_id": "foi_written_050",
-      "summary": "The affective ladder runs from simply hearing the instructor, to responding, to valuing, to organization, and finally to characterization. These three choices are the top of that ladder, and characterization is the highest. Valuing means the student attaches worth to the idea: a go-around matters, and they can say so and mean it, then still try to save the landing. Organization is the next step up. The student is building a value system and settling the conflict, ranking the stable approach above the saved landing. The ranking is still a decision they are working out. Characterization is the value in control of behavior. The go-around happens because that is the kind of pilot they are, with no fresh debate on short final. The outcome is more complex because the value is no longer a statement or a sorting exercise. It is consistent character.",
+      "summary": "The affective ladder runs from simply hearing the instructor, to responding, to valuing, to organization, and finally to characterization. These three choices are the top of that ladder, and characterization is the highest. Valuing means the learner attaches worth to the idea: a go-around matters, and they can say so and mean it, then still try to save the landing. Organization is the next step up. The learner is building a value system and settling the conflict, ranking the stable approach above the saved landing. The ranking is still a decision they are working out. Characterization is the value in control of behavior. The go-around happens because that is the kind of pilot they are, with no fresh debate on short final. The outcome is more complex because the value is no longer a statement or a sorting exercise. It is consistent character.",
       "links": [
         {
           "label": "AIH — Learning Process",
@@ -12498,7 +12498,7 @@
     },
     {
       "card_id": "foi_written_051",
-      "summary": "The psychomotor ladder, from least complex to most, is perception, set, guided response, mechanism, complex overt response, adaptation, and origination. These three choices are the bottom, the middle habit, and a near-top change. Perception is the least complex because nothing skillful has been performed yet. The student notices the yaw string off to the side, the sound of the slip, or the sight picture. That sensory cue is what will later guide the hands, and noticing it is the whole outcome. Mechanism is several steps up. The coordinated turn has become a habit, and the student can roll in and hold it without talking through every input. Adaptation is near the top. A new problem shows up, a strong crosswind or a rope break that is not the one they drilled, and they change the learned movement to fit it. Sensing the cue is simpler than owning the habit, and owning the habit is simpler than rewriting it for a new situation.",
+      "summary": "The psychomotor ladder, from least complex to most, is perception, set, guided response, mechanism, complex overt response, adaptation, and origination. These three choices are the bottom, the middle habit, and a near-top change. Perception is the least complex because nothing skillful has been performed yet. The learner notices the yaw string off to the side, the sound of the slip, or the sight picture. That sensory cue is what will later guide the hands, and noticing it is the whole outcome. Mechanism is several steps up. The coordinated turn has become a habit, and the learner can roll in and hold it without talking through every input. Adaptation is near the top. A new problem shows up, a strong crosswind or a rope break that is not the one they drilled, and they change the learned movement to fit it. Sensing the cue is simpler than owning the habit, and owning the habit is simpler than rewriting it for a new situation.",
       "links": [
         {
           "label": "AIH — Learning Process",
@@ -12516,7 +12516,7 @@
     },
     {
       "card_id": "foi_written_052",
-      "summary": "Physiological and security needs come first. Hungry, cold, or scared students do not learn well.",
+      "summary": "Physiological and security needs come first. Hungry, cold, or scared learners do not learn well.",
       "links": [
         {
           "label": "AIH — Human Behavior & Effective Communication",
@@ -12624,7 +12624,7 @@
     },
     {
       "card_id": "foi_written_058",
-      "summary": "Flight (physical or mental escape) appears when the student cannot face the threatening situation.",
+      "summary": "Flight (physical or mental escape) appears when the learner cannot face the threatening situation.",
       "links": [
         {
           "label": "AIH — Human Behavior & Effective Communication",
@@ -12660,7 +12660,7 @@
     },
     {
       "card_id": "foi_written_060",
-      "summary": "Aggression often shows as refusing to participate, arguing, or attacking the activity when the student feels threatened.",
+      "summary": "Aggression often shows as refusing to participate, arguing, or attacking the activity when the learner feels threatened.",
       "links": [
         {
           "label": "AIH — Human Behavior & Effective Communication",
@@ -12696,7 +12696,7 @@
     },
     {
       "card_id": "foi_written_062",
-      "summary": "When early gaps surface in advanced training, resignation (giving up / quitting effort) is the defense — the student stops trying rather than rebuild fundamentals.",
+      "summary": "When early gaps surface in advanced training, resignation (giving up / quitting effort) is the defense — the learner stops trying rather than rebuild fundamentals.",
       "links": [
         {
           "label": "AIH — Human Behavior & Effective Communication",
@@ -12728,7 +12728,7 @@
     },
     {
       "card_id": "foi_written_064",
-      "summary": "No visible purpose → apathy (not caring; disengagement) or rejection. Always tie the lesson to a benefit the student accepts.",
+      "summary": "No visible purpose → apathy (not caring; disengagement) or rejection. Always tie the lesson to a benefit the learner accepts.",
       "links": [
         {
           "label": "AIH — Human Behavior & Effective Communication",
@@ -12746,7 +12746,7 @@
     },
     {
       "card_id": "foi_written_065",
-      "summary": "Clear objectives and completion standards (how well the student must perform to finish the lesson) reduce insecurity and insecurity-driven defenses.",
+      "summary": "Clear objectives and completion standards (how well the learner must perform to finish the lesson) reduce insecurity and insecurity-driven defenses.",
       "links": [
         {
           "label": "AIH — Human Behavior & Effective Communication",
@@ -12764,7 +12764,7 @@
     },
     {
       "card_id": "foi_written_066",
-      "summary": "Bluffing when unsure destroys student confidence — admit limits and look it up; students copy the honesty standard you model.",
+      "summary": "Bluffing when unsure destroys learner confidence — admit limits and look it up; learners copy the honesty standard you model.",
       "links": [
         {
           "label": "Aviation Instructor’s Handbook (FAA-H-8083-9)",
@@ -12792,7 +12792,7 @@
     },
     {
       "card_id": "foi_written_068",
-      "summary": "Speak from shared experience the student can hook onto; jargon without common ground fails.",
+      "summary": "Speak from shared experience the learner can hook onto; jargon without common ground fails.",
       "links": [
         {
           "label": "Aviation Instructor’s Handbook (FAA-H-8083-9)",
@@ -12806,7 +12806,7 @@
     },
     {
       "card_id": "foi_written_069",
-      "summary": "Reveal meaning in terms the student can experience — reveal, do not merely announce.",
+      "summary": "Reveal meaning in terms the learner can experience — reveal, do not merely announce.",
       "links": [
         {
           "label": "Aviation Instructor’s Handbook (FAA-H-8083-9)",
@@ -12888,7 +12888,7 @@
     },
     {
       "card_id": "foi_written_074",
-      "summary": "The biggest teaching communication barrier is lack of common experience between instructor and student.",
+      "summary": "The biggest teaching communication barrier is lack of common experience between instructor and learner.",
       "links": [
         {
           "label": "AIH — The Teaching Process / Methods of Instruction",
@@ -12938,7 +12938,7 @@
     },
     {
       "card_id": "foi_written_077",
-      "summary": "A skill such as the flight computer is taught by demonstration/performance: you explain the procedure, show it, then the student performs it while you supervise, and you evaluate that performance against the standard. “Performance” means the student does the skill — not that the lesson went well. Lecture/application mostly tells the idea and leaves the doing for later. Presentation/practice is not the handbook method for a hands-on procedure.",
+      "summary": "A skill such as the flight computer is taught by demonstration/performance: you explain the procedure, show it, then the learner performs it while you supervise, and you evaluate that performance against the standard. “Performance” means the learner does the skill — not that the lesson went well. Lecture/application mostly tells the idea and leaves the doing for later. Presentation/practice is not the handbook method for a hands-on procedure.",
       "links": [
         {
           "label": "AIH — The Teaching Process / Methods of Instruction",
@@ -12992,7 +12992,7 @@
     },
     {
       "card_id": "foi_written_080",
-      "summary": "Base in-lesson evaluation on objectives and completion standards (how well the student must perform to finish the lesson) established for that lesson.",
+      "summary": "Base in-lesson evaluation on objectives and completion standards (how well the learner must perform to finish the lesson) established for that lesson.",
       "links": [
         {
           "label": "AIH — The Teaching Process / Methods of Instruction",
@@ -13010,7 +13010,7 @@
     },
     {
       "card_id": "foi_written_081",
-      "summary": "Keep the student informed of progress and standards — informed students accept the next lesson more readily.",
+      "summary": "Keep the learner informed of progress and standards — informed learners accept the next lesson more readily.",
       "links": [
         {
           "label": "AIH — Human Behavior & Effective Communication",
@@ -13078,7 +13078,7 @@
     },
     {
       "card_id": "foi_written_085",
-      "summary": "Known→unknown uses the student’s existing experience as the hook for new material.",
+      "summary": "Known→unknown uses the learner’s existing experience as the hook for new material.",
       "links": [
         {
           "label": "Aviation Instructor’s Handbook (FAA-H-8083-9)",
@@ -13092,7 +13092,7 @@
     },
     {
       "card_id": "foi_written_086",
-      "summary": "Organize demos/explanations so the student sees relationships — connect new ideas to what they already know.",
+      "summary": "Organize demos/explanations so the learner sees relationships — connect new ideas to what they already know.",
       "links": [
         {
           "label": "Aviation Instructor’s Handbook (FAA-H-8083-9)",
@@ -13128,7 +13128,7 @@
     },
     {
       "card_id": "foi_written_088",
-      "summary": "In a teaching lecture the instructor is talking, so the students do not hand back clear answers the way they do in a discussion. What comes back is subtle: a puzzled look, a pen that stops, shifting in the seat, a nod that does not mean they understood. Those cues are easy to miss and easy to misread. The true statement is that the instructor must develop a keen perception for those subtle responses and be able to interpret what they mean, then adjust the lecture. Direct feedback that is easy to interpret is the opposite of a lecture. That is a guided discussion or an oral question, where the student actually answers. Extemporaneous delivery is recommended for the teaching lecture: speak from a prepared outline, not a script read word for word and not a memorized speech. The claim that extemporaneous delivery is not recommended reverses the handbook.",
+      "summary": "In a teaching lecture the instructor is talking, so the learners do not hand back clear answers the way they do in a discussion. What comes back is subtle: a puzzled look, a pen that stops, shifting in the seat, a nod that does not mean they understood. Those cues are easy to miss and easy to misread. The true statement is that the instructor must develop a keen perception for those subtle responses and be able to interpret what they mean, then adjust the lecture. Direct feedback that is easy to interpret is the opposite of a lecture. That is a guided discussion or an oral question, where the learner actually answers. Extemporaneous delivery is recommended for the teaching lecture: speak from a prepared outline, not a script read word for word and not a memorized speech. The claim that extemporaneous delivery is not recommended reverses the handbook.",
       "links": [
         {
           "label": "AIH — Learning Process",
@@ -13146,7 +13146,7 @@
     },
     {
       "card_id": "foi_written_089",
-      "summary": "Poor grammar and vulgar language undercut instructor dignity and insult student intelligence — lecture language must stay clean and correct.",
+      "summary": "Poor grammar and vulgar language undercut instructor dignity and insult learner intelligence — lecture language must stay clean and correct.",
       "links": [
         {
           "label": "AIH — The Teaching Process / Methods of Instruction",
@@ -13200,7 +13200,7 @@
     },
     {
       "card_id": "foi_written_092",
-      "summary": "Informal lecture = student participation / questions welcomed, unlike a pure formal lecture.",
+      "summary": "Informal lecture = learner participation / questions welcomed, unlike a pure formal lecture.",
       "links": [
         {
           "label": "AIH — The Teaching Process / Methods of Instruction",
@@ -13236,7 +13236,7 @@
     },
     {
       "card_id": "foi_written_094",
-      "summary": "Group learning’s key trait is students learning with and from each other, not only from the instructor.",
+      "summary": "Group learning’s key trait is learners learning with and from each other, not only from the instructor.",
       "links": [
         {
           "label": "Aviation Instructor’s Handbook (FAA-H-8083-9)",
@@ -13250,7 +13250,7 @@
     },
     {
       "card_id": "foi_written_095",
-      "summary": "Mixed-ability groups often raise peer teaching and expose students to more viewpoints.",
+      "summary": "Mixed-ability groups often raise peer teaching and expose learners to more viewpoints.",
       "links": [
         {
           "label": "Aviation Instructor’s Handbook (FAA-H-8083-9)",
@@ -13264,7 +13264,7 @@
     },
     {
       "card_id": "foi_written_096",
-      "summary": "Cooperative learning aims for mutual success — students help themselves and each other, not compete for one grade.",
+      "summary": "Cooperative learning aims for mutual success — learners help themselves and each other, not compete for one grade.",
       "links": [
         {
           "label": "Aviation Instructor’s Handbook (FAA-H-8083-9)",
@@ -13282,7 +13282,7 @@
     },
     {
       "card_id": "foi_written_097",
-      "summary": "Cooperative learning aims for mutual success — students help themselves and each other, not compete for one grade.",
+      "summary": "Cooperative learning aims for mutual success — learners help themselves and each other, not compete for one grade.",
       "links": [
         {
           "label": "Aviation Instructor’s Handbook (FAA-H-8083-9)",
@@ -13310,7 +13310,7 @@
     },
     {
       "card_id": "foi_written_099",
-      "summary": "A guided discussion reaches the outcome only by students exchanging knowledge they already have. The instructor steers with questions, and the learning is what the students say to each other. If they have nothing to contribute, there is nothing to exchange, and they cannot reach the desired outcome. That is why a student with no background in the subject does not belong in this method. Use a lecture or a demonstration to introduce a subject they do not know yet. The lesson objective does not wait to appear at the application level. The instructor states the objective and uses the questions to steer the group toward it. Application is a level of learning, using what they know, not the moment the objective shows up.",
+      "summary": "A guided discussion reaches the outcome only by learners exchanging knowledge they already have. The instructor steers with questions, and the learning is what the learners say to each other. If they have nothing to contribute, there is nothing to exchange, and they cannot reach the desired outcome. That is why a learner with no background in the subject does not belong in this method. Use a lecture or a demonstration to introduce a subject they do not know yet. The lesson objective does not wait to appear at the application level. The instructor states the objective and uses the questions to steer the group toward it. Application is a level of learning, using what they know, not the moment the objective shows up.",
       "links": [
         {
           "label": "AIH — Learning Process",
@@ -13400,7 +13400,7 @@
     },
     {
       "card_id": "foi_written_104",
-      "summary": "Demonstration/performance has five steps, in order. Explanation: what to do and what “done” looks like. Demonstration: you show the skill. Student performance: they do it. Instructor supervision: you coach while they do it. Evaluation: they perform it on their own and you judge that performance against the standard. The short lists drop explanation or supervision. Those steps are required, not optional.",
+      "summary": "Demonstration/performance has five steps, in order. Explanation: what to do and what “done” looks like. Demonstration: you show the skill. Learner performance: they do it. Instructor supervision: you coach while they do it. Evaluation: they perform it on their own and you judge that performance against the standard. The short lists drop explanation or supervision. Those steps are required, not optional.",
       "links": [
         {
           "label": "AIH — The Teaching Process / Methods of Instruction",
@@ -13418,7 +13418,7 @@
     },
     {
       "card_id": "foi_written_105",
-      "summary": "In demonstration/performance, the two actions that happen at the same time are student performance and instructor supervision: the student does the skill while you watch and coach. Explanation comes first, then your demonstration. Those are earlier, separate steps, not the concurrent pair. The student does not demonstrate while you are still explaining.",
+      "summary": "In demonstration/performance, the two actions that happen at the same time are learner performance and instructor supervision: the learner does the skill while you watch and coach. Explanation comes first, then your demonstration. Those are earlier, separate steps, not the concurrent pair. The learner does not demonstrate while you are still explaining.",
       "links": [
         {
           "label": "AIH — The Teaching Process / Methods of Instruction",
@@ -13436,7 +13436,7 @@
     },
     {
       "card_id": "foi_written_106",
-      "summary": "The last step of demonstration/performance is evaluation. The student performs the skill independently, and you judge that performance against the way it was taught. A summary belongs to a discussion, not to the close of this method. Student performance comes before the judgment; it is not the last step.",
+      "summary": "The last step of demonstration/performance is evaluation. The learner performs the skill independently, and you judge that performance against the way it was taught. A summary belongs to a discussion, not to the close of this method. Learner performance comes before the judgment; it is not the last step.",
       "links": [
         {
           "label": "AIH — The Teaching Process / Methods of Instruction",
@@ -13508,7 +13508,7 @@
     },
     {
       "card_id": "foi_written_110",
-      "summary": "A critique of performance should be constructive and objective. Constructive means you show how to do the next try better — praise for its own sake does not count. Objective means you judge the performance that happened, not the student’s personality. It should not treat every aspect in detail; a comprehensive critique still picks the points worth improving.",
+      "summary": "A critique of performance should be constructive and objective. Constructive means you show how to do the next try better — praise for its own sake does not count. Objective means you judge the performance that happened, not the learner’s personality. It should not treat every aspect in detail; a comprehensive critique still picks the points worth improving.",
       "links": [
         {
           "label": "AIH — Assessment / Critique & Evaluation",
@@ -13526,7 +13526,7 @@
     },
     {
       "card_id": "foi_written_111",
-      "summary": "Students accept a critique of their performance only after they accept the instructor — confidence in competence and sincerity comes first. Charm or personality does not substitute for that. A critique that only emphasizes the positive is still not what makes the criticism acceptable.",
+      "summary": "Learners accept a critique of their performance only after they accept the instructor — confidence in competence and sincerity comes first. Charm or personality does not substitute for that. A critique that only emphasizes the positive is still not what makes the criticism acceptable.",
       "links": [
         {
           "label": "AIH — Assessment / Critique & Evaluation",
@@ -13544,7 +13544,7 @@
     },
     {
       "card_id": "foi_written_112",
-      "summary": "Critique while the performance is fresh — immediately after — so details are accurate and the student can still connect feedback to what just happened.",
+      "summary": "Critique while the performance is fresh — immediately after — so details are accurate and the learner can still connect feedback to what just happened.",
       "links": [
         {
           "label": "Aviation Instructor’s Handbook (FAA-H-8083-9)",
@@ -13580,7 +13580,7 @@
     },
     {
       "card_id": "foi_written_114",
-      "summary": "A critique of performance should be constructive and objective. Constructive means you show how to do the next try better — praise for its own sake does not count. Objective means you judge the performance that happened, not the student’s personality. It should not treat every aspect in detail; a comprehensive critique still picks the points worth improving.",
+      "summary": "A critique of performance should be constructive and objective. Constructive means you show how to do the next try better — praise for its own sake does not count. Objective means you judge the performance that happened, not the learner’s personality. It should not treat every aspect in detail; a comprehensive critique still picks the points worth improving.",
       "links": [
         {
           "label": "AIH — Assessment / Critique & Evaluation",
@@ -13634,7 +13634,7 @@
     },
     {
       "card_id": "foi_written_117",
-      "summary": "A practical test is criterion-referenced (scored against a fixed published standard, not a curve): every applicant is scored against the practical test standards, not ranked against the other people who tested that day. Norm-referenced (ranked against other students rather than a fixed standard) testing is a curve, and that is the wrong model for a certificate. “Evaluation-referenced” is not a test type. The practical exists so every successful pilot meets the same safety standard.",
+      "summary": "A practical test is criterion-referenced (scored against a fixed published standard, not a curve): every applicant is scored against the practical test standards, not ranked against the other people who tested that day. Norm-referenced (ranked against other learners rather than a fixed standard) testing is a curve, and that is the wrong model for a certificate. “Evaluation-referenced” is not a test type. The practical exists so every successful pilot meets the same safety standard.",
       "links": [
         {
           "label": "AIH — Assessment / Critique & Evaluation",
@@ -13688,7 +13688,7 @@
     },
     {
       "card_id": "foi_written_120",
-      "summary": "Good oral quizzes also mirror back how well your training procedures are working — weak answers flag the teaching, not only the student.",
+      "summary": "Good oral quizzes also mirror back how well your training procedures are working — weak answers flag the teaching, not only the learner.",
       "links": [
         {
           "label": "Aviation Instructor’s Handbook (FAA-H-8083-9)",
@@ -13706,7 +13706,7 @@
     },
     {
       "card_id": "foi_written_121",
-      "summary": "Effective oral questions are brief and concise — one clear idea — so the student answers the point you meant to check.",
+      "summary": "Effective oral questions are brief and concise — one clear idea — so the learner answers the point you meant to check.",
       "links": [
         {
           "label": "Aviation Instructor’s Handbook (FAA-H-8083-9)",
@@ -13756,7 +13756,7 @@
     },
     {
       "card_id": "foi_written_124",
-      "summary": "Answer the question asked, clearly, at the student’s level. Bluffing or burying the point kills trust.",
+      "summary": "Answer the question asked, clearly, at the learner’s level. Bluffing or burying the point kills trust.",
       "links": [
         {
           "label": "Aviation Instructor’s Handbook (FAA-H-8083-9)",
@@ -13788,7 +13788,7 @@
     },
     {
       "card_id": "foi_written_126",
-      "summary": "Reliability means the test yields consistent results: repeat the measurement and the same student gets about the same score. Consistency is not the same as measuring the right thing. “Actually measures what it is supposed to measure” is validity. “Measures small differences in the achievement of students” is discrimination — separating high achievement from low — not reliability.",
+      "summary": "Reliability means the test yields consistent results: repeat the measurement and the same learner gets about the same score. Consistency is not the same as measuring the right thing. “Actually measures what it is supposed to measure” is validity. “Measures small differences in the achievement of learners” is discrimination — separating high achievement from low — not reliability.",
       "links": [
         {
           "label": "AIH — Assessment / Critique & Evaluation",
@@ -13806,7 +13806,7 @@
     },
     {
       "card_id": "foi_written_127",
-      "summary": "Discrimination is the characteristic that measures small differences in achievement between students. Masters score up, non-masters score down, and you can tell them apart. Validity only asks whether the test measures the objective at all. Reliability only asks whether it gives consistent results. A test can be perfectly consistent and still fail to separate high achievement from low.",
+      "summary": "Discrimination is the characteristic that measures small differences in achievement between learners. Masters score up, non-masters score down, and you can tell them apart. Validity only asks whether the test measures the objective at all. Reliability only asks whether it gives consistent results. A test can be perfectly consistent and still fail to separate high achievement from low.",
       "links": [
         {
           "label": "AIH — Assessment / Critique & Evaluation",
@@ -13824,7 +13824,7 @@
     },
     {
       "card_id": "foi_written_128",
-      "summary": "A test with discrimination distinguishes students who are low in achievement from those who are high: scores spread out instead of everyone landing in the same pile. “Easy to give and easily graded” is usability — convenient to administer, not a measure of who mastered the objective. “A representative and comprehensive sampling of the course objectives” is comprehensiveness — breadth of coverage — not discrimination.",
+      "summary": "A test with discrimination distinguishes learners who are low in achievement from those who are high: scores spread out instead of everyone landing in the same pile. “Easy to give and easily graded” is usability — convenient to administer, not a measure of who mastered the objective. “A representative and comprehensive sampling of the course objectives” is comprehensiveness — breadth of coverage — not discrimination.",
       "links": [
         {
           "label": "AIH — Assessment / Critique & Evaluation",
@@ -13896,7 +13896,7 @@
     },
     {
       "card_id": "foi_written_132",
-      "summary": "Supply-type (write-in / short-answer items the student must produce) answers are hard to grade uniformly: the same paper can get different marks from different instructors.",
+      "summary": "Supply-type (write-in / short-answer items the learner must produce) answers are hard to grade uniformly: the same paper can get different marks from different instructors.",
       "links": [
         {
           "label": "AIH — Assessment / Critique & Evaluation",
@@ -13914,7 +13914,7 @@
     },
     {
       "card_id": "foi_written_133",
-      "summary": "Selection-type (choose-from-options items such as multiple-choice or true/false) items grade objectively — same key for every student and grader — which supply-type (write-in / short-answer items the student must produce) write-ins rarely match.",
+      "summary": "Selection-type (choose-from-options items such as multiple-choice or true/false) items grade objectively — same key for every learner and grader — which supply-type (write-in / short-answer items the learner must produce) write-ins rarely match.",
       "links": [
         {
           "label": "AIH — Assessment / Critique & Evaluation",
@@ -13932,7 +13932,7 @@
     },
     {
       "card_id": "foi_written_134",
-      "summary": "The classic MC construction headache is inventing distractors (plausible wrong answers) that attract students who lack knowledge — not length-matching or stats work.",
+      "summary": "The classic MC construction headache is inventing distractors (plausible wrong answers) that attract learners who lack knowledge — not length-matching or stats work.",
       "links": [
         {
           "label": "AIH — Assessment / Critique & Evaluation",
@@ -13968,7 +13968,7 @@
     },
     {
       "card_id": "foi_written_136",
-      "summary": "Keep MC alternatives about equal length so students cannot “guess the longest.” Equal length is a classic effective-item rule.",
+      "summary": "Keep MC alternatives about equal length so learners cannot “guess the longest.” Equal length is a classic effective-item rule.",
       "links": [
         {
           "label": "AIH — Assessment / Critique & Evaluation",
@@ -13986,7 +13986,7 @@
     },
     {
       "card_id": "foi_written_137",
-      "summary": "Matching is a selection-type (choose-from-options items such as multiple-choice or true/false) item: the student pairs each premise (left) with one response (right) from a shared list. Guessing is harder than on a single multiple-choice question because a wrong pair “uses up” a response and can spoil later pairs — random luck does not stay independent item-to-item. True/false is ~50% per item; one MC item is often 25–33% if you guess; a matching set compounds those odds downward. Essay is supply-type (write-in), so it is not in the selection-type family this stem asks about.",
+      "summary": "Matching is a selection-type (choose-from-options items such as multiple-choice or true/false) item: the learner pairs each premise (left) with one response (right) from a shared list. Guessing is harder than on a single multiple-choice question because a wrong pair “uses up” a response and can spoil later pairs — random luck does not stay independent item-to-item. True/false is ~50% per item; one MC item is often 25–33% if you guess; a matching set compounds those odds downward. Essay is supply-type (write-in), so it is not in the selection-type family this stem asks about.",
       "links": [
         {
           "label": "AIH — Assessment / Critique & Evaluation",
@@ -14144,7 +14144,7 @@
     },
     {
       "card_id": "foi_written_146",
-      "summary": "Keep motivation high with attainable goals, visible progress, and positive, tangible (concrete and definite — student can see the reward) reasons to keep working.",
+      "summary": "Keep motivation high with attainable goals, visible progress, and positive, tangible (concrete and definite — learner can see the reward) reasons to keep working.",
       "links": [
         {
           "label": "AIH — Human Behavior & Effective Communication",
@@ -14176,7 +14176,7 @@
     },
     {
       "card_id": "foi_written_148",
-      "summary": "A pretest of the knowledge and skills needed to begin a course is a criterion-referenced (scored against a fixed published standard, not a curve) check: each student is scored against the start standard, “ready to begin,” not ranked against the other people in the room. A norm-referenced (ranked against other students rather than a fixed standard) pretest would only tell you who is ahead of whom. Virtual reality is a training device, not this test type.",
+      "summary": "A pretest of the knowledge and skills needed to begin a course is a criterion-referenced (scored against a fixed published standard, not a curve) check: each learner is scored against the start standard, “ready to begin,” not ranked against the other people in the room. A norm-referenced (ranked against other learners rather than a fixed standard) pretest would only tell you who is ahead of whom. Virtual reality is a training device, not this test type.",
       "links": [
         {
           "label": "AIH — Assessment / Critique & Evaluation",
@@ -14226,7 +14226,7 @@
     },
     {
       "card_id": "foi_written_151",
-      "summary": "An adequate standard of performance means an important item is learned, not half-learned. Letting a student move on with a partial grasp of a critical knowledge item or skill is a failure to instruct. Raising the relationship by refusing to enforce standards does the opposite. Continuous evaluation matters, but this item’s point is the standard itself: partial learning of something important is not competent instruction.",
+      "summary": "An adequate standard of performance means an important item is learned, not half-learned. Letting a learner move on with a partial grasp of a critical knowledge item or skill is a failure to instruct. Raising the relationship by refusing to enforce standards does the opposite. Continuous evaluation matters, but this item’s point is the standard itself: partial learning of something important is not competent instruction.",
       "links": [
         {
           "label": "AIH — Assessment / Critique & Evaluation",
@@ -14258,7 +14258,7 @@
     },
     {
       "card_id": "foi_written_153",
-      "summary": "First-lesson tone should emphasize what the student can do safely — not a catalog of disasters.",
+      "summary": "First-lesson tone should emphasize what the learner can do safely — not a catalog of disasters.",
       "links": [
         {
           "label": "Aviation Instructor’s Handbook (FAA-H-8083-9)",
@@ -14272,7 +14272,7 @@
     },
     {
       "card_id": "foi_written_154",
-      "summary": "Judge demonstrated piloting ability against established standards of performance, then suit those standards to this student’s experience and to the conditions of the flight. The instructor’s own background is not the scale. Hours logged since the first lesson are not the scale either. “Performance” here is the flying you just watched, measured against the standard — not a general impression of progress.",
+      "summary": "Judge demonstrated piloting ability against established standards of performance, then suit those standards to this learner’s experience and to the conditions of the flight. The instructor’s own background is not the scale. Hours logged since the first lesson are not the scale either. “Performance” here is the flying you just watched, measured against the standard — not a general impression of progress.",
       "links": [
         {
           "label": "AIH — Assessment / Critique & Evaluation",
@@ -14308,7 +14308,7 @@
     },
     {
       "card_id": "foi_written_156",
-      "summary": "While evaluating, keep the student informed of progress — feedback during/after the demo is part of teaching, not only scoring.",
+      "summary": "While evaluating, keep the learner informed of progress — feedback during/after the demo is part of teaching, not only scoring.",
       "links": [
         {
           "label": "AIH — Assessment / Critique & Evaluation",
@@ -14326,7 +14326,7 @@
     },
     {
       "card_id": "foi_written_157",
-      "summary": "Before releasing more responsibility, confirm the student can handle realistic pattern problems, not only ideal circuits.",
+      "summary": "Before releasing more responsibility, confirm the learner can handle realistic pattern problems, not only ideal circuits.",
       "links": [
         {
           "label": "Aviation Instructor’s Handbook (FAA-H-8083-9)",
@@ -14448,7 +14448,7 @@
     },
     {
       "card_id": "foi_written_164",
-      "summary": "Flight instruction’s telling-and-doing form of demonstration/performance runs in four steps. Instructor tells — instructor does: you narrate while you fly it. Student tells — instructor does: they talk the steps while you still fly. Student tells — student does: they narrate their own performance while they fly. Student does — instructor evaluates: they perform it and you judge that performance. The traps skip a step. You do not start with the student doing it, and you do not skip the rehearsal where they tell and do before you only watch.",
+      "summary": "Flight instruction’s telling-and-doing form of demonstration/performance runs in four steps. Instructor tells — instructor does: you narrate while you fly it. Learner tells — instructor does: they talk the steps while you still fly. Learner tells — learner does: they narrate their own performance while they fly. Learner does — instructor evaluates: they perform it and you judge that performance. The traps skip a step. You do not start with the learner doing it, and you do not skip the rehearsal where they tell and do before you only watch.",
       "links": [
         {
           "label": "AIH — The Teaching Process / Methods of Instruction",
@@ -14538,7 +14538,7 @@
     },
     {
       "card_id": "foi_written_169",
-      "summary": "Impatience and unrecognized attitudes are big learning obstacles. Students who want to skip basics need intermediate goals and a clear “why.”",
+      "summary": "Impatience and unrecognized attitudes are big learning obstacles. Learners who want to skip basics need intermediate goals and a clear “why.”",
       "links": [
         {
           "label": "AIH — Learning Process",
@@ -14556,7 +14556,7 @@
     },
     {
       "card_id": "foi_written_170",
-      "summary": "Impatience and unrecognized attitudes are big learning obstacles. Students who want to skip basics need intermediate goals and a clear “why.”",
+      "summary": "Impatience and unrecognized attitudes are big learning obstacles. Learners who want to skip basics need intermediate goals and a clear “why.”",
       "links": [
         {
           "label": "AIH — Human Behavior & Effective Communication",
@@ -14592,7 +14592,7 @@
     },
     {
       "card_id": "foi_written_172",
-      "summary": "Apathy (not caring; disengagement) follows pointless, endless, or disconnected work. Keep objectives visible and progress tangible (concrete and definite — student can see the reward).",
+      "summary": "Apathy (not caring; disengagement) follows pointless, endless, or disconnected work. Keep objectives visible and progress tangible (concrete and definite — learner can see the reward).",
       "links": [
         {
           "label": "Aviation Instructor’s Handbook (FAA-H-8083-9)",
@@ -14696,7 +14696,7 @@
     },
     {
       "card_id": "foi_written_178",
-      "summary": "Syllabus (course roadmap sequencing lessons and objectives) lessons carry objectives, content, and completion standards (how well the student must perform to finish the lesson) — enough structure to teach and to check.",
+      "summary": "Syllabus (course roadmap sequencing lessons and objectives) lessons carry objectives, content, and completion standards (how well the learner must perform to finish the lesson) — enough structure to teach and to check.",
       "links": [
         {
           "label": "AIH — Planning Instructional Activity",
@@ -14732,7 +14732,7 @@
     },
     {
       "card_id": "foi_written_180",
-      "summary": "Lesson plans are living tools for this student and this hour — not rigid scripts that ignore progress.",
+      "summary": "Lesson plans are living tools for this learner and this hour — not rigid scripts that ignore progress.",
       "links": [
         {
           "label": "AIH — The Teaching Process / Methods of Instruction",
@@ -14768,7 +14768,7 @@
     },
     {
       "card_id": "foi_written_182",
-      "summary": "A solid lesson plan supports the four teaching steps and stays flexible for this student — outline the objective, content, and standards.",
+      "summary": "A solid lesson plan supports the four teaching steps and stays flexible for this learner — outline the objective, content, and standards.",
       "links": [
         {
           "label": "AIH — The Teaching Process / Methods of Instruction",
@@ -14786,7 +14786,7 @@
     },
     {
       "card_id": "foi_written_183",
-      "summary": "A solid lesson plan supports the four teaching steps and stays flexible for this student — outline the objective, content, and standards.",
+      "summary": "A solid lesson plan supports the four teaching steps and stays flexible for this learner — outline the objective, content, and standards.",
       "links": [
         {
           "label": "AIH — Planning Instructional Activity",
@@ -14804,7 +14804,7 @@
     },
     {
       "card_id": "foi_written_184",
-      "summary": "Lesson plans are living tools for this student and this hour — not rigid scripts that ignore progress.",
+      "summary": "Lesson plans are living tools for this learner and this hour — not rigid scripts that ignore progress.",
       "links": [
         {
           "label": "AIH — The Teaching Process / Methods of Instruction",
@@ -14822,7 +14822,7 @@
     },
     {
       "card_id": "foi_written_185",
-      "summary": "A solid lesson plan supports the four teaching steps and stays flexible for this student — outline the objective, content, and standards.",
+      "summary": "A solid lesson plan supports the four teaching steps and stays flexible for this learner — outline the objective, content, and standards.",
       "links": [
         {
           "label": "AIH — Planning Instructional Activity",
@@ -14960,7 +14960,7 @@
     },
     {
       "card_id": "foi_written_194",
-      "summary": "Insight (perceptions suddenly grouping into understanding) grows as perceptions group into meaningful relationships — help students assemble the pieces.",
+      "summary": "Insight (perceptions suddenly grouping into understanding) grows as perceptions group into meaningful relationships — help learners assemble the pieces.",
       "links": [
         {
           "label": "AIH — Planning Instructional Activity",
@@ -14978,7 +14978,7 @@
     },
     {
       "card_id": "foi_written_195",
-      "summary": "Rote (memorizing facts without real understanding) items are selection-style recall (T/F, MC). Supply-type (write-in / short-answer items the student must produce) write-ins are a different animal — do not treat them as the rote example.",
+      "summary": "Rote (memorizing facts without real understanding) items are selection-style recall (T/F, MC). Supply-type (write-in / short-answer items the learner must produce) write-ins are a different animal — do not treat them as the rote example.",
       "links": [
         {
           "label": "AIH — Assessment / Critique & Evaluation",
@@ -15014,7 +15014,7 @@
     },
     {
       "card_id": "foi_written_197",
-      "summary": "Overlearning a skill, such as a rope-break recovery, is practice past first proficiency so the response stays automatic under stress. That is desirable, and it is a different question. This item is overlearning knowledge. A fact that is repeated until it is automatic starts to behave like a skill. The student stops judging and fires the memorized response even when the situation does not fit. That automatic response can be undesirable: the memorized radio call, the memorized always-slip, the answer they no longer check. Helpful to increase proficiency of a subject is the skill benefit pasted onto knowledge. More automatic facts do not mean the student understands the subject better. They mean the fact comes out without thought. Higher-order thinking is application, analysis, and correlation: using the knowledge in a new situation. An automatic response skips that thinking. Overlearning knowledge pushes it down toward habit, not up the ladder.",
+      "summary": "Overlearning a skill, such as a rope-break recovery, is practice past first proficiency so the response stays automatic under stress. That is desirable, and it is a different question. This item is overlearning knowledge. A fact that is repeated until it is automatic starts to behave like a skill. The learner stops judging and fires the memorized response even when the situation does not fit. That automatic response can be undesirable: the memorized radio call, the memorized always-slip, the answer they no longer check. Helpful to increase proficiency of a subject is the skill benefit pasted onto knowledge. More automatic facts do not mean the learner understands the subject better. They mean the fact comes out without thought. Higher-order thinking is application, analysis, and correlation: using the knowledge in a new situation. An automatic response skips that thinking. Overlearning knowledge pushes it down toward habit, not up the ladder.",
       "links": [
         {
           "label": "AIH — Learning Process",
@@ -15032,7 +15032,7 @@
     },
     {
       "card_id": "foi_written_198",
-      "summary": "Selection-type (choose-from-options items such as multiple-choice or true/false) items promote guessing because the options are listed; supply-type (write-in / short-answer items the student must produce) write-ins force the student to produce the answer.",
+      "summary": "Selection-type (choose-from-options items such as multiple-choice or true/false) items promote guessing because the options are listed; supply-type (write-in / short-answer items the learner must produce) write-ins force the learner to produce the answer.",
       "links": [
         {
           "label": "AIH — Assessment / Critique & Evaluation",
@@ -15086,7 +15086,7 @@
     },
     {
       "card_id": "foi_written_201",
-      "summary": "Psychomotor learning is the physical performance: hands, feet, and coordination doing the maneuver. Flying the airplane is that example. The student moves the controls and the glider responds. Asking a question after the instructor tunes the GPS is talk. The instructor did the physical act. The student's action in that choice is the question, which is seeking knowledge or responding, not flying. Signing an endorsement moves a pen, and the outcome is a record plus a judgment that the pilot met the standard. That is knowledge of the rule and a decision, not the physical skill of flying. On this item the psychomotor example is the flight itself.",
+      "summary": "Psychomotor learning is the physical performance: hands, feet, and coordination doing the maneuver. Flying the airplane is that example. The learner moves the controls and the glider responds. Asking a question after the instructor tunes the GPS is talk. The instructor did the physical act. The learner's action in that choice is the question, which is seeking knowledge or responding, not flying. Signing an endorsement moves a pen, and the outcome is a record plus a judgment that the pilot met the standard. That is knowledge of the rule and a decision, not the physical skill of flying. On this item the psychomotor example is the flight itself.",
       "links": [
         {
           "label": "AIH — Learning Process",
@@ -15374,7 +15374,7 @@
     },
     {
       "card_id": "foi_written_217",
-      "summary": "The student-pilot clue for chronic fatigue is accepting unwarranted risks. Judgment is worn down, so a normally conservative student agrees to the gusty pattern, the skipped checklist, or the launch they would have refused last month. That is the evidence the handbook names, and it is easy to mistake for new confidence. Knowledge and skill retention do not go up. Fatigue degrades attention, timing, and memory, so retaining more is the opposite of what you are seeing. A need for sleep is the acute-fatigue picture: one hard day, and rest usually clears it. Acute fatigue in the lesson shows up as neglected secondary tasks, not as a taste for extra risk. Chronic fatigue has already stacked past that. One night of sleep does not clear it, and praising the bold call trains the bad judgment. Stop the lesson.",
+      "summary": "The learner-pilot clue for chronic fatigue is accepting unwarranted risks. Judgment is worn down, so a normally conservative learner agrees to the gusty pattern, the skipped checklist, or the launch they would have refused last month. That is the evidence the handbook names, and it is easy to mistake for new confidence. Knowledge and skill retention do not go up. Fatigue degrades attention, timing, and memory, so retaining more is the opposite of what you are seeing. A need for sleep is the acute-fatigue picture: one hard day, and rest usually clears it. Acute fatigue in the lesson shows up as neglected secondary tasks, not as a taste for extra risk. Chronic fatigue has already stacked past that. One night of sleep does not clear it, and praising the bold call trains the bad judgment. Stop the lesson.",
       "links": [
         {
           "label": "AIH — Human Behavior & Effective Communication",
@@ -15392,7 +15392,7 @@
     },
     {
       "card_id": "foi_written_218",
-      "summary": "Acute fatigue shrinks the attention that is left, so the student spends all of it on the task that feels necessary to stay flying: pitch, bank, and the control input in their hand. A secondary task is anything that can wait a few seconds without the glider immediately departing — the radio call, a checklist item, the traffic scan, clearing the turn, the altimeter, the yaw string, the next leg of the pattern. Switching to those takes spare capacity. Fatigue removes that spare capacity, so the switch never happens and the secondary task is simply dropped. Timing slips for the same reason, and the student often does not notice the misses stacking up. Intense focus on the stick is easy to misread as sharper attention to detail. Detail is getting worse, not better. Accepting unwarranted risks is the chronic-fatigue clue, from judgment worn down across unrecovered days, not from one hard day. Rest and sleep usually clear acute fatigue. Stop the lesson before the dropped scan becomes the habit.",
+      "summary": "Acute fatigue shrinks the attention that is left, so the learner spends all of it on the task that feels necessary to stay flying: pitch, bank, and the control input in their hand. A secondary task is anything that can wait a few seconds without the glider immediately departing — the radio call, a checklist item, the traffic scan, clearing the turn, the altimeter, the yaw string, the next leg of the pattern. Switching to those takes spare capacity. Fatigue removes that spare capacity, so the switch never happens and the secondary task is simply dropped. Timing slips for the same reason, and the learner often does not notice the misses stacking up. Intense focus on the stick is easy to misread as sharper attention to detail. Detail is getting worse, not better. Accepting unwarranted risks is the chronic-fatigue clue, from judgment worn down across unrecovered days, not from one hard day. Rest and sleep usually clear acute fatigue. Stop the lesson before the dropped scan becomes the habit.",
       "links": [
         {
           "label": "AIH — Human Behavior & Effective Communication",
@@ -15410,7 +15410,7 @@
     },
     {
       "card_id": "foi_written_219",
-      "summary": "Physiological and security needs come first. Hungry, cold, or scared students do not learn well.",
+      "summary": "Physiological and security needs come first. Hungry, cold, or scared learners do not learn well.",
       "links": [
         {
           "label": "AIH — Human Behavior & Effective Communication",
@@ -15500,7 +15500,7 @@
     },
     {
       "card_id": "foi_written_224",
-      "summary": "A lesson objective is the purpose of this hour: what the student will be able to do, and why that step matters on the way to solo or the certificate. Motivation is the reason to put in the effort. When the objective is missing, the student still wants to learn to fly. The desire is there. This hour just has no visible payoff, so the reason to work at this particular lesson gets weaker. They become less motivated. Apathy is a different failure. Apathy is indifference: the student stops caring about the lesson and about whether the instructor is trying. The handbook ties that to recognizing the instructor is unprepared, not to a missing objective. An unclear objective dulls the reason to try. An unprepared instructor makes the student give up on the hour. Motivated to see the big picture is what a clear objective produces. The objective is how you show where this maneuver sits in the larger goal. Without it, that boost never starts.",
+      "summary": "A lesson objective is the purpose of this hour: what the learner will be able to do, and why that step matters on the way to solo or the certificate. Motivation is the reason to put in the effort. When the objective is missing, the learner still wants to learn to fly. The desire is there. This hour just has no visible payoff, so the reason to work at this particular lesson gets weaker. They become less motivated. Apathy is a different failure. Apathy is indifference: the learner stops caring about the lesson and about whether the instructor is trying. The handbook ties that to recognizing the instructor is unprepared, not to a missing objective. An unclear objective dulls the reason to try. An unprepared instructor makes the learner give up on the hour. Motivated to see the big picture is what a clear objective produces. The objective is how you show where this maneuver sits in the larger goal. Without it, that boost never starts.",
       "links": [
         {
           "label": "AIH — Human Behavior & Effective Communication",
@@ -15680,7 +15680,7 @@
     },
     {
       "card_id": "foi_written_234",
-      "summary": "Criterion-referenced (scored against a fixed published standard, not a curve) tests are built from performance-based objectives: a description of the skill or behavior the student must show, the conditions they do it under, and the criteria that say the performance met the standard. That is not a norm-based objective, which would compare students to each other. It is also not subjective — the criteria are written so any competent reader can tell whether the performance passed. “Performance” here means the observable skill, not a vague sense that the lesson went well.",
+      "summary": "Criterion-referenced (scored against a fixed published standard, not a curve) tests are built from performance-based objectives: a description of the skill or behavior the learner must show, the conditions they do it under, and the criteria that say the performance met the standard. That is not a norm-based objective, which would compare learners to each other. It is also not subjective — the criteria are written so any competent reader can tell whether the performance passed. “Performance” here means the observable skill, not a vague sense that the lesson went well.",
       "links": [
         {
           "label": "AIH — Assessment / Critique & Evaluation",
@@ -15794,7 +15794,7 @@
     },
     {
       "card_id": "foi_written_241",
-      "summary": "Authentic assessment (evaluation using real-world tasks, not only paper quizzes) asks the student to use critical thinking on a real task and generate the solution — a scenario they have to decide or fly, with the standard known ahead of time. It checks application and correlation (highest learning level — connecting knowledge across new situations), not only recall. Traditional assessment is a written item with one memorized answer. “Practical assessment” sounds like a checkride, but it is not the handbook name for evaluating critical thinking on real-world tasks.",
+      "summary": "Authentic assessment (evaluation using real-world tasks, not only paper quizzes) asks the learner to use critical thinking on a real task and generate the solution — a scenario they have to decide or fly, with the standard known ahead of time. It checks application and correlation (highest learning level — connecting knowledge across new situations), not only recall. Traditional assessment is a written item with one memorized answer. “Practical assessment” sounds like a checkride, but it is not the handbook name for evaluating critical thinking on real-world tasks.",
       "links": [
         {
           "label": "AIH — Assessment / Critique & Evaluation",
@@ -15830,7 +15830,7 @@
     },
     {
       "card_id": "foi_written_243",
-      "summary": "A normal reaction to stress is the trained one. The student responds rapidly and exactly, often automatically, within the limits of their experience: the rope breaks and the recovery they have practiced comes out. That choice on this card describes the normal reaction, so it is the wrong description of an abnormal one. An abnormal reaction is a response that does not meet the situation. The handbook's name for that is inadequate or completely absent. Absent means they freeze. The tow breaks, they stay on the controls, and none of the recovery they have practiced comes out. Inadequate means something comes out, but it does not solve the problem: a random or illogical action, or more than the situation calls for. Extreme over-cooperation, painstaking self-control, inappropriate laughter or singing, and sudden anger are examples of an inadequate response. They look busy or emotional, and they still fail to do the thing the emergency requires. Slow learning is a rate across many lessons, not what the student does in the moment of stress. A slow learner can still fly the recovery correctly when something goes wrong. Get the glider safe first. A freeze is not thinking it through.",
+      "summary": "A normal reaction to stress is the trained one. The learner responds rapidly and exactly, often automatically, within the limits of their experience: the rope breaks and the recovery they have practiced comes out. That choice on this card describes the normal reaction, so it is the wrong description of an abnormal one. An abnormal reaction is a response that does not meet the situation. The handbook's name for that is inadequate or completely absent. Absent means they freeze. The tow breaks, they stay on the controls, and none of the recovery they have practiced comes out. Inadequate means something comes out, but it does not solve the problem: a random or illogical action, or more than the situation calls for. Extreme over-cooperation, painstaking self-control, inappropriate laughter or singing, and sudden anger are examples of an inadequate response. They look busy or emotional, and they still fail to do the thing the emergency requires. Slow learning is a rate across many lessons, not what the learner does in the moment of stress. A slow learner can still fly the recovery correctly when something goes wrong. Get the glider safe first. A freeze is not thinking it through.",
       "links": [
         {
           "label": "AIH — Human Behavior & Effective Communication",
@@ -16038,7 +16038,7 @@
     },
     {
       "card_id": "foi_written_255",
-      "summary": "Precoding is the selective process where the sensory register is set to recognize certain stimuli and pass them straight to working memory. The register is already primed for those cues. A fire alarm is the handbook example: whatever else is going on, the alarm is recognized and the preset response starts. That recognition, before anything is stored or reorganized, is precoding. The initial storage of information in short-term memory (brief working store with limited capacity) is the next stage. Working memory holds what precoding just passed in. Holding it is storage, not the selection. Relating incoming information to concepts or knowledge already in memory is recoding. That is the later coding step, when the new fact is tied to something the student already knows so it can be kept. Recoding comes after precoding. On this item the answer is the sensory register's selective recognition.",
+      "summary": "Precoding is the selective process where the sensory register is set to recognize certain stimuli and pass them straight to working memory. The register is already primed for those cues. A fire alarm is the handbook example: whatever else is going on, the alarm is recognized and the preset response starts. That recognition, before anything is stored or reorganized, is precoding. The initial storage of information in short-term memory (brief working store with limited capacity) is the next stage. Working memory holds what precoding just passed in. Holding it is storage, not the selection. Relating incoming information to concepts or knowledge already in memory is recoding. That is the later coding step, when the new fact is tied to something the learner already knows so it can be kept. Recoding comes after precoding. On this item the answer is the sensory register's selective recognition.",
       "links": [
         {
           "label": "AIH — Learning Process",
@@ -16056,7 +16056,7 @@
     },
     {
       "card_id": "foi_written_256",
-      "summary": "Short-term memory (brief working store with limited capacity) is time limited, and the capacity is usually about seven bits or chunks. A seven-digit phone number is the handbook example: about as much as working memory can hold at once. That count is what this item asks for. Nine bits is the nearby wrong count. The handbook's number is about seven, not nine. \"By the rate at which chunks are recorded to individual experiences\" is not a capacity at all. Fitting new information to what the student already knows is recoding, and coding itself takes a few seconds. Those describe how an item is worked on, not how many items fit. The limit on how many is about seven chunks.",
+      "summary": "Short-term memory (brief working store with limited capacity) is time limited, and the capacity is usually about seven bits or chunks. A seven-digit phone number is the handbook example: about as much as working memory can hold at once. That count is what this item asks for. Nine bits is the nearby wrong count. The handbook's number is about seven, not nine. \"By the rate at which chunks are recorded to individual experiences\" is not a capacity at all. Fitting new information to what the learner already knows is recoding, and coding itself takes a few seconds. Those describe how an item is worked on, not how many items fit. The limit on how many is about seven chunks.",
       "links": [
         {
           "label": "AIH — Learning Process",
@@ -16164,7 +16164,7 @@
     },
     {
       "card_id": "foi_written_262",
-      "summary": "Denial refuses a fact that threatens the student's picture of themselves, and the way that refusal shows up is minimizing the situation. The approach was unstable, and they say it was only a little fast. The glider was low on tow, and they say everyone does that. The event is still there. They have made it small enough that nothing has to change. That shrink is the defense. Becoming visibly angry, upset, or childish is the outburst people expect from aggression. Denial is usually quiet and dismissive, not a blow-up. Justifying the action by asking numerous questions is building a case. That is rationalization: an excuse that sounds reasonable so the real reason never has to be faced. Denial does not argue the case. It makes the problem too small to need one. Put the fact back at full size, gently, with the standard and what you both saw.",
+      "summary": "Denial refuses a fact that threatens the learner's picture of themselves, and the way that refusal shows up is minimizing the situation. The approach was unstable, and they say it was only a little fast. The glider was low on tow, and they say everyone does that. The event is still there. They have made it small enough that nothing has to change. That shrink is the defense. Becoming visibly angry, upset, or childish is the outburst people expect from aggression. Denial is usually quiet and dismissive, not a blow-up. Justifying the action by asking numerous questions is building a case. That is rationalization: an excuse that sounds reasonable so the real reason never has to be faced. Denial does not argue the case. It makes the problem too small to need one. Put the fact back at full size, gently, with the standard and what you both saw.",
       "links": [
         {
           "label": "AIH — Human Behavior & Effective Communication",
@@ -16232,7 +16232,7 @@
     },
     {
       "card_id": "foi_written_266",
-      "summary": "Bring students to the practical-test standards early in the course — not only in the final few hours before the checkride.",
+      "summary": "Bring learners to the practical-test standards early in the course — not only in the final few hours before the checkride.",
       "links": [
         {
           "label": "AIH — Planning Instructional Activity",
@@ -16622,7 +16622,7 @@
     },
     {
       "card_id": "private_written_015",
-      "summary": "Under Part 43, a private or commercial pilot may perform the preventive-maintenance items listed in Appendix A and approve the aircraft for return to service when they own or operate that aircraft. Student and recreational pilots do not hold that Part 43 return-to-service privilege. The work must still be within the preventive-maintenance list and properly entered in the maintenance records. Memory aid: private or commercial can do listed PM and sign it off; student/recreational cannot.",
+      "summary": "Under Part 43, a private or commercial pilot may perform the preventive-maintenance items listed in Appendix A and approve the aircraft for return to service when they own or operate that aircraft. Learner and recreational pilots do not hold that Part 43 return-to-service privilege. The work must still be within the preventive-maintenance list and properly entered in the maintenance records. Memory aid: private or commercial can do listed PM and sign it off; learner/recreational cannot.",
       "links": [
         {
           "label": "14 CFR Part 43 — Maintenance",
@@ -17318,7 +17318,7 @@
     },
     {
       "card_id": "private_written_081",
-      "summary": "Class B entry requires at least a Private Pilot Certificate, or a Student Pilot Certificate with the required Class B logbook endorsements (91.131 and 61.95). The endorsements must cover that specific Class B airspace and the training the student received there. Instrument rating is not part of the VFR Class B floor—it is a separate privilege for IFR. Recreational pilot privileges do not authorize Class B operations. Memory cue: Class B = Private (or endorsed student), not recreational and not “Private plus instrument.”",
+      "summary": "Class B entry requires at least a Private Pilot Certificate, or a Student Pilot Certificate with the required Class B logbook endorsements (91.131 and 61.95). The endorsements must cover that specific Class B airspace and the training the learner received there. Instrument rating is not part of the VFR Class B floor—it is a separate privilege for IFR. Recreational pilot privileges do not authorize Class B operations. Memory cue: Class B = Private (or endorsed learner), not recreational and not “Private plus instrument.”",
       "links": [
         {
           "label": "14 CFR Part 61 — Certification",

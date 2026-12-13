@@ -50,7 +50,7 @@
     }
   ],
   "teaching_aid": "AIH teaching-methods summary table; sample objective cards; optional short checklist or model for a demo–performance practice.",
-  "understanding_check": "“As an instructor, you must teach a new flight student how to perform a positive control check. Which method do you lead with, and what happens in the ‘do’ and ‘review’ steps?”",
+  "understanding_check": "“As an instructor, you must teach a new learner how to perform a positive control check. Which method do you lead with, and what happens in the ‘do’ and ‘review’ steps?”",
   "references": [
     "AIH (FAA-H-8083-9) — Teaching Methods (lecture, discussion, guided discussion, demonstration–performance, e-learning / computer-assisted instruction) — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf",
     "AIH — Instructional Aids and Training Technologies — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf",
@@ -98,7 +98,7 @@
     {
       "item": "Flight Lesson",
       "minutes": 0,
-      "detail": "Not applicable — instructor ground/FOI lesson; no student flight."
+      "detail": "Not applicable — instructor ground/FOI lesson; no learner flight."
     },
     {
       "item": "Postflight discussion",

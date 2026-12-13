@@ -7,7 +7,7 @@
   "prototype_order": 3,
   "length_minutes": 90,
   "max_students": 10,
-  "audience": "Private glider students, class ≤10, in-person or remote",
+  "audience": "Private glider learners, class ≤10, in-person or remote",
   "references": [
     "FAA-H-8083-13 Glider Flying Handbook Ch. 9",
     "FAA-H-8083-28 Aviation Weather Handbook",
@@ -17,7 +17,7 @@
     "Private Glider PTS FAA-S-8081-22A Task I.B",
     "CFI Glider PTS FAA-S-8081-8B Tasks I (FOI) & III.B"
   ],
-  "objective": "By the end of this session, the student can obtain and interpret weather reports and soaring forecasts relevant to local VFR glider operations, relate stability, clouds, winds, and fronts to lift and hazards, and make a reasoned local go/no-go decision for a soaring flight.",
+  "objective": "By the end of this session, the learner can obtain and interpret weather reports and soaring forecasts relevant to local VFR glider operations, relate stability, clouds, winds, and fronts to lift and hazards, and make a reasoned local go/no-go decision for a soaring flight.",
   "elements": [
     "Atmosphere and lapse rates as they govern lift (DALR, SALR, environmental lapse rate, stability classes).",
     "Thermal production: trigger temperature, thermal index (TI), dry vs. cu-marked thermals.",
@@ -52,7 +52,7 @@
     {
       "block": "Teach — METAR/TAF + soaring products + go/no-go",
       "time": "48–62",
-      "mode": "Demo + student practice"
+      "mode": "Demo + learner practice"
     },
     {
       "block": "Check quiz (10 MC)",
@@ -196,7 +196,7 @@
     },
     {
       "id": "metar",
-      "title": "E. METAR / TAF items students need",
+      "title": "E. METAR / TAF items learners need",
       "bullets": [
         "Wind dddssKT / gusts G — launch runway, crosswind, ridge eligibility, pattern.",
         "Visibility + present weather (RA, TS, FG, etc.) — VFR legality and whether to unpack.",
@@ -229,7 +229,7 @@
         "Hazards absent or manageable (TS/Cb, gust front, severe shear, wave rotor in the pattern).",
         "Out if lift fails — landable field in glide from release and working altitude.",
         "Density altitude / performance for tow or self-launch and pattern energy.",
-        "Personal / student readiness — fatigue, currency, dual vs solo limits.",
+        "Personal / learner readiness — fatigue, currency, dual vs solo limits.",
         "A yes to soaring weather with a no to outs or launch limits is still a no-go for that flight plan."
       ]
     }
@@ -246,21 +246,21 @@
       "id": "B",
       "title": "Overdevelopment pride",
       "when": "After clouds/TS",
-      "prompt": "Students sometimes stay under the tallest cu because the vario is screaming. What is the instructional risk if we praise climb rate without naming the land-soon plan?",
+      "prompt": "Learners sometimes stay under the tallest cu because the vario is screaming. What is the instructional risk if we praise climb rate without naming the land-soon plan?",
       "target": "Do not reinforce storm-chasing; model leaving early."
     },
     {
       "id": "C",
       "title": "Windshear / gust front on tow",
       "when": "After winds/fronts",
-      "prompt": "A gust front is 10 miles upwind, sky still sunny at the gliderport. Is “one more dual tow” good judgment? What student pressure might push a yes?",
+      "prompt": "A gust front is 10 miles upwind, sky still sunny at the gliderport. Is “one more dual tow” good judgment? What learner pressure might push a yes?",
       "target": "Get-there-itis / schedule pressure; shear and wind shift on tow and final."
     },
     {
       "id": "D",
       "title": "Product overconfidence",
       "when": "After soaring maps",
-      "prompt": "The model map is green and a student wants to solo. METAR shows gusts near dual-only limits and TEMPO TS later. How do you teach weighing products?",
+      "prompt": "The model map is green and a learner wants to solo. METAR shows gusts near dual-only limits and TEMPO TS later. How do you teach weighing products?",
       "target": "Hazards and launch limits beat pretty lift maps; instructor sets solo gates."
     }
   ],
@@ -881,7 +881,7 @@
         "track_id": "private_ground",
         "topic_id": "wx_homework",
         "question": "Write your personal local go/no-go checklist (7 lines max) and bring it next session. Which seven questions should it cover?",
-        "answer": "Legal VFR; launchable wind; soarable lift; hazards manageable; outs if lift fails; density altitude/performance; personal/student readiness.",
+        "answer": "Legal VFR; launchable wind; soarable lift; hazards manageable; outs if lift fails; density altitude/performance; personal/learner readiness.",
         "choices": null,
         "source": "Session: Weather for Soaring homework",
         "tags": [

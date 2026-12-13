@@ -9,8 +9,8 @@
   "title": "Elevator, Ailerons, & Rudder",
   "instructor_affirmation": "I use the elevator for pitch, the ailerons for roll, and the rudder for yaw, and I always add rudder with aileron so adverse yaw does not pull me out of coordinated flight.",
   "student_objective": "Identify the elevator, ailerons, and rudder as the primary flight controls, explain adverse yaw and coordinated flight, and describe how each surface is used in the glider (GFH), with focus on the three surfaces.",
-  "setup_and_safety": "- Move controls only when the area around surfaces is clear.\n- Keep this block focused on primary controls; defer spoiler/trim deep-dives to their lesson.\n- Instructor confirms control sense before any student-led surface demo.",
-  "teaching_sequence": "1. **Explain:** Elevator → pitch/AoA/airspeed; ailerons → roll; rudder → yaw.\n2. **Demonstrate:** Adverse yaw on the model; show correct rudder with aileron.\n3. **Demonstrate (ground):** Student watches each surface while another person moves cockpit controls.\n4. **Student does:** Student narrates a coordinated turn entry using all three controls.\n5. **Teach back:** Student explains why gliders need more rudder with aileron than many airplanes.",
+  "setup_and_safety": "- Move controls only when the area around surfaces is clear.\n- Keep this block focused on primary controls; defer spoiler/trim deep-dives to their lesson.\n- Instructor confirms control sense before any learner-led surface demo.",
+  "teaching_sequence": "1. **Explain:** Elevator → pitch/AoA/airspeed; ailerons → roll; rudder → yaw.\n2. **Demonstrate:** Adverse yaw on the model; show correct rudder with aileron.\n3. **Demonstrate (ground):** Learner watches each surface while another person moves cockpit controls.\n4. **Learner does:** Learner narrates a coordinated turn entry using all three controls.\n5. **Teach back:** Learner explains why gliders need more rudder with aileron than many airplanes.",
   "common_errors": [
     {
       "cue": "Rolls with aileron only",
@@ -92,11 +92,11 @@
       "minutes": 8
     },
     {
-      "item": "Student predicts surface motion for stick and pedal inputs at the glider",
+      "item": "Learner predicts surface motion for stick and pedal inputs at the glider",
       "minutes": 6
     },
     {
-      "item": "Student teaches coordinated roll-in and roll-out",
+      "item": "Learner teaches coordinated roll-in and roll-out",
       "minutes": 5
     },
     {
@@ -112,9 +112,10 @@
   ],
   "schedule_total_minutes": 41,
   "planned_flight_minutes": 0,
-  "equipment_setup_safety": "**Equipment:**\n- Training glider with visible elevator, ailerons, and rudder; yaw string\n- Model glider with movable primary surfaces\n- GFH flight-controls figures\n\n**Setup and safety:**\n- Move controls only when the area around surfaces is clear.\n- Keep this block focused on primary controls; defer spoiler/trim deep-dives to their lesson.\n- Instructor confirms control sense before any student-led surface demo.",
-  "instructor_actions": "1. **Explain:** Elevator → pitch/AoA/airspeed; ailerons → roll; rudder → yaw.\n2. **Demonstrate:** Adverse yaw on the model; show correct rudder with aileron.\n3. **Demonstrate (ground):** Student watches each surface while another person moves cockpit controls.\n4. **Student does:** Student narrates a coordinated turn entry using all three controls.\n5. **Teach back:** Student explains why gliders need more rudder with aileron than many airplanes.",
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with visible elevator, ailerons, and rudder; yaw string\n- Model glider with movable primary surfaces\n- GFH flight-controls figures\n\n**Setup and safety:**\n- Move controls only when the area around surfaces is clear.\n- Keep this block focused on primary controls; defer spoiler/trim deep-dives to their lesson.\n- Instructor confirms control sense before any learner-led surface demo.",
+  "instructor_actions": "1. **Explain:** Elevator → pitch/AoA/airspeed; ailerons → roll; rudder → yaw.\n2. **Demonstrate:** Adverse yaw on the model; show correct rudder with aileron.\n3. **Demonstrate (ground):** Learner watches each surface while another person moves cockpit controls.\n4. **Learner does:** Learner narrates a coordinated turn entry using all three controls.\n5. **Teach back:** Learner explains why gliders need more rudder with aileron than many airplanes.",
   "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Point to elevator, ailerons, and rudder on the glider and name the axis each controls.\n- Explain adverse yaw and why span increases it.\n- Describe a centered yaw string versus slip and skid.\n- Predict surface movements for named stick and pedal inputs, then verify.\n- Teach coordinated roll-in/roll-out back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
-  "completion_standards": "- Three primary surfaces identified with correct axes and cockpit controls.\n- Adverse yaw explained; rudder-with-aileron coordination stated.\n- Yaw-string picture for coordinated, slip, and skid described correctly.\n- Student keeps trim/spoiler topics from displacing primary-control mastery in this block.\n- Student can teach a coordinated turn entry on the model.",
-  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+  "student_actions_title": "Learner Actions",
+  "completion_standards": "- Three primary surfaces identified with correct axes and cockpit controls.\n- Adverse yaw explained; rudder-with-aileron coordination stated.\n- Yaw-string picture for coordinated, slip, and skid described correctly.\n- Learner keeps trim/spoiler topics from displacing primary-control mastery in this block.\n- Learner can teach a coordinated turn entry on the model.",
+  "notes_log": "Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below."
 }

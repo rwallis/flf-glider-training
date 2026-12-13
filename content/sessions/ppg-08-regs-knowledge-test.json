@@ -8,8 +8,8 @@
   "prototype_order": 8,
   "length_minutes": 90,
   "max_students": 10,
-  "audience": "Private glider students, class ≤10",
-  "objective": "Student can close remaining FAR/AIM/chart gaps and sit a cumulative check that supports knowledge-test endorsement readiness.",
+  "audience": "Private glider learners, class ≤10",
+  "objective": "Learner can close remaining FAR/AIM/chart gaps and sit a cumulative check that supports knowledge-test endorsement readiness.",
   "content_status": "outline",
   "elements": [],
   "schedule": [
@@ -75,7 +75,7 @@
     }
   ],
   "completion_standards": [
-    "Student can close remaining FAR/AIM/chart gaps and sit a cumulative check that supports knowledge-test endorsement readiness."
+    "Learner can close remaining FAR/AIM/chart gaps and sit a cumulative check that supports knowledge-test endorsement readiness."
   ],
   "tags": [
     "61.105(b)(1)",
@@ -88,7 +88,7 @@
       "id": "overview",
       "title": "Session overview",
       "bullets": [
-        "Student can close remaining FAR/AIM/chart gaps and sit a cumulative check that supports knowledge-test endorsement readiness.",
+        "Learner can close remaining FAR/AIM/chart gaps and sit a cumulative check that supports knowledge-test endorsement readiness.",
         "Full teaching package forthcoming — scheduleable now for enrollment."
       ]
     }

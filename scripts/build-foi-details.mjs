@@ -90,7 +90,7 @@ const TOPIC_CONTEXT = {
   foi_critique:
     'Critique and test items turn on purpose: improve performance, measure a standard, or write items that actually discriminate.',
   foi_planning:
-    'Objectives and blocks of learning come first; syllabus and lesson plans only work when the student can see the path.',
+    'Objectives and blocks of learning come first; syllabus and lesson plans only work when the learner can see the path.',
   foi_instructor:
     'Professional instruction is measured by receiver understanding and behavior change — not by how much was transmitted.',
   foi_misc:
@@ -111,19 +111,19 @@ const CARD_OVERRIDES = {
   foi_written_057:
     'Irrelevant questions and refusing to participate are aggression as a defense — acting out against the lesson when ego is threatened (not quiet repression).',
   foi_written_060:
-    'Aggression often shows as refusing to participate, arguing, or attacking the activity when the student feels threatened.',
+    'Aggression often shows as refusing to participate, arguing, or attacking the activity when the learner feels threatened.',
   foi_written_062:
-    'When early gaps surface in advanced training, resignation (giving up / quitting effort) is the defense — the student stops trying rather than rebuild fundamentals.',
+    'When early gaps surface in advanced training, resignation (giving up / quitting effort) is the defense — the learner stops trying rather than rebuild fundamentals.',
   foi_written_066:
-    'Bluffing when unsure destroys student confidence — admit limits and look it up; students copy the honesty standard you model.',
+    'Bluffing when unsure destroys learner confidence — admit limits and look it up; learners copy the honesty standard you model.',
   foi_written_082:
     'An introduction has three subparts, and the order is attention, then motivation, then overview. Attention comes first: a question, a short story, or a surprising fact that gets the learner listening. Until that happens, the rest of the opening is wasted. Motivation is next, and it has to be specific to this person — safer flying, the knowledge test, or the maneuver they are about to fly — so they have a reason to stay with the lesson. Overview is last in the opening. It names the objective and what will be covered. It is a roadmap, not the lesson itself. Development is the body of the lesson and starts only after the introduction is finished, so it is not an introduction subpart. Conclusion comes after development: it retraces the important points and ties them back to the objective, and it is the wrong place to open. Starting with the overview skips both the grab for attention and the reason to care.',
   foi_written_089:
-    'Poor grammar and vulgar language undercut instructor dignity and insult student intelligence — lecture language must stay clean and correct.',
+    'Poor grammar and vulgar language undercut instructor dignity and insult learner intelligence — lecture language must stay clean and correct.',
   foi_written_100:
     'Guided-discussion learning rides on skillful questioning — the instructor’s questions steer the interchange toward the objective.',
   foi_written_112:
-    'Critique while the performance is fresh — immediately after — so details are accurate and the student can still connect feedback to what just happened.',
+    'Critique while the performance is fresh — immediately after — so details are accurate and the learner can still connect feedback to what just happened.',
   foi_written_113:
     'A critique’s job is direction and guidance to improve the next try — not a score dump or a personality review.',
   foi_written_118:
@@ -131,9 +131,9 @@ const CARD_OVERRIDES = {
   foi_written_119:
     'Oral quizzing’s payoff is spotting what needs more emphasis before the lesson ends — so you can reteach while it still matters.',
   foi_written_120:
-    'Good oral quizzes also mirror back how well your training procedures are working — weak answers flag the teaching, not only the student.',
+    'Good oral quizzes also mirror back how well your training procedures are working — weak answers flag the teaching, not only the learner.',
   foi_written_121:
-    'Effective oral questions are brief and concise — one clear idea — so the student answers the point you meant to check.',
+    'Effective oral questions are brief and concise — one clear idea — so the learner answers the point you meant to check.',
   foi_written_122:
     'Memory/recall checks are fact questions (rote). “Explain how/why” and scenario items climb to understanding and above.',
   foi_written_123:
@@ -143,61 +143,61 @@ const CARD_OVERRIDES = {
   foi_written_132:
     'Supply-type answers are hard to grade uniformly: the same paper can get different marks from different instructors.',
   foi_written_133:
-    'Selection-type items grade objectively — same key for every student and grader — which supply-type write-ins rarely match.',
+    'Selection-type items grade objectively — same key for every learner and grader — which supply-type write-ins rarely match.',
   foi_written_135:
     'Higher-level MC items need several acceptable-looking options with only one clearly best — that forces judgment, not trivia lookup.',
   foi_written_136:
-    'Keep MC alternatives about equal length so students cannot “guess the longest.” Equal length is a classic effective-item rule.',
+    'Keep MC alternatives about equal length so learners cannot “guess the longest.” Equal length is a classic effective-item rule.',
   foi_written_077:
-    'A skill such as the flight computer is taught by demonstration/performance: you explain the procedure, show it, then the student performs it while you supervise, and you evaluate that performance against the standard. “Performance” means the student does the skill — not that the lesson went well. Lecture/application mostly tells the idea and leaves the doing for later. Presentation/practice is not the handbook method for a hands-on procedure.',
+    'A skill such as the flight computer is taught by demonstration/performance: you explain the procedure, show it, then the learner performs it while you supervise, and you evaluate that performance against the standard. “Performance” means the learner does the skill — not that the lesson went well. Lecture/application mostly tells the idea and leaves the doing for later. Presentation/practice is not the handbook method for a hands-on procedure.',
   foi_written_104:
-    'Demonstration/performance has five steps, in order. Explanation: what to do and what “done” looks like. Demonstration: you show the skill. Student performance: they do it. Instructor supervision: you coach while they do it. Evaluation: they perform it on their own and you judge that performance against the standard. The short lists drop explanation or supervision. Those steps are required, not optional.',
+    'Demonstration/performance has five steps, in order. Explanation: what to do and what “done” looks like. Demonstration: you show the skill. Learner performance: they do it. Instructor supervision: you coach while they do it. Evaluation: they perform it on their own and you judge that performance against the standard. The short lists drop explanation or supervision. Those steps are required, not optional.',
   foi_written_105:
-    'In demonstration/performance, the two actions that happen at the same time are student performance and instructor supervision: the student does the skill while you watch and coach. Explanation comes first, then your demonstration. Those are earlier, separate steps, not the concurrent pair. The student does not demonstrate while you are still explaining.',
+    'In demonstration/performance, the two actions that happen at the same time are learner performance and instructor supervision: the learner does the skill while you watch and coach. Explanation comes first, then your demonstration. Those are earlier, separate steps, not the concurrent pair. The learner does not demonstrate while you are still explaining.',
   foi_written_106:
-    'The last step of demonstration/performance is evaluation. The student performs the skill independently, and you judge that performance against the way it was taught. A summary belongs to a discussion, not to the close of this method. Student performance comes before the judgment; it is not the last step.',
+    'The last step of demonstration/performance is evaluation. The learner performs the skill independently, and you judge that performance against the way it was taught. A summary belongs to a discussion, not to the close of this method. Learner performance comes before the judgment; it is not the last step.',
   foi_written_110:
-    'A critique of performance should be constructive and objective. Constructive means you show how to do the next try better — praise for its own sake does not count. Objective means you judge the performance that happened, not the student’s personality. It should not treat every aspect in detail; a comprehensive critique still picks the points worth improving.',
+    'A critique of performance should be constructive and objective. Constructive means you show how to do the next try better — praise for its own sake does not count. Objective means you judge the performance that happened, not the learner’s personality. It should not treat every aspect in detail; a comprehensive critique still picks the points worth improving.',
   foi_written_111:
-    'Students accept a critique of their performance only after they accept the instructor — confidence in competence and sincerity comes first. Charm or personality does not substitute for that. A critique that only emphasizes the positive is still not what makes the criticism acceptable.',
+    'Learners accept a critique of their performance only after they accept the instructor — confidence in competence and sincerity comes first. Charm or personality does not substitute for that. A critique that only emphasizes the positive is still not what makes the criticism acceptable.',
   foi_written_114:
-    'A critique of performance should be constructive and objective. Constructive means you show how to do the next try better — praise for its own sake does not count. Objective means you judge the performance that happened, not the student’s personality. It should not treat every aspect in detail; a comprehensive critique still picks the points worth improving.',
+    'A critique of performance should be constructive and objective. Constructive means you show how to do the next try better — praise for its own sake does not count. Objective means you judge the performance that happened, not the learner’s personality. It should not treat every aspect in detail; a comprehensive critique still picks the points worth improving.',
   foi_written_117:
-    'A practical test is criterion-referenced (scored against a fixed published standard, not a curve): every applicant is scored against the practical test standards, not ranked against the other people who tested that day. Norm-referenced (ranked against other students rather than a fixed standard) testing is a curve, and that is the wrong model for a certificate. “Evaluation-referenced” is not a test type. The practical exists so every successful pilot meets the same safety standard.',
+    'A practical test is criterion-referenced (scored against a fixed published standard, not a curve): every applicant is scored against the practical test standards, not ranked against the other people who tested that day. Norm-referenced (ranked against other learners rather than a fixed standard) testing is a curve, and that is the wrong model for a certificate. “Evaluation-referenced” is not a test type. The practical exists so every successful pilot meets the same safety standard.',
   foi_written_125:
     'Validity means the test measures what it is supposed to measure. A stall-recovery quiz that actually checks stall recovery is valid; a trivia sheet that happens to mention airplanes is not, even if every instructor would score it the same way. “Yields consistent results” is reliability — the same score again, even if you measured the wrong thing. “Samples liberally” is comprehensiveness — broad coverage — not whether the items measure the objective.',
   foi_written_126:
-    'Reliability means the test yields consistent results: repeat the measurement and the same student gets about the same score. Consistency is not the same as measuring the right thing. “Actually measures what it is supposed to measure” is validity. “Measures small differences in the achievement of students” is discrimination — separating high achievement from low — not reliability.',
+    'Reliability means the test yields consistent results: repeat the measurement and the same learner gets about the same score. Consistency is not the same as measuring the right thing. “Actually measures what it is supposed to measure” is validity. “Measures small differences in the achievement of learners” is discrimination — separating high achievement from low — not reliability.',
   foi_written_127:
-    'Discrimination is the characteristic that measures small differences in achievement between students. Masters score up, non-masters score down, and you can tell them apart. Validity only asks whether the test measures the objective at all. Reliability only asks whether it gives consistent results. A test can be perfectly consistent and still fail to separate high achievement from low.',
+    'Discrimination is the characteristic that measures small differences in achievement between learners. Masters score up, non-masters score down, and you can tell them apart. Validity only asks whether the test measures the objective at all. Reliability only asks whether it gives consistent results. A test can be perfectly consistent and still fail to separate high achievement from low.',
   foi_written_128:
-    'A test with discrimination distinguishes students who are low in achievement from those who are high: scores spread out instead of everyone landing in the same pile. “Easy to give and easily graded” is usability — convenient to administer, not a measure of who mastered the objective. “A representative and comprehensive sampling of the course objectives” is comprehensiveness — breadth of coverage — not discrimination.',
+    'A test with discrimination distinguishes learners who are low in achievement from those who are high: scores spread out instead of everyone landing in the same pile. “Easy to give and easily graded” is usability — convenient to administer, not a measure of who mastered the objective. “A representative and comprehensive sampling of the course objectives” is comprehensiveness — breadth of coverage — not discrimination.',
   foi_written_129:
     'A written test is comprehensive when it samples liberally whatever is being measured: a wide cut across the objectives, not one favorite topic asked over and over. “Includes all levels of difficulty” describes how hard the items are, not how broadly they sample. “Measures knowledge of the same topic in many different ways” is still one topic. Liberal sampling means breadth.',
   foi_written_137:
-    'Matching is a selection-type item: the student pairs each premise (left) with one response (right) from a shared list. Guessing is harder than on a single multiple-choice question because a wrong pair “uses up” a response and can spoil later pairs — random luck does not stay independent item-to-item. True/false is ~50% per item; one MC item is often 25–33% if you guess; a matching set compounds those odds downward. Essay is supply-type (write-in), so it is not in the selection-type family this stem asks about.',
+    'Matching is a selection-type item: the learner pairs each premise (left) with one response (right) from a shared list. Guessing is harder than on a single multiple-choice question because a wrong pair “uses up” a response and can spoil later pairs — random luck does not stay independent item-to-item. True/false is ~50% per item; one MC item is often 25–33% if you guess; a matching set compounds those odds downward. Essay is supply-type (write-in), so it is not in the selection-type family this stem asks about.',
   foi_written_138:
     'A performance test is the learner doing the operation, procedure, or process while you watch and score that doing against a standard — a stall recovery, a preflight, a weight-and-balance they actually complete. An oral test only asks them to explain the steps. Someone can describe a slip perfectly and still fly it wrong, so talk does not evaluate the operation. Proficiency is not a test type in this list: it is how well they can do the skill, or a later proficiency check. The handbook’s name for the test that evaluates an operation, procedure, or process is performance.',
   foi_written_148:
-    'A pretest of the knowledge and skills needed to begin a course is a criterion-referenced (scored against a fixed published standard, not a curve) check: each student is scored against the start standard, “ready to begin,” not ranked against the other people in the room. A norm-referenced (ranked against other students rather than a fixed standard) pretest would only tell you who is ahead of whom. Virtual reality is a training device, not this test type.',
+    'A pretest of the knowledge and skills needed to begin a course is a criterion-referenced (scored against a fixed published standard, not a curve) check: each learner is scored against the start standard, “ready to begin,” not ranked against the other people in the room. A norm-referenced (ranked against other learners rather than a fixed standard) pretest would only tell you who is ahead of whom. Virtual reality is a training device, not this test type.',
   foi_written_151:
-    'An adequate standard of performance means an important item is learned, not half-learned. Letting a student move on with a partial grasp of a critical knowledge item or skill is a failure to instruct. Raising the relationship by refusing to enforce standards does the opposite. Continuous evaluation matters, but this item’s point is the standard itself: partial learning of something important is not competent instruction.',
+    'An adequate standard of performance means an important item is learned, not half-learned. Letting a learner move on with a partial grasp of a critical knowledge item or skill is a failure to instruct. Raising the relationship by refusing to enforce standards does the opposite. Continuous evaluation matters, but this item’s point is the standard itself: partial learning of something important is not competent instruction.',
   foi_written_154:
-    'Judge demonstrated piloting ability against established standards of performance, then suit those standards to this student’s experience and to the conditions of the flight. The instructor’s own background is not the scale. Hours logged since the first lesson are not the scale either. “Performance” here is the flying you just watched, measured against the standard — not a general impression of progress.',
+    'Judge demonstrated piloting ability against established standards of performance, then suit those standards to this learner’s experience and to the conditions of the flight. The instructor’s own background is not the scale. Hours logged since the first lesson are not the scale either. “Performance” here is the flying you just watched, measured against the standard — not a general impression of progress.',
   foi_written_155:
     'Judge demonstrated piloting ability against established standards of performance. “How much progress” and “what the instructor thinks of the maneuver” are not the scale. The standard says what the performance had to look like; experience may change how you apply it, but opinion does not replace it.',
   foi_written_164:
-    'Flight instruction’s telling-and-doing form of demonstration/performance runs in four steps. Instructor tells — instructor does: you narrate while you fly it. Student tells — instructor does: they talk the steps while you still fly. Student tells — student does: they narrate their own performance while they fly. Student does — instructor evaluates: they perform it and you judge that performance. The traps skip a step. You do not start with the student doing it, and you do not skip the rehearsal where they tell and do before you only watch.',
+    'Flight instruction’s telling-and-doing form of demonstration/performance runs in four steps. Instructor tells — instructor does: you narrate while you fly it. Learner tells — instructor does: they talk the steps while you still fly. Learner tells — learner does: they narrate their own performance while they fly. Learner does — instructor evaluates: they perform it and you judge that performance. The traps skip a step. You do not start with the learner doing it, and you do not skip the rehearsal where they tell and do before you only watch.',
   foi_written_234:
-    'Criterion-referenced (scored against a fixed published standard, not a curve) tests are built from performance-based objectives: a description of the skill or behavior the student must show, the conditions they do it under, and the criteria that say the performance met the standard. That is not a norm-based objective, which would compare students to each other. It is also not subjective — the criteria are written so any competent reader can tell whether the performance passed. “Performance” here means the observable skill, not a vague sense that the lesson went well.',
+    'Criterion-referenced (scored against a fixed published standard, not a curve) tests are built from performance-based objectives: a description of the skill or behavior the learner must show, the conditions they do it under, and the criteria that say the performance met the standard. That is not a norm-based objective, which would compare learners to each other. It is also not subjective — the criteria are written so any competent reader can tell whether the performance passed. “Performance” here means the observable skill, not a vague sense that the lesson went well.',
   foi_written_241:
-    'Authentic assessment (evaluation using real-world tasks, not only paper quizzes) asks the student to use critical thinking on a real task and generate the solution — a scenario they have to decide or fly, with the standard known ahead of time. It checks application and correlation (highest learning level — connecting knowledge across new situations), not only recall. Traditional assessment is a written item with one memorized answer. “Practical assessment” sounds like a checkride, but it is not the handbook name for evaluating critical thinking on real-world tasks.',
+    'Authentic assessment (evaluation using real-world tasks, not only paper quizzes) asks the learner to use critical thinking on a real task and generate the solution — a scenario they have to decide or fly, with the standard known ahead of time. It checks application and correlation (highest learning level — connecting knowledge across new situations), not only recall. Traditional assessment is a written item with one memorized answer. “Practical assessment” sounds like a checkride, but it is not the handbook name for evaluating critical thinking on real-world tasks.',
   foi_written_251:
     'A performance-based objective has three parts, and all three are required. Description of the skill or behavior: the observable outcome, such as “plan and fly from A to B,” not an unmeasurable “awareness of navigation.” Conditions: the rules and tools, such as “using a sectional, a flight computer, and this glider.” Criteria: the standard that decides whether the performance passed, such as “arrive within five minutes and hold altitude within 200 feet.” Cognitive (knowledge / intellectual domain), affective (attitudes, beliefs, and values domain), and psychomotor (physical-skill domain of learning) are the learning domains, a different list. Scenarios and judgment checks are training tools, not the three parts of the objective.',
   foi_written_269:
     'Authentic assessment (evaluation using real-world tasks, not only paper quizzes) focuses on real-world skills: the learner performs a realistic task and is judged on that performance, not on picking a memorized answer. Traditional assessment is the written test with one correct answer. Collaborative grading is a way of scoring with the learner; it is not the assessment type that targets real-world skills.',
   foi_written_156:
-    'While evaluating, keep the student informed of progress — feedback during/after the demo is part of teaching, not only scoring.',
+    'While evaluating, keep the learner informed of progress — feedback during/after the demo is part of teaching, not only scoring.',
   foi_written_181:
     'The four teaching steps are preparation, presentation, application, and review/evaluation — a complete lesson plan covers all four.',
   foi_written_195:
@@ -205,39 +205,39 @@ const CARD_OVERRIDES = {
   foi_written_196:
     'True/false is a classic rote (memorizing facts without real understanding) item — it checks recall, not explanation or application.',
   foi_written_198:
-    'Selection-type items promote guessing because the options are listed; supply-type write-ins force the student to produce the answer.',
+    'Selection-type items promote guessing because the options are listed; supply-type write-ins force the learner to produce the answer.',
   foi_written_207:
     'Acute fatigue is the short-term tiredness after a stretch of strain: hard physical work, a heavy mental load, monotony, strong emotion, or lost sleep. A normal rest and a night of sleep usually clear it. In the lesson it shows up as errors in timing and neglect of secondary tasks — the late turn, the skipped checklist call, the traffic scan that drops — along with inattention, distractibility, sloppier control, irritability, and not noticing those errors stacking up. The learner often does not feel it until exhaustion, so fatigue can stay hidden until a serious mistake. Stop the lesson. Pushing through practices the bad timing. A combination of physiological problems and psychological issues is the definition of chronic fatigue, which builds when repeated acute episodes never get a full recovery and is not fixed by one night of sleep. A lack of physical robustness or mental acuity is the wear from ongoing stress such as money, home, or the job. That is not how one hard day shows up.',
   foi_written_216:
     'Chronic fatigue is what is left when repeated episodes of acute fatigue never get a full recovery. Sleep, rest, and a day off keep getting cut short, so the tiredness stacks. It is a mix of physical depletion and psychological load — money, home, or job stress — and one night of sleep does not clear it. The person may need a physician, not another early lesson. What you see is weakness, lasting tiredness, heart palpitations, breathlessness, headaches, irritability, and accepting unwarranted risks. Judgment is impaired. Tiredness after one long stretch of physical or mental strain and lost sleep is acute fatigue, and that kind usually yields to rest. The claim that fatigue hurts performance and ability but leaves judgment alone is the trap: unwarranted risk is a judgment failure, and the person often does not notice the fatigue until a serious mistake. Do not schedule “one more flight” on top of an unrecovered week.',
   foi_written_217:
-    'The student-pilot clue for chronic fatigue is accepting unwarranted risks. Judgment is worn down, so a normally conservative student agrees to the gusty pattern, the skipped checklist, or the “we can make it” launch they would have refused last month. That is the evidence the handbook names, and it is easy to mistake for new confidence. Knowledge and skill retention do not go up. Fatigue degrades attention, timing, and memory, so “they are retaining more” is the opposite of what you are seeing. A need for sleep is the acute-fatigue picture: one hard day, and rest usually clears it. Acute fatigue in the lesson shows up as neglected secondary tasks, not as a taste for extra risk. Chronic fatigue has already stacked past that. One night of sleep does not clear it, and praising the bold call trains the bad judgment. Stop the lesson.',
+    'The learner-pilot clue for chronic fatigue is accepting unwarranted risks. Judgment is worn down, so a normally conservative learner agrees to the gusty pattern, the skipped checklist, or the “we can make it” launch they would have refused last month. That is the evidence the handbook names, and it is easy to mistake for new confidence. Knowledge and skill retention do not go up. Fatigue degrades attention, timing, and memory, so “they are retaining more” is the opposite of what you are seeing. A need for sleep is the acute-fatigue picture: one hard day, and rest usually clears it. Acute fatigue in the lesson shows up as neglected secondary tasks, not as a taste for extra risk. Chronic fatigue has already stacked past that. One night of sleep does not clear it, and praising the bold call trains the bad judgment. Stop the lesson.',
   foi_written_218:
-    'Acute fatigue shrinks the attention that is left, so the student spends all of it on the task that feels necessary to stay flying: pitch, bank, and the control input in their hand. A secondary task is anything that can wait a few seconds without the glider immediately departing — the radio call, a checklist item, the traffic scan, clearing the turn, the altimeter, the yaw string, the next leg of the pattern. Switching to those takes spare capacity. Fatigue removes that spare capacity, so the switch never happens and the secondary task is simply dropped. Timing slips for the same reason, and the student often does not notice the misses stacking up. Intense focus on the stick is easy to misread as sharper attention to detail. Detail is getting worse, not better. Accepting unwarranted risks is the chronic-fatigue clue, from judgment worn down across unrecovered days, not from one hard day. Rest and sleep usually clear acute fatigue. Stop the lesson before the dropped scan becomes the habit.',
+    'Acute fatigue shrinks the attention that is left, so the learner spends all of it on the task that feels necessary to stay flying: pitch, bank, and the control input in their hand. A secondary task is anything that can wait a few seconds without the glider immediately departing — the radio call, a checklist item, the traffic scan, clearing the turn, the altimeter, the yaw string, the next leg of the pattern. Switching to those takes spare capacity. Fatigue removes that spare capacity, so the switch never happens and the secondary task is simply dropped. Timing slips for the same reason, and the learner often does not notice the misses stacking up. Intense focus on the stick is easy to misread as sharper attention to detail. Detail is getting worse, not better. Accepting unwarranted risks is the chronic-fatigue clue, from judgment worn down across unrecovered days, not from one hard day. Rest and sleep usually clear acute fatigue. Stop the lesson before the dropped scan becomes the habit.',
   foi_written_224:
-    'A lesson objective is the purpose of this hour: what the student will be able to do, and why that step matters on the way to solo or the certificate. Motivation is the reason to put in the effort. When the objective is missing, the student still wants to learn to fly. The desire is there. This hour just has no visible payoff, so the reason to work at this particular lesson gets weaker. They become less motivated. Apathy is a different failure. Apathy is indifference: the student stops caring about the lesson and about whether the instructor is trying. The handbook ties that to recognizing the instructor is unprepared, not to a missing objective. An unclear objective dulls the reason to try. An unprepared instructor makes the student give up on the hour. “Motivated to see the big picture” is what a clear objective produces. The objective is how you show where this maneuver sits in the larger goal. Without it, that boost never starts.',
+    'A lesson objective is the purpose of this hour: what the learner will be able to do, and why that step matters on the way to solo or the certificate. Motivation is the reason to put in the effort. When the objective is missing, the learner still wants to learn to fly. The desire is there. This hour just has no visible payoff, so the reason to work at this particular lesson gets weaker. They become less motivated. Apathy is a different failure. Apathy is indifference: the learner stops caring about the lesson and about whether the instructor is trying. The handbook ties that to recognizing the instructor is unprepared, not to a missing objective. An unclear objective dulls the reason to try. An unprepared instructor makes the learner give up on the hour. “Motivated to see the big picture” is what a clear objective produces. The objective is how you show where this maneuver sits in the larger goal. Without it, that boost never starts.',
   foi_written_243:
-    'A normal reaction to stress is the trained one. The student responds rapidly and exactly, often automatically, within the limits of their experience: the rope breaks and the recovery they have practiced comes out. That choice on this card describes the normal reaction, so it is the wrong description of an abnormal one. An abnormal reaction is a response that does not meet the situation. The handbook’s name for that is inadequate or completely absent. Absent means they freeze. The tow breaks, they stay on the controls, and none of the recovery they have practiced comes out. Inadequate means something comes out, but it does not solve the problem: a random or illogical action, or more than the situation calls for. Extreme over-cooperation, painstaking self-control, inappropriate laughter or singing, and sudden anger are examples of an inadequate response. They look busy or emotional, and they still fail to do the thing the emergency requires. Slow learning is a rate across many lessons, not what the student does in the moment of stress. A slow learner can still fly the recovery correctly when something goes wrong. Get the glider safe first. A freeze is not “they are thinking it through.”',
+    'A normal reaction to stress is the trained one. The learner responds rapidly and exactly, often automatically, within the limits of their experience: the rope breaks and the recovery they have practiced comes out. That choice on this card describes the normal reaction, so it is the wrong description of an abnormal one. An abnormal reaction is a response that does not meet the situation. The handbook’s name for that is inadequate or completely absent. Absent means they freeze. The tow breaks, they stay on the controls, and none of the recovery they have practiced comes out. Inadequate means something comes out, but it does not solve the problem: a random or illogical action, or more than the situation calls for. Extreme over-cooperation, painstaking self-control, inappropriate laughter or singing, and sudden anger are examples of an inadequate response. They look busy or emotional, and they still fail to do the thing the emergency requires. Slow learning is a rate across many lessons, not what the learner does in the moment of stress. A slow learner can still fly the recovery correctly when something goes wrong. Get the glider safe first. A freeze is not “they are thinking it through.”',
   foi_written_047:
-    'The affective domain is what the student feels, believes, and is willing to act on. Knowing the go-around procedure is knowledge, the cognitive domain. Flying the go-around with hands and feet is a physical skill, the psychomotor domain. Choosing to go around on an unstable approach, because the student values the standard more than saving the landing, is affective. Attitudes, beliefs, and values are that third piece: motivation, respect for the checklist, and whether safety is something they actually hold. The domain runs from merely hearing the instructor, up through responding and valuing, to the point where the value is part of who the pilot is. A student can recite the rule and fly the maneuver and still treat the standard as optional. That gap is affective, and more practice of the stick does not close it.',
+    'The affective domain is what the learner feels, believes, and is willing to act on. Knowing the go-around procedure is knowledge, the cognitive domain. Flying the go-around with hands and feet is a physical skill, the psychomotor domain. Choosing to go around on an unstable approach, because the learner values the standard more than saving the landing, is affective. Attitudes, beliefs, and values are that third piece: motivation, respect for the checklist, and whether safety is something they actually hold. The domain runs from merely hearing the instructor, up through responding and valuing, to the point where the value is part of who the pilot is. A learner can recite the rule and fly the maneuver and still treat the standard as optional. That gap is affective, and more practice of the stick does not close it.',
   foi_written_050:
-    'The affective ladder runs from simply hearing the instructor, to responding, to valuing, to organization, and finally to characterization. These three choices are the top of that ladder, and characterization is the highest. Valuing means the student attaches worth to the idea: a go-around matters, and they can say so and mean it, then still try to save the landing. Organization is the next step up. The student is building a value system and settling the conflict, ranking the stable approach above the saved landing. The ranking is still a decision they are working out. Characterization is the value in control of behavior. The go-around happens because that is the kind of pilot they are, with no fresh debate on short final. The outcome is more complex because the value is no longer a statement or a sorting exercise. It is consistent character.',
+    'The affective ladder runs from simply hearing the instructor, to responding, to valuing, to organization, and finally to characterization. These three choices are the top of that ladder, and characterization is the highest. Valuing means the learner attaches worth to the idea: a go-around matters, and they can say so and mean it, then still try to save the landing. Organization is the next step up. The learner is building a value system and settling the conflict, ranking the stable approach above the saved landing. The ranking is still a decision they are working out. Characterization is the value in control of behavior. The go-around happens because that is the kind of pilot they are, with no fresh debate on short final. The outcome is more complex because the value is no longer a statement or a sorting exercise. It is consistent character.',
   foi_written_051:
-    'The psychomotor ladder, from least complex to most, is perception, set, guided response, mechanism, complex overt response, adaptation, and origination. These three choices are the bottom, the middle habit, and a near-top change. Perception is the least complex because nothing skillful has been performed yet. The student notices the yaw string off to the side, the sound of the slip, or the sight picture. That sensory cue is what will later guide the hands, and noticing it is the whole outcome. Mechanism is several steps up. The coordinated turn has become a habit, and the student can roll in and hold it without talking through every input. Adaptation is near the top. A new problem shows up, a strong crosswind or a rope break that is not the one they drilled, and they change the learned movement to fit it. Sensing the cue is simpler than owning the habit, and owning the habit is simpler than rewriting it for a new situation.',
+    'The psychomotor ladder, from least complex to most, is perception, set, guided response, mechanism, complex overt response, adaptation, and origination. These three choices are the bottom, the middle habit, and a near-top change. Perception is the least complex because nothing skillful has been performed yet. The learner notices the yaw string off to the side, the sound of the slip, or the sight picture. That sensory cue is what will later guide the hands, and noticing it is the whole outcome. Mechanism is several steps up. The coordinated turn has become a habit, and the learner can roll in and hold it without talking through every input. Adaptation is near the top. A new problem shows up, a strong crosswind or a rope break that is not the one they drilled, and they change the learned movement to fit it. Sensing the cue is simpler than owning the habit, and owning the habit is simpler than rewriting it for a new situation.',
   foi_written_088:
-    'In a teaching lecture the instructor is talking, so the students do not hand back clear answers the way they do in a discussion. What comes back is subtle: a puzzled look, a pen that stops, shifting in the seat, a nod that does not mean they understood. Those cues are easy to miss and easy to misread. The true statement is that the instructor must develop a keen perception for those subtle responses and be able to interpret what they mean, then adjust the lecture. Direct feedback that is easy to interpret is the opposite of a lecture. That is a guided discussion or an oral question, where the student actually answers. Extemporaneous delivery is recommended for the teaching lecture: speak from a prepared outline, not a script read word for word and not a memorized speech. “Extemporaneous is not recommended” reverses the handbook.',
+    'In a teaching lecture the instructor is talking, so the learners do not hand back clear answers the way they do in a discussion. What comes back is subtle: a puzzled look, a pen that stops, shifting in the seat, a nod that does not mean they understood. Those cues are easy to miss and easy to misread. The true statement is that the instructor must develop a keen perception for those subtle responses and be able to interpret what they mean, then adjust the lecture. Direct feedback that is easy to interpret is the opposite of a lecture. That is a guided discussion or an oral question, where the learner actually answers. Extemporaneous delivery is recommended for the teaching lecture: speak from a prepared outline, not a script read word for word and not a memorized speech. “Extemporaneous is not recommended” reverses the handbook.',
   foi_written_099:
-    'A guided discussion reaches the outcome only by students exchanging knowledge they already have. The instructor steers with questions, and the learning is what the students say to each other. If they have nothing to contribute, there is nothing to exchange, and they cannot reach the desired outcome. That is why a student with no background in the subject does not belong in this method. Use a lecture or a demonstration to introduce a subject they do not know yet. The lesson objective does not wait to appear at the application level. The instructor states the objective and uses the questions to steer the group toward it. Application is a level of learning, using what they know, not the moment the objective shows up.',
+    'A guided discussion reaches the outcome only by learners exchanging knowledge they already have. The instructor steers with questions, and the learning is what the learners say to each other. If they have nothing to contribute, there is nothing to exchange, and they cannot reach the desired outcome. That is why a learner with no background in the subject does not belong in this method. Use a lecture or a demonstration to introduce a subject they do not know yet. The lesson objective does not wait to appear at the application level. The instructor states the objective and uses the questions to steer the group toward it. Application is a level of learning, using what they know, not the moment the objective shows up.',
   foi_written_197:
-    'Overlearning a skill, such as a rope-break recovery, is practice past first proficiency so the response stays automatic under stress. That is desirable, and it is a different question. This item is overlearning knowledge. A fact that is repeated until it is automatic starts to behave like a skill. The student stops judging and fires the memorized response even when the situation does not fit. That automatic response can be undesirable: the memorized radio call, the memorized “always slip,” the answer they no longer check. “Helpful to increase proficiency of a subject” is the skill benefit pasted onto knowledge. More automatic facts do not mean the student understands the subject better. They mean the fact comes out without thought. Higher-order thinking is application, analysis, and correlation: using the knowledge in a new situation. An automatic response skips that thinking. Overlearning knowledge pushes it down toward habit, not up the ladder.',
+    'Overlearning a skill, such as a rope-break recovery, is practice past first proficiency so the response stays automatic under stress. That is desirable, and it is a different question. This item is overlearning knowledge. A fact that is repeated until it is automatic starts to behave like a skill. The learner stops judging and fires the memorized response even when the situation does not fit. That automatic response can be undesirable: the memorized radio call, the memorized “always slip,” the answer they no longer check. “Helpful to increase proficiency of a subject” is the skill benefit pasted onto knowledge. More automatic facts do not mean the learner understands the subject better. They mean the fact comes out without thought. Higher-order thinking is application, analysis, and correlation: using the knowledge in a new situation. An automatic response skips that thinking. Overlearning knowledge pushes it down toward habit, not up the ladder.',
   foi_written_201:
-    'Psychomotor learning is the physical performance: hands, feet, and coordination doing the maneuver. Flying the airplane is that example. The student moves the controls and the glider responds. Asking a question after the instructor tunes the GPS is talk. The instructor did the physical act. The student’s action in that choice is the question, which is seeking knowledge or responding, not flying. Signing an endorsement moves a pen, and the outcome is a record plus a judgment that the pilot met the standard. That is knowledge of the rule and a decision, not the physical skill of flying. On this item the psychomotor example is the flight itself.',
+    'Psychomotor learning is the physical performance: hands, feet, and coordination doing the maneuver. Flying the airplane is that example. The learner moves the controls and the glider responds. Asking a question after the instructor tunes the GPS is talk. The instructor did the physical act. The learner’s action in that choice is the question, which is seeking knowledge or responding, not flying. Signing an endorsement moves a pen, and the outcome is a record plus a judgment that the pilot met the standard. That is knowledge of the rule and a decision, not the physical skill of flying. On this item the psychomotor example is the flight itself.',
   foi_written_255:
-    'Precoding is the selective process where the sensory register is set to recognize certain stimuli and pass them straight to working memory. The register is already primed for those cues. A fire alarm is the handbook example: whatever else is going on, the alarm is recognized and the preset response starts. That recognition, before anything is stored or reorganized, is precoding. The initial storage of information in short-term memory (brief working store with limited capacity) is the next stage. Working memory holds what precoding just passed in. Holding it is storage, not the selection. Relating incoming information to concepts or knowledge already in memory is recoding. That is the later coding step, when the new fact is tied to something the student already knows so it can be kept. Recoding comes after precoding. On this item the answer is the sensory register’s selective recognition.',
+    'Precoding is the selective process where the sensory register is set to recognize certain stimuli and pass them straight to working memory. The register is already primed for those cues. A fire alarm is the handbook example: whatever else is going on, the alarm is recognized and the preset response starts. That recognition, before anything is stored or reorganized, is precoding. The initial storage of information in short-term memory (brief working store with limited capacity) is the next stage. Working memory holds what precoding just passed in. Holding it is storage, not the selection. Relating incoming information to concepts or knowledge already in memory is recoding. That is the later coding step, when the new fact is tied to something the learner already knows so it can be kept. Recoding comes after precoding. On this item the answer is the sensory register’s selective recognition.',
   foi_written_256:
-    'Short-term memory (brief working store with limited capacity) is time limited, and the capacity is usually about seven bits or chunks. A seven-digit phone number is the handbook example: about as much as working memory can hold at once. That count is what this item asks for. Nine bits is the nearby wrong count. The handbook’s number is about seven, not nine. “By the rate at which chunks are recorded to individual experiences” is not a capacity at all. Fitting new information to what the student already knows is recoding, and coding itself takes a few seconds. Those describe how an item is worked on, not how many items fit. The limit on how many is about seven chunks.',
+    'Short-term memory (brief working store with limited capacity) is time limited, and the capacity is usually about seven bits or chunks. A seven-digit phone number is the handbook example: about as much as working memory can hold at once. That count is what this item asks for. Nine bits is the nearby wrong count. The handbook’s number is about seven, not nine. “By the rate at which chunks are recorded to individual experiences” is not a capacity at all. Fitting new information to what the learner already knows is recoding, and coding itself takes a few seconds. Those describe how an item is worked on, not how many items fit. The limit on how many is about seven chunks.',
   foi_written_262:
-    'Denial refuses a fact that threatens the student’s picture of themselves, and the way that refusal shows up is minimizing the situation. The approach was unstable, and they say it was only a little fast. The glider was low on tow, and they say everyone does that. The event is still there. They have made it small enough that nothing has to change. That shrink is the defense. Becoming visibly angry, upset, or childish is the outburst people expect from aggression. Denial is usually quiet and dismissive, not a blow-up. Justifying the action by asking numerous questions is building a case. That is rationalization: an excuse that sounds reasonable so the real reason never has to be faced. Denial does not argue the case. It makes the problem too small to need one. Put the fact back at full size, gently, with the standard and what you both saw.',
+    'Denial refuses a fact that threatens the learner’s picture of themselves, and the way that refusal shows up is minimizing the situation. The approach was unstable, and they say it was only a little fast. The glider was low on tow, and they say everyone does that. The event is still there. They have made it small enough that nothing has to change. That shrink is the defense. Becoming visibly angry, upset, or childish is the outburst people expect from aggression. Denial is usually quiet and dismissive, not a blow-up. Justifying the action by asking numerous questions is building a case. That is rationalization: an excuse that sounds reasonable so the real reason never has to be faced. Denial does not argue the case. It makes the problem too small to need one. Put the fact back at full size, gently, with the standard and what you both saw.',
   foi_written_226:
     'E-learning enhances learning because less time can be spent on instruction than in a traditional classroom: a well-designed program lets the learner move through what they already know and spend the time on what they do not. The learner controls the pace, not the instructor. Limited peer interaction and personal feedback is a drawback of some e-learning, not the reason it works. The software also does not replace the instructor when the objective is a hands-on skill.',
   foi_written_232:
@@ -251,7 +251,7 @@ const CARD_OVERRIDES = {
   foi_written_239:
     'Commercial test-prep material often over-weights rote recall versus higher learning levels — use it as a supplement, not the syllabus.',
   foi_written_266:
-    'Bring students to the practical-test standards early in the course — not only in the final few hours before the checkride.',
+    'Bring learners to the practical-test standards early in the course — not only in the final few hours before the checkride.',
   foi_written_276:
     'Airplane performance, local airspace, and the regulations belong on the pre-solo knowledge test the instructor gives and reviews before first solo (§ 61.87(b)). The aeronautical knowledge test is the later FAA written, and the practical test is the checkride.',
 };
@@ -279,7 +279,7 @@ const STEM_NOTES = [
     note: 'Principles map: clear objective/prepared learner → readiness; practice toward a goal → exercise; emotional result → effect; first-learned → primacy; vivid/real → intensity; last-practiced → recency.',
   },
   {
-    re: /opportunities for a student to practice|principle of exercise/,
+    re: /opportunities for a learner to practice|principle of exercise/,
     note: 'Practice directed toward a goal is exercise. Undirected repetition is not the same principle.',
   },
   {
@@ -304,7 +304,7 @@ const STEM_NOTES = [
   },
   {
     re: /basis of all learning/,
-    note: 'Perception is the starting gate — all higher learning builds on how the student senses and interprets the situation.',
+    note: 'Perception is the starting gate — all higher learning builds on how the learner senses and interprets the situation.',
   },
 
   // ── Perception / insight ───────────────────────────────────────────────
@@ -330,10 +330,10 @@ const STEM_NOTES = [
   },
   {
     re: /mental grouping of affiliated perceptions/,
-    note: 'Insights are grouped perceptions that suddenly “fit” — help students assemble the pieces, do not just pile facts.',
+    note: 'Insights are grouped perceptions that suddenly “fit” — help learners assemble the pieces, do not just pile facts.',
   },
   {
-    re: /foster the development of insights|help develop student insights|insights, as applied/,
+    re: /foster the development of insights|help develop learner insights|insights, as applied/,
     note: 'Build insight by keeping a favorable self-concept and pointing out relationships — fear and threat shrink insight.',
   },
   {
@@ -347,12 +347,12 @@ const STEM_NOTES = [
     note: 'Motivations may be subtle and hard to spot; negative fear-based pushes are poor tools compared with positive, tangible ones.',
   },
   {
-    re: /motivations that cause a student to react with fear/,
+    re: /motivations that cause a learner to react with fear/,
     note: 'Fear/anxiety motivations are negative — avoid them except in rare, carefully judged cases.',
   },
   {
     re: /efforts will be rewarded in a definite manner|type of motivation is/,
-    note: 'When students must believe effort brings a definite reward, that motivation is tangible (positive and concrete).',
+    note: 'When learners must believe effort brings a definite reward, that motivation is tangible (positive and concrete).',
   },
   {
     re: /more effective way for an instructor to properly motivate/,
@@ -360,7 +360,7 @@ const STEM_NOTES = [
   },
   {
     re: /reproof and threats should be avoided with all but/,
-    note: 'Reproof (harsh criticism/scolding) and threats are almost always wrong; the rare exception is the overconfident, impulsive student — still use carefully.',
+    note: 'Reproof (harsh criticism/scolding) and threats are almost always wrong; the rare exception is the overconfident, impulsive learner — still use carefully.',
   },
 
   // ── Levels of learning ─────────────────────────────────────────────────
@@ -387,12 +387,12 @@ const STEM_NOTES = [
 
   // ── Memory / forgetting / transfer ─────────────────────────────────────
   {
-    re: /best way to prepare a student to perform a task/,
-    note: 'Show a clear step-by-step example before the student tries — purpose talks and bare outlines leave the how-to fuzzy.',
+    re: /best way to prepare a learner to perform a task/,
+    note: 'Show a clear step-by-step example before the learner tries — purpose talks and bare outlines leave the how-to fuzzy.',
   },
   {
-    re: /primary consideration in planning for student performance/,
-    note: 'Plan from the student’s present ability. Objectives must be reachable from where the learner actually is.',
+    re: /primary consideration in planning for learner performance/,
+    note: 'Plan from the learner’s present ability. Objectives must be reachable from where the learner actually is.',
   },
   {
     re: /learning plateau may be defined|regarding learning plateaus/,
@@ -419,7 +419,7 @@ const STEM_NOTES = [
     note: 'When one maneuver hurts learning another, that is negative transfer — redesign practice so skills support each other.',
   },
   {
-    re: /rectangular patterns helps a student fly traffic|positive transfer/,
+    re: /rectangular patterns helps a learner fly traffic|positive transfer/,
     note: 'When early practice helps a later skill, that is positive transfer — design rectangular patterns → traffic patterns on purpose.',
   },
   {
@@ -442,7 +442,7 @@ const STEM_NOTES = [
   // ── Domains / taxonomy ─────────────────────────────────────────────────
   {
     re: /when has instruction taken place/,
-    note: 'Instruction happened only when explanation plus the desired student response occurred — talking at someone is not enough.',
+    note: 'Instruction happened only when explanation plus the desired learner response occurred — talking at someone is not enough.',
   },
   {
     re: /ensure proper habits and correct techniques/,
@@ -475,8 +475,8 @@ const STEM_NOTES = [
 
   // ── Human needs / defense mechanisms ───────────────────────────────────
   {
-    re: /before a student can concentrate on learning, which human needs/,
-    note: 'Physiological and security needs come first. Hungry, cold, or scared students do not learn well.',
+    re: /before a learner can concentrate on learning, which human needs/,
+    note: 'Physiological and security needs come first. Hungry, cold, or scared learners do not learn well.',
   },
   {
     re: /physically comfortable and have no fear for their safety/,
@@ -500,7 +500,7 @@ const STEM_NOTES = [
   },
   {
     re: /physical or mental flight is a defense/,
-    note: 'Flight (physical or mental escape) appears when the student cannot face the threatening situation.',
+    note: 'Flight (physical or mental escape) appears when the learner cannot face the threatening situation.',
   },
   {
     re: /defense mechanism called rationalization/,
@@ -519,34 +519,34 @@ const STEM_NOTES = [
     note: 'When early gaps surface in advanced work, resignation (giving up) is common — rebuild fundamentals instead of pushing ahead.',
   },
   {
-    re: /students becoming frustrated/,
+    re: /learners becoming frustrated/,
     note: 'Frustration spikes when goals are unclear, unfair, or unreachable — or when progress is invisible.',
   },
   {
     re: /unable to see the benefits or purpose of a lesson/,
-    note: 'No visible purpose → apathy or rejection. Always tie the lesson to a benefit the student accepts.',
+    note: 'No visible purpose → apathy or rejection. Always tie the lesson to a benefit the learner accepts.',
   },
   {
-    re: /keeps the student informed of lesson objectives|minimizes the student's feelings/,
+    re: /keeps the learner informed of lesson objectives|minimizes the learner's feelings/,
     note: 'Clear objectives and completion standards reduce insecurity and insecurity-driven defenses.',
   },
   {
-    re: /student confidence tends to be destroyed/,
+    re: /learner confidence tends to be destroyed/,
     note: 'Ridicule, moving goalposts, and unfair standards destroy confidence fast.',
   },
 
   // ── Communication ──────────────────────────────────────────────────────
   {
-    re: /effectiveness of communication between instructor and student is measured/,
+    re: /effectiveness of communication between instructor and learner is measured/,
     note: 'Communication is measured by understanding and the resulting behavior change — not by volume transmitted.',
   },
   {
     re: /speak or write from a background of/,
-    note: 'Speak from shared experience the student can hook onto; jargon without common ground fails.',
+    note: 'Speak from shared experience the learner can hook onto; jargon without common ground fails.',
   },
   {
     re: /to communicate effectively, instructors must/,
-    note: 'Reveal meaning in terms the student can experience — reveal, do not merely announce.',
+    note: 'Reveal meaning in terms the learner can experience — reveal, do not merely announce.',
   },
   {
     re: /effective communication has taken place when, and only when/,
@@ -566,7 +566,7 @@ const STEM_NOTES = [
   },
   {
     re: /greatest single barrier to effective communication/,
-    note: 'The biggest teaching communication barrier is lack of common experience between instructor and student.',
+    note: 'The biggest teaching communication barrier is lack of common experience between instructor and learner.',
   },
   {
     re: /words cannot communicate the desired meaning.*unless/,
@@ -580,10 +580,10 @@ const STEM_NOTES = [
   },
   {
     re: /desirable for teaching a skill such as ground school lesson on the flight computer/,
-    note: 'A skill such as the flight computer is taught by demonstration/performance: explain it, show it, then the student performs it while you supervise and you evaluate that performance. “Performance” means the student does the skill.',
+    note: 'A skill such as the flight computer is taught by demonstration/performance: explain it, show it, then the learner performs it while you supervise and you evaluate that performance. “Performance” means the learner does the skill.',
   },
   {
-    re: /statement is true regarding student evaluation/,
+    re: /statement is true regarding learner evaluation/,
     note: 'Evaluate against the lesson’s stated objectives and standards — not personality or “better than yesterday.”',
   },
   {
@@ -591,12 +591,12 @@ const STEM_NOTES = [
     note: 'Lecture fits new ideas, summaries, and theory↔practice links when you need efficient one-to-many delivery.',
   },
   {
-    re: /evaluation of student performance and accomplishment during a lesson should be based/,
+    re: /evaluation of learner performance and accomplishment during a lesson should be based/,
     note: 'Base in-lesson evaluation on objectives and completion standards established for that lesson.',
   },
   {
     re: /acceptance of further instruction/,
-    note: 'Keep the student informed of progress and standards — informed students accept the next lesson more readily.',
+    note: 'Keep the learner informed of progress and standards — informed learners accept the next lesson more readily.',
   },
   {
     re: /proper sequence for the subparts of an introduction/,
@@ -612,11 +612,11 @@ const STEM_NOTES = [
   },
   {
     re: /teaching from the known to the unknown/,
-    note: 'Known→unknown uses the student’s existing experience as the hook for new material.',
+    note: 'Known→unknown uses the learner’s existing experience as the hook for new material.',
   },
   {
-    re: /organize explanations and demonstrations to help the student/,
-    note: 'Organize demos/explanations so the student sees relationships — connect new ideas to what they already know.',
+    re: /organize explanations and demonstrations to help the learner/,
+    note: 'Organize demos/explanations so the learner sees relationships — connect new ideas to what they already know.',
   },
   {
     re: /first step in preparing a lecture/,
@@ -628,19 +628,19 @@ const STEM_NOTES = [
   },
   {
     re: /detract from an instructor's dignity/,
-    note: 'Poor grammar and vulgar language undercut instructor dignity and insult student intelligence — keep lecture language clean and correct.',
+    note: 'Poor grammar and vulgar language undercut instructor dignity and insult learner intelligence — keep lecture language clean and correct.',
   },
   {
     re: /one advantage of a lecture/,
     note: 'Lecture’s big advantage is time economy — lots of material to many people quickly.',
   },
   {
-    re: /active student participation during informal lectures/,
+    re: /active learner participation during informal lectures/,
     note: 'Informal lectures invite participation with questions — that is their distinguishing feature.',
   },
   {
     re: /distinguishing characteristic of an informal lecture/,
-    note: 'Informal lecture = student participation / questions welcomed, unlike a pure formal lecture.',
+    note: 'Informal lecture = learner participation / questions welcomed, unlike a pure formal lecture.',
   },
   {
     re: /most economical in terms of the time required/,
@@ -648,15 +648,15 @@ const STEM_NOTES = [
   },
   {
     re: /most significant characteristic of group learning/,
-    note: 'Group learning’s key trait is students learning with and from each other, not only from the instructor.',
+    note: 'Group learning’s key trait is learners learning with and from each other, not only from the instructor.',
   },
   {
     re: /advantage\(s\) with heterogeneous groups/,
-    note: 'Mixed-ability groups often raise peer teaching and expose students to more viewpoints.',
+    note: 'Mixed-ability groups often raise peer teaching and expose learners to more viewpoints.',
   },
   {
     re: /cooperative learning groups is so they|maximize their own and each other's learning/,
-    note: 'Cooperative learning aims for mutual success — students help themselves and each other, not compete for one grade.',
+    note: 'Cooperative learning aims for mutual success — learners help themselves and each other, not compete for one grade.',
   },
   {
     re: /question directed to an entire group to stimulate thought/,
@@ -664,19 +664,19 @@ const STEM_NOTES = [
   },
   {
     re: /guided discussion method of teaching is true|guided discussion, learning is achieved/,
-    note: 'Guided discussion builds learning through controlled student interchange — instructor steers, students reason aloud.',
+    note: 'Guided discussion builds learning through controlled learner interchange — instructor steers, learners reason aloud.',
   },
   {
     re: /leadoff question for a guided discussion|leadoff questions should usually begin/,
     note: 'Leadoff questions are open (why/how/what) and aimed to start discussion, not yes/no closed ends.',
   },
   {
-    re: /students have adequately discussed the ideas|guided discussion/,
+    re: /learners have adequately discussed the ideas|guided discussion/,
     note: 'When discussion has run its course, summarize and tie ideas back to the objective before moving on.',
   },
   {
     re: /essential steps in the demonstration\/performance/,
-    note: 'Demonstration/performance has five steps: explanation, demonstration, student performance, instructor supervision, and evaluation. The short lists drop a required step.',
+    note: 'Demonstration/performance has five steps: explanation, demonstration, learner performance, instructor supervision, and evaluation. The short lists drop a required step.',
   },
   {
     re: /computer-based training \(cbt\)|major advantage of computer-based/,
@@ -694,10 +694,10 @@ const STEM_NOTES = [
   // ── Critique / tests / assessment ──────────────────────────────────────
   {
     re: /major difficulties encountered in the construction of multiple-choice/,
-    note: 'The classic MC construction headache is inventing distractors (plausible wrong answers) that attract students who lack knowledge — not length-matching or stats work.',
+    note: 'The classic MC construction headache is inventing distractors (plausible wrong answers) that attract learners who lack knowledge — not length-matching or stats work.',
   },
   {
-    re: /instructor's critique of a student's performance|instructors' critiques|when an instructor critiques/,
+    re: /instructor's critique of a learner's performance|instructors' critiques|when an instructor critiques/,
     note: 'A critique must be constructive, objective, and forward-looking. Acceptance of the instructor usually comes before acceptance of the critique.',
   },
   {
@@ -718,15 +718,15 @@ const STEM_NOTES = [
   },
   {
     re: /desirable result of proper oral quizzing/,
-    note: 'Oral quizzes also show whether your training procedures are working — weak answers flag the teaching as well as the student.',
+    note: 'Oral quizzes also show whether your training procedures are working — weak answers flag the teaching as well as the learner.',
   },
   {
     re: /proper oral quizzing|oral quizzing by the instructor|orai quizzing|during oral quizzing/,
     note: 'Oral quizzing during the lesson reveals misunderstandings early; keep questions brief, concise, and matched to that stage’s difficulty.',
   },
   {
-    re: /answer a student's question/,
-    note: 'Answer the question asked, clearly, at the student’s level. Bluffing or burying the point kills trust.',
+    re: /answer a learner's question/,
+    note: 'Answer the question asked, clearly, at the learner’s level. Bluffing or burying the point kills trust.',
   },
   {
     re: /written test having the characteristic of discrimination/,
@@ -746,7 +746,7 @@ const STEM_NOTES = [
   },
   {
     re: /type of test promotes guessing|what type of test promotes guessing/,
-    note: 'Selection-type items (choose from listed options) promote guessing; supply-type items force the student to produce the answer.',
+    note: 'Selection-type items (choose from listed options) promote guessing; supply-type items force the learner to produce the answer.',
   },
   {
     re: /main disadvantage of supply-type/,
@@ -758,7 +758,7 @@ const STEM_NOTES = [
   },
   {
     re: /advantages of selection-type test items over supply-type/,
-    note: 'Selection-type items grade objectively — same key for every student and grader — which supply-type write-ins rarely match.',
+    note: 'Selection-type items grade objectively — same key for every learner and grader — which supply-type write-ins rarely match.',
   },
   {
     re: /effective multiple-choice test items/,
@@ -769,27 +769,27 @@ const STEM_NOTES = [
     note: 'A performance test is the learner doing the operation, procedure, or process while you score that doing against a standard. An oral test only checks whether they can explain it. Proficiency is how well they can do it, not the test type.',
   },
   {
-    re: /faulty performance due to student overconfidence/,
+    re: /faulty performance due to learner overconfidence/,
     note: 'Correct overconfidence by raising the performance standard for each lesson — demand the next level, not more empty praise.',
   },
   {
-    re: /student who assumes that correction of errors is unimportant/,
+    re: /learner who assumes that correction of errors is unimportant/,
     note: 'Treat “errors don’t matter” as a dangerous attitude; require recognition and correction to standard.',
   },
   {
     re: /achievement of an adequate standard of performance/,
-    note: 'An adequate standard of performance means the important item is learned. Letting a student move on with a partial grasp of a critical skill is a failure to instruct.',
+    note: 'An adequate standard of performance means the important item is learned. Letting a learner move on with a partial grasp of a critical skill is a failure to instruct.',
   },
   {
     re: /positive approach in the first flight lesson/,
-    note: 'First-lesson tone should emphasize what the student can do safely — not a catalog of disasters.',
+    note: 'First-lesson tone should emphasize what the learner can do safely — not a catalog of disasters.',
   },
   {
     re: /evaluation of demonstrated ability during flight instruction/,
-    note: 'Judge demonstrated ability against established standards of performance, suited to the student’s experience. Hours logged and the instructor’s opinion are not the scale.',
+    note: 'Judge demonstrated ability against established standards of performance, suited to the learner’s experience. Hours logged and the instructor’s opinion are not the scale.',
   },
   {
-    re: /evaluating student demonstrations of piloting ability/,
+    re: /evaluating learner demonstrations of piloting ability/,
     note: 'Weigh the complete performance for safety and standards; avoid personality impressions and single-mistake tunnel vision.',
   },
   {
@@ -817,13 +817,13 @@ const STEM_NOTES = [
     note: 'Correct stick-and-rudder without understanding still needs teaching — performance alone is not mastery of the knowledge objective.',
   },
   {
-    re: /assessment of student learning/,
+    re: /assessment of learner learning/,
     note: 'Assessment should mirror the objective: knowledge checks for facts, performance checks for skills, and both when both matter.',
   },
 
   // ── Planning / professionalism / ADM ───────────────────────────────────
   {
-    re: /before endorsing a student for solo|endorsing a student/,
+    re: /before endorsing a learner for solo|endorsing a learner/,
     note: 'Before solo endorsement, require demonstrated ability to handle realistic problems — not just a fair-weather circuit.',
   },
   {
@@ -839,7 +839,7 @@ const STEM_NOTES = [
     note: 'Lesson length/frequency must match fatigue and attention — overlong blocks create apathy, not mastery.',
   },
   {
-    re: /students quickly become apathetic when/,
+    re: /learners quickly become apathetic when/,
     note: 'Apathy follows pointless, endless, or disconnected work. Keep objectives visible and progress tangible.',
   },
   {
@@ -852,11 +852,11 @@ const STEM_NOTES = [
   },
   {
     re: /statement is true regarding lesson plans|true about lesson plans/,
-    note: 'Lesson plans are living tools for this student and this hour — not rigid scripts that ignore progress.',
+    note: 'Lesson plans are living tools for this learner and this hour — not rigid scripts that ignore progress.',
   },
   {
     re: /overlearning knowledge/,
-    note: 'Overlearning knowledge makes a fact automatic, and that response can be undesirable because the student stops judging. The “increases proficiency” and “higher-order thinking” choices describe a skill practiced past proficiency, or real thinking, not this.',
+    note: 'Overlearning knowledge makes a fact automatic, and that response can be undesirable because the learner stops judging. The “increases proficiency” and “higher-order thinking” choices describe a skill practiced past proficiency, or real thinking, not this.',
   },
   {
     re: /under stress, normal individuals usually react|abnormal reaction to stress|reacting abnormally to stress/,
@@ -883,7 +883,7 @@ const STEM_NOTES = [
     note: 'Unclear objectives and an unprepared instructor produce confusion, disinterest, and lost respect.',
   },
   {
-    re: /student impatience|goals the student considers difficult/,
+    re: /learner impatience|goals the learner considers difficult/,
     note: 'Impatience often means goals feel too distant or too hard — assign intermediate, achievable steps and show why they matter.',
   },
   {
@@ -892,11 +892,11 @@ const STEM_NOTES = [
   },
   {
     re: /capable of handling problems that might occur.*traffic pattern/,
-    note: 'Before releasing more responsibility, confirm the student can handle realistic pattern problems, not only ideal circuits.',
+    note: 'Before releasing more responsibility, confirm the learner can handle realistic pattern problems, not only ideal circuits.',
   },
   {
     re: /during oral quizzing.*effective questions should|desirable results of oral quizzing/,
-    note: 'Effective oral questions are clear, brief, and aimed at one idea — they reveal gaps and keep students thinking during the lesson.',
+    note: 'Effective oral questions are clear, brief, and aimed at one idea — they reveal gaps and keep learners thinking during the lesson.',
   },
   {
     re: /oral quizzes, what kind of question would be answered based on memory|rote question is not represented|example of a rote question/,
@@ -919,7 +919,7 @@ const STEM_NOTES = [
     note: 'Professionalism is sincere, consistent performance. Anything less undercuts effectiveness; no single slogan covers every duty.',
   },
   {
-    re: /maintain a high level of student motivation/,
+    re: /maintain a high level of learner motivation/,
     note: 'Keep motivation high with attainable goals, visible progress, and positive, tangible reasons to keep working.',
   },
   {
@@ -931,7 +931,7 @@ const STEM_NOTES = [
     note: 'Positive approaches emphasize what to do and why it works; negative scare catalogs of disasters rarely build skill.',
   },
   {
-    re: /counteract anxiety in a student|counteract anxiety in students|help a student cope with fear or anxiety|anxiety wi.l affect a student/,
+    re: /counteract anxiety in a learner|counteract anxiety in learners|help a learner cope with fear or anxiety|anxiety wi.l affect a learner/,
     note: 'Treat anxiety with clear objectives, honest reassurance, and achievable steps — ridicule and surprise standards make it worse.',
   },
   {
@@ -940,7 +940,7 @@ const STEM_NOTES = [
   },
   {
     re: /grow impatient when .earning the basic elements|obstacle to learning is a greater deterrent/,
-    note: 'Impatience and unrecognized attitudes are big learning obstacles. Students who want to skip basics need intermediate goals and a clear “why.”',
+    note: 'Impatience and unrecognized attitudes are big learning obstacles. Learners who want to skip basics need intermediate goals and a clear “why.”',
   },
   {
     re: /extraneous blocks of instruction/,
@@ -960,11 +960,11 @@ const STEM_NOTES = [
   },
   {
     re: /four steps of the teaching process|main concern in developing a lesson plan|well-planned lesson, each lesson should contain|lesson plan, if constructed properly/,
-    note: 'A solid lesson plan supports the four teaching steps and stays flexible for this student — outline the objective, content, and standards.',
+    note: 'A solid lesson plan supports the four teaching steps and stays flexible for this learner — outline the objective, content, and standards.',
   },
   {
-    re: /perceptions increase in number, the student develops insight/,
-    note: 'Insight grows as perceptions group into meaningful relationships — help students assemble the pieces.',
+    re: /perceptions increase in number, the learner develops insight/,
+    note: 'Insight grows as perceptions group into meaningful relationships — help learners assemble the pieces.',
   },
   {
     re: /regarding the overlearning of knowledge|regarding long term memory/,
@@ -975,7 +975,7 @@ const STEM_NOTES = [
     note: 'Cognitive = knowledge/facts and intellectual skills (Bloom’s ladder). Psychomotor = physical performance. Match the domain to the objective.',
   },
   {
-    re: /help students through a learning plateau/,
+    re: /help learners through a learning plateau/,
     note: 'Through a plateau: vary practice, refresh motivation, and show progress markers — do not just pile more of the same.',
   },
   {
@@ -1020,7 +1020,7 @@ const STEM_NOTES = [
   },
   {
     re: /criterion-referenced tests/,
-    note: 'Criterion-referenced tests are built from performance-based objectives and scored against a fixed published standard, not against other students.',
+    note: 'Criterion-referenced tests are built from performance-based objectives and scored against a fixed published standard, not against other learners.',
   },
   {
     re: /responding abnormally react to stress|reacting normally to stress/,
@@ -1035,7 +1035,7 @@ const STEM_NOTES = [
     note: 'New learning crowding out old learning is interference (a forgetting path).',
   },
   {
-    re: /instructor's assessment of a student's performance/,
+    re: /instructor's assessment of a learner's performance/,
     note: 'Assess against lesson objectives and standards — constructive, specific, and aimed at the next improvement.',
   },
   {
@@ -1052,14 +1052,14 @@ const STEM_NOTES = [
 const GLOSSARY = [
   { re: /\breaction formation\b/i, term: 'reaction formation', def: 'acting the opposite of what you truly feel' },
   { re: /\bcriterion-referenced\b/i, term: 'criterion-referenced', def: 'scored against a fixed published standard, not a curve' },
-  { re: /\bnorm-referenced\b/i, term: 'norm-referenced', def: 'ranked against other students rather than a fixed standard' },
+  { re: /\bnorm-referenced\b/i, term: 'norm-referenced', def: 'ranked against other learners rather than a fixed standard' },
   { re: /\bselection-type\b/i, term: 'selection-type', def: 'choose-from-options items such as multiple-choice or true/false' },
-  { re: /\bsupply-type\b/i, term: 'supply-type', def: 'write-in / short-answer items the student must produce' },
+  { re: /\bsupply-type\b/i, term: 'supply-type', def: 'write-in / short-answer items the learner must produce' },
   { re: /\bincidental learning\b/i, term: 'incidental learning', def: 'side learning that happens while the planned objective is taught' },
   { re: /\boverhead question\b/i, term: 'overhead question', def: 'a question aimed at the whole group, not one person' },
   { re: /\bleadoff questions?\b/i, term: 'leadoff question', def: 'open starter question that kicks off a guided discussion' },
   { re: /\bblocks of learning\b/i, term: 'blocks of learning', def: 'related chunks of training content that build toward objectives' },
-  { re: /\bcompletion standards\b/i, term: 'completion standards', def: 'how well the student must perform to finish the lesson' },
+  { re: /\bcompletion standards\b/i, term: 'completion standards', def: 'how well the learner must perform to finish the lesson' },
   { re: /\bnegative transfer\b/i, term: 'negative transfer', def: 'prior learning that interferes with a new skill' },
   { re: /\bpositive transfer\b/i, term: 'positive transfer', def: 'prior learning that helps a new skill' },
   { re: /\bshort-term memory\b|\bSTM\b/, term: 'short-term memory', def: 'brief working store with limited capacity' },
@@ -1088,7 +1088,7 @@ const GLOSSARY = [
   { re: /\bcognitive\b/i, term: 'cognitive', def: 'knowledge / intellectual domain' },
   { re: /\bcorrelation\b/i, term: 'correlation', def: 'highest learning level — connecting knowledge across new situations' },
   { re: /\brote\b/i, term: 'rote', def: 'memorizing facts without real understanding' },
-  { re: /\btangible\b/i, term: 'tangible', def: 'concrete and definite — student can see the reward' },
+  { re: /\btangible\b/i, term: 'tangible', def: 'concrete and definite — learner can see the reward' },
   { re: /\bheterogeneous\b/i, term: 'heterogeneous', def: 'mixed-ability' },
   { re: /\bapathy\b/i, term: 'apathy', def: 'not caring; disengagement' },
   { re: /\bmnemonics?\b/i, term: 'mnemonic', def: 'memory aid such as a rhyme or pattern' },

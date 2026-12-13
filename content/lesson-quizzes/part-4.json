@@ -63,7 +63,7 @@
         "why": "The slip changes the descent without changing where the glider is going. Keeping the ground track and approach attitude, then recovering smoothly, lets the glider touch down in the designated area."
       },
       {
-        "q": "Which slips must the student be able to discuss?",
+        "q": "Which slips must the learner be able to discuss?",
         "choices": [
           "Forward, side, and turning slips, with and without drag devices",
           "Only the forward slip",
@@ -229,12 +229,12 @@
       {
         "q": "What happens at the agreed decision height during a simulated off-airport landing?",
         "choices": [
-          "The student recovers as briefed, by climbing or returning, and does not continue below that height",
-          "The student lands and stops the glider",
-          "The student changes to a different field"
+          "The learner recovers as briefed, by climbing or returning, and does not continue below that height",
+          "The learner lands and stops the glider",
+          "The learner changes to a different field"
         ],
-        "answer": "The student recovers as briefed, by climbing or returning, and does not continue below that height",
-        "why": "In training the landing is simulated. The instructor names the problem and the decision height, the student selects the field and flies the approach, and the recovery is made when the instructor calls for it. The instructor watches for traffic and terrain throughout."
+        "answer": "The learner recovers as briefed, by climbing or returning, and does not continue below that height",
+        "why": "In training the landing is simulated. The instructor names the problem and the decision height, the learner selects the field and flies the approach, and the recovery is made when the instructor calls for it. The instructor watches for traffic and terrain throughout."
       },
       {
         "q": "What is done after an actual off-airport landing?",
@@ -966,7 +966,7 @@
           "After the airspeed reaches minimum"
         ],
         "answer": "Promptly at the first buffet or the first rapid decay of control effectiveness",
-        "why": "The Commercial standard is to recover promptly at the first indication of the stall. The Private standard calls for recovery at the stall. For teaching primary students, early recovery at the first indication is the best practice."
+        "why": "The Commercial standard is to recover promptly at the first indication of the stall. The Private standard calls for recovery at the stall. For teaching primary learners, early recovery at the first indication is the best practice."
       },
       {
         "q": "What bank is used for turning stalls in the Commercial standard?",

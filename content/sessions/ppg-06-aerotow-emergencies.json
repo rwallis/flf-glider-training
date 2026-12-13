@@ -8,8 +8,8 @@
   "prototype_order": 6,
   "length_minutes": 90,
   "max_students": 10,
-  "audience": "Private glider students, class ≤10",
-  "objective": "Student can brief normal aerotow and immediate-action emergencies (rope break, slack, release failures).",
+  "audience": "Private glider learners, class ≤10",
+  "objective": "Learner can brief normal aerotow and immediate-action emergencies (rope break, slack, release failures).",
   "content_status": "outline",
   "elements": [],
   "schedule": [
@@ -75,7 +75,7 @@
     }
   ],
   "completion_standards": [
-    "Student can brief normal aerotow and immediate-action emergencies (rope break, slack, release failures)."
+    "Learner can brief normal aerotow and immediate-action emergencies (rope break, slack, release failures)."
   ],
   "tags": [
     "61.105(b)(7)",
@@ -87,7 +87,7 @@
       "id": "overview",
       "title": "Session overview",
       "bullets": [
-        "Student can brief normal aerotow and immediate-action emergencies (rope break, slack, release failures).",
+        "Learner can brief normal aerotow and immediate-action emergencies (rope break, slack, release failures).",
         "Full teaching package forthcoming — scheduleable now for enrollment."
       ]
     }

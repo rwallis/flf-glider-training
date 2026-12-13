@@ -10,7 +10,7 @@
   "student_objective": "Fly a normal/crosswind approach and landing to a designated area with correct speed, energy management, and directional control.",
   "objective_and_completion_standard": "**Private PTS (FAA-S-8081-22A) completion standards:**\n\n- Recommended approach airspeed **+10 / −5 knots**\n- Crosswind correction and directional control throughout\n- Smooth roundout/touchdown in designated area, no appreciable drift, longitudinal axis aligned\n- Stop short of and within **200 feet** of designated point (without rolling past)\n\n**Commercial PTS (FAA-S-8081-23B):** approach **±5 knots**; stop within **100 feet** of designated point.\n\n**2-33:** Normal approach **55 mph** (~48 kt). Wind factor per GFM: add ~1 mph IAS per 1 mph wind. Max demonstrated crosswind **17 mph**. Dive brakes = path control; pitch = speed. Flare with brakes open ~2–5 ft at ~43–47 mph.\n\n**If no crosswind:** crosswind knowledge oral.",
   "setup_and_safety": "- Stabilized final; bank ≤45° to final (pattern standard).\n- Intervene: low energy / high sink with brakes open in unsafe band (2-33: 38–45 mph with brakes open called unsafe in GFM); wing drop in crosswind—take controls.",
-  "teaching_sequence": "1. Explain pitch/path split.\n2. Demonstrate aim-point / brake relationship on whiteboard.\n3. Crosswind: crab vs wing-low as taught for 2-33 (GFM: crab then align).\n4. Student teaches a full final including stop-point planning.",
+  "teaching_sequence": "1. Explain pitch/path split.\n2. Demonstrate aim-point / brake relationship on whiteboard.\n3. Crosswind: crab vs wing-low as taught for 2-33 (GFM: crab then align).\n4. Learner teaches a full final including stop-point planning.",
   "common_errors": [
     {
       "cue": "Fast and floating past point",
@@ -91,7 +91,7 @@
       "minutes": 3
     },
     {
-      "item": "Student teaches a full final including stop-point planning",
+      "item": "Learner teaches a full final including stop-point planning",
       "minutes": 3
     },
     {
@@ -108,8 +108,9 @@
   "schedule_total_minutes": 68,
   "planned_flight_minutes": 35,
   "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Teaching aid: Aim-point diagram; 2-33 speed card.\n\n**Setup and safety:**\n- Stabilized final; bank ≤45° to final (pattern standard).\n- Intervene: low energy / high sink with brakes open in unsafe band (2-33: 38–45 mph with brakes open called unsafe in GFM); wing drop in crosswind—take controls.",
-  "instructor_actions": "1. Explain pitch/path split.\n2. Demonstrate aim-point / brake relationship on whiteboard.\n3. Crosswind: crab vs wing-low as taught for 2-33 (GFM: crab then align).\n4. Student teaches a full final including stop-point planning.",
-  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - Student teaches a full final including stop-point planning.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "instructor_actions": "1. Explain pitch/path split.\n2. Demonstrate aim-point / brake relationship on whiteboard.\n3. Crosswind: crab vs wing-low as taught for 2-33 (GFM: crab then align).\n4. Learner teaches a full final including stop-point planning.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - Learner teaches a full final including stop-point planning.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "student_actions_title": "Learner Actions",
   "completion_standards": "**Private PTS (FAA-S-8081-22A) completion standards:**\n\n- Recommended approach airspeed **+10 / −5 knots**\n- Crosswind correction and directional control throughout\n- Smooth roundout/touchdown in designated area, no appreciable drift, longitudinal axis aligned\n- Stop short of and within **200 feet** of designated point (without rolling past)\n\n**Commercial PTS (FAA-S-8081-23B):** approach **±5 knots**; stop within **100 feet** of designated point.\n\n**If no crosswind:** crosswind knowledge oral.",
-  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+  "notes_log": "Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below."
 }

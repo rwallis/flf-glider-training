@@ -10,7 +10,7 @@
   "instructor_affirmation": "I fly inside the placarded speeds and weight-and-balance limits, and I choose best glide, minimum sink, or speed-to-fly from the polar for the task in front of me.",
   "student_objective": "Apply the glider’s performance data and operating limitations, including the polar, weight and balance, and placarded airspeeds.",
   "setup_and_safety": "- Stay well below Vne and within Va when demonstrating speed changes.\n- Clear the area before speed or configuration changes.\n- Instructor follows through and keeps the demonstration at a safe altitude.",
-  "teaching_sequence": "1. **Explain:** Polar, L/D, minimum sink, best glide, speed-to-fly, weight, wind, and density altitude.\n2. **Explain:** Va, Vne, Vfe if applicable, aerotow and ground-launch speed limits, CG and weight limits, placards.\n3. **Demonstrate:** On the board, pick speeds from the polar; in the cockpit, show placards and ASI marks.\n4. **Flight Lesson:** Fly minimum sink and best glide; student holds each speed and describes the difference.\n5. **Teach back:** Student explains when to use each speed and what happens if CG or Vne is exceeded.",
+  "teaching_sequence": "1. **Explain:** Polar, L/D, minimum sink, best glide, speed-to-fly, weight, wind, and density altitude.\n2. **Explain:** Va, Vne, Vfe if applicable, aerotow and ground-launch speed limits, CG and weight limits, placards.\n3. **Demonstrate:** On the board, pick speeds from the polar; in the cockpit, show placards and ASI marks.\n4. **Flight Lesson:** Fly minimum sink and best glide; learner holds each speed and describes the difference.\n5. **Teach back:** Learner explains when to use each speed and what happens if CG or Vne is exceeded.",
   "common_errors": [
     {
       "cue": "Uses best-glide speed when trying to stay in a weak thermal",
@@ -96,13 +96,13 @@
       "minutes": 8
     },
     {
-      "item": "Student teaches best glide versus minimum sink and states the placard speeds",
+      "item": "Learner teaches best glide versus minimum sink and states the placard speeds",
       "minutes": 5
     },
     {
       "item": "Flight Lesson",
       "minutes": 25,
-      "detail": "Demonstrate minimum sink and best-glide airspeeds; student flies each and notes sink and distance cues, staying within limitations."
+      "detail": "Demonstrate minimum sink and best-glide airspeeds; learner flies each and notes sink and distance cues, staying within limitations."
     },
     {
       "item": "Postflight discussion",
@@ -113,8 +113,9 @@
   "schedule_total_minutes": 65,
   "planned_flight_minutes": 25,
   "equipment_setup_safety": "**Equipment:**\n- Polar chart or GFM performance data for the training glider; Flight Limits placard; ASI marking card\n- Weight-and-balance worksheet; density-altitude and wind examples\n\n**Setup and safety:**\n- Stay well below Vne and within Va when demonstrating speed changes.\n- Clear the area before speed or configuration changes.\n- Instructor follows through and keeps the demonstration at a safe altitude.",
-  "instructor_actions": "1. **Explain:** Polar, L/D, minimum sink, best glide, speed-to-fly, weight, wind, and density altitude.\n2. **Explain:** Va, Vne, Vfe if applicable, aerotow and ground-launch speed limits, CG and weight limits, placards.\n3. **Demonstrate:** On the board, pick speeds from the polar; in the cockpit, show placards and ASI marks.\n4. **Flight Lesson:** Fly minimum sink and best glide; student holds each speed and describes the difference.\n5. **Teach back:** Student explains when to use each speed and what happens if CG or Vne is exceeded.",
+  "instructor_actions": "1. **Explain:** Polar, L/D, minimum sink, best glide, speed-to-fly, weight, wind, and density altitude.\n2. **Explain:** Va, Vne, Vfe if applicable, aerotow and ground-launch speed limits, CG and weight limits, placards.\n3. **Demonstrate:** On the board, pick speeds from the polar; in the cockpit, show placards and ASI marks.\n4. **Flight Lesson:** Fly minimum sink and best glide; learner holds each speed and describes the difference.\n5. **Teach back:** Learner explains when to use each speed and what happens if CG or Vne is exceeded.",
   "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Point to minimum-sink and best-glide speeds on the polar or data card.\n- Compute or verify a sample weight and CG for today’s flight.\n- State Va, Vne, and tow-speed limits for this glider.\n- In flight, fly minimum sink and best glide as directed and stay within limitations.\n- Teach the polar speeds and placard limits back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
-  "completion_standards": "- Minimum sink, best glide / max L/D, and speed-to-fly explained and related to the polar.\n- Effect of weight, wind, and density altitude stated correctly.\n- Va, Vne, and applicable tow-speed limits stated for this glider.\n- Weight and CG shown within limits for a sample loading.\n- Student flies the demonstrated performance speeds without exceeding limitations.",
-  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+  "student_actions_title": "Learner Actions",
+  "completion_standards": "- Minimum sink, best glide / max L/D, and speed-to-fly explained and related to the polar.\n- Effect of weight, wind, and density altitude stated correctly.\n- Va, Vne, and applicable tow-speed limits stated for this glider.\n- Weight and CG shown within limits for a sample loading.\n- Learner flies the demonstrated performance speeds without exceeding limitations.",
+  "notes_log": "Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below."
 }

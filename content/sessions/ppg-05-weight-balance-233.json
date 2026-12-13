@@ -8,8 +8,8 @@
   "prototype_order": 5,
   "length_minutes": 90,
   "max_students": 10,
-  "audience": "Private glider students, class ≤10",
-  "objective": "Student can compute/verify W&B for dual/solo club configurations and tie limits to the POH/ship card.",
+  "audience": "Private glider learners, class ≤10",
+  "objective": "Learner can compute/verify W&B for dual/solo club configurations and tie limits to the POH/ship card.",
   "content_status": "outline",
   "elements": [],
   "schedule": [
@@ -75,7 +75,7 @@
     }
   ],
   "completion_standards": [
-    "Student can compute/verify W&B for dual/solo club configurations and tie limits to the POH/ship card."
+    "Learner can compute/verify W&B for dual/solo club configurations and tie limits to the POH/ship card."
   ],
   "tags": [
     "61.105(b)(9)",
@@ -87,7 +87,7 @@
       "id": "overview",
       "title": "Session overview",
       "bullets": [
-        "Student can compute/verify W&B for dual/solo club configurations and tie limits to the POH/ship card.",
+        "Learner can compute/verify W&B for dual/solo club configurations and tie limits to the POH/ship card.",
         "Full teaching package forthcoming — scheduleable now for enrollment."
       ]
     }

@@ -8,8 +8,8 @@
   "prototype_order": 7,
   "length_minutes": 90,
   "max_students": 10,
-  "audience": "Private glider students, class ≤10",
-  "objective": "Student can brief a pattern/landing energy plan, abandon equivalents, and an off-field decision framework using IMSAFE + risk.",
+  "audience": "Private glider learners, class ≤10",
+  "objective": "Learner can brief a pattern/landing energy plan, abandon equivalents, and an off-field decision framework using IMSAFE + risk.",
   "content_status": "outline",
   "elements": [],
   "schedule": [
@@ -75,7 +75,7 @@
     }
   ],
   "completion_standards": [
-    "Student can brief a pattern/landing energy plan, abandon equivalents, and an off-field decision framework using IMSAFE + risk."
+    "Learner can brief a pattern/landing energy plan, abandon equivalents, and an off-field decision framework using IMSAFE + risk."
   ],
   "tags": [
     "61.105(b)(12)",
@@ -87,7 +87,7 @@
       "id": "overview",
       "title": "Session overview",
       "bullets": [
-        "Student can brief a pattern/landing energy plan, abandon equivalents, and an off-field decision framework using IMSAFE + risk.",
+        "Learner can brief a pattern/landing energy plan, abandon equivalents, and an off-field decision framework using IMSAFE + risk.",
         "Full teaching package forthcoming — scheduleable now for enrollment."
       ]
     }

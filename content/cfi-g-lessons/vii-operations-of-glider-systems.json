@@ -10,7 +10,7 @@
   "instructor_affirmation": "I know what each cockpit instrument and system does—variometer, altimeter, airspeed, release, spoilers, trim, and the rest—and I check them before I fly.",
   "student_objective": "Describe the operation of the glider’s flight instruments and primary systems, and use each correctly on the ground and in flight.",
   "setup_and_safety": "- Cockpit demonstration with the glider secured on the ground.\n- Do not release a hooked towline except during a proper launch check with the crew ready.\n- Move spoilers and trim through full travel only when clear of people.\n- Instructor follows through in flight and takes over if airspeed or path becomes unsafe.",
-  "teaching_sequence": "1. **Explain:** Each instrument and its use in soaring and pattern flight.\n2. **Explain:** Release hooks, spoilers and wheel brake, trim, flaps if fitted, ballast including water ballast where applicable, radio, oxygen.\n3. **Demonstrate:** Operate each control and show the matching surface or instrument response on the ground.\n4. **Flight Lesson:** Student uses instruments, trim, and spoilers in flight and narrates what each shows.\n5. **Teach back:** Student teaches the ASI color arcs and the spoiler/wheel-brake relationship.",
+  "teaching_sequence": "1. **Explain:** Each instrument and its use in soaring and pattern flight.\n2. **Explain:** Release hooks, spoilers and wheel brake, trim, flaps if fitted, ballast including water ballast where applicable, radio, oxygen.\n3. **Demonstrate:** Operate each control and show the matching surface or instrument response on the ground.\n4. **Flight Lesson:** Learner uses instruments, trim, and spoilers in flight and narrates what each shows.\n5. **Teach back:** Learner teaches the ASI color arcs and the spoiler/wheel-brake relationship.",
   "common_errors": [
     {
       "cue": "Uses spoilers to correct airspeed instead of pitch",
@@ -96,13 +96,13 @@
       "minutes": 6
     },
     {
-      "item": "Student operates and explains each system on the ground",
+      "item": "Learner operates and explains each system on the ground",
       "minutes": 6
     },
     {
       "item": "Flight Lesson",
       "minutes": 20,
-      "detail": "In flight, student calls out instrument indications and uses trim, spoilers, and the yaw string under instructor coaching."
+      "detail": "In flight, learner calls out instrument indications and uses trim, spoilers, and the yaw string under instructor coaching."
     },
     {
       "item": "Postflight discussion",
@@ -113,8 +113,9 @@
   "schedule_total_minutes": 60,
   "planned_flight_minutes": 20,
   "equipment_setup_safety": "**Equipment:**\n- Training glider with GFM; ASI, altimeter, variometer, yaw string, release, spoilers, trim, radio\n- Placard speed card for this ship; optional oxygen system demonstration if available\n\n**Setup and safety:**\n- Cockpit demonstration with the glider secured on the ground.\n- Do not release a hooked towline except during a proper launch check with the crew ready.\n- Move spoilers and trim through full travel only when clear of people.\n- Instructor follows through in flight and takes over if airspeed or path becomes unsafe.",
-  "instructor_actions": "1. **Explain:** Each instrument and its use in soaring and pattern flight.\n2. **Explain:** Release hooks, spoilers and wheel brake, trim, flaps if fitted, ballast including water ballast where applicable, radio, oxygen.\n3. **Demonstrate:** Operate each control and show the matching surface or instrument response on the ground.\n4. **Flight Lesson:** Student uses instruments, trim, and spoilers in flight and narrates what each shows.\n5. **Teach back:** Student teaches the ASI color arcs and the spoiler/wheel-brake relationship.",
+  "instructor_actions": "1. **Explain:** Each instrument and its use in soaring and pattern flight.\n2. **Explain:** Release hooks, spoilers and wheel brake, trim, flaps if fitted, ballast including water ballast where applicable, radio, oxygen.\n3. **Demonstrate:** Operate each control and show the matching surface or instrument response on the ground.\n4. **Flight Lesson:** Learner uses instruments, trim, and spoilers in flight and narrates what each shows.\n5. **Teach back:** Learner teaches the ASI color arcs and the spoiler/wheel-brake relationship.",
   "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Point to each instrument and state what it displays.\n- Open and close the spoilers and state when the wheel brake engages on this glider.\n- Set trim for takeoff as the GFM requires.\n- Identify the release handle and the hook used for today’s launch type.\n- In flight, call airspeed, climb/sink, and coordination, and use spoilers for path without chasing airspeed with the dive brakes.\n- Teach the systems back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
-  "completion_standards": "- ASI color markings and Vne stated for this glider.\n- Altimeter, variometer, and yaw string used correctly.\n- Release, spoilers (including wheel-brake relationship on this ship), and trim operated and explained.\n- Ballast and water-ballast concepts stated; 2-33 has no water ballast.\n- Radio set and checked; oxygen rules stated if the equipment is used.\n- Student separates pitch-for-speed from spoilers-for-path.",
-  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+  "student_actions_title": "Learner Actions",
+  "completion_standards": "- ASI color markings and Vne stated for this glider.\n- Altimeter, variometer, and yaw string used correctly.\n- Release, spoilers (including wheel-brake relationship on this ship), and trim operated and explained.\n- Ballast and water-ballast concepts stated; 2-33 has no water ballast.\n- Radio set and checked; oxygen rules stated if the equipment is used.\n- Learner separates pitch-for-speed from spoilers-for-path.",
+  "notes_log": "Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below."
 }

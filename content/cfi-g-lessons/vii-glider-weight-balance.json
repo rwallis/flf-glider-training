@@ -10,7 +10,7 @@
   "instructor_affirmation": "I compute weight and balance before I fly, I stay inside the CG range, and I use ballast correctly for dual and solo loadings in this glider.",
   "student_objective": "Compute and verify glider weight and balance—empty weight, CG, stations, ballast, and dual versus solo loading—using the Flight Limits data for this ship (including 2-33 CG stations 78.20–86.10 when that range applies), with emphasis on how loading affects performance and handling.",
   "setup_and_safety": "- Use this aircraft’s actual empty-weight data, not a generic textbook airplane example alone.\n- Emphasize grounding the flight if CG or gross weight is out of limits—no “close enough.”\n- Show where ballast is secured so it cannot shift in flight.",
-  "teaching_sequence": "1. **Explain:** Datum, arm, moment, CG; why empty weight must be current.\n2. **Demonstrate:** Dual calculation into the 78.20–86.10 range (or this ship’s placard range); then a solo front-seat case with ballast.\n3. **Explain:** Handling and performance effects of forward/aft CG and high weight.\n4. **Student does:** Student computes a third loading and states go/no-go with corrections (move ballast / change seats / reduce baggage).\n5. **Teach back:** Student teaches solo-front-seat and minimum-weight ballast rules for the 2-33.",
+  "teaching_sequence": "1. **Explain:** Datum, arm, moment, CG; why empty weight must be current.\n2. **Demonstrate:** Dual calculation into the 78.20–86.10 range (or this ship’s placard range); then a solo front-seat case with ballast.\n3. **Explain:** Handling and performance effects of forward/aft CG and high weight.\n4. **Learner does:** Learner computes a third loading and states go/no-go with corrections (move ballast / change seats / reduce baggage).\n5. **Teach back:** Learner teaches solo-front-seat and minimum-weight ballast rules for the 2-33.",
   "common_errors": [
     {
       "cue": "Uses another glider’s empty weight",
@@ -96,7 +96,7 @@
       "minutes": 6
     },
     {
-      "item": "Student computes a new loading and gives go/no-go",
+      "item": "Learner computes a new loading and gives go/no-go",
       "minutes": 5
     },
     {
@@ -113,8 +113,9 @@
   "schedule_total_minutes": 44,
   "planned_flight_minutes": 0,
   "equipment_setup_safety": "**Equipment:**\n- Current empty weight and CG record for the training glider; Flight Limits placard\n- Weight-and-balance worksheet; calculator\n- Sample pilot/passenger weights; seat or nose ballast available for demonstration\n- 2-33 GFM loading information (verify stations 78.20–86.10 on this ship)\n\n**Setup and safety:**\n- Use this aircraft’s actual empty-weight data, not a generic textbook airplane example alone.\n- Emphasize grounding the flight if CG or gross weight is out of limits—no “close enough.”\n- Show where ballast is secured so it cannot shift in flight.",
-  "instructor_actions": "1. **Explain:** Datum, arm, moment, CG; why empty weight must be current.\n2. **Demonstrate:** Dual calculation into the 78.20–86.10 range (or this ship’s placard range); then a solo front-seat case with ballast.\n3. **Explain:** Handling and performance effects of forward/aft CG and high weight.\n4. **Student does:** Student computes a third loading and states go/no-go with corrections (move ballast / change seats / reduce baggage).\n5. **Teach back:** Student teaches solo-front-seat and minimum-weight ballast rules for the 2-33.",
+  "instructor_actions": "1. **Explain:** Datum, arm, moment, CG; why empty weight must be current.\n2. **Demonstrate:** Dual calculation into the 78.20–86.10 range (or this ship’s placard range); then a solo front-seat case with ballast.\n3. **Explain:** Handling and performance effects of forward/aft CG and high weight.\n4. **Learner does:** Learner computes a third loading and states go/no-go with corrections (move ballast / change seats / reduce baggage).\n5. **Teach back:** Learner teaches solo-front-seat and minimum-weight ballast rules for the 2-33.",
   "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Locate the empty weight/CG record and the Flight Limits placard.\n- Compute total weight and CG for a dual example and a solo example.\n- State the 2-33 CG station range used for training (78.20–86.10) and verify it on this ship.\n- Explain handling risks of aft and forward CG.\n- Teach the loading rules back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
-  "completion_standards": "- Empty weight, arm, moment, and CG computed correctly on sample loadings.\n- Gross weight and CG shown inside limits, including 2-33 stations 78.20–86.10 when that placard applies.\n- Dual versus solo (front seat only on 2-33) and ballast use explained.\n- Performance/handling effects of weight and CG stated.\n- Student gives a clear go/no-go from a computed loading.",
-  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+  "student_actions_title": "Learner Actions",
+  "completion_standards": "- Empty weight, arm, moment, and CG computed correctly on sample loadings.\n- Gross weight and CG shown inside limits, including 2-33 stations 78.20–86.10 when that placard applies.\n- Dual versus solo (front seat only on 2-33) and ballast use explained.\n- Performance/handling effects of weight and CG stated.\n- Learner gives a clear go/no-go from a computed loading.",
+  "notes_log": "Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below."
 }

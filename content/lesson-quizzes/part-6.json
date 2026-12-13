@@ -13,7 +13,7 @@
         "why": "Part 61 covers certification, privileges, logbooks, and related training rules. Part 91 covers general operating and flight rules that apply when flying the glider. Other parts matter in specific cases, but 61 and 91 are the core set for private glider training."
       },
       {
-        "q": "How does the AIM differ from 14 CFR for a glider student?",
+        "q": "How does the AIM differ from 14 CFR for a glider learner?",
         "choices": [
           "The AIM is recommended procedures and explanations; 14 CFR contains the binding regulations",
           "The AIM replaces parts 61 and 91 for glider pilots",
@@ -60,7 +60,7 @@
           "It is only a suggested reading list with no test connection"
         ],
         "answer": "It defines what the examiner expects on the knowledge and practical tests for the certificate sought",
-        "why": "The Airman Certification Standards or Practical Test Standards list the knowledge and skill elements evaluated. Students and instructors use the current glider standard that matches the certificate sought."
+        "why": "The Airman Certification Standards or Practical Test Standards list the knowledge and skill elements evaluated. Learners and instructors use the current glider standard that matches the certificate sought."
       },
       {
         "q": "A question asks about private pilot privileges and limitations for a glider rating. Which source type answers it?",
@@ -552,7 +552,7 @@
           "Rudders on gliders move the ailerons mechanically"
         ],
         "answer": "Long wings increase adverse yaw from aileron drag differences",
-        "why": "Span magnifies the drag difference between ailerons. Students who learned airplanes with milder adverse yaw must rebuild the feet-and-hands habit in the glider."
+        "why": "Span magnifies the drag difference between ailerons. Learners who learned airplanes with milder adverse yaw must rebuild the feet-and-hands habit in the glider."
       },
       {
         "q": "On the ground, stick left should produce which aileron motion?",

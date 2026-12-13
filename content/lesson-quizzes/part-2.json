@@ -10,7 +10,7 @@
           "A visual look at the release handle from the cockpit"
         ],
         "answer": "Another release check with the towline under tension",
-        "why": "Every launch gets its own release check with the towline under tension, because the hookup and release are what let the glider separate from the towplane. The instructor demonstrates it once, and the student then performs it on each launch."
+        "why": "Every launch gets its own release check with the towline under tension, because the hookup and release are what let the glider separate from the towplane. The instructor demonstrates it once, and the learner then performs it on each launch."
       },
       {
         "q": "Which hook is used for an aerotow?",
@@ -20,7 +20,7 @@
           "Either hook, as long as the release has been checked"
         ],
         "answer": "The nose/aerotow hitch, because a CG hook can let the glider kite on aerotow",
-        "why": "The aerotow rope is attached to the nose hitch. Attaching it at the CG hook, a habit from ground launch, can let the glider pitch up and kite above the towplane. The student should be able to say which hook is used for which launch."
+        "why": "The aerotow rope is attached to the nose hitch. Attaching it at the CG hook, a habit from ground launch, can let the glider pitch up and kite above the towplane. The learner should be able to say which hook is used for which launch."
       },
       {
         "q": "What is briefed with the crew before an aerotow launch?",
@@ -70,17 +70,17 @@
           "Transponder code, radios tuned, and landing light on"
         ],
         "answer": "Canopy closed, dive brakes/spoilers locked, ballast, harnesses, altimeter, and controls free",
-        "why": "Each item protects the launch: a closed canopy, locked dive brakes so they cannot open on tow, correct ballast, secured harnesses, a set altimeter, and controls that move freely. The student should be able to explain why each one matters."
+        "why": "Each item protects the launch: a closed canopy, locked dive brakes so they cannot open on tow, correct ballast, secured harnesses, a set altimeter, and controls that move freely. The learner should be able to explain why each one matters."
       },
       {
         "q": "What must be confirmed about crew signals before takeoff?",
         "choices": [
           "That the wing runner knows the radio frequency",
-          "That the wing runner and the student have exchanged the signals, rather than assuming a shared understanding",
+          "That the wing runner and the learner have exchanged the signals, rather than assuming a shared understanding",
           "That the tow pilot has filed a flight plan"
         ],
-        "answer": "That the wing runner and the student have exchanged the signals, rather than assuming a shared understanding",
-        "why": "Signals only work if both people mean the same thing by them. Having the wing runner and student exchange signals before takeoff confirms that, instead of assuming it."
+        "answer": "That the wing runner and the learner have exchanged the signals, rather than assuming a shared understanding",
+        "why": "Signals only work if both people mean the same thing by them. Having the wing runner and learner exchange signals before takeoff confirms that, instead of assuming it."
       },
       {
         "q": "What is checked about traffic before the launch?",

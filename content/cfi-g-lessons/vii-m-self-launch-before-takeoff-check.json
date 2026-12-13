@@ -10,7 +10,7 @@
   "student_objective": "Position safely, run the checklist, verify engine instruments for takeoff, and review performance and emergencies.",
   "objective_and_completion_standard": "**Completion:** Checklist complete; engine within limits; takeoff/emergency review done; area clear. (CFI-G VII.M.)",
   "setup_and_safety": "Do not accept marginal engine indications. Intervene/stop launch.",
-  "teaching_sequence": "Student runs checklist aloud; instructor injects a marginal oil-temp or mag issue—student must scrub.",
+  "teaching_sequence": "Learner runs checklist aloud; instructor injects a marginal oil-temp or mag issue—learner must scrub.",
   "common_errors": [
     {
       "cue": "Accepts marginal engine readings",
@@ -52,7 +52,7 @@
       "detail": "Brief the objective, equipment, setup and safety, common errors and understanding check for Self-Launch — Before Takeoff Check."
     },
     {
-      "item": "Student runs checklist aloud",
+      "item": "Learner runs checklist aloud",
       "minutes": 3
     },
     {
@@ -69,8 +69,9 @@
   "schedule_total_minutes": 43,
   "planned_flight_minutes": 25,
   "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Motorglider used for the lesson and that aircraft’s GFM procedures\n- Towplane, towline with the correct weak link, and a briefed wing runner / tow pilot\n- Teaching aid: GFM performance page + checklist.\n\n**Setup and safety:**\nDo not accept marginal engine indications. Intervene/stop launch.",
-  "instructor_actions": "Student runs checklist aloud; instructor injects a marginal oil-temp or mag issue—student must scrub.",
-  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - Student runs checklist aloud; instructor injects a marginal oil-temp or mag issue—student must scrub.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "instructor_actions": "Learner runs checklist aloud; instructor injects a marginal oil-temp or mag issue—learner must scrub.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - Learner runs checklist aloud; instructor injects a marginal oil-temp or mag issue—learner must scrub.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "student_actions_title": "Learner Actions",
   "completion_standards": "**Completion:** Checklist complete; engine within limits; takeoff/emergency review done; area clear. (CFI-G VII.M.)",
-  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+  "notes_log": "Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below."
 }

@@ -8,9 +8,9 @@
   "title": "Self-Launch — Normal and Crosswind Takeoff and Climb",
   "instructor_affirmation": "I rotate and climb on the numbers—because a self-launch still becomes a glider if the noise stops.",
   "student_objective": "Perform a normal/crosswind takeoff and climb at recommended speeds with directional control and correct power management.",
-  "objective_and_completion_standard": "**Student flying standard (Commercial PTS often cited for climb):** rotate at recommended speed; climb speed **±5 knots** (FAA-S-8081-23B). Private PTS also requires recommended rotate/climb discipline—use the GFM speeds for the aircraft used.\n\n**Completion:** Aligned takeoff path; proper power; liftoff attitude/speed; climb attitude/power/speed; crosswind track. (CFI-G VII.N.)",
+  "objective_and_completion_standard": "**Learner flying standard (Commercial PTS often cited for climb):** rotate at recommended speed; climb speed **±5 knots** (FAA-S-8081-23B). Private PTS also requires recommended rotate/climb discipline—use the GFM speeds for the aircraft used.\n\n**Completion:** Aligned takeoff path; proper power; liftoff attitude/speed; climb attitude/power/speed; crosswind track. (CFI-G VII.N.)",
   "setup_and_safety": "Intervene on engine failure: pitch for best glide / GFM emergency speed, land ahead if needed.",
-  "teaching_sequence": "Explain power/pitch scan → demonstrate crosswind aileron on roll → student teaches abort options by height.",
+  "teaching_sequence": "Explain power/pitch scan → demonstrate crosswind aileron on roll → learner teaches abort options by height.",
   "common_errors": [
     {
       "cue": "Rotates early",
@@ -49,7 +49,7 @@
     "notes_log"
   ],
   "affirmation": "I rotate and climb on the numbers—because a self-launch still becomes a glider if the noise stops.",
-  "objective": "Perform a normal/crosswind takeoff and climb at recommended speeds with directional control and correct power management.\n\n**Student flying standard (Commercial PTS often cited for climb):** rotate at recommended speed; climb speed **±5 knots** (FAA-S-8081-23B). Private PTS also requires recommended rotate/climb discipline—use the GFM speeds for the aircraft used.",
+  "objective": "Perform a normal/crosswind takeoff and climb at recommended speeds with directional control and correct power management.\n\n**Learner flying standard (Commercial PTS often cited for climb):** rotate at recommended speed; climb speed **±5 knots** (FAA-S-8081-23B). Private PTS also requires recommended rotate/climb discipline—use the GFM speeds for the aircraft used.",
   "schedule": [
     {
       "item": "Discussion",
@@ -65,7 +65,7 @@
       "minutes": 3
     },
     {
-      "item": "Student teaches abort options by height",
+      "item": "Learner teaches abort options by height",
       "minutes": 3
     },
     {
@@ -82,8 +82,9 @@
   "schedule_total_minutes": 59,
   "planned_flight_minutes": 35,
   "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Motorglider used for the lesson and that aircraft’s GFM procedures\n- Teaching aid: GFM takeoff/climb speed card.\n\n**Setup and safety:**\nIntervene on engine failure: pitch for best glide / GFM emergency speed, land ahead if needed.",
-  "instructor_actions": "Explain power/pitch scan → demonstrate crosswind aileron on roll → student teaches abort options by height.",
-  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - student teaches abort options by height.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
-  "completion_standards": "**Student flying standard (Commercial PTS often cited for climb):** rotate at recommended speed; climb speed **±5 knots** (FAA-S-8081-23B). Private PTS also requires recommended rotate/climb discipline—use the GFM speeds for the aircraft used.\n\n**Completion:** Aligned takeoff path; proper power; liftoff attitude/speed; climb attitude/power/speed; crosswind track. (CFI-G VII.N.)",
-  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+  "instructor_actions": "Explain power/pitch scan → demonstrate crosswind aileron on roll → learner teaches abort options by height.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - learner teaches abort options by height.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "student_actions_title": "Learner Actions",
+  "completion_standards": "**Learner flying standard (Commercial PTS often cited for climb):** rotate at recommended speed; climb speed **±5 knots** (FAA-S-8081-23B). Private PTS also requires recommended rotate/climb discipline—use the GFM speeds for the aircraft used.\n\n**Completion:** Aligned takeoff path; proper power; liftoff attitude/speed; climb attitude/power/speed; crosswind track. (CFI-G VII.N.)",
+  "notes_log": "Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below."
 }

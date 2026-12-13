@@ -9,8 +9,8 @@
   "instructor_affirmation": "I treat powered-glider abnormals as glider problems first—engine checklist second.",
   "student_objective": "Describe recommended pilot actions for power loss/failed restart, smoke/fire, oil/fuel pressure issues, overheat, electrical malfunction, and canopy opening.",
   "objective_and_completion_standard": "**Completion:** Correct priority of action for each abnormality; low-altitude = land as glider. (CFI-G VII.Q.)",
-  "setup_and_safety": "Use GFM emergency checklists for the aircraft used. Intervene if student troubleshoots below safe altitude.",
-  "teaching_sequence": "Tabletop scenarios; student must state “aviate path” before checklist memory items.",
+  "setup_and_safety": "Use GFM emergency checklists for the aircraft used. Intervene if learner troubleshoots below safe altitude.",
+  "teaching_sequence": "Tabletop scenarios; learner must state “aviate path” before checklist memory items.",
   "common_errors": [
     {
       "cue": "Fire checklist while ignoring landing site",
@@ -24,7 +24,7 @@
     }
   ],
   "teaching_aid": "Emergency checklist pages from that GFM.",
-  "understanding_check": "“Smoke in flight after shutdown—teach your student the first 15 seconds.”",
+  "understanding_check": "“Smoke in flight after shutdown—teach your learner the first 15 seconds.”",
   "references": [
     "GFH Ch. 8 Abnormal & Emergency Procedures — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf",
     "PTS: FAA-S-8081-8C VII.Q; Private FAA-S-8081-22A IV.Q — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"
@@ -68,9 +68,10 @@
   ],
   "schedule_total_minutes": 48,
   "planned_flight_minutes": 30,
-  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Motorglider used for the lesson and that aircraft’s GFM procedures\n- Teaching aid: Emergency checklist pages from that GFM.\n\n**Setup and safety:**\nUse GFM emergency checklists for the aircraft used. Intervene if student troubleshoots below safe altitude.",
-  "instructor_actions": "Tabletop scenarios; student must state “aviate path” before checklist memory items.",
-  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - Tabletop scenarios; student must state “aviate path” before checklist memory items.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Motorglider used for the lesson and that aircraft’s GFM procedures\n- Teaching aid: Emergency checklist pages from that GFM.\n\n**Setup and safety:**\nUse GFM emergency checklists for the aircraft used. Intervene if learner troubleshoots below safe altitude.",
+  "instructor_actions": "Tabletop scenarios; learner must state “aviate path” before checklist memory items.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - Tabletop scenarios; learner must state “aviate path” before checklist memory items.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "student_actions_title": "Learner Actions",
   "completion_standards": "**Completion:** Correct priority of action for each abnormality; low-altitude = land as glider. (CFI-G VII.Q.)",
-  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+  "notes_log": "Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below."
 }

@@ -8,8 +8,8 @@
   "prototype_order": 2,
   "length_minutes": 90,
   "max_students": 10,
-  "audience": "Private glider students, class ≤10",
-  "objective": "Student can operate safely on a gliderport/airport surface, use basic radio phraseology, and brief collision/wake awareness around tow and pattern traffic.",
+  "audience": "Private glider learners, class ≤10",
+  "objective": "Learner can operate safely on a gliderport/airport surface, use basic radio phraseology, and brief collision/wake awareness around tow and pattern traffic.",
   "content_status": "outline",
   "elements": [],
   "schedule": [
@@ -75,7 +75,7 @@
     }
   ],
   "completion_standards": [
-    "Student can operate safely on a gliderport/airport surface, use basic radio phraseology, and brief collision/wake awareness around tow and pattern traffic."
+    "Learner can operate safely on a gliderport/airport surface, use basic radio phraseology, and brief collision/wake awareness around tow and pattern traffic."
   ],
   "tags": [
     "61.105(b)(5)",
@@ -87,7 +87,7 @@
       "id": "overview",
       "title": "Session overview",
       "bullets": [
-        "Student can operate safely on a gliderport/airport surface, use basic radio phraseology, and brief collision/wake awareness around tow and pattern traffic.",
+        "Learner can operate safely on a gliderport/airport surface, use basic radio phraseology, and brief collision/wake awareness around tow and pattern traffic.",
         "Full teaching package forthcoming — scheduleable now for enrollment."
       ]
     }

@@ -3,14 +3,14 @@
   "lessons": {
     "xiii-teaching-methods": [
       {
-        "q": "As an instructor, when you must teach a new flight student how to perform a positive control check, which teaching method should lead the lesson?",
+        "q": "As an instructor, when you must teach a new learner how to perform a positive control check, which teaching method should lead the lesson?",
         "choices": [
           "Lecture alone, so every step is heard before anyone touches the glider",
-          "Demonstration\u2013performance (tell, show, do, review), so the skill is practiced with coaching",
+          "Demonstration–performance (tell, show, do, review), so the skill is practiced with coaching",
           "E-learning only, so a video can be repeated until ready"
         ],
-        "answer": "Demonstration\u2013performance (tell, show, do, review), so the skill is practiced with coaching",
-        "why": "A positive control check is a psychomotor procedure. Demonstration\u2013performance lets you explain and show the task, then the flight student performs it and receives a review, which builds the skill rather than only listening or watching."
+        "answer": "Demonstration–performance (tell, show, do, review), so the skill is practiced with coaching",
+        "why": "A positive control check is a psychomotor procedure. Demonstration–performance lets you explain and show the task, then the learner performs it and receives a review, which builds the skill rather than only listening or watching."
       },
       {
         "q": "As an instructor, when is the lecture method most appropriate?",
@@ -60,7 +60,7 @@
           "To replace the demonstration so the next session can skip the show step"
         ],
         "answer": "To reinforce correct technique and correct errors while the performance is fresh",
-        "why": "Review closes the demonstration\u2013performance cycle. Immediate, specific feedback strengthens correct habits and prevents practice from locking in errors."
+        "why": "Review closes the demonstration–performance cycle. Immediate, specific feedback strengthens correct habits and prevents practice from locking in errors."
       },
       {
         "q": "As an instructor, when is an instructional aid worth using?",
@@ -70,7 +70,7 @@
           "Only if the aid can replace your explanation entirely"
         ],
         "answer": "When it clarifies a specific teaching point that might otherwise be missed",
-        "why": "Aids exist to make a teaching point clearer\u2014models, checklists, charts, or short clips. Decoration that do not serve the objective distract rather than teach."
+        "why": "Aids exist to make a teaching point clearer—models, checklists, charts, or short clips. Decoration that do not serve the objective distract rather than teach."
       },
       {
         "q": "As an instructor, when you catch yourself teaching an entire ground block by reading the handbook aloud, what should change?",
@@ -80,14 +80,14 @@
           "Speak faster so the lecture finishes on time"
         ],
         "answer": "Assign the reading beforehand and use class time for questions, discussion, or practice",
-        "why": "Reading the book aloud keeps the learner passive. Active methods\u2014questions, guided discussion, or practice\u2014use limited lesson time to build understanding and application."
+        "why": "Reading the book aloud keeps the learner passive. Active methods—questions, guided discussion, or practice—use limited lesson time to build understanding and application."
       }
     ],
     "xiii-critique-evaluation": [
       {
         "q": "As an instructor, what is the primary purpose of a critique after a practice activity?",
         "choices": [
-          "To rank one flight student against others in the club",
+          "To rank one learner against others in the club",
           "To improve the next performance with specific, constructive analysis",
           "To replace evaluation so standards no longer matter"
         ],
@@ -95,7 +95,7 @@
         "why": "Critique analyzes what just happened so the next attempt can improve. It is forward-looking and tied to the performance, not a personality judgment or a substitute for measuring standards."
       },
       {
-        "q": "As an instructor, which set best matches the characteristics of an effective critique in the Aviation Instructor\u2019s Handbook?",
+        "q": "As an instructor, which set best matches the characteristics of an effective critique in the Aviation Instructor’s Handbook?",
         "choices": [
           "Objective, flexible, acceptable, comprehensive, constructive, organized, thoughtful, and specific",
           "Subjective, rigid, surprising, brief, punitive, random, emotional, and general",
@@ -135,7 +135,7 @@
         "why": "Those characteristics keep a written test fair and useful. The items should measure the intended knowledge, separate who knows it from who does not, and be practical to administer and score."
       },
       {
-        "q": "As an instructor, when your critique says only, \u201cThat was fine,\u201d what is missing?",
+        "q": "As an instructor, when your critique says only, “That was fine,” what is missing?",
         "choices": [
           "Nothing, because praise always motivates",
           "Specific reference to what met the standard and what to change next",
@@ -159,7 +159,7 @@
         "choices": [
           "List every error first so the stakes feel high",
           "Recognize what was done well, then address priority corrections tied to standards",
-          "Compare the flight student unfavorably to a commercial pilot on the field"
+          "Compare the learner unfavorably to a commercial pilot on the field"
         ],
         "answer": "Recognize what was done well, then address priority corrections tied to standards",
         "why": "Credit for correct performance keeps the critique acceptable and accurate. Priority corrections then focus attention on safety-critical and standard-related fixes."
@@ -169,31 +169,31 @@
       {
         "q": "As an instructor, which statement best reflects aviation instructor professionalism?",
         "choices": [
-          "Sincerity, acceptance of the student, personal conduct, and high safety standards",
-          "Strictness without explanation and indifference to the student\u2019s dignity",
+          "Sincerity, acceptance of the learner, personal conduct, and high safety standards",
+          "Strictness without explanation and indifference to the learner’s dignity",
           "Friendship that excuses unmet standards to keep lessons booked"
         ],
-        "answer": "Sincerity, acceptance of the student, personal conduct, and high safety standards",
-        "why": "Professional instructors combine respect for the flight student with uncompromising safety and standards. Manner and integrity are part of the teaching environment."
+        "answer": "Sincerity, acceptance of the learner, personal conduct, and high safety standards",
+        "why": "Professional instructors combine respect for the learner with uncompromising safety and standards. Manner and integrity are part of the teaching environment."
       },
       {
-        "q": "As an instructor, when a flight student wants a solo endorsement after an unsafe pattern, what responsibility comes first?",
+        "q": "As an instructor, when a learner wants a solo endorsement after an unsafe pattern, what responsibility comes first?",
         "choices": [
-          "Sign today to protect confidence and the day\u2019s schedule",
+          "Sign today to protect confidence and the day’s schedule",
           "Withhold the endorsement until standards are met, and explain the safety reasons clearly",
           "Have another pilot countersign so responsibility is shared"
         ],
         "answer": "Withhold the endorsement until standards are met, and explain the safety reasons clearly",
-        "why": "Responsibilities to the student and to aviation both require honest standards. An undeserved solo endorsement transfers risk to the student and everyone sharing the airfield."
+        "why": "Responsibilities to the learner and to aviation both require honest standards. An undeserved solo endorsement transfers risk to the learner and everyone sharing the airfield."
       },
       {
-        "q": "As an instructor, which actions help minimize student frustration without lowering standards?",
+        "q": "As an instructor, which actions help minimize learner frustration without lowering standards?",
         "choices": [
-          "Keep students informed, treat them as individuals, give credit when due, criticize constructively, and stay consistent",
-          "Change rules each lesson so students stay alert",
+          "Keep learners informed, treat them as individuals, give credit when due, criticize constructively, and stay consistent",
+          "Change rules each lesson so learners stay alert",
           "Withhold all feedback until the practical test"
         ],
-        "answer": "Keep students informed, treat them as individuals, give credit when due, criticize constructively, and stay consistent",
+        "answer": "Keep learners informed, treat them as individuals, give credit when due, criticize constructively, and stay consistent",
         "why": "Frustration often comes from confusion, unfairness, or silence. Clear information, individual attention, fair credit, constructive critique, and consistency keep motivation high while standards remain intact."
       },
       {
@@ -209,47 +209,47 @@
       {
         "q": "As an instructor, what do you do when your own error affects a lesson?",
         "choices": [
-          "Admit the error, correct the information or plan, and protect the student\u2019s learning",
-          "Blame the student to preserve authority",
+          "Admit the error, correct the information or plan, and protect the learner’s learning",
+          "Blame the learner to preserve authority",
           "Ignore it because instructors are not graded"
         ],
-        "answer": "Admit the error, correct the information or plan, and protect the student\u2019s learning",
-        "why": "Admitting errors models integrity and prevents the flight student from learning a falsehood. Ethics and teaching effectiveness both require the correction."
+        "answer": "Admit the error, correct the information or plan, and protect the learner’s learning",
+        "why": "Admitting errors models integrity and prevents the learner from learning a falsehood. Ethics and teaching effectiveness both require the correction."
       },
       {
         "q": "As an instructor, which duty is part of providing adequate instruction?",
         "choices": [
-          "Ensuring the student is prepared for unsupervised flight or the practical test before signing off",
+          "Ensuring the learner is prepared for unsupervised flight or the practical test before signing off",
           "Teaching only what fits in the shortest possible slot regardless of readiness",
           "Leaving standards to the examiner so instruction can stay casual"
         ],
-        "answer": "Ensuring the student is prepared for unsupervised flight or the practical test before signing off",
+        "answer": "Ensuring the learner is prepared for unsupervised flight or the practical test before signing off",
         "why": "Adequate instruction includes end-of-course readiness. Your signature affirms that preparation, so teaching must actually produce it."
       },
       {
         "q": "As an instructor, how should you respond to a normal stress reaction in training?",
         "choices": [
           "Stop all training permanently at the first sign of nerves",
-          "Recognize mild anxiety as common, support the student, and adjust pace while keeping safety first",
-          "Increase pressure immediately so the student toughens up"
+          "Recognize mild anxiety as common, support the learner, and adjust pace while keeping safety first",
+          "Increase pressure immediately so the learner toughens up"
         ],
-        "answer": "Recognize mild anxiety as common, support the student, and adjust pace while keeping safety first",
-        "why": "Normal nerves often coexist with learning. You manage workload and support so the flight student can perform safely, and watch for abnormal reactions that require a stronger intervention."
+        "answer": "Recognize mild anxiety as common, support the learner, and adjust pace while keeping safety first",
+        "why": "Normal nerves often coexist with learning. You manage workload and support so the learner can perform safely, and watch for abnormal reactions that require a stronger intervention."
       },
       {
         "q": "As an instructor, why is personal currency part of professional responsibility?",
         "choices": [
           "Because outdated knowledge and rusty skills get passed along as if they were standards",
           "Because currency matters only for airline jobs",
-          "Because flight students prefer instructors who never study"
+          "Because learners prefer instructors who never study"
         ],
         "answer": "Because outdated knowledge and rusty skills get passed along as if they were standards",
-        "why": "Flight students inherit your habits and facts. Maintaining personal knowledge and proficiency keeps instruction accurate and models the professionalism expected of pilots."
+        "why": "Learners inherit your habits and facts. Maintaining personal knowledge and proficiency keeps instruction accurate and models the professionalism expected of pilots."
       }
     ],
     "xiii-planning-instructional-activity": [
       {
-        "q": "As an instructor, what is a course of training in the Aviation Instructor\u2019s Handbook sense?",
+        "q": "As an instructor, what is a course of training in the Aviation Instructor’s Handbook sense?",
         "choices": [
           "A single unplanned dual flight that happens to go well",
           "An organized program of lessons leading to a certificate, rating, or defined competency",
@@ -319,10 +319,10 @@
         "why": "Scenarios exercise judgment in context. They belong in the plan when the outcome includes decisions, while basic skills still need deliberate practice."
       },
       {
-        "q": "As an instructor, why prepare materials and the training environment before the flight student arrives?",
+        "q": "As an instructor, why prepare materials and the training environment before the learner arrives?",
         "choices": [
           "Because rushed setup during the brief wastes learning time and invites missed safety steps",
-          "Because FAA inspectors grade classroom d\u00e9cor",
+          "Because FAA inspectors grade classroom décor",
           "Because instructional aids should never be seen"
         ],
         "answer": "Because rushed setup during the brief wastes learning time and invites missed safety steps",
@@ -335,7 +335,7 @@
         "choices": [
           "No conversation of any kind from takeoff briefing until shutdown, ever",
           "Nonessential talk and tasks wait during critical phases such as launch, tow, pattern, and landing",
-          "Only the flight student may speak; you stay silent"
+          "Only the learner may speak; you stay silent"
         ],
         "answer": "Nonessential talk and tasks wait during critical phases such as launch, tow, pattern, and landing",
         "why": "Sterile-cockpit discipline protects attention when workload and risk are high. Essential safety communication continues; nonessential teaching and chatter wait."
@@ -348,22 +348,22 @@
           "Anytime you feel bored on tow"
         ],
         "answer": "At safe altitude and workload, after the basic task is established, with a clear learning purpose and a debrief",
-        "why": "Managed distractions teach prioritization only when the flight is already under control. Critical phases and unready flight students are the wrong place for extra tasks."
+        "why": "Managed distractions teach prioritization only when the flight is already under control. Critical phases and unready learners are the wrong place for extra tasks."
       },
       {
         "q": "As an instructor, what control-transfer practice should dual crews use?",
         "choices": [
           "Silent assumption that whoever moves first owns the glider",
-          "Clear spoken transfer such as \u201cI have the aircraft\u201d / \u201cYou have the aircraft,\u201d with confirmation",
+          "Clear spoken transfer such as “I have the aircraft” / “You have the aircraft,” with confirmation",
           "Hand signals only, even when both pilots can hear each other"
         ],
-        "answer": "Clear spoken transfer such as \u201cI have the aircraft\u201d / \u201cYou have the aircraft,\u201d with confirmation",
+        "answer": "Clear spoken transfer such as “I have the aircraft” / “You have the aircraft,” with confirmation",
         "why": "Ambiguity about who is flying is itself a hazard. Explicit transfer and confirmation keep authority clear before and after an intervention."
       },
       {
         "q": "As an instructor, when should you take the controls during dual instruction?",
         "choices": [
-          "Only after the flight student asks three times",
+          "Only after the learner asks three times",
           "At the first unsafe trend or whenever doubt exists about who is flying or whether the path is safe",
           "Never, because taking controls damages confidence permanently"
         ],
@@ -371,13 +371,13 @@
         "why": "Safety outranks continuing a struggling practice. Prompt take-over stops an unsafe path; teaching points wait until the aircraft is secure."
       },
       {
-        "q": "As an instructor, when a flight student reaches for a dropped water bottle on downwind, what should you do first?",
+        "q": "As an instructor, when a learner reaches for a dropped water bottle on downwind, what should you do first?",
         "choices": [
-          "Ignore it and keep briefing the next lesson\u2019s theory",
-          "Protect the flight path\u2014stop the reach if needed, take controls if safety requires, and debrief priorities later",
+          "Ignore it and keep briefing the next lesson’s theory",
+          "Protect the flight path—stop the reach if needed, take controls if safety requires, and debrief priorities later",
           "Laugh and add more objects to retrieve"
         ],
-        "answer": "Protect the flight path\u2014stop the reach if needed, take controls if safety requires, and debrief priorities later",
+        "answer": "Protect the flight path—stop the reach if needed, take controls if safety requires, and debrief priorities later",
         "why": "Aviate comes first. A loose object is a distraction to manage, not a game, and any threat to the pattern warrants immediate intervention."
       },
       {
@@ -417,7 +417,7 @@
         "choices": [
           "Keep required instructor records of endorsements/training and retain them for at least 3 years",
           "Destroy endorsement notes the same day to protect privacy",
-          "Store records only until the flight student leaves the airport"
+          "Store records only until the learner leaves the airport"
         ],
         "answer": "Keep required instructor records of endorsements/training and retain them for at least 3 years",
         "why": "Section 61.189 places recordkeeping duties on the flight instructor, including retention for at least three years. The signature trail supports accountability for what was endorsed."
@@ -427,7 +427,7 @@
         "choices": [
           "An old personal notebook from a different AC revision",
           "AC 61-65K endorsement samples",
-          "Whatever the flight student drafts in pencil"
+          "Whatever the learner drafts in pencil"
         ],
         "answer": "AC 61-65K endorsement samples",
         "why": "AC 61-65 publishes the FAA sample endorsement language instructors use as the practical template. Current wording prevents drifted or incomplete entries."
@@ -445,7 +445,7 @@
       {
         "q": "As an instructor, before signing a student pilot solo endorsement, which regulations must you satisfy for the operation?",
         "choices": [
-          "Only the club\u2019s informal tradition",
+          "Only the club’s informal tradition",
           "The applicable solo requirements such as 14 CFR 61.87, and 61.93 when solo cross-country is involved",
           "Only 61.57 recent flight experience for yourself"
         ],
@@ -495,14 +495,14 @@
     ],
     "xiii-the-learning-process": [
       {
-        "q": "As an instructor, which statement best matches the Aviation Instructor\u2019s Handbook definition of learning?",
+        "q": "As an instructor, which statement best matches the Aviation Instructor’s Handbook definition of learning?",
         "choices": [
           "A change in behavior as a result of experience",
           "Memorizing a checklist without flying",
           "Any time spent in the classroom regardless of outcome"
         ],
         "answer": "A change in behavior as a result of experience",
-        "why": "AIH Chapter 3 defines learning as a change in behavior resulting from experience. The change may be physical, intellectual, or attitudinal\u2014not mere seat time."
+        "why": "AIH Chapter 3 defines learning as a change in behavior resulting from experience. The change may be physical, intellectual, or attitudinal—not mere seat time."
       },
       {
         "q": "As an instructor, which set correctly lists the laws of learning emphasized in the AIH learning process?",
@@ -515,7 +515,7 @@
         "why": "Those six laws guide how you sequence and reinforce instruction. Missing one (for example primacy) often shows up as hard-to-break wrong habits on the tow."
       },
       {
-        "q": "As an instructor, why does primacy matter on a flight student\u2019s first aerotow?",
+        "q": "As an instructor, why does primacy matter on a learner’s first aerotow?",
         "choices": [
           "What is learned first tends to stick, so the first habits must be correct",
           "The last thing practiced always erases the first thing practiced",
@@ -532,7 +532,7 @@
           "Sensory, short-term, long-term, forgetting"
         ],
         "answer": "Rote, understanding, application, correlation",
-        "why": "AIH presents rote \u2192 understanding \u2192 application \u2192 correlation as the practical ladder. Correlation\u2014connecting this lesson to other blocks\u2014is the instructional goal for safe pilots."
+        "why": "AIH presents rote → understanding → application → correlation as the practical ladder. Correlation—connecting this lesson to other blocks—is the instructional goal for safe pilots."
       },
       {
         "q": "As an instructor, how do perceptions differ from insight in the learning process?",
@@ -542,7 +542,7 @@
           "They are identical terms in the AIH"
         ],
         "answer": "Perceptions give meaning to sensations; insight groups perceptions into meaningful wholes",
-        "why": "Beginners are flooded with stimuli. You direct early perceptions so the flight student can form insight\u2014seeing how sight picture, sound, and control feel fit together on tow or in the pattern."
+        "why": "Beginners are flooded with stimuli. You direct early perceptions so the learner can form insight—seeing how sight picture, sound, and control feel fit together on tow or in the pattern."
       },
       {
         "q": "As an instructor, which memory point should shape a busy dual-pattern briefing?",
@@ -562,7 +562,7 @@
           "Forgetting old material so the mind is empty"
         ],
         "answer": "Prior knowledge or skill that correctly helps performance in a new context",
-        "why": "Positive transfer speeds learning. Negative transfer\u2014wrong prior habits\u2014must be called out and corrected so they do not undermine glider technique."
+        "why": "Positive transfer speeds learning. Negative transfer—wrong prior habits—must be called out and corrected so they do not undermine glider technique."
       },
       {
         "q": "As an instructor, how should behaviorism and cognitivism influence a stall-recognition lesson?",
@@ -577,47 +577,47 @@
     ],
     "xiii-cfi-g-currency": [
       {
-        "q": "As an instructor, under current \u00a761.197, when may you exercise flight instructor privileges?",
+        "q": "As an instructor, under current §61.197, when may you exercise flight instructor privileges?",
         "choices": [
           "Only if you have established recent experience within the preceding 24 calendar months by an allowed method",
           "Anytime after December 1, 2024, with no further action ever required",
           "Only during the calendar year printed on an old wallet card"
         ],
         "answer": "Only if you have established recent experience within the preceding 24 calendar months by an allowed method",
-        "why": "Certificates issued on or after December 1, 2024, may lack an expiration date, but \u00a761.197 still requires 24-calendar-month recent experience before you exercise instructor privileges."
+        "why": "Certificates issued on or after December 1, 2024, may lack an expiration date, but §61.197 still requires 24-calendar-month recent experience before you exercise instructor privileges."
       },
       {
-        "q": "As an instructor, which FIRC timing satisfies \u00a761.197(b)(2)(iii)?",
+        "q": "As an instructor, which FIRC timing satisfies §61.197(b)(2)(iii)?",
         "choices": [
           "Successfully completing an approved FIRC within the preceding 3 calendar months (and documenting it acceptably to the Administrator)",
           "Completing any online quiz within the preceding 24 hours",
           "Planning to take a FIRC sometime in the next year"
         ],
         "answer": "Successfully completing an approved FIRC within the preceding 3 calendar months (and documenting it acceptably to the Administrator)",
-        "why": "The rule\u2019s FIRC path requires successful completion within the preceding three calendar months, plus documentation submitted in a form acceptable to the Administrator."
+        "why": "The rule’s FIRC path requires successful completion within the preceding three calendar months, plus documentation submitted in a form acceptable to the Administrator."
       },
       {
-        "q": "As an instructor, if more than 3 calendar months have passed since your recent-experience period ended, what does \u00a761.199 generally require to reinstate privileges?",
+        "q": "As an instructor, if more than 3 calendar months have passed since your recent-experience period ended, what does §61.199 generally require to reinstate privileges?",
         "choices": [
           "A flight instructor practical test for a rating held or an additional rating (unless another stated exception applies)",
           "Any FIRC completed at any later date with no practical test",
           "Only a phone call to the FSDO"
         ],
         "answer": "A flight instructor practical test for a rating held or an additional rating (unless another stated exception applies)",
-        "why": "After more than three calendar months, reinstatement normally requires a practical test path under \u00a761.199(a)(2). The short-lapse FIRC option no longer applies."
+        "why": "After more than three calendar months, reinstatement normally requires a practical test path under §61.199(a)(2). The short-lapse FIRC option no longer applies."
       },
       {
-        "q": "As an instructor, what does \u00a761.19 say about flight instructor certificates issued on or after December 1, 2024?",
+        "q": "As an instructor, what does §61.19 say about flight instructor certificates issued on or after December 1, 2024?",
         "choices": [
           "They are issued without an expiration date",
           "They always expire in 12 calendar months",
-          "They replace the need for \u00a761.197 recent experience"
+          "They replace the need for §61.197 recent experience"
         ],
         "answer": "They are issued without an expiration date",
-        "why": "Section 61.19(d) issues those certificates without an expiration date. Recent experience under \u00a761.197 still controls whether you may exercise privileges."
+        "why": "Section 61.19(d) issues those certificates without an expiration date. Recent experience under §61.197 still controls whether you may exercise privileges."
       },
       {
-        "q": "As an instructor, which \u00a761.195 limit applies to how much flight training you may give?",
+        "q": "As an instructor, which §61.195 limit applies to how much flight training you may give?",
         "choices": [
           "No more than 8 hours of flight training in any 24-consecutive-hour period",
           "Unlimited dual if the weather is good",
@@ -627,27 +627,27 @@
         "why": "Section 61.195(a) caps flight training at eight hours in any 24-consecutive-hour period. Fatigue and compliance both matter."
       },
       {
-        "q": "As an instructor with a glider category rating on your flight instructor certificate, what does \u00a761.23(b)(6) say about a medical certificate when instructing in a glider?",
+        "q": "As an instructor with a glider category rating on your flight instructor certificate, what does §61.23(b)(6) say about a medical certificate when instructing in a glider?",
         "choices": [
           "No medical certificate is required when exercising those glider flight instructor privileges",
           "A first-class medical is always required",
           "BasicMed is mandatory for every dual glider flight"
         ],
         "answer": "No medical certificate is required when exercising those glider flight instructor privileges",
-        "why": "Section 61.23(b)(6)(ii) excepts flight instructor privileges with a glider category rating from the medical-certificate requirement. Self-assessment under \u00a761.53(b) still applies; BasicMed is not the glider path."
+        "why": "Section 61.23(b)(6)(ii) excepts flight instructor privileges with a glider category rating from the medical-certificate requirement. Self-assessment under §61.53(b) still applies; BasicMed is not the glider path."
       },
       {
-        "q": "As an instructor, how should you treat \u00a761.56 and \u00a761.57 relative to CFI recent experience?",
+        "q": "As an instructor, how should you treat §61.56 and §61.57 relative to CFI recent experience?",
         "choices": [
-          "They are separate pilot flight-review and PIC recency rules; they do not replace \u00a761.197 instructor recent experience",
-          "Meeting \u00a761.57 alone renews your CFI privileges",
-          "They are identical to \u00a761.197"
+          "They are separate pilot flight-review and PIC recency rules; they do not replace §61.197 instructor recent experience",
+          "Meeting §61.57 alone renews your CFI privileges",
+          "They are identical to §61.197"
         ],
-        "answer": "They are separate pilot flight-review and PIC recency rules; they do not replace \u00a761.197 instructor recent experience",
+        "answer": "They are separate pilot flight-review and PIC recency rules; they do not replace §61.197 instructor recent experience",
         "why": "You may need a flight review and passenger currency as a pilot while also maintaining instructor recent experience. Different sections, different purposes."
       },
       {
-        "q": "As an instructor, why keep \u00a761.189 records while managing CFI-G currency?",
+        "q": "As an instructor, why keep §61.189 records while managing CFI-G currency?",
         "choices": [
           "Required instructor records of endorsements/training (retain at least 3 years) support accountability and document paths that rely on training history",
           "Records are optional if you remember the flights",

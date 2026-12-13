@@ -10,7 +10,7 @@
   "student_objective": "Taxi with proper brake check, wind-aware controls, safe speed, and clearance from hazards considering wingspan.",
   "objective_and_completion_standard": "**Completion:** Brake check; complies with markings/signals; correct wind control positions; safe speed/spacing. (CFI-G VII.L.)",
   "setup_and_safety": "Intervene for excessive taxi speed or wingtip conflict.",
-  "teaching_sequence": "Explain wind control positions → demonstrate brake check timing → student teaches a taxi route with hazard callouts.",
+  "teaching_sequence": "Explain wind control positions → demonstrate brake check timing → learner teaches a taxi route with hazard callouts.",
   "common_errors": [
     {
       "cue": "Taxi too fast",
@@ -65,7 +65,7 @@
       "minutes": 3
     },
     {
-      "item": "Student teaches a taxi route with hazard callouts",
+      "item": "Learner teaches a taxi route with hazard callouts",
       "minutes": 3
     },
     {
@@ -82,8 +82,9 @@
   "schedule_total_minutes": 44,
   "planned_flight_minutes": 20,
   "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Motorglider used for the lesson and that aircraft’s GFM procedures\n- Teaching aid: Airport diagram; wind arrow.\n\n**Setup and safety:**\nIntervene for excessive taxi speed or wingtip conflict.",
-  "instructor_actions": "Explain wind control positions → demonstrate brake check timing → student teaches a taxi route with hazard callouts.",
-  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - student teaches a taxi route with hazard callouts.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "instructor_actions": "Explain wind control positions → demonstrate brake check timing → learner teaches a taxi route with hazard callouts.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- During the lesson parts:\n  - learner teaches a taxi route with hazard callouts.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "student_actions_title": "Learner Actions",
   "completion_standards": "**Completion:** Brake check; complies with markings/signals; correct wind control positions; safe speed/spacing. (CFI-G VII.L.)",
-  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+  "notes_log": "Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below."
 }

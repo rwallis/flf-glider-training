@@ -10,7 +10,7 @@
   "instructor_affirmation": "I carry what I would need if I land away from the field—water, food, clothing, a way to signal and communicate, and a first-aid kit—stowed where it cannot hurt anyone or jam a control.",
   "student_objective": "Select, inspect, and stow emergency equipment and survival gear suited to the flight, the weather, and the terrain.",
   "setup_and_safety": "- Inspect gear on the ground; check expiry dates on food, water, batteries, and medical items.\n- Stow the kit so it cannot move forward into the occupants or controls in a sudden stop.\n- Keep batteries and signaling devices secured and switched off until needed.\n- Do not pack flares or other hazardous items unless the club procedure allows them and they are stored safely.\n- Match the kit to the season and terrain of the planned flight.",
-  "teaching_sequence": "1. **Explain:** Why survival gear is carried; the checklist categories in the Glider Flying Handbook; what changes with season and terrain.\n2. **Demonstrate:** Pack a kit, show each signaling method, and stow the kit in the glider where it stays secure and reachable.\n3. **Student does:** Student packs a kit for a stated season and route, checks dates, and stows it while the instructor checks security and access.\n4. **Scenario:** Give an off-airport landing location and have the student describe signaling, communication, and the information to report.\n5. **Teach back:** Student explains the kit to another pilot and answers the understanding check.",
+  "teaching_sequence": "1. **Explain:** Why survival gear is carried; the checklist categories in the Glider Flying Handbook; what changes with season and terrain.\n2. **Demonstrate:** Pack a kit, show each signaling method, and stow the kit in the glider where it stays secure and reachable.\n3. **Learner does:** Learner packs a kit for a stated season and route, checks dates, and stows it while the instructor checks security and access.\n4. **Scenario:** Give an off-airport landing location and have the learner describe signaling, communication, and the information to report.\n5. **Teach back:** Learner explains the kit to another pilot and answers the understanding check.",
   "common_errors": [
     {
       "cue": "Carries no water or food on a cross-country flight",
@@ -93,11 +93,11 @@
       "minutes": 6
     },
     {
-      "item": "Student builds a kit for a stated season and route and stows it",
+      "item": "Learner builds a kit for a stated season and route and stows it",
       "minutes": 8
     },
     {
-      "item": "Student explains how to signal and call for help after an off-airport landing",
+      "item": "Learner explains how to signal and call for help after an off-airport landing",
       "minutes": 5
     },
     {
@@ -114,8 +114,9 @@
   "schedule_total_minutes": 40,
   "planned_flight_minutes": 0,
   "equipment_setup_safety": "**Equipment:**\n- Sample survival kit: water, high-energy food, space blanket, layered clothing, signal mirror, whistle, flashlight, first-aid kit\n- Cell phone or portable radio; personal locator beacon or ELT if the club has one, with its registration information\n- Sectional chart; stowage bag that can be secured in the glider\n- Parachute, if used, for the discussion of canopy signaling and storage\n- Written survival-gear checklist\n\n**Setup and safety:**\n- Inspect gear on the ground; check expiry dates on food, water, batteries, and medical items.\n- Stow the kit so it cannot move forward into the occupants or controls in a sudden stop.\n- Keep batteries and signaling devices secured and switched off until needed.\n- Do not pack flares or other hazardous items unless the club procedure allows them and they are stored safely.\n- Match the kit to the season and terrain of the planned flight.",
-  "instructor_actions": "1. **Explain:** Why survival gear is carried; the checklist categories in the Glider Flying Handbook; what changes with season and terrain.\n2. **Demonstrate:** Pack a kit, show each signaling method, and stow the kit in the glider where it stays secure and reachable.\n3. **Student does:** Student packs a kit for a stated season and route, checks dates, and stows it while the instructor checks security and access.\n4. **Scenario:** Give an off-airport landing location and have the student describe signaling, communication, and the information to report.\n5. **Teach back:** Student explains the kit to another pilot and answers the understanding check.",
+  "instructor_actions": "1. **Explain:** Why survival gear is carried; the checklist categories in the Glider Flying Handbook; what changes with season and terrain.\n2. **Demonstrate:** Pack a kit, show each signaling method, and stow the kit in the glider where it stays secure and reachable.\n3. **Learner does:** Learner packs a kit for a stated season and route, checks dates, and stows it while the instructor checks security and access.\n4. **Scenario:** Give an off-airport landing location and have the learner describe signaling, communication, and the information to report.\n5. **Teach back:** Learner explains the kit to another pilot and answers the understanding check.",
   "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Read the survival-gear checklist and list what the season and route require.\n- Inspect food, water, batteries, and medical items for condition and dates.\n- Pack and stow the kit so it cannot shift or block a control, and can be reached after landing.\n- Demonstrate or describe a signal mirror, whistle, and ground marker.\n- State how to call for help by radio or phone and what location information to give.\n- Teach the kit contents back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
-  "completion_standards": "- Kit matches the season, duration, and terrain of the flight and follows the checklist.\n- Water, food, clothing, signaling, communication, navigation, and first-aid items included and serviceable.\n- Items inspected; expired or used items replaced.\n- Kit stowed securely and reachable after an off-airport landing.\n- Student can explain how to signal, communicate, and report position.",
-  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+  "student_actions_title": "Learner Actions",
+  "completion_standards": "- Kit matches the season, duration, and terrain of the flight and follows the checklist.\n- Water, food, clothing, signaling, communication, navigation, and first-aid items included and serviceable.\n- Items inspected; expired or used items replaced.\n- Kit stowed securely and reachable after an off-airport landing.\n- Learner can explain how to signal, communicate, and report position.",
+  "notes_log": "Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below."
 }

@@ -10,7 +10,7 @@
   "instructor_affirmation": "I set trim so the glider holds the speed I choose, and I use spoilers or dive brakes for path control—knowing the 2-33 has spoilers, not flaps.",
   "student_objective": "Explain trim systems and lift/drag devices used on gliders—trim tabs or spring/bungee trim, spoilers/dive brakes, flaps if equipped, and speed brakes—and apply 2-33-specific facts (spoilers/dive brakes, no flaps) without covering parking or securing procedures.",
   "setup_and_safety": "- Clear the area before moving spoilers through full travel.\n- Do not demonstrate wheel-brake engagement in a way that damages the tire or startles bystanders; explain the end-of-travel relationship.\n- Keep Ground Handling parking procedures out of this block.",
-  "teaching_sequence": "1. **Explain:** Why trim exists; tab versus spring/bungee/ratchet systems; this ship’s takeoff trim.\n2. **Explain:** Spoilers/dive brakes for path; pitch for speed; wheel brake at end of travel on this trainer.\n3. **Explain:** Flaps on equipped sailplanes versus **2-33 has no flaps**.\n4. **Student does:** Student sets takeoff trim, opens and closes dive brakes, and narrates expected flight effects.\n5. **Teach back:** Student teaches path-versus-speed and the no-flaps 2-33 fact.",
+  "teaching_sequence": "1. **Explain:** Why trim exists; tab versus spring/bungee/ratchet systems; this ship’s takeoff trim.\n2. **Explain:** Spoilers/dive brakes for path; pitch for speed; wheel brake at end of travel on this trainer.\n3. **Explain:** Flaps on equipped sailplanes versus **2-33 has no flaps**.\n4. **Learner does:** Learner sets takeoff trim, opens and closes dive brakes, and narrates expected flight effects.\n5. **Teach back:** Learner teaches path-versus-speed and the no-flaps 2-33 fact.",
   "common_errors": [
     {
       "cue": "Uses dive brakes to chase airspeed",
@@ -96,7 +96,7 @@
       "minutes": 6
     },
     {
-      "item": "Student sets trim and moves dive brakes on the ground while teaching the effects",
+      "item": "Learner sets trim and moves dive brakes on the ground while teaching the effects",
       "minutes": 6
     },
     {
@@ -113,8 +113,9 @@
   "schedule_total_minutes": 42,
   "planned_flight_minutes": 0,
   "equipment_setup_safety": "**Equipment:**\n- Training glider with trim and dive brakes/spoilers; GFM trim procedure for this serial\n- Photos or model of a flapped sailplane for contrast only\n- ASI/placard card showing that flap speeds do not apply to the 2-33\n\n**Setup and safety:**\n- Clear the area before moving spoilers through full travel.\n- Do not demonstrate wheel-brake engagement in a way that damages the tire or startles bystanders; explain the end-of-travel relationship.\n- Keep Ground Handling parking procedures out of this block.",
-  "instructor_actions": "1. **Explain:** Why trim exists; tab versus spring/bungee/ratchet systems; this ship’s takeoff trim.\n2. **Explain:** Spoilers/dive brakes for path; pitch for speed; wheel brake at end of travel on this trainer.\n3. **Explain:** Flaps on equipped sailplanes versus **2-33 has no flaps**.\n4. **Student does:** Student sets takeoff trim, opens and closes dive brakes, and narrates expected flight effects.\n5. **Teach back:** Student teaches path-versus-speed and the no-flaps 2-33 fact.",
+  "instructor_actions": "1. **Explain:** Why trim exists; tab versus spring/bungee/ratchet systems; this ship’s takeoff trim.\n2. **Explain:** Spoilers/dive brakes for path; pitch for speed; wheel brake at end of travel on this trainer.\n3. **Explain:** Flaps on equipped sailplanes versus **2-33 has no flaps**.\n4. **Learner does:** Learner sets takeoff trim, opens and closes dive brakes, and narrates expected flight effects.\n5. **Teach back:** Learner teaches path-versus-speed and the no-flaps 2-33 fact.",
   "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Set takeoff trim for this serial as the GFM requires.\n- Open and close the spoilers/dive brakes and state when the wheel brake engages on this glider.\n- Explain why pitch, not spoilers, is the primary airspeed control.\n- State that the 2-33 has spoilers/dive brakes and no flaps.\n- Teach trim and drag-device use back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
-  "completion_standards": "- Trim purpose and this ship’s takeoff trim setting stated correctly.\n- Spoilers/dive brakes explained as path/drag devices; pitch retained for airspeed.\n- Wheel-brake relationship at end of dive-brake travel stated for this trainer.\n- Student correctly states that the 2-33 has no flaps.\n- Student keeps parking/securing topics out of this lesson’s answers.",
-  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+  "student_actions_title": "Learner Actions",
+  "completion_standards": "- Trim purpose and this ship’s takeoff trim setting stated correctly.\n- Spoilers/dive brakes explained as path/drag devices; pitch retained for airspeed.\n- Wheel-brake relationship at end of dive-brake travel stated for this trainer.\n- Learner correctly states that the 2-33 has no flaps.\n- Learner keeps parking/securing topics out of this lesson’s answers.",
+  "notes_log": "Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below."
 }

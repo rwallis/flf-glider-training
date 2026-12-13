@@ -8,9 +8,9 @@
   "instructor_only": true,
   "pts_task": "Area XIII instructor lesson",
   "title": "Use of Distracted During Flight Training",
-  "instructor_affirmation": "I manage distractions so my flight student can learn—and I take the controls the moment safety requires it—because dual instruction is never a time to divide attention from the flight path.",
+  "instructor_affirmation": "I manage distractions so my learner can learn—and I take the controls the moment safety requires it—because dual instruction is never a time to divide attention from the flight path.",
   "student_objective": "Recognize, introduce, and manage distractions during dual flight training; apply sterile-cockpit principles; and take control promptly when safety or teaching effectiveness requires it.",
-  "setup_and_safety": "- This lesson’s practice is on the ground; any later in-flight distraction training is dual only, at safe altitude, with you ready to take control instantly.\n- Never introduce distractions during launch, low tow, pattern, or landing while the student is sole manipulator without immediate instructor backup already briefed.\n- Confirm dual controls are free and you can override before any distraction role-play in the ship.\n- Stop the exercise for any real traffic, weather, or mechanical concern—training scenarios never outrank actual safety.",
+  "setup_and_safety": "- This lesson’s practice is on the ground; any later in-flight distraction training is dual only, at safe altitude, with you ready to take control instantly.\n- Never introduce distractions during launch, low tow, pattern, or landing while the learner is sole manipulator without immediate instructor backup already briefed.\n- Confirm dual controls are free and you can override before any distraction role-play in the ship.\n- Stop the exercise for any real traffic, weather, or mechanical concern—training scenarios never outrank actual safety.",
   "teaching_sequence": "1. **Plan:** Name sterile-cockpit phases for the lesson; write control-transfer phrases and take-over criteria before any distraction practice.\n2. **Demonstrate:** Brief a dual flight; introduce a benign distraction in role-play; show a clean take-over and return of controls.\n3. **Practice:** Brief, manage a scripted distraction, and rehearse assertive take-over language and timing.\n4. **Self-evaluate:** Confirm sterile-cockpit phases are named correctly and that take-over criteria are safety-first, not ego-first.\n5. **Reinforce:** Restate when distractions are appropriate and when they are forbidden.",
   "common_errors": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "cue": "Delays taking the controls",
-      "cause": "Hope the student will fix it",
+      "cause": "Hope the learner will fix it",
       "correction": "Take over at the first unsafe trend; teach later"
     },
     {
@@ -34,7 +34,7 @@
       "correction": "Use only briefed, safe distractions at appropriate altitude"
     },
     {
-      "cue": "Overloads a primary student with multitasking",
+      "cue": "Overloads a primary learner with multitasking",
       "cause": "Misjudged readiness",
       "correction": "Master the basic task first; add distractions gradually"
     },
@@ -50,12 +50,12 @@
     }
   ],
   "teaching_aid": "Sterile-cockpit phase card for glider ops; control-transfer phrase card; distraction scenario cards; AFH/GFH/AIM excerpt on distractions.",
-  "understanding_check": "“As an instructor, on downwind your flight student drops a water bottle and reaches for it. What do you do immediately, what do you say about controls if needed, and when—if ever—do you use that event as a teaching distraction?”",
+  "understanding_check": "“As an instructor, on downwind your learner drops a water bottle and reaches for it. What do you do immediately, what do you say about controls if needed, and when—if ever—do you use that event as a teaching distraction?”",
   "references": [
     "Airplane Flying Handbook (FAA-H-8083-3) — instructor responsibilities / distractions during flight training (as applicable to dual instruction technique) — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf",
     "Glider Flying Handbook (FAA-H-8083-13B) — aeronautical decision-making, CRM, and high-workload phases as they apply to glider dual instruction — https://www.faa.gov/sites/faa.gov/files/Glider-Flying-Handbook.pdf",
     "AIM — sterile cockpit / sterile flight deck concept and related operational guidance — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html",
-    "AIH (FAA-H-8083-9) — teaching methods and student supervision during practice — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf",
+    "AIH (FAA-H-8083-9) — teaching methods and learner supervision during practice — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf",
     "Local dual-instruction SOP for control transfer and pattern sterility"
   ],
   "schedule_version": 2,
@@ -72,8 +72,8 @@
     "references",
     "notes_log"
   ],
-  "affirmation": "I manage distractions so my flight student can learn—and I take the controls the moment safety requires it—because dual instruction is never a time to divide attention from the flight path.",
-  "objective": "Recognize, introduce, and manage distractions during dual flight training; apply sterile-cockpit principles; and take control promptly when safety or teaching effectiveness requires it.\n\n- Distinguish productive training distractions (deliberate, brief, and debriefed) from harmful interruptions that steal attention from aviate/navigate/communicate priorities.\n- Apply sterile-cockpit concept during critical phases: launch, tow, pattern, landing, and any low-altitude or high-workload segment—nonessential talk and tasks wait.\n- Brief who has the controls, how transfer is spoken (“I have the aircraft” / “You have the aircraft”), and when the instructor will intervene.\n- Introduce distractions only at safe altitude and workload, after the student can perform the basic task, and always with a clear learning purpose (for example scan discipline or task prioritization).\n- Monitor student workload; stop the distraction and simplify when fixation, confusion, or unsafe trends appear.\n- Take the controls immediately for conflicting traffic, loss of positional awareness, unsafe airspeed/attitude, tow emergencies, or any doubt about who is flying.\n- Use AFH/GFH and AIM guidance on distractions, sterile cockpit, and see-and-avoid as the authority frame for glider dual instruction.\n- Debrief every intentional distraction: what happened to the scan, what priority rule applies next time, and how the student should self-manage interruptions.",
+  "affirmation": "I manage distractions so my learner can learn—and I take the controls the moment safety requires it—because dual instruction is never a time to divide attention from the flight path.",
+  "objective": "Recognize, introduce, and manage distractions during dual flight training; apply sterile-cockpit principles; and take control promptly when safety or teaching effectiveness requires it.\n\n- Distinguish productive training distractions (deliberate, brief, and debriefed) from harmful interruptions that steal attention from aviate/navigate/communicate priorities.\n- Apply sterile-cockpit concept during critical phases: launch, tow, pattern, landing, and any low-altitude or high-workload segment—nonessential talk and tasks wait.\n- Brief who has the controls, how transfer is spoken (“I have the aircraft” / “You have the aircraft”), and when the instructor will intervene.\n- Introduce distractions only at safe altitude and workload, after the learner can perform the basic task, and always with a clear learning purpose (for example scan discipline or task prioritization).\n- Monitor learner workload; stop the distraction and simplify when fixation, confusion, or unsafe trends appear.\n- Take the controls immediately for conflicting traffic, loss of positional awareness, unsafe airspeed/attitude, tow emergencies, or any doubt about who is flying.\n- Use AFH/GFH and AIM guidance on distractions, sterile cockpit, and see-and-avoid as the authority frame for glider dual instruction.\n- Debrief every intentional distraction: what happened to the scan, what priority rule applies next time, and how the learner should self-manage interruptions.",
   "schedule": [
     {
       "item": "Discussion",
@@ -99,7 +99,7 @@
     {
       "item": "Flight Lesson",
       "minutes": 0,
-      "detail": "Not applicable — instructor ground/FOI lesson; no student flight."
+      "detail": "Not applicable — instructor ground/FOI lesson; no learner flight."
     },
     {
       "item": "Postflight discussion",
@@ -109,7 +109,7 @@
   ],
   "schedule_total_minutes": 57,
   "planned_flight_minutes": 0,
-  "equipment_setup_safety": "**Equipment:**\n- AFH / GFH references on distractions and instructor intervention; AIM sterile-cockpit / sterile flight deck concept as applicable\n- Two-place training glider or cockpit mockup for control-transfer practice (on ground)\n- Scenario cards (radio call during flare planning, map drop on tow, passenger conversation in pattern)\n- Clear verbal control-transfer phraseology card\n\n**Setup and safety:**\n- This lesson’s practice is on the ground; any later in-flight distraction training is dual only, at safe altitude, with you ready to take control instantly.\n- Never introduce distractions during launch, low tow, pattern, or landing while the student is sole manipulator without immediate instructor backup already briefed.\n- Confirm dual controls are free and you can override before any distraction role-play in the ship.\n- Stop the exercise for any real traffic, weather, or mechanical concern—training scenarios never outrank actual safety.",
+  "equipment_setup_safety": "**Equipment:**\n- AFH / GFH references on distractions and instructor intervention; AIM sterile-cockpit / sterile flight deck concept as applicable\n- Two-place training glider or cockpit mockup for control-transfer practice (on ground)\n- Scenario cards (radio call during flare planning, map drop on tow, passenger conversation in pattern)\n- Clear verbal control-transfer phraseology card\n\n**Setup and safety:**\n- This lesson’s practice is on the ground; any later in-flight distraction training is dual only, at safe altitude, with you ready to take control instantly.\n- Never introduce distractions during launch, low tow, pattern, or landing while the learner is sole manipulator without immediate instructor backup already briefed.\n- Confirm dual controls are free and you can override before any distraction role-play in the ship.\n- Stop the exercise for any real traffic, weather, or mechanical concern—training scenarios never outrank actual safety.",
   "instructor_actions": "1. **Plan:** Name sterile-cockpit phases for the lesson; write control-transfer phrases and take-over criteria before any distraction practice.\n2. **Demonstrate:** Brief a dual flight; introduce a benign distraction in role-play; show a clean take-over and return of controls.\n3. **Practice:** Brief, manage a scripted distraction, and rehearse assertive take-over language and timing.\n4. **Self-evaluate:** Confirm sterile-cockpit phases are named correctly and that take-over criteria are safety-first, not ego-first.\n5. **Reinforce:** Restate when distractions are appropriate and when they are forbidden.",
   "student_actions": "- Review the affirmation, objective, and completion standards before the discussion block.\n- Read AFH/GFH/AIM distraction and sterile-cockpit material and bring field-SOP questions.\n- Rehearse control-transfer phraseology until it is automatic.\n- Practice introducing and ending a training distraction without losing the flight-path priority.\n- Self-check by demonstrating taking the controls promptly in an unsafe-trend scenario.\n- Answer the understanding check and record personal intervention triggers in the Notes Log.",
   "student_actions_title": "Instructor Practice Actions",

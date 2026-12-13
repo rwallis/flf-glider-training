@@ -1,9 +1,9 @@
 # CFI-G Lesson Plans — Area VIII: Fundamentals of Flight
 
 
-**How to use.** These are maneuver lesson plans for teaching a student. Follow each lesson’s sections in order: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Student Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log.
+**How to use.** These are maneuver lesson plans for teaching a learner. Follow each lesson’s sections in order: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Learner Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log.
 
-**Student standards.** Completion standards use **Private Pilot Glider (FAA-S-8081-22A)** tolerances for a primary student. Where **Commercial Glider (FAA-S-8081-23B)** is tighter, that difference is noted.
+**Learner standards.** Completion standards use **Private Pilot Glider (FAA-S-8081-22A)** tolerances for a primary learner. Where **Commercial Glider (FAA-S-8081-23B)** is tighter, that difference is noted.
 
 **FLF / Schweizer 2-33.** Speeds in mph are from the FLF 2-33 supplement / K&L flight manual (nose static, zero instrument error assumed). Knots are conversions for PTS wording. Fly the mph figure on an mph ASI. Dual column = 1,040 lb unless this ship is placarded 1,080 lb.
 
@@ -16,7 +16,7 @@
 
 > **Affirmation:** I make pitch the airspeed captain—trim is the autopilot that lets me look outside.
 
-**Student objective:** Track a landmark at a specified airspeed with smooth control and correct use of trim and dive brakes/spoilers.
+**Learner objective:** Track a landmark at a specified airspeed with smooth control and correct use of trim and dive brakes/spoilers.
 
 ### 1. Affirmation
 
@@ -37,7 +37,7 @@ Track a landmark at a specified airspeed with smooth control and correct use of 
 - Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Fundamentals — Straight Glides.
 - Explain pitch ↔ IAS 3 minutes
 - Demonstrate: open dive brakes → nose must lower to hold same IAS 3 minutes
-- Student flies/trims 3 minutes
+- Learner flies/trims 3 minutes
 - Flight Lesson 30 minutes — Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed.
 - Postflight discussion 5 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
@@ -57,14 +57,14 @@ Track a landmark at a specified airspeed with smooth control and correct use of 
 
 1. Explain pitch ↔ IAS.
 2. Demonstrate: open dive brakes → nose must lower to hold same IAS; sink increases.
-3. Student flies/trims; then teaches the brake effect.
+3. Learner flies/trims; then teaches the brake effect.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Student flies/trims; then teaches the brake effect.
+  - Learner flies/trims; then teaches the brake effect.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -97,7 +97,7 @@ Track a landmark at a specified airspeed with smooth control and correct use of 
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area VIII Task A*
@@ -107,7 +107,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I fly the turn as one coordinated motion—bank, back-pressure, and rudder against adverse yaw together.
 
-**Student objective:** Enter, maintain, and roll out of turns to assigned headings with coordinated controls and stable airspeed.
+**Learner objective:** Enter, maintain, and roll out of turns to assigned headings with coordinated controls and stable airspeed.
 
 ### 1. Affirmation
 
@@ -128,7 +128,7 @@ Teach: pitch/bank/airspeed relationship; adverse yaw; load factor rise with bank
 - Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Fundamentals — Turns to Headings.
 - Explain adverse yaw and yaw-string centered 3 minutes
 - Demonstrate lead for rollout 3 minutes
-- Student calls headings and coaches themselves aloud 3 minutes
+- Learner calls headings and coaches themselves aloud 3 minutes
 - Flight Lesson 30 minutes — Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed.
 - Postflight discussion 5 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
@@ -148,14 +148,14 @@ Teach: pitch/bank/airspeed relationship; adverse yaw; load factor rise with bank
 
 1. Explain adverse yaw and yaw-string centered.
 2. Demonstrate lead for rollout (roll out before heading).
-3. Student calls headings and coaches themselves aloud.
+3. Learner calls headings and coaches themselves aloud.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Student calls headings and coaches themselves aloud.
+  - Learner calls headings and coaches themselves aloud.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -188,7 +188,7 @@ Teach: pitch/bank/airspeed relationship; adverse yaw; load factor rise with bank
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area VIII Task B*

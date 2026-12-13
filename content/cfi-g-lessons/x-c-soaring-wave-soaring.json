@@ -94,6 +94,7 @@
   "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Teaching aid: Wave/rotor cross-section; oxygen equipment if available.\n\n**Setup and safety:**\n- Emphasize: violent turbulence → leave (near rotor).\n- Oxygen/hypoxia link to aeromedical (Area II.A)—coordinate, don’t duplicate whole lesson.",
   "instructor_actions": "1. Lenticular vs rotor cloud sketch.\n2. Entry upwind of rotor / local SOP.\n3. Airspace (Class A) and oxygen planning.\n4. Descent planning with daylight/fields.",
   "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- Follow each instructor demonstration, then practice the maneuver while naming the cues you use.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "student_actions_title": "Learner Actions",
   "completion_standards": "**Completion:** Instructional competence on all listed elements/common errors. (CFI-G X.C.)",
-  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+  "notes_log": "Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below."
 }

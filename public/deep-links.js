@@ -56,6 +56,8 @@
     6: 'student-actions',
     'student-actions': 'student-actions',
     student_actions: 'student-actions',
+    'learner-actions': 'student-actions',
+    learner_actions: 'student-actions',
     7: 'completion',
     completion: 'completion',
     'completion-standards': 'completion',

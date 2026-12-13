@@ -9,8 +9,8 @@
   "title": "Aeromedical Factors",
   "instructor_affirmation": "I fly only when I am fit—I use IMSAFE, I know the signs of hypoxia, hyperventilation, dehydration, fatigue, and spatial disorientation, and I do not fly under medications that impair me.",
   "student_objective": "Recognize aeromedical factors that affect glider pilots—hypoxia, hyperventilation, spatial disorientation, dehydration, fatigue, and medications—and apply IMSAFE self-assessment using PHAK aeromedical guidance, with emphasis on physiology and fitness to fly.",
-  "setup_and_safety": "- Keep discussion general; do not diagnose student medical conditions in class.\n- Emphasize grounding yourself is a professional decision, not a failure.\n- Stress that “no medical certificate required” for many glider privileges still means §61.53 fitness applies.",
-  "teaching_sequence": "1. **Explain:** IMSAFE items with soaring-specific examples (heat, long retrieves, early launches).\n2. **Explain:** Hypoxia signs, hyperventilation contrast, and oxygen rules at altitude.\n3. **Explain:** Spatial disorientation risks in cloud/haze; dehydration and fatigue on long soaring days; medication caution.\n4. **Student does:** Student applies IMSAFE to scenarios and states cancel/delay/fly with mitigations.\n5. **Teach back:** Student teaches IMSAFE to a peer and names two hypoxia symptoms.",
+  "setup_and_safety": "- Keep discussion general; do not diagnose learner medical conditions in class.\n- Emphasize grounding yourself is a professional decision, not a failure.\n- Stress that “no medical certificate required” for many glider privileges still means §61.53 fitness applies.",
+  "teaching_sequence": "1. **Explain:** IMSAFE items with soaring-specific examples (heat, long retrieves, early launches).\n2. **Explain:** Hypoxia signs, hyperventilation contrast, and oxygen rules at altitude.\n3. **Explain:** Spatial disorientation risks in cloud/haze; dehydration and fatigue on long soaring days; medication caution.\n4. **Learner does:** Learner applies IMSAFE to scenarios and states cancel/delay/fly with mitigations.\n5. **Teach back:** Learner teaches IMSAFE to a peer and names two hypoxia symptoms.",
   "common_errors": [
     {
       "cue": "Believes no medical certificate means fitness rules do not apply",
@@ -97,7 +97,7 @@
       "minutes": 8
     },
     {
-      "item": "Student runs IMSAFE on two scenarios and gives go/no-go",
+      "item": "Learner runs IMSAFE on two scenarios and gives go/no-go",
       "minutes": 5
     },
     {
@@ -108,14 +108,15 @@
     {
       "item": "Postflight discussion",
       "minutes": 5,
-      "detail": "Review any fitness issues the student self-identified and set personal limits."
+      "detail": "Review any fitness issues the learner self-identified and set personal limits."
     }
   ],
   "schedule_total_minutes": 43,
   "planned_flight_minutes": 0,
-  "equipment_setup_safety": "**Equipment:**\n- PHAK aeromedical chapter excerpts; IMSAFE card\n- Oxygen-system briefing sheet if the club flies wave or high altitude\n- Sample medication / illness scenario cards (no real medical records)\n\n**Setup and safety:**\n- Keep discussion general; do not diagnose student medical conditions in class.\n- Emphasize grounding yourself is a professional decision, not a failure.\n- Stress that “no medical certificate required” for many glider privileges still means §61.53 fitness applies.",
-  "instructor_actions": "1. **Explain:** IMSAFE items with soaring-specific examples (heat, long retrieves, early launches).\n2. **Explain:** Hypoxia signs, hyperventilation contrast, and oxygen rules at altitude.\n3. **Explain:** Spatial disorientation risks in cloud/haze; dehydration and fatigue on long soaring days; medication caution.\n4. **Student does:** Student applies IMSAFE to scenarios and states cancel/delay/fly with mitigations.\n5. **Teach back:** Student teaches IMSAFE to a peer and names two hypoxia symptoms.",
+  "equipment_setup_safety": "**Equipment:**\n- PHAK aeromedical chapter excerpts; IMSAFE card\n- Oxygen-system briefing sheet if the club flies wave or high altitude\n- Sample medication / illness scenario cards (no real medical records)\n\n**Setup and safety:**\n- Keep discussion general; do not diagnose learner medical conditions in class.\n- Emphasize grounding yourself is a professional decision, not a failure.\n- Stress that “no medical certificate required” for many glider privileges still means §61.53 fitness applies.",
+  "instructor_actions": "1. **Explain:** IMSAFE items with soaring-specific examples (heat, long retrieves, early launches).\n2. **Explain:** Hypoxia signs, hyperventilation contrast, and oxygen rules at altitude.\n3. **Explain:** Spatial disorientation risks in cloud/haze; dehydration and fatigue on long soaring days; medication caution.\n4. **Learner does:** Learner applies IMSAFE to scenarios and states cancel/delay/fly with mitigations.\n5. **Teach back:** Learner teaches IMSAFE to a peer and names two hypoxia symptoms.",
   "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Recite IMSAFE and give a glider example for each letter.\n- Describe hypoxia and hyperventilation and how you would respond to each.\n- Explain why dehydration and fatigue matter on a summer soaring day.\n- State the medication/fitness duty under §61.53 even when no medical certificate is required.\n- Teach IMSAFE back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
-  "completion_standards": "- IMSAFE recited and applied to at least two scenarios with a clear go/no-go.\n- Hypoxia and hyperventilation distinguished; altitude/oxygen awareness stated.\n- Spatial disorientation, dehydration, fatigue, and medication risks explained in operational terms.\n- Student affirms the §61.53 fitness duty for glider flight.\n- Student can name personal red flags that would cancel a training flight.",
-  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+  "student_actions_title": "Learner Actions",
+  "completion_standards": "- IMSAFE recited and applied to at least two scenarios with a clear go/no-go.\n- Hypoxia and hyperventilation distinguished; altitude/oxygen awareness stated.\n- Spatial disorientation, dehydration, fatigue, and medication risks explained in operational terms.\n- Learner affirms the §61.53 fitness duty for glider flight.\n- Learner can name personal red flags that would cancel a training flight.",
+  "notes_log": "Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below."
 }

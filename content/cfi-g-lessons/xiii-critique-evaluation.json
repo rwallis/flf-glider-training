@@ -10,7 +10,7 @@
   "title": "Critique & Evaluation",
   "instructor_affirmation": "I critique to improve the next performance—specific, constructive, and fair—and I evaluate against clear standards, not against my mood or memory of other performances.",
   "student_objective": "Deliver effective critiques and select appropriate evaluation techniques (oral quiz, written test, and performance assessment) that measure progress against stated objectives.",
-  "setup_and_safety": "- Critique practice must remain professional; no mocking language or public embarrassment of any learner.\n- When discussing real student records, protect privacy and use only authorized training files.\n- Keep evaluation scenarios realistic for glider training; do not invent unsafe “gotchas” that teach the wrong habit.\n- If the sample performance involves a flight video, pause discussion for any actual safety concern raised.",
+  "setup_and_safety": "- Critique practice must remain professional; no mocking language or public embarrassment of any learner.\n- When discussing real learner records, protect privacy and use only authorized training files.\n- Keep evaluation scenarios realistic for glider training; do not invent unsafe “gotchas” that teach the wrong habit.\n- If the sample performance involves a flight video, pause discussion for any actual safety concern raised.",
   "teaching_sequence": "1. **Plan:** Separate critique from evaluation; pick the tool (oral, written, or performance) that measures the stated objective.\n2. **Demonstrate:** Deliver a model critique of a sample performance aloud—specific, organized, and constructive.\n3. **Practice:** Critique a second sample and draft oral questions that probe understanding and application.\n4. **Self-evaluate:** Confirm the critique was objective and specific, tied to standards, and balanced with recognition of correct performance.\n5. **Reinforce:** Restate the critique characteristics and when to choose oral, written, or performance evaluation.",
   "common_errors": [
     {
@@ -50,7 +50,7 @@
     }
   ],
   "teaching_aid": "AIH critique-characteristics list; sample performance notes; oral-question worksheet tied to a lesson completion standard.",
-  "understanding_check": "“As an instructor, after a flight student’s first aerotow release was late and high, how do you structure the critique so it is specific, constructive, and useful for the next tow?”",
+  "understanding_check": "“As an instructor, after a learner’s first aerotow release was late and high, how do you structure the critique so it is specific, constructive, and useful for the next tow?”",
   "references": [
     "AIH (FAA-H-8083-9) — Critique and Evaluation (characteristics of effective critique; oral quiz; written tests; performance tests) — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/08_aih_chapter_6.pdf",
     "AIH — Assessment of Piloting Ability / authentic vs traditional assessment concepts as presented in the current handbook — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/08_aih_chapter_6.pdf",
@@ -98,7 +98,7 @@
     {
       "item": "Flight Lesson",
       "minutes": 0,
-      "detail": "Not applicable — instructor ground/FOI lesson; no student flight."
+      "detail": "Not applicable — instructor ground/FOI lesson; no learner flight."
     },
     {
       "item": "Postflight discussion",
@@ -108,7 +108,7 @@
   ],
   "schedule_total_minutes": 57,
   "planned_flight_minutes": 0,
-  "equipment_setup_safety": "**Equipment:**\n- AIH chapters on critique and evaluation\n- Sample performance notes or a short video/role-play script of a glider lesson segment\n- Blank oral-quiz and written-item worksheets; PTS/ACS or lesson completion standards for reference\n- Private space for candid critique practice\n\n**Setup and safety:**\n- Critique practice must remain professional; no mocking language or public embarrassment of any learner.\n- When discussing real student records, protect privacy and use only authorized training files.\n- Keep evaluation scenarios realistic for glider training; do not invent unsafe “gotchas” that teach the wrong habit.\n- If the sample performance involves a flight video, pause discussion for any actual safety concern raised.",
+  "equipment_setup_safety": "**Equipment:**\n- AIH chapters on critique and evaluation\n- Sample performance notes or a short video/role-play script of a glider lesson segment\n- Blank oral-quiz and written-item worksheets; PTS/ACS or lesson completion standards for reference\n- Private space for candid critique practice\n\n**Setup and safety:**\n- Critique practice must remain professional; no mocking language or public embarrassment of any learner.\n- When discussing real learner records, protect privacy and use only authorized training files.\n- Keep evaluation scenarios realistic for glider training; do not invent unsafe “gotchas” that teach the wrong habit.\n- If the sample performance involves a flight video, pause discussion for any actual safety concern raised.",
   "instructor_actions": "1. **Plan:** Separate critique from evaluation; pick the tool (oral, written, or performance) that measures the stated objective.\n2. **Demonstrate:** Deliver a model critique of a sample performance aloud—specific, organized, and constructive.\n3. **Practice:** Critique a second sample and draft oral questions that probe understanding and application.\n4. **Self-evaluate:** Confirm the critique was objective and specific, tied to standards, and balanced with recognition of correct performance.\n5. **Reinforce:** Restate the critique characteristics and when to choose oral, written, or performance evaluation.",
   "student_actions": "- Review the affirmation, objective, and completion standards before the discussion block.\n- Study AIH critique/evaluation material and rewrite one weak critique example.\n- Observe or rehearse the model critique structure and wording.\n- Practice writing a critique of the assigned sample without personal attacks or vague praise.\n- Rehearse oral questions that require more than yes/no answers.\n- Answer the understanding check and log what to improve in the Notes Log.",
   "student_actions_title": "Instructor Practice Actions",

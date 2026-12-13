@@ -14,7 +14,7 @@ export const LESSON_SECTION_ORDER = [
   { key: 'schedule', number: 3, title: 'Schedule' },
   { key: 'equipment_setup_safety', number: 4, title: 'Equipment, Setup and Safety' },
   { key: 'instructor_actions', number: 5, title: 'Instructor Actions' },
-  { key: 'student_actions', number: 6, title: 'Student Actions' },
+  { key: 'student_actions', number: 6, title: 'Learner Actions' },
   { key: 'completion_standards', number: 7, title: 'Completion Standards' },
   { key: 'common_errors', number: 8, title: 'Common Errors' },
   {
@@ -29,7 +29,7 @@ export const LESSON_SECTION_ORDER = [
 export const LESSON_SECTION_TITLES = LESSON_SECTION_ORDER.map((s) => `${s.number}. ${s.title}`);
 
 export const NOTES_LOG_TEXT =
-  'Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.';
+  'Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.';
 
 /** Short schedule label for one numbered teaching-sequence step. */
 export function schedulePartLabel(stepText, index) {
@@ -214,7 +214,7 @@ function draftCompletionStandards(lesson, completionParagraphs) {
   );
   const lines = standards.map((p) => `- ${p.replace(/\n/g, ' ')}`);
   lines.push(
-    `- The student meets the objective — ${String(lesson.student_objective || '').replace(/\.$/, '')} — consistently, with the instructor coaching only for safety.`
+    `- The learner meets the objective — ${String(lesson.student_objective || '').replace(/\.$/, '')} — consistently, with the instructor coaching only for safety.`
   );
   return lines.join('\n');
 }
@@ -267,10 +267,10 @@ function equipmentIntro(lesson) {
 }
 
 const OBJECTIVE_LABEL_RE =
-  /^\s*(?:\*\*|__)?\s*(?:student|lesson|learning|overall|performance|terminal)?\s*objectives?\s*(?:\*\*|__)?\s*:\s*(?:\*\*|__)?\s*/i;
+  /^\s*(?:\*\*|__)?\s*(?:student|learner|lesson|learning|overall|performance|terminal)?\s*objectives?\s*(?:\*\*|__)?\s*:\s*(?:\*\*|__)?\s*/i;
 
 const OBJECTIVE_HEADING_RE =
-  /^\s*(?:#{1,6}\s*|(?:\*\*|__))?\s*(?:student|lesson|learning|overall|performance|terminal)?\s*objectives?\s*:?\s*(?:\*\*|__)?\s*:?\s*$/i;
+  /^\s*(?:#{1,6}\s*|(?:\*\*|__))?\s*(?:student|learner|lesson|learning|overall|performance|terminal)?\s*objectives?\s*:?\s*(?:\*\*|__)?\s*:?\s*$/i;
 
 function objectiveKey(text) {
   return String(text || '')
@@ -281,7 +281,7 @@ function objectiveKey(text) {
 }
 
 /**
- * Objective text as one flowing section: no "Student objective" label or similar
+ * Objective text as one flowing section: no "Learner objective" label or similar
  * sub-heading, and no paragraph that repeats the objective statement or an
  * earlier paragraph word for word.
  */
@@ -345,13 +345,13 @@ export function toRestructuredLesson(lesson) {
   };
 }
 
-/** Display title for section 6 (Student Actions vs Instructor Practice Actions). */
+/** Display title for section 6 (Learner Actions vs Instructor Practice Actions). */
 export function sectionSixTitle(lesson) {
   if (lesson?.student_actions_title) return String(lesson.student_actions_title);
   if (lesson?.instructor_only || String(lesson?.area || '') === 'XIII') {
     return 'Instructor Practice Actions';
   }
-  return 'Student Actions';
+  return 'Learner Actions';
 }
 
 /** Ordered sections for rendering or export: [{ number, key, title, ... }]. */

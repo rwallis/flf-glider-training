@@ -10,7 +10,7 @@
   "instructor_affirmation": "I plan the pattern before I enter it, arrive at the initial point with height to spare, and fly downwind, base, and final so I can land where I intend with traffic in sight.",
   "student_objective": "Plan and fly a glider traffic pattern that accounts for wind, traffic, terrain, and glider performance, and land as intended.",
   "setup_and_safety": "- Brief the pattern direction, initial point, and landing area before flight.\n- Enter at the planned height; if low, modify the pattern early rather than stretching the glide.\n- Keep turns coordinated and within 45 degrees of bank.\n- Watch for traffic on downwind, base, and final, including aircraft on a long final.\n- Do not make a 360-degree turn on the downwind leg.\n- Instructor takes control if the pattern becomes unsafe or the glider is too low to reach the landing area.",
-  "teaching_sequence": "1. **Explain:** Field pattern, initial point, leg heights, wind effects, and right-of-way.\n2. **Demonstrate:** Fly a pattern and call out the initial point, the downwind sight picture, the turn to base, and the final approach.\n3. **Student does:** Student plans and flies the pattern; instructor coaches height, spacing, and traffic scan.\n4. **Variations:** Show how wind, sink, and traffic change the downwind length and the base turn.\n5. **Review:** Compare the flown pattern with the plan and the completion standards.",
+  "teaching_sequence": "1. **Explain:** Field pattern, initial point, leg heights, wind effects, and right-of-way.\n2. **Demonstrate:** Fly a pattern and call out the initial point, the downwind sight picture, the turn to base, and the final approach.\n3. **Learner does:** Learner plans and flies the pattern; instructor coaches height, spacing, and traffic scan.\n4. **Variations:** Show how wind, sink, and traffic change the downwind length and the base turn.\n5. **Review:** Compare the flown pattern with the plan and the completion standards.",
   "common_errors": [
     {
       "cue": "Enters the pattern too low",
@@ -93,17 +93,17 @@
       "minutes": 5
     },
     {
-      "item": "Student plans a pattern for the current wind and briefs it",
+      "item": "Learner plans a pattern for the current wind and briefs it",
       "minutes": 5
     },
     {
-      "item": "Student explains how to adjust the pattern for traffic and sink",
+      "item": "Learner explains how to adjust the pattern for traffic and sink",
       "minutes": 4
     },
     {
       "item": "Flight Lesson",
       "minutes": 30,
-      "detail": "Fly the pattern with the instructor: entry at the initial point, downwind, base, and final, with the student flying and the instructor coaching."
+      "detail": "Fly the pattern with the instructor: entry at the initial point, downwind, base, and final, with the learner flying and the instructor coaching."
     },
     {
       "item": "Postflight discussion",
@@ -114,8 +114,9 @@
   "schedule_total_minutes": 66,
   "planned_flight_minutes": 30,
   "equipment_setup_safety": "**Equipment:**\n- Training glider, GFM approach speed, and landing checklist\n- Airport diagram or sketch of the local pattern, windsock, and sectional chart\n- Radio, if installed\n\n**Setup and safety:**\n- Brief the pattern direction, initial point, and landing area before flight.\n- Enter at the planned height; if low, modify the pattern early rather than stretching the glide.\n- Keep turns coordinated and within 45 degrees of bank.\n- Watch for traffic on downwind, base, and final, including aircraft on a long final.\n- Do not make a 360-degree turn on the downwind leg.\n- Instructor takes control if the pattern becomes unsafe or the glider is too low to reach the landing area.",
-  "instructor_actions": "1. **Explain:** Field pattern, initial point, leg heights, wind effects, and right-of-way.\n2. **Demonstrate:** Fly a pattern and call out the initial point, the downwind sight picture, the turn to base, and the final approach.\n3. **Student does:** Student plans and flies the pattern; instructor coaches height, spacing, and traffic scan.\n4. **Variations:** Show how wind, sink, and traffic change the downwind length and the base turn.\n5. **Review:** Compare the flown pattern with the plan and the completion standards.",
+  "instructor_actions": "1. **Explain:** Field pattern, initial point, leg heights, wind effects, and right-of-way.\n2. **Demonstrate:** Fly a pattern and call out the initial point, the downwind sight picture, the turn to base, and the final approach.\n3. **Learner does:** Learner plans and flies the pattern; instructor coaches height, spacing, and traffic scan.\n4. **Variations:** Show how wind, sink, and traffic change the downwind length and the base turn.\n5. **Review:** Compare the flown pattern with the plan and the completion standards.",
   "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Sketch the local pattern and mark the initial point, direction, and landing area.\n- Plan the pattern for the current wind and brief it.\n- Complete the landing checklist before downwind.\n- Fly the initial point, downwind, base, and final, calling out traffic.\n- Adjust the downwind and base for wind, sink, and traffic.\n- Teach the pattern back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "student_actions_title": "Learner Actions",
   "completion_standards": "- Pattern planned for the field, wind, and traffic before entry.\n- Initial point reached at the planned height, or the pattern adjusted early if lower.\n- Downwind, base, and final flown with the landing area in reach and traffic in sight.\n- Turns coordinated and within 45 degrees of bank; no 360-degree turn on downwind.\n- Approach stabilized at the recommended speed, leading to a landing in the intended area.",
-  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+  "notes_log": "Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below."
 }

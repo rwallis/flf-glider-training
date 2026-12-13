@@ -1,6 +1,6 @@
 {
   "title": "CFI-G Maneuver Lesson Plans",
-  "description": "Maneuver lesson plans for teaching a student — Areas VII–XII, plus Instructor Lessons (Area XIII, instructors only). Each lesson follows the same sections: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Student Actions (Instructor Practice Actions for Area XIII), Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log.",
+  "description": "Maneuver lesson plans for teaching a learner — Areas VII–XII, plus Instructor Lessons (Area XIII, instructors only). Each lesson follows the same sections: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Learner Actions (Instructor Practice Actions for Area XIII), Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log.",
   "source_pts": "FAA-S-8081-8C",
   "source_pts_title": "Flight Instructor Practical Test Standards for Glider Category",
   "source_pts_date": "November 2023 (effective May 31, 2024)",
@@ -38,7 +38,7 @@
     },
     {
       "number": 6,
-      "title": "Student Actions"
+      "title": "Learner Actions"
     },
     {
       "number": 7,

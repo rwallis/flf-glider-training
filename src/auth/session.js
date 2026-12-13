@@ -61,7 +61,7 @@ export function createTestSessionMiddleware(authConfig) {
         {
           sub: String(sub),
           email: String(email).toLowerCase(),
-          name: isAdmin ? 'Test Instructor' : 'Test Student',
+          name: isAdmin ? 'Test Instructor' : 'Test Learner',
           picture: null
         },
         { isAdmin }

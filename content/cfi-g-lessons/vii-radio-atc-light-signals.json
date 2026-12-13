@@ -10,7 +10,7 @@
   "instructor_affirmation": "I make short, clear radio calls with who I am calling, who I am, where I am, and what I intend, and if the radio fails I know the ATC light signals and how to acknowledge them.",
   "student_objective": "Use correct radio technique and phraseology for glider operations, and recognize and respond to ATC light signals.",
   "setup_and_safety": "- Practice calls on the ground before transmitting on an active frequency; do not transmit practice calls on the CTAF or tower frequency.\n- Keep the volume set so calls can be heard, and keep the microphone away from the airflow.\n- Flying the glider comes before any radio call.\n- At a towered airport, do not move onto a runway or launch without the required clearance.",
-  "teaching_sequence": "1. **Explain:** Radio technique; the parts of a call; CTAF use; tower communications; emergency calls; the limits of light signals.\n2. **Demonstrate:** Make a position call, a pattern call, and a readback, then show each light signal on the card.\n3. **Student does:** Student makes the calls for a launch and a pattern, then responds to light-signal scenarios for a glider on the ground and in flight.\n4. **Practice period:** Student makes real calls if a flight is flown and the radio is available; otherwise repeats the sequence on the ground.\n5. **Teach back:** Student explains the light signals and answers the understanding check.",
+  "teaching_sequence": "1. **Explain:** Radio technique; the parts of a call; CTAF use; tower communications; emergency calls; the limits of light signals.\n2. **Demonstrate:** Make a position call, a pattern call, and a readback, then show each light signal on the card.\n3. **Learner does:** Learner makes the calls for a launch and a pattern, then responds to light-signal scenarios for a glider on the ground and in flight.\n4. **Practice period:** Learner makes real calls if a flight is flown and the radio is available; otherwise repeats the sequence on the ground.\n5. **Teach back:** Learner explains the light signals and answers the understanding check.",
   "common_errors": [
     {
       "cue": "Transmits without listening first",
@@ -97,13 +97,13 @@
       "minutes": 6
     },
     {
-      "item": "Student responds to light-signal scenarios on the ground and in the pattern",
+      "item": "Learner responds to light-signal scenarios on the ground and in the pattern",
       "minutes": 5
     },
     {
       "item": "Flight Lesson",
       "minutes": 15,
-      "detail": "Practice period: student makes the radio calls on a flight if the glider has a radio and traffic permits; otherwise the calls and light-signal responses are practiced on the ground."
+      "detail": "Practice period: learner makes the radio calls on a flight if the glider has a radio and traffic permits; otherwise the calls and light-signal responses are practiced on the ground."
     },
     {
       "item": "Postflight discussion",
@@ -114,8 +114,9 @@
   "schedule_total_minutes": 55,
   "planned_flight_minutes": 15,
   "equipment_setup_safety": "**Equipment:**\n- Glider radio, or a handheld aviation radio, set to the local frequency\n- Airport diagram, Chart Supplement entry, and the CTAF or tower frequency\n- Light-signal card showing the §91.125 meanings\n- Phonetic alphabet card\n\n**Setup and safety:**\n- Practice calls on the ground before transmitting on an active frequency; do not transmit practice calls on the CTAF or tower frequency.\n- Keep the volume set so calls can be heard, and keep the microphone away from the airflow.\n- Flying the glider comes before any radio call.\n- At a towered airport, do not move onto a runway or launch without the required clearance.",
-  "instructor_actions": "1. **Explain:** Radio technique; the parts of a call; CTAF use; tower communications; emergency calls; the limits of light signals.\n2. **Demonstrate:** Make a position call, a pattern call, and a readback, then show each light signal on the card.\n3. **Student does:** Student makes the calls for a launch and a pattern, then responds to light-signal scenarios for a glider on the ground and in flight.\n4. **Practice period:** Student makes real calls if a flight is flown and the radio is available; otherwise repeats the sequence on the ground.\n5. **Teach back:** Student explains the light signals and answers the understanding check.",
+  "instructor_actions": "1. **Explain:** Radio technique; the parts of a call; CTAF use; tower communications; emergency calls; the limits of light signals.\n2. **Demonstrate:** Make a position call, a pattern call, and a readback, then show each light signal on the card.\n3. **Learner does:** Learner makes the calls for a launch and a pattern, then responds to light-signal scenarios for a glider on the ground and in flight.\n4. **Practice period:** Learner makes real calls if a flight is flown and the radio is available; otherwise repeats the sequence on the ground.\n5. **Teach back:** Learner explains the light signals and answers the understanding check.",
   "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Find the CTAF or tower frequency for the field.\n- Make a position call that includes the airport, “glider,” the identification, position, and intention.\n- Make pattern calls for downwind, base, and final, and a call when clear of the runway.\n- Make a practice distress call on the ground, including position and intentions.\n- State the meaning of each light signal for an aircraft on the ground and in flight.\n- Acknowledge a light signal by moving the ailerons or rudder.\n- Teach the signals back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
-  "completion_standards": "- Radio calls are clear, brief, and include who is called, who is calling, position, and intention.\n- CTAF and tower procedures used correctly for the field.\n- Distress and urgency calls stated with the required information.\n- Each light signal identified with the correct meaning and response, including acknowledgment.\n- Student continues to fly the glider while communicating.",
-  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+  "student_actions_title": "Learner Actions",
+  "completion_standards": "- Radio calls are clear, brief, and include who is called, who is calling, position, and intention.\n- CTAF and tower procedures used correctly for the field.\n- Distress and urgency calls stated with the required information.\n- Each light signal identified with the correct meaning and response, including acknowledgment.\n- Learner continues to fly the glider while communicating.",
+  "notes_log": "Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below."
 }

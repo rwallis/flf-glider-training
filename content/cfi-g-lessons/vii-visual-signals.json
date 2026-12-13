@@ -10,7 +10,7 @@
   "instructor_affirmation": "I use the standard signals with the wing runner, the tow pilot, and the ground crew, and I stop the launch whenever a signal is unclear.",
   "student_objective": "Give, recognize, and respond to the standard visual signals used for ground handling, launch, and aerotow.",
   "setup_and_safety": "- Practice signals on the ground before any launch.\n- Brief the crew on any local signal that differs from the standard.\n- Keep the wing runner clear of the rope and the towplane path.\n- Stop the launch if any signal is missed or misunderstood.\n- Do not practice in-flight turn or speed signals below 1,000 feet AGL.",
-  "teaching_sequence": "1. **Explain:** Why standard signals are used; each prelaunch signal; each in-flight signal and the correct response; ground-launch flags and paddles.\n2. **Demonstrate:** Give each prelaunch signal with the wing runner and have the student watch from the cockpit.\n3. **Student does:** Student acts as pilot, then as wing runner, through a full launch sequence including hold, stop, and release.\n4. **In-flight signals:** Use a model or a diagram for each signal; if a flight is flown, point out any signal the tow pilot gives.\n5. **Teach back:** Student teaches the signals to a new wing runner and answers the understanding check.",
+  "teaching_sequence": "1. **Explain:** Why standard signals are used; each prelaunch signal; each in-flight signal and the correct response; ground-launch flags and paddles.\n2. **Demonstrate:** Give each prelaunch signal with the wing runner and have the learner watch from the cockpit.\n3. **Learner does:** Learner acts as pilot, then as wing runner, through a full launch sequence including hold, stop, and release.\n4. **In-flight signals:** Use a model or a diagram for each signal; if a flight is flown, point out any signal the tow pilot gives.\n5. **Teach back:** Learner teaches the signals to a new wing runner and answers the understanding check.",
   "common_errors": [
     {
       "cue": "Raises the wing before the pilot signals ready",
@@ -92,17 +92,17 @@
       "minutes": 8
     },
     {
-      "item": "Student gives and answers the signals in a launch sequence",
+      "item": "Learner gives and answers the signals in a launch sequence",
       "minutes": 8
     },
     {
-      "item": "Student explains each in-flight signal and the correct response",
+      "item": "Learner explains each in-flight signal and the correct response",
       "minutes": 5
     },
     {
       "item": "Flight Lesson",
       "minutes": 15,
-      "detail": "Ground practice period: student acts as wing runner and as pilot during a launch sequence, and the instructor points out in-flight signals on a flight if one is flown. A flight is not required."
+      "detail": "Ground practice period: learner acts as wing runner and as pilot during a launch sequence, and the instructor points out in-flight signals on a flight if one is flown. A flight is not required."
     },
     {
       "item": "Postflight discussion",
@@ -113,8 +113,9 @@
   "schedule_total_minutes": 57,
   "planned_flight_minutes": 15,
   "equipment_setup_safety": "**Equipment:**\n- Glider and towplane, or a mock launch line, with a wing runner\n- Signal chart from the Glider Flying Handbook or the club signal card\n- Flags or paddles if ground launch is taught\n- Radio, if installed, to show how calls supplement signals\n\n**Setup and safety:**\n- Practice signals on the ground before any launch.\n- Brief the crew on any local signal that differs from the standard.\n- Keep the wing runner clear of the rope and the towplane path.\n- Stop the launch if any signal is missed or misunderstood.\n- Do not practice in-flight turn or speed signals below 1,000 feet AGL.",
-  "instructor_actions": "1. **Explain:** Why standard signals are used; each prelaunch signal; each in-flight signal and the correct response; ground-launch flags and paddles.\n2. **Demonstrate:** Give each prelaunch signal with the wing runner and have the student watch from the cockpit.\n3. **Student does:** Student acts as pilot, then as wing runner, through a full launch sequence including hold, stop, and release.\n4. **In-flight signals:** Use a model or a diagram for each signal; if a flight is flown, point out any signal the tow pilot gives.\n5. **Teach back:** Student teaches the signals to a new wing runner and answers the understanding check.",
+  "instructor_actions": "1. **Explain:** Why standard signals are used; each prelaunch signal; each in-flight signal and the correct response; ground-launch flags and paddles.\n2. **Demonstrate:** Give each prelaunch signal with the wing runner and have the learner watch from the cockpit.\n3. **Learner does:** Learner acts as pilot, then as wing runner, through a full launch sequence including hold, stop, and release.\n4. **In-flight signals:** Use a model or a diagram for each signal; if a flight is flown, point out any signal the tow pilot gives.\n5. **Teach back:** Learner teaches the signals to a new wing runner and answers the understanding check.",
   "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Study the signal chart and name each signal before practicing it.\n- Give each prelaunch signal clearly and watch for the crew’s response.\n- Act as wing runner and relay take up slack, hold, begin takeoff, and stop.\n- State the response to “release immediately” and to the rudder-fan signal.\n- Stop and repeat any signal that is not understood.\n- During the practice period, take part in a launch sequence under supervision.\n- Teach the signals back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "student_actions_title": "Learner Actions",
   "completion_standards": "- Each prelaunch signal given and recognized correctly.\n- In-flight signals identified, with the correct response to release immediately and to check the dive brakes.\n- Turn and speed signals used only at or above 1,000 feet AGL.\n- Launch stopped when a signal is unclear.\n- Local signal differences identified from the briefing.",
-  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+  "notes_log": "Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below."
 }

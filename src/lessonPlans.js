@@ -66,7 +66,7 @@ export async function listLessonPlanSummaries({ force = false } = {}) {
     title: index.title || 'CFI-G Maneuver Lesson Plans',
     description:
       index.description ||
-      'Maneuver lesson plans for teaching a student — Areas VII–XII, plus Instructor Lessons.',
+      'Maneuver lesson plans for teaching a learner — Areas VII–XII, plus Instructor Lessons.',
     source_pts: index.source_pts,
     source_pts_title: index.source_pts_title,
     source_pts_date: index.source_pts_date,

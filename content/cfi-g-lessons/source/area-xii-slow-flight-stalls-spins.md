@@ -1,9 +1,9 @@
 # CFI-G Lesson Plans — Area XII: Slow Flight, Stalls, and Spins
 
 
-**How to use.** These are maneuver lesson plans for teaching a student. Follow each lesson’s sections in order: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Student Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log.
+**How to use.** These are maneuver lesson plans for teaching a learner. Follow each lesson’s sections in order: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Learner Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log.
 
-**Student standards.** Completion standards use **Private Pilot Glider (FAA-S-8081-22A)** tolerances for a primary student. Where **Commercial Glider (FAA-S-8081-23B)** is tighter, that difference is noted.
+**Learner standards.** Completion standards use **Private Pilot Glider (FAA-S-8081-22A)** tolerances for a primary learner. Where **Commercial Glider (FAA-S-8081-23B)** is tighter, that difference is noted.
 
 **FLF / Schweizer 2-33.** Speeds in mph are from the FLF 2-33 supplement / K&L flight manual (nose static, zero instrument error assumed). Knots are conversions for PTS wording. Fly the mph figure on an mph ASI. Dual column = 1,040 lb unless this ship is placarded 1,080 lb.
 
@@ -19,7 +19,7 @@
 
 > **Affirmation:** I set slow flight where the next ounce of AOA is a stall—and I pick up a low wing with rudder first.
 
-**Student objective:** Establish and maintain minimum controllable airspeed in straight and turning flight with smooth, coordinated controls.
+**Learner objective:** Establish and maintain minimum controllable airspeed in straight and turning flight with smooth, coordinated controls.
 
 ### 1. Affirmation
 
@@ -66,7 +66,7 @@ Add speed in turbulence or as bank increases. Raising a low wing: **rudder first
 2. Turns at shallow bank only.
 3. Induced distraction: raise wing with rudder technique.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
@@ -104,7 +104,7 @@ Add speed in turbulence or as bank increases. Raising a low wing: **rudder first
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area XII Task A*
@@ -114,7 +114,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I recover at the first buffet—because a deep stall near the ground is how we write accident reports.
 
-**Student objective:** Recognize the approach to stall and recover promptly in straight and turning configurations, with and without dive brakes as specified.
+**Learner objective:** Recognize the approach to stall and recover promptly in straight and turning configurations, with and without dive brakes as specified.
 
 ### 1. Affirmation
 
@@ -130,7 +130,7 @@ Recognize the approach to stall and recover promptly in straight and turning con
 
 **Commercial PTS:** **15° ±5°** bank; recover promptly at **first buffet or rapid decay of control effectiveness**.
 
-For CFI teaching primary students, emphasize **early recovery** (commercial wording) as best practice even when private says “at the stall.”
+For CFI teaching primary learners, emphasize **early recovery** (commercial wording) as best practice even when private says “at the stall.”
 
 Teach factors: weight, CG, load factor, dive brakes, bank; uncoordinated stall → spin risk (pattern).
 
@@ -141,7 +141,7 @@ Teach factors: weight, CG, load factor, dive brakes, bank; uncoordinated stall �
 - Discussion 13 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Stalls — Recognition and Recovery.
 - AOA story 3 minutes
 - Demo straight then turning 3 minutes
-- Student calls “buffet” and recovers immediately 3 minutes
+- Learner calls “buffet” and recovers immediately 3 minutes
 - Debrief pattern-stall scenarios 3 minutes
 - Flight Lesson 30 minutes — Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed.
 - Postflight discussion 7 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
@@ -163,15 +163,15 @@ Teach factors: weight, CG, load factor, dive brakes, bank; uncoordinated stall �
 
 1. AOA story (not ASI myth).
 2. Demo straight then turning; brakes open/closed as planned.
-3. Student calls “buffet” and recovers immediately.
+3. Learner calls “buffet” and recovers immediately.
 4. Debrief pattern-stall scenarios.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Student calls “buffet” and recovers immediately.
+  - Learner calls “buffet” and recovers immediately.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -206,7 +206,7 @@ Teach factors: weight, CG, load factor, dive brakes, bank; uncoordinated stall �
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area XII Task B*
@@ -216,7 +216,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I only spin airplanes approved for it—and I recover by the book before anything else.
 
-**Student objective:** Teach spin aerodynamics, approval status, unintentional-spin avoidance, and intentional spin entry/recovery—or present a certified logbook record of instructional spin competency if the evaluator accepts it in lieu of flight.
+**Learner objective:** Teach spin aerodynamics, approval status, unintentional-spin avoidance, and intentional spin entry/recovery—or present a certified logbook record of instructional spin competency if the evaluator accepts it in lieu of flight.
 
 ### 1. Affirmation
 
@@ -228,7 +228,7 @@ Teach spin aerodynamics, approval status, unintentional-spin avoidance, and inte
 
 **CFI-G XII.C NOTE:** Evaluator may accept a logbook record attesting instructional competency in spin entries, spins, and recoveries, certified by the instructing CFI, in lieu of this task.
 
-Teach: spin aerodynamics; airworthiness category/type certificate approval; weight/CG/coordination effects; unintentional spin situations; imminent recovery; intentional entry altitude; maintaining spin; orientation; recovery altitude; student anxiety.
+Teach: spin aerodynamics; airworthiness category/type certificate approval; weight/CG/coordination effects; unintentional spin situations; imminent recovery; intentional entry altitude; maintaining spin; orientation; recovery altitude; learner anxiety.
 
 **2-33:** Utility category—aerobatic maneuvers **except spins** are prohibited → **spins are an approved maneuver** on type. Still use GFM recovery and limitations; confirm this serial’s manual.
 
@@ -240,7 +240,7 @@ Teach: spin aerodynamics; airworthiness category/type certificate approval; weig
 - Spin vs spiral discrimination 3 minutes
 - Incipient vs developed 3 minutes
 - Entry only after clearing + altitude call 3 minutes
-- Anxiety: brief what student will feel 3 minutes
+- Anxiety: brief what learner will feel 3 minutes
 - Flight Lesson 30 minutes — Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed.
 - Postflight discussion 7 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
@@ -262,14 +262,14 @@ Teach: spin aerodynamics; airworthiness category/type certificate approval; weig
 1. Spin vs spiral discrimination.
 2. Incipient vs developed (GFH Ch. 8 phases).
 3. Entry only after clearing + altitude call.
-4. Anxiety: brief what student will feel; positive transfer from prior stall work.
+4. Anxiety: brief what learner will feel; positive transfer from prior stall work.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Anxiety: brief what student will feel; positive transfer from prior stall work.
+  - Anxiety: brief what learner will feel; positive transfer from prior stall work.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -303,7 +303,7 @@ Teach: spin aerodynamics; airworthiness category/type certificate approval; weig
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area XII Task C*

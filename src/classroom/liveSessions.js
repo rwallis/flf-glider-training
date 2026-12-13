@@ -357,7 +357,7 @@ export function createLiveSessionManager() {
 
       const studentCount = [...session.roster.values()].filter((s) => s.role === 'student').length;
       if (studentCount >= session.maxStudents) {
-        const err = new Error(`This live session is full (max ${session.maxStudents} students)`);
+        const err = new Error(`This live session is full (max ${session.maxStudents} learners)`);
         err.status = 403;
         throw err;
       }

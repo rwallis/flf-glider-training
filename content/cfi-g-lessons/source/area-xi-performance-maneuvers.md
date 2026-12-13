@@ -1,9 +1,9 @@
 # CFI-G Lesson Plans — Area XI: Performance Maneuvers
 
 
-**How to use.** These are maneuver lesson plans for teaching a student. Follow each lesson’s sections in order: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Student Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log.
+**How to use.** These are maneuver lesson plans for teaching a learner. Follow each lesson’s sections in order: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Learner Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log.
 
-**Student standards.** Completion standards use **Private Pilot Glider (FAA-S-8081-22A)** tolerances for a primary student. Where **Commercial Glider (FAA-S-8081-23B)** is tighter, that difference is noted.
+**Learner standards.** Completion standards use **Private Pilot Glider (FAA-S-8081-22A)** tolerances for a primary learner. Where **Commercial Glider (FAA-S-8081-23B)** is tighter, that difference is noted.
 
 **FLF / Schweizer 2-33.** Speeds in mph are from the FLF 2-33 supplement / K&L flight manual (nose static, zero instrument error assumed). Knots are conversions for PTS wording. Fly the mph figure on an mph ASI. Dual column = 1,040 lb unless this ship is placarded 1,080 lb.
 
@@ -16,7 +16,7 @@
 
 > **Affirmation:** I clear, set entry speed, and respect the load factor—45° is steep enough to feel the truth without inviting a spiral.
 
-**Student objective:** Perform steep turns with understanding of load factor, stall-speed increase, and overbanking tendency.
+**Learner objective:** Perform steep turns with understanding of load factor, stall-speed increase, and overbanking tendency.
 
 ### 1. Affirmation
 
@@ -39,7 +39,7 @@ Perform steep turns with understanding of load factor, stall-speed increase, and
 - Discussion 12 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Performance Maneuvers — Steep Turns.
 - Explain load factor vs stall speed with numbers 3 minutes
 - Demonstrate entry: speed set → bank → back-pressure → opposite… 3 minutes
-- Student calls bank and IAS aloud each 90° 3 minutes
+- Learner calls bank and IAS aloud each 90° 3 minutes
 - Flight Lesson 30 minutes — Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed.
 - Postflight discussion 7 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
@@ -59,14 +59,14 @@ Perform steep turns with understanding of load factor, stall-speed increase, and
 
 1. Explain load factor vs stall speed with numbers.
 2. Demonstrate entry: speed set → bank → back-pressure → opposite aileron as needed.
-3. Student calls bank and IAS aloud each 90°.
+3. Learner calls bank and IAS aloud each 90°.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Student calls bank and IAS aloud each 90°.
+  - Learner calls bank and IAS aloud each 90°.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -100,7 +100,7 @@ Perform steep turns with understanding of load factor, stall-speed increase, and
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area XI Task A*
@@ -110,7 +110,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I name the spiral early—reduce bank, then unload—because pulling only digs the grave deeper.
 
-**Student objective:** Recognize a developing high-speed spiral and recover with the correct smooth control sequence.
+**Learner objective:** Recognize a developing high-speed spiral and recover with the correct smooth control sequence.
 
 ### 1. Affirmation
 
@@ -135,7 +135,7 @@ Teach: causes (steep turn gone wrong, disorientation, chasing nose with elevator
 - Discussion 12 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Performance Maneuvers — Recovery from a Spiral Dive.
 - Contrast spin vs spiral 3 minutes
 - Board the recovery order 3 minutes
-- Student teaches recovery without touching elevator first 3 minutes
+- Learner teaches recovery without touching elevator first 3 minutes
 - Flight Lesson 30 minutes — Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed.
 - Postflight discussion 7 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
@@ -149,20 +149,20 @@ Teach: causes (steep turn gone wrong, disorientation, chasing nose with elevator
 
 **Setup and safety:**
 - Demonstrate only with safe altitude and intentional mild entry under instructor control as appropriate; much of this lesson is recognition/oral + careful flight demo.
-- Intervene instantly if speed toward Vne or student pulls while steeply banked.
+- Intervene instantly if speed toward Vne or learner pulls while steeply banked.
 
 ### 5. Instructor Actions
 
 1. Contrast spin vs spiral (ASI high in spiral; stalled/yawing in spin).
 2. Board the recovery order.
-3. Student teaches recovery without touching elevator first.
+3. Learner teaches recovery without touching elevator first.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Student teaches recovery without touching elevator first.
+  - Learner teaches recovery without touching elevator first.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -194,7 +194,7 @@ Teach: causes (steep turn gone wrong, disorientation, chasing nose with elevator
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area XI Task B*

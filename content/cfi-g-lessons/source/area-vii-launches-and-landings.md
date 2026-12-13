@@ -1,9 +1,9 @@
 # CFI-G Lesson Plans — Area VII: Launches and Landings
 
 
-**How to use.** These are maneuver lesson plans for teaching a student. Follow each lesson’s sections in order: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Student Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log.
+**How to use.** These are maneuver lesson plans for teaching a learner. Follow each lesson’s sections in order: Affirmation, Objective, Schedule, Equipment Setup and Safety, Instructor Actions, Learner Actions, Completion Standards, Common Errors, Teaching Aid and Understanding Check, References, and Notes Log.
 
-**Student standards.** Completion standards use **Private Pilot Glider (FAA-S-8081-22A)** tolerances for a primary student. Where **Commercial Glider (FAA-S-8081-23B)** is tighter, that difference is noted.
+**Learner standards.** Completion standards use **Private Pilot Glider (FAA-S-8081-22A)** tolerances for a primary learner. Where **Commercial Glider (FAA-S-8081-23B)** is tighter, that difference is noted.
 
 **FLF / Schweizer 2-33.** Speeds in mph are from the FLF 2-33 supplement / K&L flight manual (nose static, zero instrument error assumed). Knots are conversions for PTS wording. Fly the mph figure on an mph ASI. Dual column = 1,040 lb unless this ship is placarded 1,080 lb.
 
@@ -60,7 +60,7 @@
 
 > **Affirmation:** I assemble the glider by the checklist, without rushing or distractions, and I prove every connection with the critical assembly check and a positive control check before I fly.
 
-**Student objective:** Assemble the glider using the manufacturer’s checklist, account for all hardware and tools, and verify every critical connection before flight.
+**Learner objective:** Assemble the glider using the manufacturer’s checklist, account for all hardware and tools, and verify every critical connection before flight.
 
 ### 1. Affirmation
 
@@ -87,8 +87,8 @@ Assemble the glider using the manufacturer’s checklist, account for all hardwa
 - Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Assembly.
 - Explain the assembly sequence, documents, and hardware control 5 minutes
 - Demonstrate wing, strut, and control connections on the glider 8 minutes
-- Student assembles under supervision, then completes the CAC and positive control check 12 minutes
-- Student teaches the assembly back and explains each safety pin and check 5 minutes
+- Learner assembles under supervision, then completes the CAC and positive control check 12 minutes
+- Learner teaches the assembly back and explains each safety pin and check 5 minutes
 - Flight Lesson 0 minutes — Not applicable — Assembly is a ground/hangar lesson; the positive control check replaces the flight block. The assembled glider is flown on the next scheduled flight lesson.
 - Postflight discussion 5 minutes — Review the assembly against the completion standards, note any missed steps, and plan the preflight inspection.
 
@@ -114,11 +114,11 @@ Assemble the glider using the manufacturer’s checklist, account for all hardwa
 
 1. **Explain:** Why assembly errors are dangerous; the role of the written checklist; documents required on board; hardware and tool control.
 2. **Demonstrate:** Walk through the GFM assembly sequence on the glider, naming each bolt, pin, and safety device and showing correct safetying.
-3. **Student does:** Student leads the assembly with helpers while reading the checklist aloud; instructor watches each connection and stops the process for any skipped step or interruption.
-4. **Verify:** Instructor has the student complete the critical assembly checklist and perform the positive control check with a helper, checking each surface for correct direction and firm connection.
-5. **Teach back:** Student explains each connection and what a failed positive control check would look like, and describes disassembly and storage.
+3. **Learner does:** Learner leads the assembly with helpers while reading the checklist aloud; instructor watches each connection and stops the process for any skipped step or interruption.
+4. **Verify:** Instructor has the learner complete the critical assembly checklist and perform the positive control check with a helper, checking each surface for correct direction and firm connection.
+5. **Teach back:** Learner explains each connection and what a failed positive control check would look like, and describes disassembly and storage.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Read the GFM assembly section before the lesson and bring any questions.
@@ -137,7 +137,7 @@ Assemble the glider using the manufacturer’s checklist, account for all hardwa
 - Critical assembly checklist completed when the manufacturer provides one.
 - Positive control check completed on every control surface, with correct movement and no free play; any discrepancy found and corrected before flight.
 - Hardware and tools inventoried; required documents confirmed on board.
-- Student can explain each connection and the reason for each check.
+- Learner can explain each connection and the reason for each check.
 
 ### 8. Common Errors
 
@@ -168,7 +168,7 @@ Assemble the glider using the manufacturer’s checklist, account for all hardwa
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area VII, Assembly*
@@ -179,7 +179,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I move the glider slowly and deliberately—crew briefed, canopy latched, wingtips watched—and I park it facing the wind with the spoilers open and the upwind wing lowered before I walk away.
 
-**Student objective:** Move, position, and park the glider safely by hand or with a tow vehicle, including in wind, with a briefed crew.
+**Learner objective:** Move, position, and park the glider safely by hand or with a tow vehicle, including in wind, with a briefed crew.
 
 ### 1. Affirmation
 
@@ -206,9 +206,9 @@ Move, position, and park the glider safely by hand or with a tow vehicle, includ
 - Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Ground Handling.
 - Explain moving by hand, towing with a vehicle, signals, and wind precautions 5 minutes
 - Demonstrate hand signals, wing walking, and parking facing the wind 5 minutes
-- Student briefs a helper and moves the glider by hand to the line 6 minutes
+- Learner briefs a helper and moves the glider by hand to the line 6 minutes
 - Parking practice: face the wind, open the spoilers to engage the wheel brake, and lower the upwind wing 4 minutes
-- Flight Lesson 15 minutes — Ground-handling practice period on the flight line: student moves, positions, and secures the glider under instructor supervision between launches. No flight is required.
+- Flight Lesson 15 minutes — Ground-handling practice period on the flight line: learner moves, positions, and secures the glider under instructor supervision between launches. No flight is required.
 - Postflight discussion 5 minutes — Review the ground handling against the completion standards, note any clearance or signal problems, and set the next practice.
 
 **Total:** 50 minutes (flight lesson 15 minutes).
@@ -232,11 +232,11 @@ Move, position, and park the glider safely by hand or with a tow vehicle, includ
 
 1. **Explain:** Why ground damage happens; strong points for pushing; canopy latch; tow-line length and speed; signals; parking facing the wind with the spoilers open and the upwind wing lowered; gusts and wingtip holders.
 2. **Demonstrate:** Signals and wing-walker positions; correct push points on the glider; parking facing the wind, opening the spoilers so the wheel brake engages, and lowering the upwind wing; how the glider sits empty and with a pilot aboard.
-3. **Student does:** Student briefs a helper, moves the glider by hand along a planned route, positions it on the line, then parks it facing the wind, opens the spoilers to engage the wheel brake, and lowers the upwind wing; instructor supervises clearances and signals.
+3. **Learner does:** Learner briefs a helper, moves the glider by hand along a planned route, positions it on the line, then parks it facing the wind, opens the spoilers to engage the wheel brake, and lowers the upwind wing; instructor supervises clearances and signals.
 4. **Wind scenario:** Discuss or, if conditions allow, practice moving with helpers on the wingtips and a pilot at the controls; cover vehicle towing roles.
-5. **Teach back:** Student briefs the procedure to a new helper, then answers the understanding check.
+5. **Teach back:** Learner briefs the procedure to a new helper, then answers the understanding check.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Walk the route, identify obstacles, and brief the helper on positions and signals.
@@ -263,7 +263,7 @@ Move, position, and park the glider safely by hand or with a tow vehicle, includ
 
 | Cue you notice | Likely cause | Correction you coach |
 | --- | --- | --- |
-| Pushes on ailerons, flaps, or trailing edge | Does not know the approved push points | Show the strong points in the manual; have the student point them out before moving |
+| Pushes on ailerons, flaps, or trailing edge | Does not know the approved push points | Show the strong points in the manual; have the learner point them out before moving |
 | Moves the glider with the canopy open | Habit or short distance | Stop and latch the canopy before moving; explain the damage a slammed canopy causes |
 | Moves too fast or without watching the wingtips | Rushing between launches | Slow to walking pace; assign a wing walker and keep eyes on the tip nearest obstacles |
 | Starts moving before briefing helpers | Assumes everyone knows the plan | Stop; brief the route, positions, and signals, then start again |
@@ -289,7 +289,7 @@ Move, position, and park the glider safely by hand or with a tow vehicle, includ
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area VII, Ground Handling*
@@ -300,7 +300,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I fly only when my pilot certificate, photo identification, logbook currency, and the glider’s required documents are in order, and I know which medical rules apply to glider flight.
 
-**Student objective:** Identify the pilot and aircraft documents required for glider flight, and apply the medical, flight-review, and passenger-currency rules that apply to a glider pilot.
+**Learner objective:** Identify the pilot and aircraft documents required for glider flight, and apply the medical, flight-review, and passenger-currency rules that apply to a glider pilot.
 
 ### 1. Affirmation
 
@@ -332,7 +332,7 @@ Identify the pilot and aircraft documents required for glider flight, and apply 
 - Explain pilot certificate, photo ID, logbook, flight review, and passenger currency 8 minutes
 - Explain the glider medical exception and §61.53(b) 5 minutes
 - Explain aircraft documents: airworthiness, registration, GFM/POH, weight and balance 6 minutes
-- Student audits a sample pilot and aircraft document set 8 minutes
+- Learner audits a sample pilot and aircraft document set 8 minutes
 - Flight Lesson 0 minutes — Not applicable — this is a ground documentation lesson; apply the checklist before the next flight.
 - Postflight discussion 5 minutes — Review any missing documents or expired endorsements and set corrections.
 
@@ -354,12 +354,12 @@ Identify the pilot and aircraft documents required for glider flight, and apply 
 
 1. **Explain:** Pilot certificate and photo ID under §61.3; what must be readily accessible in the aircraft.
 2. **Explain:** Logbook contents under §61.51; flight review under §61.56, including the three-flight glider substitute; passenger currency under §61.57.
-3. **Explain:** Medical exception §61.23(b)(3) for a pilot certificate with a glider category rating in a glider; related student, sport, and CFI-G exceptions; §61.53(b) self-assessment.
+3. **Explain:** Medical exception §61.23(b)(3) for a pilot certificate with a glider category rating in a glider; related learner, sport, and CFI-G exceptions; §61.53(b) self-assessment.
 4. **Explain:** Aircraft documents under §§91.203 and 91.9; weight and balance; when a radio station license is required.
-5. **Student does:** Student audits a document set and states go/no-go for a dual flight with a passenger.
-6. **Teach back:** Student teaches the glider medical rule and the flight-review substitute.
+5. **Learner does:** Learner audits a document set and states go/no-go for a dual flight with a passenger.
+6. **Teach back:** Learner teaches the glider medical rule and the flight-review substitute.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - List the pilot documents and aircraft documents required for a local dual flight.
@@ -376,7 +376,7 @@ Identify the pilot and aircraft documents required for glider flight, and apply 
 - Logbook, flight-review (including the glider substitute), and passenger-currency rules stated correctly.
 - Glider medical exception stated as §61.23(b)(3), with §61.53(b) self-assessment.
 - Aircraft documents identified: airworthiness (displayed), registration, GFM/POH and placards, weight and balance; radio station license only when required.
-- Student can give a go/no-go decision from a sample document set.
+- Learner can give a go/no-go decision from a sample document set.
 
 ### 8. Common Errors
 
@@ -389,7 +389,7 @@ Identify the pilot and aircraft documents required for glider flight, and apply 
 | Airworthiness certificate is in a bag, not displayed | Display rule unknown | Display it at the cabin or cockpit entrance so it is legible (§91.203(b)) |
 | Flies without the GFM or with an outdated weight-and-balance sheet | Documents treated as optional | Comply with §91.9 and use the current loading data before launch |
 | Uses ARROW without naming what applies to this glider | Memory aid treated as the regulation | Name airworthiness, registration, radio license only if required, GFM/placards, and weight and balance |
-| Student pilot solo without checking endorsements | Focus only on the certificate card | Confirm the required solo endorsements and student limitations before solo |
+| Student pilot solo without checking endorsements | Focus only on the certificate card | Confirm the required solo endorsements and learner limitations before solo |
 
 ### 9. Teaching Aid and Understanding Check
 
@@ -407,7 +407,7 @@ Identify the pilot and aircraft documents required for glider flight, and apply 
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area VII, Certificates & Documentation*
@@ -418,7 +418,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I find the current regulations and handbooks before I fly, and I know which parts of 14 CFR, the AIM, and the ACS/PTS apply to glider training and operations.
 
-**Student objective:** Locate and use the regulations and publications that govern glider flight—14 CFR parts 61 and 91, the AIM, ACS/PTS, and handbooks such as the PHAK and GFH—and explain how to confirm each source is current.
+**Learner objective:** Locate and use the regulations and publications that govern glider flight—14 CFR parts 61 and 91, the AIM, ACS/PTS, and handbooks such as the PHAK and GFH—and explain how to confirm each source is current.
 
 ### 1. Affirmation
 
@@ -429,7 +429,7 @@ I find the current regulations and handbooks before I fly, and I know which part
 Locate and use the regulations and publications that govern glider flight—14 CFR parts 61 and 91, the AIM, ACS/PTS, and handbooks such as the PHAK and GFH—and explain how to confirm each source is current.
 
 **14 CFR overview for glider pilots**
-- **Part 61** covers certification: student, private, commercial, and flight instructor certificates and ratings; privileges and limitations; logbooks; flight reviews; recent flight experience; and medical exceptions that apply to glider category ratings.
+- **Part 61** covers certification: learner, private, commercial, and flight instructor certificates and ratings; privileges and limitations; logbooks; flight reviews; recent flight experience; and medical exceptions that apply to glider category ratings.
 - **Part 91** covers general operating and flight rules: carelessness and reckless operation, right-of-way, VFR weather minima by airspace class, preflight action, aircraft documents and placards, and oxygen and other operating rules that apply when flying a glider.
 - Other parts appear as needed (for example NTSB Part 830 for accident and incident reporting), but parts 61 and 91 are the daily working set for a private glider applicant.
 
@@ -452,9 +452,9 @@ Locate and use the regulations and publications that govern glider flight—14 C
 - Explain parts 61 and 91 topics that apply to glider pilots 8 minutes
 - Walk through AIM, ACS/PTS, PHAK, and GFH roles and how they differ 7 minutes
 - Demonstrate finding a current regulation and handbook revision online or in club references 6 minutes
-- Student maps a sample question to the correct source and edition 6 minutes
+- Learner maps a sample question to the correct source and edition 6 minutes
 - Flight Lesson 0 minutes — Not applicable — ground/knowledge lesson; apply source-finding before the knowledge test and next dual briefing.
-- Postflight discussion 5 minutes — Review which sources the student used correctly and list any outdated copies to replace.
+- Postflight discussion 5 minutes — Review which sources the learner used correctly and list any outdated copies to replace.
 
 **Total:** 42 minutes (flight lesson 0 minutes).
 
@@ -467,7 +467,7 @@ Locate and use the regulations and publications that govern glider flight—14 C
 - Computer or tablet with access to eCFR / FAA.gov when available
 
 **Setup and safety:**
-- Mark club copies with revision dates so students can see when a book is outdated.
+- Mark club copies with revision dates so learners can see when a book is outdated.
 - Do not treat a study-guide paraphrase as the regulation; show the primary source.
 - Keep personal data out of shared screens when logging into FAA sites.
 
@@ -476,10 +476,10 @@ Locate and use the regulations and publications that govern glider flight—14 C
 1. **Explain:** Why a private glider applicant needs both part 61 (certificate) and part 91 (operating) knowledge.
 2. **Explain:** AIM versus regulation; ACS/PTS as the test standard; PHAK versus GFH coverage.
 3. **Demonstrate:** Look up one regulation and one handbook chapter, and show how to verify the revision date.
-4. **Student does:** Student answers three “which source?” scenarios (privilege, airspace procedure, aerodynamics).
-5. **Teach back:** Student explains how to confirm a regulation or handbook is current before relying on it.
+4. **Learner does:** Learner answers three “which source?” scenarios (privilege, airspace procedure, aerodynamics).
+5. **Teach back:** Learner explains how to confirm a regulation or handbook is current before relying on it.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - List the primary publications used for glider knowledge and where each lives.
@@ -493,9 +493,9 @@ Locate and use the regulations and publications that govern glider flight—14 C
 
 - Parts 61 and 91 identified as the primary FAR working set for glider training and operations.
 - AIM, ACS/PTS, PHAK, and GFH roles stated correctly.
-- Student can state how to confirm a regulation or handbook is current (official source and revision date).
-- Student maps sample questions to the correct publication.
-- Student does not treat study-guide paraphrase as the controlling text.
+- Learner can state how to confirm a regulation or handbook is current (official source and revision date).
+- Learner maps sample questions to the correct publication.
+- Learner does not treat study-guide paraphrase as the controlling text.
 
 ### 8. Common Errors
 
@@ -505,7 +505,7 @@ Locate and use the regulations and publications that govern glider flight—14 C
 | Confuses AIM text with a regulation | Procedural language sounds mandatory | Label AIM as procedure and explanation; cite 14 CFR when the rule itself is required |
 | Uses an airplane ACS for glider task standards | Wrong category selected | Open the private or commercial **glider** ACS/PTS that applies |
 | Skips the GFH because the PHAK seems complete | Airplane bias | Use PHAK for shared knowledge and GFH for glider-specific systems, launches, and soaring |
-| Cannot name where to find current FARs | Never practiced the lookup | Walk the student through eCFR search for a cited section |
+| Cannot name where to find current FARs | Never practiced the lookup | Walk the learner through eCFR search for a cited section |
 | Treats club SOP as replacing part 91 | Local procedure overemphasized | SOP adds detail; it does not waive the FARs or the GFM |
 | Quotes an outdated ACS change number | Copy never checked | Confirm edition and change on FAA.gov before the practical test |
 | Mixes part 61 privileges with part 91 operating rules | Categories blurred | Ask “certificate rule or operating rule?” before answering |
@@ -526,7 +526,7 @@ Locate and use the regulations and publications that govern glider flight—14 C
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area VII, Regulations & Publications*
@@ -537,7 +537,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I know which airspace I am about to enter, I brief the weather minima and any special use or TFR restrictions, and I stay clear of airspace I am not authorized to use.
 
-**Student objective:** Identify Classes A through G airspace, special-use airspace, and TFRs relevant to glider operations, and state the VFR weather minima that apply, using AIM and PHAK references.
+**Learner objective:** Identify Classes A through G airspace, special-use airspace, and TFRs relevant to glider operations, and state the VFR weather minima that apply, using AIM and PHAK references.
 
 ### 1. Affirmation
 
@@ -575,7 +575,7 @@ Identify Classes A through G airspace, special-use airspace, and TFRs relevant t
 - Explain Classes A–G with local chart examples 10 minutes
 - Explain special-use airspace and how to check TFR/NOTAM status 7 minutes
 - Review §91.155 VFR weather minima applicable to typical glider altitudes 7 minutes
-- Student briefs a local dual flight’s airspace and minima 6 minutes
+- Learner briefs a local dual flight’s airspace and minima 6 minutes
 - Flight Lesson 0 minutes — Not applicable — ground/knowledge lesson; apply the airspace brief before the next flight.
 - Postflight discussion 5 minutes — Compare the briefed airspace with what was observed and note any TFR habit to strengthen.
 
@@ -598,10 +598,10 @@ Identify Classes A through G airspace, special-use airspace, and TFRs relevant t
 1. **Explain:** Each class with entry requirements and typical glider exposure.
 2. **Demonstrate:** Trace local Class D/E/G boundaries and any nearby Class B/C or SUA on the sectional.
 3. **Explain:** TFR/NOTAM briefing habit; special-use status checks.
-4. **Student does:** Student states weather minima and entry rules for a sample route that clips two airspace classes.
-5. **Teach back:** Student teaches Class E versus G near the home field and the applicable visibility/cloud clearances.
+4. **Learner does:** Learner states weather minima and entry rules for a sample route that clips two airspace classes.
+5. **Teach back:** Learner teaches Class E versus G near the home field and the applicable visibility/cloud clearances.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Identify the airspace over and around the home field on the sectional.
@@ -616,8 +616,8 @@ Identify Classes A through G airspace, special-use airspace, and TFRs relevant t
 - Classes A–G identified with basic entry/communication requirements.
 - Special-use airspace types recognized on the chart; TFR briefing habit stated.
 - Applicable §91.155 VFR weather minima stated for typical glider training altitudes and classes.
-- Student can brief airspace and minima for a local dual flight using the sectional.
-- Student applies the more restrictive of FAR or club minima.
+- Learner can brief airspace and minima for a local dual flight using the sectional.
+- Learner applies the more restrictive of FAR or club minima.
 
 ### 8. Common Errors
 
@@ -648,7 +648,7 @@ Identify Classes A through G airspace, special-use airspace, and TFRs relevant t
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area VII, National Airspace System*
@@ -659,7 +659,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I get a weather briefing before I fly, I read the METARs, TAFs, winds, and soaring forecast for my route, and I do not launch into weather I have not briefed.
 
-**Student objective:** Obtain and interpret aviation weather information for a glider flight, including METARs, TAFs, winds aloft, AIRMETs/SIGMETs, and soaring forecasts.
+**Learner objective:** Obtain and interpret aviation weather information for a glider flight, including METARs, TAFs, winds aloft, AIRMETs/SIGMETs, and soaring forecasts.
 
 ### 1. Affirmation
 
@@ -695,7 +695,7 @@ Obtain and interpret aviation weather information for a glider flight, including
 - Explain briefing sources: Flight Service, aviationweather.gov, and soaring forecasts 6 minutes
 - Decode a METAR, TAF, and winds-aloft sample for today’s field 8 minutes
 - Review AIRMETs, SIGMETs, and soaring products for a sample route 6 minutes
-- Student gives a go/no-go brief for a dual training flight 6 minutes
+- Learner gives a go/no-go brief for a dual training flight 6 minutes
 - Flight Lesson 0 minutes — Not applicable — weather briefing is completed on the ground before launch; apply it on the next scheduled flight.
 - Postflight discussion 5 minutes — Compare the briefed weather with what was observed and note products to check next time.
 
@@ -718,10 +718,10 @@ Obtain and interpret aviation weather information for a glider flight, including
 1. **Explain:** Standard, abbreviated, and outlook briefings; how to call Flight Service; what to provide.
 2. **Demonstrate:** Pull METARs, TAFs, winds aloft, and hazards from aviationweather.gov for the home field.
 3. **Explain:** Soaring forecasts and soundings, and how they supplement official products.
-4. **Student does:** Student obtains or reads a briefing and states a go/no-go with reasons.
-5. **Teach back:** Student explains which product answers wind, ceiling, convection, and thermal height.
+4. **Learner does:** Learner obtains or reads a briefing and states a go/no-go with reasons.
+5. **Teach back:** Learner explains which product answers wind, ceiling, convection, and thermal height.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Call or simulate a Flight Service briefing request with the required elements.
@@ -738,7 +738,7 @@ Obtain and interpret aviation weather information for a glider flight, including
 - METAR, TAF, winds aloft, and hazard products interpreted for the planned flight.
 - Soaring-specific weather considered with the official products.
 - Clear go/no-go decision given with weather reasons.
-- Student can update the briefing when departure is delayed.
+- Learner can update the briefing when departure is delayed.
 
 ### 8. Common Errors
 
@@ -769,7 +769,7 @@ Obtain and interpret aviation weather information for a glider flight, including
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area VII, Obtaining Weather Information*
@@ -780,7 +780,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I plan the route on a current chart, I know my course and heading, and I can navigate by pilotage and dead reckoning with GPS as a backup—not as my only plan.
 
-**Student objective:** Use sectional charts and basic navigation methods—course and heading, pilotage, dead reckoning, and GPS awareness—to plan a cross-country glider flight, including weather-related go/no-go factors that affect the route.
+**Learner objective:** Use sectional charts and basic navigation methods—course and heading, pilotage, dead reckoning, and GPS awareness—to plan a cross-country glider flight, including weather-related go/no-go factors that affect the route.
 
 ### 1. Affirmation
 
@@ -818,7 +818,7 @@ Use sectional charts and basic navigation methods—course and heading, pilotage
 - Explain sectional symbols, course, heading, and variation 8 minutes
 - Demonstrate pilotage checkpoints and a dead-reckoning time/distance estimate 8 minutes
 - Discuss GPS backup discipline and a sample cross-country energy plan 7 minutes
-- Student plans a short dual cross-country leg with checkpoints and outs 7 minutes
+- Learner plans a short dual cross-country leg with checkpoints and outs 7 minutes
 - Flight Lesson 0 minutes — Not applicable — ground/knowledge lesson; fly the planned leg on a later dual cross-country.
 - Postflight discussion 5 minutes — Review the plan against weather and energy margins and note chart skills to practice.
 
@@ -842,10 +842,10 @@ Use sectional charts and basic navigation methods—course and heading, pilotage
 1. **Explain:** Measuring true course, applying variation and wind to get heading; reading the legend.
 2. **Demonstrate:** Select checkpoints on a local XC route; compute time and distance with a sample wind.
 3. **Explain:** GPS as backup; failure modes; chart cross-check.
-4. **Student does:** Student produces a one-leg plan with course, heading, checkpoints, weather notes, and outs.
-5. **Teach back:** Student explains how the plan changes if cloud base drops 1,000 feet or a headwind increases.
+4. **Learner does:** Learner produces a one-leg plan with course, heading, checkpoints, weather notes, and outs.
+5. **Teach back:** Learner explains how the plan changes if cloud base drops 1,000 feet or a headwind increases.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Measure a true course on the sectional and convert to magnetic course.
@@ -862,7 +862,7 @@ Use sectional charts and basic navigation methods—course and heading, pilotage
 - Pilotage and dead reckoning explained and applied to at least one leg.
 - GPS described as a backup that requires chart cross-check and failure planning.
 - Cross-country plan includes weather factors, energy/landing options, and checkpoints.
-- Student can adjust the plan when wind or ceiling changes.
+- Learner can adjust the plan when wind or ceiling changes.
 
 ### 8. Common Errors
 
@@ -893,7 +893,7 @@ Use sectional charts and basic navigation methods—course and heading, pilotage
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area VII, Navigation & Flight Planning*
@@ -904,7 +904,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I set up the cockpit before I launch—seat and pedals adjusted, belts and harness fastened, canopy closed and latched, ballast as the placard requires, and every loose item stowed—so nothing in the cockpit can distract me or jam a control.
 
-**Student objective:** Prepare the cockpit and its occupants for flight: belts, harnesses, canopy, seating and pedal adjustment, ballast, parachutes, and stowage of loose items.
+**Learner objective:** Prepare the cockpit and its occupants for flight: belts, harnesses, canopy, seating and pedal adjustment, ballast, parachutes, and stowage of loose items.
 
 ### 1. Affirmation
 
@@ -932,8 +932,8 @@ The glider is then safe to launch, and nothing in the cockpit can interfere with
 - Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Cockpit Resource Management.
 - Explain belts, canopy, seat and pedal adjustment, ballast, parachutes, and stowage 6 minutes
 - Demonstrate cockpit setup in the front and rear seats 6 minutes
-- Student sets up the cockpit, computes ballast from the placard, and stows loose items 8 minutes
-- Student briefs a passenger on belts, canopy, and bailout 5 minutes
+- Learner sets up the cockpit, computes ballast from the placard, and stows loose items 8 minutes
+- Learner briefs a passenger on belts, canopy, and bailout 5 minutes
 - Flight Lesson 0 minutes — Not applicable — cockpit setup is completed on the ground before launch and is checked again on the next scheduled flight lesson.
 - Postflight discussion 5 minutes — Review the cockpit setup against the completion standards and note anything left unsecured.
 
@@ -947,7 +947,7 @@ The glider is then safe to launch, and nothing in the cockpit can interfere with
 - Canopy latch and jettison handle; canopy cleaning materials approved by the manual
 - Seat ballast or removable ballast as this ship uses; a scale or the pilot’s known weight
 - Approved parachute with a current packing date, if parachutes are used; a practice parachute for fitting
-- Water bottle, charts, and a stowage bag or pocket; the items a student might otherwise leave loose
+- Water bottle, charts, and a stowage bag or pocket; the items a learner might otherwise leave loose
 
 **Setup and safety:**
 - Set up the cockpit with the glider parked facing the wind, spoilers open so the wheel brake holds it, and the upwind wing lowered; canopy supported when open.
@@ -961,11 +961,11 @@ The glider is then safe to launch, and nothing in the cockpit can interfere with
 
 1. **Explain:** Why cockpit setup matters; §91.107 belt briefing; canopy latch and jettison; seat and pedal adjustment; ballast and the placard; parachute requirements; stowage.
 2. **Demonstrate:** Adjust the seat and pedals, fasten and release the belts, close and latch the canopy, show the jettison handle, fit a parachute, and show where loose items can jam controls.
-3. **Ballast:** Work the placard with the student’s weight and show when seat ballast or removable ballast is required and how it is secured.
-4. **Student does:** Student sets up both seats, briefs a passenger, and completes the cockpit portion of the before-takeoff checklist while the instructor checks each item.
-5. **Teach back:** Student explains the setup to a new student and answers the understanding check.
+3. **Ballast:** Work the placard with the learner’s weight and show when seat ballast or removable ballast is required and how it is secured.
+4. **Learner does:** Learner sets up both seats, briefs a passenger, and completes the cockpit portion of the before-takeoff checklist while the instructor checks each item.
+5. **Teach back:** Learner explains the setup to a new learner and answers the understanding check.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Read the Flight Limits placard and identify the minimum and maximum weights for each seat.
@@ -1016,7 +1016,7 @@ The glider is then safe to launch, and nothing in the cockpit can interfere with
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area VII, Cockpit Resource Management*
@@ -1027,7 +1027,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I fly only when I am fit—I use IMSAFE, I know the signs of hypoxia, hyperventilation, dehydration, fatigue, and spatial disorientation, and I do not fly under medications that impair me.
 
-**Student objective:** Recognize aeromedical factors that affect glider pilots—hypoxia, hyperventilation, spatial disorientation, dehydration, fatigue, and medications—and apply IMSAFE self-assessment using PHAK aeromedical guidance, with emphasis on physiology and fitness to fly.
+**Learner objective:** Recognize aeromedical factors that affect glider pilots—hypoxia, hyperventilation, spatial disorientation, dehydration, fatigue, and medications—and apply IMSAFE self-assessment using PHAK aeromedical guidance, with emphasis on physiology and fitness to fly.
 
 ### 1. Affirmation
 
@@ -1061,9 +1061,9 @@ Recognize aeromedical factors that affect glider pilots—hypoxia, hyperventilat
 - Explain IMSAFE with glider-day examples 7 minutes
 - Explain hypoxia, hyperventilation, and oxygen awareness for high flight 8 minutes
 - Explain spatial disorientation, dehydration, fatigue, and medications 8 minutes
-- Student runs IMSAFE on two scenarios and gives go/no-go 5 minutes
+- Learner runs IMSAFE on two scenarios and gives go/no-go 5 minutes
 - Flight Lesson 0 minutes — Not applicable — ground/knowledge lesson; apply IMSAFE before every subsequent flight.
-- Postflight discussion 5 minutes — Review any fitness issues the student self-identified and set personal limits.
+- Postflight discussion 5 minutes — Review any fitness issues the learner self-identified and set personal limits.
 
 **Total:** 43 minutes (flight lesson 0 minutes).
 
@@ -1075,7 +1075,7 @@ Recognize aeromedical factors that affect glider pilots—hypoxia, hyperventilat
 - Sample medication / illness scenario cards (no real medical records)
 
 **Setup and safety:**
-- Keep discussion general; do not diagnose student medical conditions in class.
+- Keep discussion general; do not diagnose learner medical conditions in class.
 - Emphasize grounding yourself is a professional decision, not a failure.
 - Stress that “no medical certificate required” for many glider privileges still means §61.53 fitness applies.
 
@@ -1084,10 +1084,10 @@ Recognize aeromedical factors that affect glider pilots—hypoxia, hyperventilat
 1. **Explain:** IMSAFE items with soaring-specific examples (heat, long retrieves, early launches).
 2. **Explain:** Hypoxia signs, hyperventilation contrast, and oxygen rules at altitude.
 3. **Explain:** Spatial disorientation risks in cloud/haze; dehydration and fatigue on long soaring days; medication caution.
-4. **Student does:** Student applies IMSAFE to scenarios and states cancel/delay/fly with mitigations.
-5. **Teach back:** Student teaches IMSAFE to a peer and names two hypoxia symptoms.
+4. **Learner does:** Learner applies IMSAFE to scenarios and states cancel/delay/fly with mitigations.
+5. **Teach back:** Learner teaches IMSAFE to a peer and names two hypoxia symptoms.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Recite IMSAFE and give a glider example for each letter.
@@ -1102,8 +1102,8 @@ Recognize aeromedical factors that affect glider pilots—hypoxia, hyperventilat
 - IMSAFE recited and applied to at least two scenarios with a clear go/no-go.
 - Hypoxia and hyperventilation distinguished; altitude/oxygen awareness stated.
 - Spatial disorientation, dehydration, fatigue, and medication risks explained in operational terms.
-- Student affirms the §61.53 fitness duty for glider flight.
-- Student can name personal red flags that would cancel a training flight.
+- Learner affirms the §61.53 fitness duty for glider flight.
+- Learner can name personal red flags that would cancel a training flight.
 
 ### 8. Common Errors
 
@@ -1134,7 +1134,7 @@ Recognize aeromedical factors that affect glider pilots—hypoxia, hyperventilat
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area VII, Aeromedical Factors*
@@ -1145,7 +1145,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I keep my eyes outside, I use a deliberate scan and clearing turns, and I yield according to right-of-way rules so I see and avoid other traffic.
 
-**Student objective:** Apply see-and-avoid technique with effective scan patterns and clearing turns, and state right-of-way rules under 14 CFR §91.113 and AIM collision-avoidance guidance—distinct from tow and launch visual signals.
+**Learner objective:** Apply see-and-avoid technique with effective scan patterns and clearing turns, and state right-of-way rules under 14 CFR §91.113 and AIM collision-avoidance guidance—distinct from tow and launch visual signals.
 
 ### 1. Affirmation
 
@@ -1183,7 +1183,7 @@ Apply see-and-avoid technique with effective scan patterns and clearing turns, a
 - Explain see-and-avoid threats at gliderports and AIM scan technique 7 minutes
 - Demonstrate a sector scan and clearing-turn lookout on the ground or with a model 6 minutes
 - Teach §91.113 right-of-way with glider/airplane/balloon examples 8 minutes
-- Student works three traffic scenarios and states who yields and how to scan 6 minutes
+- Learner works three traffic scenarios and states who yields and how to scan 6 minutes
 - Flight Lesson 0 minutes — Not applicable — ground/knowledge lesson; practice the scan and clearing turns on the next dual flight.
 - Postflight discussion 5 minutes — Review scenario answers and set a personal scan habit to use in the pattern.
 
@@ -1206,10 +1206,10 @@ Apply see-and-avoid technique with effective scan patterns and clearing turns, a
 1. **Explain:** Midair risk near airports; empty-field myopia; structured scan versus staring.
 2. **Demonstrate:** Sector scan and the lookout sequence before a clearing turn.
 3. **Explain:** §91.113 category priority, converging, overtaking, and landing rules with glider examples.
-4. **Student does:** Student narrates scan and right-of-way decisions for three scenarios.
-5. **Teach back:** Student explains how this lesson differs from Visual Signals, then teaches one right-of-way case.
+4. **Learner does:** Learner narrates scan and right-of-way decisions for three scenarios.
+5. **Teach back:** Learner explains how this lesson differs from Visual Signals, then teaches one right-of-way case.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Describe a scan pattern you will use in cruise and in the pattern.
@@ -1223,9 +1223,9 @@ Apply see-and-avoid technique with effective scan patterns and clearing turns, a
 
 - See-and-avoid and structured scan described correctly; clearing-turn lookout stated.
 - §91.113 right-of-way rules applied correctly to glider-relevant scenarios.
-- Student distinguishes this lesson from tow/launch Visual Signals.
+- Learner distinguishes this lesson from tow/launch Visual Signals.
 - Wake awareness near towplanes stated.
-- Student accepts that right-of-way does not replace collision avoidance.
+- Learner accepts that right-of-way does not replace collision avoidance.
 
 ### 8. Common Errors
 
@@ -1256,7 +1256,7 @@ Apply see-and-avoid technique with effective scan patterns and clearing turns, a
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area VII, Visual Scanning & Collision Avoidance*
@@ -1267,7 +1267,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I know what each cockpit instrument and system does—variometer, altimeter, airspeed, release, spoilers, trim, and the rest—and I check them before I fly.
 
-**Student objective:** Describe the operation of the glider’s flight instruments and primary systems, and use each correctly on the ground and in flight.
+**Learner objective:** Describe the operation of the glider’s flight instruments and primary systems, and use each correctly on the ground and in flight.
 
 ### 1. Affirmation
 
@@ -1301,8 +1301,8 @@ Describe the operation of the glider’s flight instruments and primary systems,
 - Explain ASI markings, altimeter, variometer, and yaw string 6 minutes
 - Explain release, spoilers/wheel brake, trim, flaps, and ballast systems 7 minutes
 - Demonstrate each system in the cockpit 6 minutes
-- Student operates and explains each system on the ground 6 minutes
-- Flight Lesson 20 minutes — In flight, student calls out instrument indications and uses trim, spoilers, and the yaw string under instructor coaching.
+- Learner operates and explains each system on the ground 6 minutes
+- Flight Lesson 20 minutes — In flight, learner calls out instrument indications and uses trim, spoilers, and the yaw string under instructor coaching.
 - Postflight discussion 5 minutes — Review system use against the completion standards and note any instrument or spoiler technique to practice.
 
 **Total:** 60 minutes (flight lesson 20 minutes).
@@ -1324,10 +1324,10 @@ Describe the operation of the glider’s flight instruments and primary systems,
 1. **Explain:** Each instrument and its use in soaring and pattern flight.
 2. **Explain:** Release hooks, spoilers and wheel brake, trim, flaps if fitted, ballast including water ballast where applicable, radio, oxygen.
 3. **Demonstrate:** Operate each control and show the matching surface or instrument response on the ground.
-4. **Flight Lesson:** Student uses instruments, trim, and spoilers in flight and narrates what each shows.
-5. **Teach back:** Student teaches the ASI color arcs and the spoiler/wheel-brake relationship.
+4. **Flight Lesson:** Learner uses instruments, trim, and spoilers in flight and narrates what each shows.
+5. **Teach back:** Learner teaches the ASI color arcs and the spoiler/wheel-brake relationship.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Point to each instrument and state what it displays.
@@ -1345,7 +1345,7 @@ Describe the operation of the glider’s flight instruments and primary systems,
 - Release, spoilers (including wheel-brake relationship on this ship), and trim operated and explained.
 - Ballast and water-ballast concepts stated; 2-33 has no water ballast.
 - Radio set and checked; oxygen rules stated if the equipment is used.
-- Student separates pitch-for-speed from spoilers-for-path.
+- Learner separates pitch-for-speed from spoilers-for-path.
 
 ### 8. Common Errors
 
@@ -1375,7 +1375,7 @@ Describe the operation of the glider’s flight instruments and primary systems,
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area VII, Operations of Glider Systems*
@@ -1386,7 +1386,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I carry what I would need if I land away from the field—water, food, clothing, a way to signal and communicate, and a first-aid kit—stowed where it cannot hurt anyone or jam a control.
 
-**Student objective:** Select, inspect, and stow emergency equipment and survival gear suited to the flight, the weather, and the terrain.
+**Learner objective:** Select, inspect, and stow emergency equipment and survival gear suited to the flight, the weather, and the terrain.
 
 ### 1. Affirmation
 
@@ -1413,8 +1413,8 @@ The kit should fit the season and the terrain, so an off-airport landing or an e
 - Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Emergency Equipment & Survival Gear.
 - Explain survival needs: water, food, shelter, signaling, communication, and first aid 6 minutes
 - Demonstrate packing and stowing a survival kit in the glider 6 minutes
-- Student builds a kit for a stated season and route and stows it 8 minutes
-- Student explains how to signal and call for help after an off-airport landing 5 minutes
+- Learner builds a kit for a stated season and route and stows it 8 minutes
+- Learner explains how to signal and call for help after an off-airport landing 5 minutes
 - Flight Lesson 0 minutes — Not applicable — this is a ground/equipment lesson; the packed kit is carried on later cross-country flights.
 - Postflight discussion 5 minutes — Review the kit against the completion standards and list anything missing or poorly stowed.
 
@@ -1440,11 +1440,11 @@ The kit should fit the season and the terrain, so an off-airport landing or an e
 
 1. **Explain:** Why survival gear is carried; the checklist categories in the Glider Flying Handbook; what changes with season and terrain.
 2. **Demonstrate:** Pack a kit, show each signaling method, and stow the kit in the glider where it stays secure and reachable.
-3. **Student does:** Student packs a kit for a stated season and route, checks dates, and stows it while the instructor checks security and access.
-4. **Scenario:** Give an off-airport landing location and have the student describe signaling, communication, and the information to report.
-5. **Teach back:** Student explains the kit to another pilot and answers the understanding check.
+3. **Learner does:** Learner packs a kit for a stated season and route, checks dates, and stows it while the instructor checks security and access.
+4. **Scenario:** Give an off-airport landing location and have the learner describe signaling, communication, and the information to report.
+5. **Teach back:** Learner explains the kit to another pilot and answers the understanding check.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Read the survival-gear checklist and list what the season and route require.
@@ -1461,7 +1461,7 @@ The kit should fit the season and the terrain, so an off-airport landing or an e
 - Water, food, clothing, signaling, communication, navigation, and first-aid items included and serviceable.
 - Items inspected; expired or used items replaced.
 - Kit stowed securely and reachable after an off-airport landing.
-- Student can explain how to signal, communicate, and report position.
+- Learner can explain how to signal, communicate, and report position.
 
 ### 8. Common Errors
 
@@ -1492,7 +1492,7 @@ The kit should fit the season and the terrain, so an off-airport landing or an e
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area VII, Emergency Equipment & Survival Gear*
@@ -1503,7 +1503,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I use the standard signals with the wing runner, the tow pilot, and the ground crew, and I stop the launch whenever a signal is unclear.
 
-**Student objective:** Give, recognize, and respond to the standard visual signals used for ground handling, launch, and aerotow.
+**Learner objective:** Give, recognize, and respond to the standard visual signals used for ground handling, launch, and aerotow.
 
 ### 1. Affirmation
 
@@ -1544,9 +1544,9 @@ Those signals pass between the glider pilot, the wing runner, the tow pilot, and
 - Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Visual Signals.
 - Explain prelaunch, in-flight aerotow, and ground-launch signals 6 minutes
 - Demonstrate each prelaunch signal with a wing runner 8 minutes
-- Student gives and answers the signals in a launch sequence 8 minutes
-- Student explains each in-flight signal and the correct response 5 minutes
-- Flight Lesson 15 minutes — Ground practice period: student acts as wing runner and as pilot during a launch sequence, and the instructor points out in-flight signals on a flight if one is flown. A flight is not required.
+- Learner gives and answers the signals in a launch sequence 8 minutes
+- Learner explains each in-flight signal and the correct response 5 minutes
+- Flight Lesson 15 minutes — Ground practice period: learner acts as wing runner and as pilot during a launch sequence, and the instructor points out in-flight signals on a flight if one is flown. A flight is not required.
 - Postflight discussion 5 minutes — Review the signals against the completion standards and repeat any that were unclear.
 
 **Total:** 57 minutes (flight lesson 15 minutes).
@@ -1569,12 +1569,12 @@ Those signals pass between the glider pilot, the wing runner, the tow pilot, and
 ### 5. Instructor Actions
 
 1. **Explain:** Why standard signals are used; each prelaunch signal; each in-flight signal and the correct response; ground-launch flags and paddles.
-2. **Demonstrate:** Give each prelaunch signal with the wing runner and have the student watch from the cockpit.
-3. **Student does:** Student acts as pilot, then as wing runner, through a full launch sequence including hold, stop, and release.
+2. **Demonstrate:** Give each prelaunch signal with the wing runner and have the learner watch from the cockpit.
+3. **Learner does:** Learner acts as pilot, then as wing runner, through a full launch sequence including hold, stop, and release.
 4. **In-flight signals:** Use a model or a diagram for each signal; if a flight is flown, point out any signal the tow pilot gives.
-5. **Teach back:** Student teaches the signals to a new wing runner and answers the understanding check.
+5. **Teach back:** Learner teaches the signals to a new wing runner and answers the understanding check.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Study the signal chart and name each signal before practicing it.
@@ -1622,7 +1622,7 @@ Those signals pass between the glider pilot, the wing runner, the tow pilot, and
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area VII, Visual Signals*
@@ -1633,7 +1633,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I make short, clear radio calls with who I am calling, who I am, where I am, and what I intend, and if the radio fails I know the ATC light signals and how to acknowledge them.
 
-**Student objective:** Use correct radio technique and phraseology for glider operations, and recognize and respond to ATC light signals.
+**Learner objective:** Use correct radio technique and phraseology for glider operations, and recognize and respond to ATC light signals.
 
 ### 1. Affirmation
 
@@ -1673,8 +1673,8 @@ When the radio is unavailable, the light signals are the remaining way for the t
 - Explain radio technique, CTAF calls, and emergency phraseology 6 minutes
 - Practice position calls, pattern calls, and a distress call 8 minutes
 - Learn each ATC light signal and the acknowledgment 6 minutes
-- Student responds to light-signal scenarios on the ground and in the pattern 5 minutes
-- Flight Lesson 15 minutes — Practice period: student makes the radio calls on a flight if the glider has a radio and traffic permits; otherwise the calls and light-signal responses are practiced on the ground.
+- Learner responds to light-signal scenarios on the ground and in the pattern 5 minutes
+- Flight Lesson 15 minutes — Practice period: learner makes the radio calls on a flight if the glider has a radio and traffic permits; otherwise the calls and light-signal responses are practiced on the ground.
 - Postflight discussion 5 minutes — Review the calls and signal responses against the completion standards.
 
 **Total:** 55 minutes (flight lesson 15 minutes).
@@ -1697,11 +1697,11 @@ When the radio is unavailable, the light signals are the remaining way for the t
 
 1. **Explain:** Radio technique; the parts of a call; CTAF use; tower communications; emergency calls; the limits of light signals.
 2. **Demonstrate:** Make a position call, a pattern call, and a readback, then show each light signal on the card.
-3. **Student does:** Student makes the calls for a launch and a pattern, then responds to light-signal scenarios for a glider on the ground and in flight.
-4. **Practice period:** Student makes real calls if a flight is flown and the radio is available; otherwise repeats the sequence on the ground.
-5. **Teach back:** Student explains the light signals and answers the understanding check.
+3. **Learner does:** Learner makes the calls for a launch and a pattern, then responds to light-signal scenarios for a glider on the ground and in flight.
+4. **Practice period:** Learner makes real calls if a flight is flown and the radio is available; otherwise repeats the sequence on the ground.
+5. **Teach back:** Learner explains the light signals and answers the understanding check.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Find the CTAF or tower frequency for the field.
@@ -1719,7 +1719,7 @@ When the radio is unavailable, the light signals are the remaining way for the t
 - CTAF and tower procedures used correctly for the field.
 - Distress and urgency calls stated with the required information.
 - Each light signal identified with the correct meaning and response, including acknowledgment.
-- Student continues to fly the glider while communicating.
+- Learner continues to fly the glider while communicating.
 
 ### 8. Common Errors
 
@@ -1750,7 +1750,7 @@ When the radio is unavailable, the light signals are the remaining way for the t
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area VII, Radio & ATC Light Signals*
@@ -1761,7 +1761,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I read the signs and markings on the airport surface and I know what the lights mean, so I hold short when I must, taxi where I am cleared, and land on the runway I intend.
 
-**Student objective:** Identify airport, runway, and taxiway signs, markings, and lighting, and explain what each requires of the pilot.
+**Learner objective:** Identify airport, runway, and taxiway signs, markings, and lighting, and explain what each requires of the pilot.
 
 ### 1. Affirmation
 
@@ -1803,7 +1803,7 @@ Identify airport, runway, and taxiway signs, markings, and lighting, and explain
 - Explain sign color rules and each sign type 6 minutes
 - Explain runway and taxiway markings and holding-position markings 6 minutes
 - Explain airport and runway lighting, REIL, PAPI/VASI, and the beacon 5 minutes
-- Student identifies signs and markings on the figure legend and an airport diagram 8 minutes
+- Learner identifies signs and markings on the figure legend and an airport diagram 8 minutes
 - Flight Lesson 0 minutes — Not applicable — this is a ground lesson on airport signs, markings, and lighting; apply the knowledge on later taxi and pattern flights.
 - Postflight discussion 5 minutes — Review missed signs or markings and set practice on the next airport visit.
 
@@ -1829,10 +1829,10 @@ Identify airport, runway, and taxiway signs, markings, and lighting, and explain
 2. **Explain:** Runway and taxiway markings; the four-line hold-short marking; displaced versus relocated thresholds.
 3. **Explain:** Edge and centerline lights; REIL; PAPI/VASI; beacon colors; taxiway blue and green lights.
 4. **Demonstrate:** Point to each type on Figures 65 and 66 and on the home-field diagram; walk selected markings on the field if safe.
-5. **Student does:** Student identifies each sign type by color and purpose, reads a taxi route from the diagram, and answers the understanding check.
-6. **Teach back:** Student teaches the color rules and the hold-short marking to another student.
+5. **Learner does:** Learner identifies each sign type by color and purpose, reads a taxi route from the diagram, and answers the understanding check.
+6. **Teach back:** Learner teaches the color rules and the hold-short marking to another learner.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Study Figures 65 and 66 and name each sign by color and purpose.
@@ -1848,7 +1848,7 @@ Identify airport, runway, and taxiway signs, markings, and lighting, and explain
 - Runway markings identified as white and taxiway/holding markings as yellow.
 - Runway holding-position markings explained, including which side holds and when the aircraft is clear of the runway.
 - REIL, PAPI or VASI, runway and taxiway edge lighting, and the civil land-airport beacon described correctly.
-- Student can read a simple taxi clearance against the airport diagram using the signs and markings.
+- Learner can read a simple taxi clearance against the airport diagram using the signs and markings.
 
 ### 8. Common Errors
 
@@ -1879,7 +1879,7 @@ Identify airport, runway, and taxiway signs, markings, and lighting, and explain
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area VII, Airport, Runway, & Taxiway Signs, Lighting, & Markings*
@@ -1890,7 +1890,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I brief the launch before the rope tightens—checklist, hook, signals, and the low-altitude plan I will fly.
 
-**Student objective:** Complete a thorough aerotow before-takeoff check, brief the crew on signals/speeds/emergencies, and confirm the correct hook and release.
+**Learner objective:** Complete a thorough aerotow before-takeoff check, brief the crew on signals/speeds/emergencies, and confirm the correct hook and release.
 
 ### 1. Affirmation
 
@@ -1900,7 +1900,7 @@ I brief the launch before the rope tightens—checklist, hook, signals, and the 
 
 Complete a thorough aerotow before-takeoff check, brief the crew on signals/speeds/emergencies, and confirm the correct hook and release.
 
-The student will, with the glider configured for aerotow and the crew briefed:
+The learner will, with the glider configured for aerotow and the crew briefed:
 
 - Explain why each checklist item matters (canopy, dive brakes/spoilers locked, ballast, harnesses, altimeter, controls free).
 - Establish course of action with crewmembers: visual signals, tow speed, wind, and takeoff emergencies.
@@ -1915,8 +1915,8 @@ The student will, with the glider configured for aerotow and the crew briefed:
 - Discussion 15 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Aerotow — Before Takeoff Check.
 - Explain: Walk the checklist aloud 4 minutes
 - Demonstrate: Hook check under tension 4 minutes
-- Student sees/feels: Release handle path 3 minutes
-- Practice: Student runs the full brief and checklist while you… 3 minutes
+- Learner sees/feels: Release handle path 3 minutes
+- Practice: Learner runs the full brief and checklist while you… 3 minutes
 - Flight Lesson 25 minutes — Apply the procedure on the ground and through the launch, with the instructor coaching and intervening as needed.
 - Postflight discussion 7 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
@@ -1939,32 +1939,32 @@ The student will, with the glider configured for aerotow and the crew briefed:
 
 1. **Explain:** Walk the checklist aloud; connect each item to a failure mode (unlocked dive brakes → launch abort; wrong hook → kite).
 2. **Demonstrate:** Hook check under tension; show nose vs CG hook positions on the 2-33; rehearse wing-runner signals (take up slack, hold, ready, stop).
-3. **Student sees/feels:** Release handle path; tension on rope; canopy latch confirmation.
-4. **Practice:** Student runs the full brief and checklist while you role-play wing runner; then student teaches it back.
+3. **Learner sees/feels:** Release handle path; tension on rope; canopy latch confirmation.
+4. **Practice:** Learner runs the full brief and checklist while you role-play wing runner; then learner teaches it back.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Student sees/feels: Release handle path; tension on rope; canopy latch confirmation.
-  - Practice: Student runs the full brief and checklist while you role-play wing runner; then student teaches it back.
+  - Learner sees/feels: Release handle path; tension on rope; canopy latch confirmation.
+  - Practice: Learner runs the full brief and checklist while you role-play wing runner; then learner teaches it back.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
 
 ### 7. Completion Standards
 
-**Completion:** Checklist complete without omitted critical items; hook/release verified; emergency plan stated; ready for launch signals. (CFI-G VII.A instructional elements; student skill aligned to Private PTS IV.A.)
+**Completion:** Checklist complete without omitted critical items; hook/release verified; emergency plan stated; ready for launch signals. (CFI-G VII.A instructional elements; learner skill aligned to Private PTS IV.A.)
 
 ### 8. Common Errors
 
 | Cue you notice | Likely cause | Correction you coach |
 | --- | --- | --- |
-| Skipped release check “because we already did one today” | Complacency / primacy of convenience | Reset: every launch gets a tensioned release check—demonstrate once, then student does it |
-| CG hook selected for aerotow | Habit from ground launch or incomplete brief | Stop launch; point to correct hitch; have student restate which hook for which launch |
+| Skipped release check “because we already did one today” | Complacency / primacy of convenience | Reset: every launch gets a tensioned release check—demonstrate once, then learner does it |
+| CG hook selected for aerotow | Habit from ground launch or incomplete brief | Stop launch; point to correct hitch; have learner restate which hook for which launch |
 | No rope-break plan below 200 ft | Checklist complete but ADM missing | Require a height-based plan: land ahead / abbreviated return only when briefed and safe |
-| Crew signals not confirmed | Assumed shared mental model | Have wing runner and student exchange signals before takeup |
+| Crew signals not confirmed | Assumed shared mental model | Have wing runner and learner exchange signals before takeup |
 
 ### 9. Teaching Aid and Understanding Check
 
@@ -1982,7 +1982,7 @@ The student will, with the glider configured for aerotow and the crew briefed:
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area VII Task A*
@@ -1991,7 +1991,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I understand the four forces, how lift is made, what angle of attack does, and how stalls and stability show up in the glider I fly.
 
-**Student objective:** Explain the four forces, lift (Bernoulli and Newton), angle of attack, stalls, and stability for glider flight using PHAK and GFH aerodynamics concepts.
+**Learner objective:** Explain the four forces, lift (Bernoulli and Newton), angle of attack, stalls, and stability for glider flight using PHAK and GFH aerodynamics concepts.
 
 ### 1. Affirmation
 
@@ -2024,7 +2024,7 @@ Explain the four forces, lift (Bernoulli and Newton), angle of attack, stalls, a
 - Explain the four forces in a steady glide 7 minutes
 - Explain Bernoulli/Newton lift and the lift equation factors 8 minutes
 - Explain angle of attack, stall, and stability with a model wing 8 minutes
-- Student teaches AoA versus attitude and a stall recovery concept 5 minutes
+- Learner teaches AoA versus attitude and a stall recovery concept 5 minutes
 - Flight Lesson 0 minutes — Not applicable — ground/knowledge lesson; relate the ideas to control feel on the next dual flight.
 - Postflight discussion 5 minutes — Tie classroom AoA and stall talk to any buffet or high-AoA cues seen in training.
 
@@ -2037,7 +2037,7 @@ Explain the four forces, lift (Bernoulli and Newton), angle of attack, stalls, a
 - PHAK and GFH aerodynamics excerpts; optional streamer or yarn for relative-wind demo
 
 **Setup and safety:**
-- Keep the discussion operational: every concept should map to something the student feels in the 2-33.
+- Keep the discussion operational: every concept should map to something the learner feels in the 2-33.
 - Do not practice stalls in this ground block; that remains a flight lesson with altitude and coaching.
 - Correct myths early (stall only at a certain speed; lift only from Bernoulli).
 
@@ -2047,9 +2047,9 @@ Explain the four forces, lift (Bernoulli and Newton), angle of attack, stalls, a
 2. **Explain:** Bernoulli and Newton contributions to lift; density, speed, area, Cl.
 3. **Demonstrate:** Model wing changing AoA to critical; relate buffet and recovery to reducing AoA.
 4. **Explain:** Stability axes and why CG position matters.
-5. **Teach back:** Student explains why a stall can occur in a turn at a higher indicated airspeed.
+5. **Teach back:** Learner explains why a stall can occur in a turn at a higher indicated airspeed.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Draw the four forces on a glider in a steady glide.
@@ -2066,7 +2066,7 @@ Explain the four forces, lift (Bernoulli and Newton), angle of attack, stalls, a
 - Lift described with Bernoulli and Newton; factors affecting lift named.
 - Angle of attack defined; stall tied to critical AoA at any attitude/airspeed.
 - Basic stability concept and CG effect stated.
-- Student can explain why stall speed increases in a turn (load factor).
+- Learner can explain why stall speed increases in a turn (load factor).
 
 ### 8. Common Errors
 
@@ -2095,7 +2095,7 @@ Explain the four forces, lift (Bernoulli and Newton), angle of attack, stalls, a
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area VII, Principles of Flight*
@@ -2106,7 +2106,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I use the elevator for pitch, the ailerons for roll, and the rudder for yaw, and I always add rudder with aileron so adverse yaw does not pull me out of coordinated flight.
 
-**Student objective:** Identify the elevator, ailerons, and rudder as the primary flight controls, explain adverse yaw and coordinated flight, and describe how each surface is used in the glider (GFH), with focus on the three surfaces.
+**Learner objective:** Identify the elevator, ailerons, and rudder as the primary flight controls, explain adverse yaw and coordinated flight, and describe how each surface is used in the glider (GFH), with focus on the three surfaces.
 
 ### 1. Affirmation
 
@@ -2138,8 +2138,8 @@ Identify the elevator, ailerons, and rudder as the primary flight controls, expl
 - Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Elevator, Ailerons, & Rudder.
 - Explain each primary surface and its axis 7 minutes
 - Demonstrate adverse yaw with a model and yaw-string coordination picture 8 minutes
-- Student predicts surface motion for stick and pedal inputs at the glider 6 minutes
-- Student teaches coordinated roll-in and roll-out 5 minutes
+- Learner predicts surface motion for stick and pedal inputs at the glider 6 minutes
+- Learner teaches coordinated roll-in and roll-out 5 minutes
 - Flight Lesson 0 minutes — Not applicable — ground/knowledge lesson; practice coordinated use of the three controls on the next dual flight.
 - Postflight discussion 5 minutes — Review coordination cues and any adverse-yaw habits to correct in flight.
 
@@ -2155,17 +2155,17 @@ Identify the elevator, ailerons, and rudder as the primary flight controls, expl
 **Setup and safety:**
 - Move controls only when the area around surfaces is clear.
 - Keep this block focused on primary controls; defer spoiler/trim deep-dives to their lesson.
-- Instructor confirms control sense before any student-led surface demo.
+- Instructor confirms control sense before any learner-led surface demo.
 
 ### 5. Instructor Actions
 
 1. **Explain:** Elevator → pitch/AoA/airspeed; ailerons → roll; rudder → yaw.
 2. **Demonstrate:** Adverse yaw on the model; show correct rudder with aileron.
-3. **Demonstrate (ground):** Student watches each surface while another person moves cockpit controls.
-4. **Student does:** Student narrates a coordinated turn entry using all three controls.
-5. **Teach back:** Student explains why gliders need more rudder with aileron than many airplanes.
+3. **Demonstrate (ground):** Learner watches each surface while another person moves cockpit controls.
+4. **Learner does:** Learner narrates a coordinated turn entry using all three controls.
+5. **Teach back:** Learner explains why gliders need more rudder with aileron than many airplanes.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Point to elevator, ailerons, and rudder on the glider and name the axis each controls.
@@ -2180,8 +2180,8 @@ Identify the elevator, ailerons, and rudder as the primary flight controls, expl
 - Three primary surfaces identified with correct axes and cockpit controls.
 - Adverse yaw explained; rudder-with-aileron coordination stated.
 - Yaw-string picture for coordinated, slip, and skid described correctly.
-- Student keeps trim/spoiler topics from displacing primary-control mastery in this block.
-- Student can teach a coordinated turn entry on the model.
+- Learner keeps trim/spoiler topics from displacing primary-control mastery in this block.
+- Learner can teach a coordinated turn entry on the model.
 
 ### 8. Common Errors
 
@@ -2211,7 +2211,7 @@ Identify the elevator, ailerons, and rudder as the primary flight controls, expl
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area VII, Elevator, Ailerons, & Rudder*
@@ -2222,7 +2222,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I set trim so the glider holds the speed I choose, and I use spoilers or dive brakes for path control—knowing the 2-33 has spoilers, not flaps.
 
-**Student objective:** Explain trim systems and lift/drag devices used on gliders—trim tabs or spring/bungee trim, spoilers/dive brakes, flaps if equipped, and speed brakes—and apply 2-33-specific facts (spoilers/dive brakes, no flaps) without covering parking or securing procedures.
+**Learner objective:** Explain trim systems and lift/drag devices used on gliders—trim tabs or spring/bungee trim, spoilers/dive brakes, flaps if equipped, and speed brakes—and apply 2-33-specific facts (spoilers/dive brakes, no flaps) without covering parking or securing procedures.
 
 ### 1. Affirmation
 
@@ -2256,7 +2256,7 @@ Explain trim systems and lift/drag devices used on gliders—trim tabs or spring
 - Explain trim types and takeoff trim for this ship 7 minutes
 - Explain spoilers/dive brakes, path versus speed, and wheel-brake relationship 8 minutes
 - Contrast flaps (if equipped on other gliders) with the 2-33’s spoiler-only configuration 6 minutes
-- Student sets trim and moves dive brakes on the ground while teaching the effects 6 minutes
+- Learner sets trim and moves dive brakes on the ground while teaching the effects 6 minutes
 - Flight Lesson 0 minutes — Not applicable — ground/knowledge lesson; practice trim and spoiler path control on the next dual flight.
 - Postflight discussion 5 minutes — Review trim and spoiler use against the objective and note any path-versus-speed confusion to fix in flight.
 
@@ -2279,10 +2279,10 @@ Explain trim systems and lift/drag devices used on gliders—trim tabs or spring
 1. **Explain:** Why trim exists; tab versus spring/bungee/ratchet systems; this ship’s takeoff trim.
 2. **Explain:** Spoilers/dive brakes for path; pitch for speed; wheel brake at end of travel on this trainer.
 3. **Explain:** Flaps on equipped sailplanes versus **2-33 has no flaps**.
-4. **Student does:** Student sets takeoff trim, opens and closes dive brakes, and narrates expected flight effects.
-5. **Teach back:** Student teaches path-versus-speed and the no-flaps 2-33 fact.
+4. **Learner does:** Learner sets takeoff trim, opens and closes dive brakes, and narrates expected flight effects.
+5. **Teach back:** Learner teaches path-versus-speed and the no-flaps 2-33 fact.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Set takeoff trim for this serial as the GFM requires.
@@ -2297,8 +2297,8 @@ Explain trim systems and lift/drag devices used on gliders—trim tabs or spring
 - Trim purpose and this ship’s takeoff trim setting stated correctly.
 - Spoilers/dive brakes explained as path/drag devices; pitch retained for airspeed.
 - Wheel-brake relationship at end of dive-brake travel stated for this trainer.
-- Student correctly states that the 2-33 has no flaps.
-- Student keeps parking/securing topics out of this lesson’s answers.
+- Learner correctly states that the 2-33 has no flaps.
+- Learner keeps parking/securing topics out of this lesson’s answers.
 
 ### 8. Common Errors
 
@@ -2328,7 +2328,7 @@ Explain trim systems and lift/drag devices used on gliders—trim tabs or spring
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area VII, Trim, Lift & Drag Devices*
@@ -2339,7 +2339,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I move the stick and rudder pedals to make the glider pitch, roll, and yaw, I coordinate aileron with rudder, and I use trim and the dive brakes for what they do best.
 
-**Student objective:** Identify the flight controls, explain the effect of each, and use them correctly and smoothly on the ground and in flight.
+**Learner objective:** Identify the flight controls, explain the effect of each, and use them correctly and smoothly on the ground and in flight.
 
 ### 1. Affirmation
 
@@ -2369,8 +2369,8 @@ Identify the flight controls, explain the effect of each, and use them correctly
 - Explain the three axes and the primary controls 5 minutes
 - Demonstrate each control in the cockpit and the matching surface movement 5 minutes
 - Secondary controls: trim, dive brakes, and the wheel brake 4 minutes
-- Student names each control, moves it, and predicts the glider’s response 4 minutes
-- Flight Lesson 25 minutes — Instructor demonstrates each control’s effect in flight; the student then moves each control and describes the response, with the instructor coaching.
+- Learner names each control, moves it, and predicts the glider’s response 4 minutes
+- Flight Lesson 25 minutes — Instructor demonstrates each control’s effect in flight; the learner then moves each control and describes the response, with the instructor coaching.
 - Postflight discussion 5 minutes — Compare the flight with the completion standards, review coordination and control-feel observations, and set the next practice.
 
 **Total:** 58 minutes (flight lesson 25 minutes).
@@ -2387,17 +2387,17 @@ Identify the flight controls, explain the effect of each, and use them correctly
 - Check that controls move freely and in the correct sense during preflight (positive control check).
 - Keep hands and feet clear while another person moves the controls.
 - In flight, clear the area before any demonstration; keep maneuvers within normal speeds and away from stalls for this lesson.
-- Instructor follows through on the controls and takes over if the student overcontrols or the glider approaches a stall or unusual attitude.
+- Instructor follows through on the controls and takes over if the learner overcontrols or the glider approaches a stall or unusual attitude.
 
 ### 5. Instructor Actions
 
 1. **Explain:** The three axes (longitudinal, lateral, vertical) and pitch, roll, and yaw; which control produces each motion.
-2. **Demonstrate (ground):** In the cockpit, move each control and have the student watch the matching surface; show trim, dive brakes, and the wheel brake at the end of travel.
+2. **Demonstrate (ground):** In the cockpit, move each control and have the learner watch the matching surface; show trim, dive brakes, and the wheel brake at the end of travel.
 3. **Explain:** Adverse yaw and coordination; how the yaw string shows slip or skid; how control feel changes with airspeed.
-4. **Flight Lesson:** Demonstrate the effect of each primary control, coordinated versus uncoordinated aileron input, trim changes, and opening and closing the dive brakes; then have the student repeat each and describe the response.
-5. **Review:** Ask the student to teach the controls back using the model glider.
+4. **Flight Lesson:** Demonstrate the effect of each primary control, coordinated versus uncoordinated aileron input, trim changes, and opening and closing the dive brakes; then have the learner repeat each and describe the response.
+5. **Review:** Ask the learner to teach the controls back using the model glider.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Sit in the cockpit on the ground and move each control through its range while naming the surface and the motion.
@@ -2410,11 +2410,11 @@ Identify the flight controls, explain the effect of each, and use them correctly
 
 ### 7. Completion Standards
 
-- Student names each primary and secondary control, the axis or effect it controls, and the cockpit control that moves it.
+- Learner names each primary and secondary control, the axis or effect it controls, and the cockpit control that moves it.
 - Controls moved smoothly and in the correct direction on the ground and in flight.
 - Aileron and rudder used together; yaw string kept near center during turns.
 - Trim used to relieve pressure; dive brakes used to control descent path, with awareness of the wheel brake at the end of travel.
-- Student explains how control feel changes with airspeed and why large control movements are limited at high speed.
+- Learner explains how control feel changes with airspeed and why large control movements are limited at high speed.
 
 ### 8. Common Errors
 
@@ -2444,7 +2444,7 @@ Identify the flight controls, explain the effect of each, and use them correctly
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area VII, Introduction to Flight Controls*
@@ -2455,7 +2455,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I fly inside the placarded speeds and weight-and-balance limits, and I choose best glide, minimum sink, or speed-to-fly from the polar for the task in front of me.
 
-**Student objective:** Apply the glider’s performance data and operating limitations, including the polar, weight and balance, and placarded airspeeds.
+**Learner objective:** Apply the glider’s performance data and operating limitations, including the polar, weight and balance, and placarded airspeeds.
 
 ### 1. Affirmation
 
@@ -2489,8 +2489,8 @@ Apply the glider’s performance data and operating limitations, including the p
 - Explain the polar, minimum sink, best glide, and speed-to-fly 7 minutes
 - Explain Va, Vne, tow-speed limits, and placards for this glider 5 minutes
 - Work a weight-and-balance example and a density-altitude / wind glide problem 8 minutes
-- Student teaches best glide versus minimum sink and states the placard speeds 5 minutes
-- Flight Lesson 25 minutes — Demonstrate minimum sink and best-glide airspeeds; student flies each and notes sink and distance cues, staying within limitations.
+- Learner teaches best glide versus minimum sink and states the placard speeds 5 minutes
+- Flight Lesson 25 minutes — Demonstrate minimum sink and best-glide airspeeds; learner flies each and notes sink and distance cues, staying within limitations.
 - Postflight discussion 5 minutes — Compare flown speeds with the polar and review any limit that was approached.
 
 **Total:** 65 minutes (flight lesson 25 minutes).
@@ -2511,10 +2511,10 @@ Apply the glider’s performance data and operating limitations, including the p
 1. **Explain:** Polar, L/D, minimum sink, best glide, speed-to-fly, weight, wind, and density altitude.
 2. **Explain:** Va, Vne, Vfe if applicable, aerotow and ground-launch speed limits, CG and weight limits, placards.
 3. **Demonstrate:** On the board, pick speeds from the polar; in the cockpit, show placards and ASI marks.
-4. **Flight Lesson:** Fly minimum sink and best glide; student holds each speed and describes the difference.
-5. **Teach back:** Student explains when to use each speed and what happens if CG or Vne is exceeded.
+4. **Flight Lesson:** Fly minimum sink and best glide; learner holds each speed and describes the difference.
+5. **Teach back:** Learner explains when to use each speed and what happens if CG or Vne is exceeded.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Point to minimum-sink and best-glide speeds on the polar or data card.
@@ -2530,7 +2530,7 @@ Apply the glider’s performance data and operating limitations, including the p
 - Effect of weight, wind, and density altitude stated correctly.
 - Va, Vne, and applicable tow-speed limits stated for this glider.
 - Weight and CG shown within limits for a sample loading.
-- Student flies the demonstrated performance speeds without exceeding limitations.
+- Learner flies the demonstrated performance speeds without exceeding limitations.
 
 ### 8. Common Errors
 
@@ -2560,7 +2560,7 @@ Apply the glider’s performance data and operating limitations, including the p
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area VII, Performance & Limitations*
@@ -2571,7 +2571,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I compute weight and balance before I fly, I stay inside the CG range, and I use ballast correctly for dual and solo loadings in this glider.
 
-**Student objective:** Compute and verify glider weight and balance—empty weight, CG, stations, ballast, and dual versus solo loading—using the Flight Limits data for this ship (including 2-33 CG stations 78.20–86.10 when that range applies), with emphasis on how loading affects performance and handling.
+**Learner objective:** Compute and verify glider weight and balance—empty weight, CG, stations, ballast, and dual versus solo loading—using the Flight Limits data for this ship (including 2-33 CG stations 78.20–86.10 when that range applies), with emphasis on how loading affects performance and handling.
 
 ### 1. Affirmation
 
@@ -2607,7 +2607,7 @@ Compute and verify glider weight and balance—empty weight, CG, stations, balla
 - Explain empty weight, datum, arm, moment, and CG calculation 8 minutes
 - Work dual and solo 2-33 examples against stations 78.20–86.10 and the Flight Limits placard 10 minutes
 - Relate CG position to stability, stall behavior, and performance 6 minutes
-- Student computes a new loading and gives go/no-go 5 minutes
+- Learner computes a new loading and gives go/no-go 5 minutes
 - Flight Lesson 0 minutes — Not applicable — ground/knowledge lesson; verify today’s loading before the next flight.
 - Postflight discussion 5 minutes — Review calculation accuracy and any ballast or solo-front-seat items to habit-check.
 
@@ -2631,10 +2631,10 @@ Compute and verify glider weight and balance—empty weight, CG, stations, balla
 1. **Explain:** Datum, arm, moment, CG; why empty weight must be current.
 2. **Demonstrate:** Dual calculation into the 78.20–86.10 range (or this ship’s placard range); then a solo front-seat case with ballast.
 3. **Explain:** Handling and performance effects of forward/aft CG and high weight.
-4. **Student does:** Student computes a third loading and states go/no-go with corrections (move ballast / change seats / reduce baggage).
-5. **Teach back:** Student teaches solo-front-seat and minimum-weight ballast rules for the 2-33.
+4. **Learner does:** Learner computes a third loading and states go/no-go with corrections (move ballast / change seats / reduce baggage).
+5. **Teach back:** Learner teaches solo-front-seat and minimum-weight ballast rules for the 2-33.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Locate the empty weight/CG record and the Flight Limits placard.
@@ -2650,7 +2650,7 @@ Compute and verify glider weight and balance—empty weight, CG, stations, balla
 - Gross weight and CG shown inside limits, including 2-33 stations 78.20–86.10 when that placard applies.
 - Dual versus solo (front seat only on 2-33) and ballast use explained.
 - Performance/handling effects of weight and CG stated.
-- Student gives a clear go/no-go from a computed loading.
+- Learner gives a clear go/no-go from a computed loading.
 
 ### 8. Common Errors
 
@@ -2680,7 +2680,7 @@ Compute and verify glider weight and balance—empty weight, CG, stations, balla
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area VII, Glider Weight & Balance*
@@ -2691,7 +2691,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I keep the towplane’s wings level in my mind—my job is a smooth liftoff that never lifts their tail.
 
-**Student objective:** Signal correctly, maintain directional control, lift off at the proper attitude, and stay aligned behind the towplane through climbout—including crosswind technique.
+**Learner objective:** Signal correctly, maintain directional control, lift off at the proper attitude, and stay aligned behind the towplane through climbout—including crosswind technique.
 
 ### 1. Affirmation
 
@@ -2701,7 +2701,7 @@ I keep the towplane’s wings level in my mind—my job is a smooth liftoff that
 
 Signal correctly, maintain directional control, lift off at the proper attitude, and stay aligned behind the towplane through climbout—including crosswind technique.
 
-The student will perform (or teach) a normal/crosswind aerotow takeoff:
+The learner will perform (or teach) a normal/crosswind aerotow takeoff:
 
 - Correct configuration and positioning; proper initial control positions; correct pre-launch/launch signals.
 - Directional control on the roll; crosswind technique (upwind aileron as needed, wings level, track).
@@ -2715,7 +2715,7 @@ The student will perform (or teach) a normal/crosswind aerotow takeoff:
 - Explain: Liftoff picture 3 minutes
 - Demonstrate (ground): Hand model of towplane+glider 3 minutes
 - Feel cues: Elevator lightens 3 minutes
-- Practice: Student narrates the takeoff sequence 3 minutes
+- Practice: Learner narrates the takeoff sequence 3 minutes
 - Flight Lesson 35 minutes — Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed.
 - Postflight discussion 7 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
@@ -2739,21 +2739,21 @@ The student will perform (or teach) a normal/crosswind aerotow takeoff:
 1. **Explain:** Liftoff picture—hold a few feet until towplane flies; why early high tow reduces towplane control.
 2. **Demonstrate (ground):** Hand model of towplane+glider; show “low then match climb.” Crosswind: crab/track and wingtip clearance.
 3. **Feel cues:** Elevator lightens; tow tension; need for small pitch inputs on belly/nose hook.
-4. **Practice:** Student narrates the takeoff sequence; coach pitch discipline and wing-low correction.
+4. **Practice:** Learner narrates the takeoff sequence; coach pitch discipline and wing-low correction.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Practice: Student narrates the takeoff sequence; coach pitch discipline and wing-low correction.
+  - Practice: Learner narrates the takeoff sequence; coach pitch discipline and wing-low correction.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
 
 ### 7. Completion Standards
 
-**Completion (instructional + student skill):** Smooth liftoff; remains aligned; does not snatch the towplane’s tail. If no crosswind, crosswind elements may be oral (Private PTS IV.B note).
+**Completion (instructional + learner skill):** Smooth liftoff; remains aligned; does not snatch the towplane’s tail. If no crosswind, crosswind elements may be oral (Private PTS IV.B note).
 
 ### 8. Common Errors
 
@@ -2780,7 +2780,7 @@ The student will perform (or teach) a normal/crosswind aerotow takeoff:
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area VII Task B*
@@ -2789,7 +2789,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I fly the towplane’s path—not my own idea of a turn—so the rope stays honest.
 
-**Student objective:** Recognize and hold high and low tow, transition through the wake, and fly turns matching the towplane’s bank and path.
+**Learner objective:** Recognize and hold high and low tow, transition through the wake, and fly turns matching the towplane’s bank and path.
 
 ### 1. Affirmation
 
@@ -2799,7 +2799,7 @@ I fly the towplane’s path—not my own idea of a turn—so the rope stays hone
 
 Recognize and hold high and low tow, transition through the wake, and fly turns matching the towplane’s bank and path.
 
-The student will:
+The learner will:
 
 - Describe high tow (just above wake—normal US climb/tow) and low tow (just below wake), wake location, and transition technique (wings level through wake).
 - State when each position is used: high tow as the standard; low tow when needed (e.g. level/cross-country tow per GFH; local SOP).
@@ -2812,7 +2812,7 @@ The student will:
 - Explain: Wake geometry 4 minutes
 - Demonstrate: Sketch “high → through wake → low” 4 minutes
 - Feel: Wake bump with wings level 3 minutes
-- Practice: Student describes transition steps, high vs low use,… 4 minutes
+- Practice: Learner describes transition steps, high vs low use,… 4 minutes
 - Flight Lesson 35 minutes — Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed.
 - Postflight discussion 7 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
@@ -2837,14 +2837,14 @@ The student will:
 1. **Explain:** Wake geometry (propwash + wingtip vortices); high tow as normal/standard; when low tow is used; canopy sight picture for high tow.
 2. **Demonstrate:** Sketch “high → through wake → low”; turn geometry with matched bank; then “if releasing from low: through wake to high → stabilize → release.”
 3. **Feel:** Wake bump with wings level; rope tension change with bank mismatch.
-4. **Practice:** Student describes transition steps, high vs low use, the low→high→release step, then turn rules; teaches back with the model.
+4. **Practice:** Learner describes transition steps, high vs low use, the low→high→release step, then turn rules; teaches back with the model.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Practice: Student describes transition steps, high vs low use, the low→high→release step, then turn rules; teaches back with the model.
+  - Practice: Learner describes transition steps, high vs low use, the low→high→release step, then turn rules; teaches back with the model.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -2878,7 +2878,7 @@ The student will:
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area VII Task C*
@@ -2887,7 +2887,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I treat the first bow in the rope as an emergency in slow motion—fix it early or release.
 
-**Student objective:** Recognize situations that create slack, correct with the proper technique, and release immediately when the slack is hazardous.
+**Learner objective:** Recognize situations that create slack, correct with the proper technique, and release immediately when the slack is hazardous.
 
 ### 1. Affirmation
 
@@ -2897,7 +2897,7 @@ I treat the first bow in the rope as an emergency in slow motion—fix it early 
 
 Recognize situations that create slack, correct with the proper technique, and release immediately when the slack is hazardous.
 
-The student will:
+The learner will:
 
 - List causes: inside bank in turns, towplane descent/speed-up, diving from high tow, abrupt wake-box corners, gusts.
 - Apply correction: slip back into alignment; if needed, small dive-brake to sit back, then ease brakes off as rope tightens (avoid snatch).
@@ -2925,21 +2925,21 @@ The student will:
 **Setup and safety:**
 - Practice only with altitude and briefed tow pilot; prefer discussion + controlled mild slack if demonstrated in flight later.
 - Limits: never snatch a large bow; structural risk to hook/weak link/glider.
-- Intervene: student freezes or yaws wildly; bow growing—take controls and release if needed.
+- Intervene: learner freezes or yaws wildly; bow growing—take controls and release if needed.
 
 ### 5. Instructor Actions
 
 1. **Explain:** Why slack is dangerous (snatch loads; rope over wing/tail).
 2. **Demonstrate:** Model the bow; show slip-back path; show “spoilers on briefly, then off smoothly.”
 3. **Feel:** Tension returning gradually vs crack of a snatch (describe; do not demonstrate snatch).
-4. **Practice:** Scenario cards—student picks correction or “release now.”
+4. **Practice:** Scenario cards—learner picks correction or “release now.”
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Practice: Scenario cards—student picks correction or “release now.”
+  - Practice: Scenario cards—learner picks correction or “release now.”
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -2972,7 +2972,7 @@ The student will:
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area VII Task D*
@@ -2981,7 +2981,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I box the wake with small hands—rectangle outside the wake, rope always working, towplane undisturbed.
 
-**Student objective:** Fly a rectangular path slightly outside the wake with coordinated controls and a taut towline.
+**Learner objective:** Fly a rectangular path slightly outside the wake with coordinated controls and a taut towline.
 
 ### 1. Affirmation
 
@@ -2991,7 +2991,7 @@ I box the wake with small hands—rectangle outside the wake, rope always workin
 
 Fly a rectangular path slightly outside the wake with coordinated controls and a taut towline.
 
-The student will:
+The learner will:
 
 - Brief the tow pilot; perform outside the pattern, typically no lower than ~1,000 ft AGL (club/GFH practice—confirm local SOP).
 - Sequence: High tow → through the wake to low → cross low to the left → climb to high outside the wake → cross high → descend → cross low to the middle (low tow) → through the wake to high.
@@ -3003,7 +3003,7 @@ The student will:
 - Explain: Purpose 3 minutes
 - Demonstrate: On the whiteboard, sketch the towplane, the wake,… 6 minutes
 - Feel: Wake bump on through-wake verticals 4 minutes
-- Practice: Student talks you through all eight legs from memory 3 minutes
+- Practice: Learner talks you through all eight legs from memory 3 minutes
 - Flight Lesson 35 minutes — Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed.
 - Postflight discussion 7 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
@@ -3020,7 +3020,7 @@ The student will:
 - Tow pilot briefed and willing; clear of pattern/thermals crowded with traffic.
 - Limits: avoid huge side loads on towplane; abort to high tow if position unstable.
 - Transition high↔low smoothly—aggressive pitch can bow the rope (GFH Slack Line).
-- Intervene: diving at towplane, excessive lateral offset, growing rope bow, or student task-saturated—take controls, return high tow.
+- Intervene: diving at towplane, excessive lateral offset, growing rope bow, or learner task-saturated—take controls, return high tow.
 
 ### 5. Instructor Actions
 
@@ -3035,14 +3035,14 @@ The student will:
     7. Move across low to the middle (low tow).
     8. Go up through the wake back to high tow.
 3. **Feel:** Wake bump on through-wake verticals (high→low and return low→high); tension cue on lateral legs; bow risk if high↔low is abrupt.
-4. **Practice:** Student talks you through all eight legs from memory; then common error quiz.
+4. **Practice:** Learner talks you through all eight legs from memory; then common error quiz.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Practice: Student talks you through all eight legs from memory; then common error quiz.
+  - Practice: Learner talks you through all eight legs from memory; then common error quiz.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -3065,7 +3065,7 @@ The student will:
 
 **Aid:** Whiteboard rectangle around a wake sketch with the box path labeled; string models.
 
-**Check:** “Teach the box as if I’m the student—include when you would abandon it.”
+**Check:** “Teach the box as if I’m the learner—include when you would abandon it.”
 
 ### 10. References
 
@@ -3076,7 +3076,7 @@ The student will:
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area VII Task E*
@@ -3085,7 +3085,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I clear both ways, release with the rope under normal tension, and turn only after I see the rope leave.
 
-**Student objective:** Release with normal towline tension after clearing, confirm rope departure, and make the proper clearing turn.
+**Learner objective:** Release with normal towline tension after clearing, confirm rope departure, and make the proper clearing turn.
 
 ### 1. Affirmation
 
@@ -3095,7 +3095,7 @@ I clear both ways, release with the rope under normal tension, and turn only aft
 
 Release with normal towline tension after clearing, confirm rope departure, and make the proper clearing turn.
 
-The student will:
+The learner will:
 
 - Clear in the direction the glider will turn and the direction the towplane will turn.
 - Release with normal tension (not slack); watch rope leave the hook.
@@ -3108,7 +3108,7 @@ The student will:
 - Explain: Why tension helps hook open and signals tow pilot 3 minutes
 - Demonstrate: Clear–release–confirm–turn sequence with models 3 minutes
 - Feel: Release handle travel 3 minutes
-- Practice: Student narrates a release including traffic in a… 3 minutes
+- Practice: Learner narrates a release including traffic in a… 3 minutes
 - Flight Lesson 35 minutes — Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed.
 - Postflight discussion 7 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
@@ -3123,21 +3123,21 @@ The student will:
 
 **Setup and safety:**
 - Stable high tow; planned release area clear.
-- Intervene: student releases on slack, turns into towplane, or fails to confirm rope gone—take controls if still attached or conflict imminent.
+- Intervene: learner releases on slack, turns into towplane, or fails to confirm rope gone—take controls if still attached or conflict imminent.
 
 ### 5. Instructor Actions
 
 1. **Explain:** Why tension helps hook open and signals tow pilot; clearing-turn purpose.
 2. **Demonstrate:** Clear–release–confirm–turn sequence with models.
 3. **Feel:** Release handle travel; rope departure visual.
-4. **Practice:** Student narrates a release including traffic in a thermal.
+4. **Practice:** Learner narrates a release including traffic in a thermal.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Practice: Student narrates a release including traffic in a thermal.
+  - Practice: Learner narrates a release including traffic in a thermal.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -3170,7 +3170,7 @@ The student will:
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area VII Task F*
@@ -3179,7 +3179,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I decide the low-altitude plan on the ground—so when the rope breaks, I only execute.
 
-**Student objective:** Explain and, where simulated, fly correct responses to towplane power loss, towline break, power failure at altitude, glider release failure, and dual release failure (oral).
+**Learner objective:** Explain and, where simulated, fly correct responses to towplane power loss, towline break, power failure at altitude, glider release failure, and dual release failure (oral).
 
 ### 1. Affirmation
 
@@ -3189,7 +3189,7 @@ I decide the low-altitude plan on the ground—so when the rope breaks, I only e
 
 Explain and, where simulated, fly correct responses to towplane power loss, towline break, power failure at altitude, glider release failure, and dual release failure (oral).
 
-The student will describe correct response for:
+The learner will describe correct response for:
 
 1. Towplane power loss on takeoff  
 2. Towline break  
@@ -3226,14 +3226,14 @@ The student will describe correct response for:
 
 1. **Explain:** Shared mental model with towplane (towplane moves left on abort; glider lands ahead/right as briefed).
 2. **Demonstrate:** Whiteboard heights vs options; rope-still-on-hook after break.
-3. **Practice:** Rapid-fire scenarios; student must answer in ≤10 seconds with first action.
+3. **Practice:** Rapid-fire scenarios; learner must answer in ≤10 seconds with first action.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Practice: Rapid-fire scenarios; student must answer in ≤10 seconds with first action.
+  - Practice: Rapid-fire scenarios; learner must answer in ≤10 seconds with first action.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -3266,7 +3266,7 @@ The student will describe correct response for:
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area VII Task G*
@@ -3275,7 +3275,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I treat every ground launch as a short flight that can end in seconds—brief speeds, signals, and the break plan first.
 
-**Student objective:** Complete a ground-tow (auto/winch) before-takeoff check with correct hitch, signals, speeds, and emergencies briefed.
+**Learner objective:** Complete a ground-tow (auto/winch) before-takeoff check with correct hitch, signals, speeds, and emergencies briefed.
 
 ### 1. Affirmation
 
@@ -3298,7 +3298,7 @@ Same instructional skeleton as aerotow before-takeoff (VII.A), plus ground-tow s
 - Discussion 12 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Ground Tow — Before Takeoff Check.
 - Explain differences from aerotow 3 minutes
 - Demonstrate flag/paddle meanings 3 minutes
-- Student teaches the brief back 3 minutes
+- Learner teaches the brief back 3 minutes
 - Flight Lesson 25 minutes — Apply the procedure on the ground and through the launch, with the instructor coaching and intervening as needed.
 - Postflight discussion 5 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
@@ -3313,21 +3313,21 @@ Same instructional skeleton as aerotow before-takeoff (VII.A), plus ground-tow s
 - Teaching aid: Hook diagram on 2-33; signal card for ground launch.
 
 **Setup and safety:**
-- FLF primary ops are aerotow; still teach ground tow when the student will fly or brief ground launches.
+- FLF primary ops are aerotow; still teach ground tow when the learner will fly or brief ground launches.
 - Intervene: wrong hook, no break plan, or launch without ready signal—stop.
 
 ### 5. Instructor Actions
 
 1. Explain differences from aerotow (CG hook, speed signals, back-release concept).
 2. Demonstrate flag/paddle meanings; cable layout in crosswind (slightly into wind / glider angled).
-3. Student teaches the brief back.
+3. Learner teaches the brief back.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Student teaches the brief back.
+  - Learner teaches the brief back.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -3359,7 +3359,7 @@ Same instructional skeleton as aerotow before-takeoff (VII.A), plus ground-tow s
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area VII Task H*
@@ -3368,7 +3368,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I climb on a ground tow with airspeed as the truth—pitch is backwards from free flight until I release.
 
-**Student objective:** Execute a controlled ground-tow takeoff and climb within placarded speeds, with correct pitch, track, and release technique.
+**Learner objective:** Execute a controlled ground-tow takeoff and climb within placarded speeds, with correct pitch, track, and release technique.
 
 ### 1. Affirmation
 
@@ -3378,7 +3378,7 @@ I climb on a ground tow with airspeed as the truth—pitch is backwards from fre
 
 Execute a controlled ground-tow takeoff and climb within placarded speeds, with correct pitch, track, and release technique.
 
-The student will:
+The learner will:
 
 - Calculate/brief launch airspeed; configure and position; correct controls and signals.
 - Directional/crosswind control; pitch/groundtrack in climb; adjust for porpoising; proper release (lower nose, reduce tension, multiple release pulls, watch cable).
@@ -3392,7 +3392,7 @@ The student will:
 - Discussion 12 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Ground Tow — Normal and Crosswind Takeoff.
 - Explain reverse pitch-speed relationship 3 minutes
 - Demonstrate climb profile sketch 3 minutes
-- Practice: student narrates cable-break response at 50/150/400… 3 minutes
+- Practice: learner narrates cable-break response at 50/150/400… 3 minutes
 - Flight Lesson 35 minutes — Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed.
 - Postflight discussion 7 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
@@ -3413,14 +3413,14 @@ The student will:
 
 1. Explain reverse pitch-speed relationship; signals (yaw = less speed; wing rock = more).
 2. Demonstrate climb profile sketch (shallow → climb attitude by ~200 ft).
-3. Practice: student narrates cable-break response at 50/150/400 ft during climb discussion.
+3. Practice: learner narrates cable-break response at 50/150/400 ft during climb discussion.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Practice: student narrates cable-break response at 50/150/400 ft during climb discussion.
+  - Practice: learner narrates cable-break response at 50/150/400 ft during climb discussion.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -3452,7 +3452,7 @@ The student will:
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area VII Task I*
@@ -3461,7 +3461,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I rehearse the cable break until the nose-down response is automatic.
 
-**Student objective:** State and apply correct responses to overrunning the towline, launch power failure/towline break, inability to release, and porpoising; know emergency severance methods.
+**Learner objective:** State and apply correct responses to overrunning the towline, launch power failure/towline break, inability to release, and porpoising; know emergency severance methods.
 
 ### 1. Affirmation
 
@@ -3504,7 +3504,7 @@ Cover CFI-G VII.J elements:
 
 Scenario drill with timed answers; whiteboard height bands identical in spirit to aerotow.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
@@ -3539,7 +3539,7 @@ Scenario drill with timed answers; whiteboard height bands identical in spirit t
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area VII Task J*
@@ -3548,7 +3548,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I clear the prop arc like it is the most important piece of airspace on the airport.
 
-**Student objective:** Start the engine using the appropriate checklist with safe prop clearance and correct control of RPM/movement after start.
+**Learner objective:** Start the engine using the appropriate checklist with safe prop clearance and correct control of RPM/movement after start.
 
 ### 1. Affirmation
 
@@ -3558,14 +3558,14 @@ I clear the prop arc like it is the most important piece of airspace on the airp
 
 Start the engine using the appropriate checklist with safe prop clearance and correct control of RPM/movement after start.
 
-Student will use checklist; apply atmospheric starting considerations; prevent glider movement after start; avoid excessively high RPM.
+Learner will use checklist; apply atmospheric starting considerations; prevent glider movement after start; avoid excessively high RPM.
 
 ### 3. Schedule
 
 - Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Self-Launch — Engine Starting.
 - Explain checklist discipline 3 minutes
 - Demonstrate clear call 3 minutes
-- Student performs start briefing on a specific motorglider GFM 3 minutes
+- Learner performs start briefing on a specific motorglider GFM 3 minutes
 - Flight Lesson 25 minutes — Apply the procedure on the ground and through the launch, with the instructor coaching and intervening as needed.
 - Postflight discussion 5 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
@@ -3584,14 +3584,14 @@ Student will use checklist; apply atmospheric starting considerations; prevent g
 
 ### 5. Instructor Actions
 
-Explain checklist discipline → demonstrate clear call → student performs start briefing on a specific motorglider GFM (bring that GFM to the lesson).
+Explain checklist discipline → demonstrate clear call → learner performs start briefing on a specific motorglider GFM (bring that GFM to the lesson).
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - student performs start briefing on a specific motorglider GFM (bring that GFM to the lesson).
+  - learner performs start briefing on a specific motorglider GFM (bring that GFM to the lesson).
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -3612,7 +3612,7 @@ Explain checklist discipline → demonstrate clear call → student performs sta
 
 **Aid:** That aircraft’s GFM start checklist.
 
-**Check:** “Teach a cold start on this motorglider as if I’m a first-time transition student.”
+**Check:** “Teach a cold start on this motorglider as if I’m a first-time transition learner.”
 
 ### 10. References
 
@@ -3622,7 +3622,7 @@ Explain checklist discipline → demonstrate clear call → student performs sta
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area VII Task K*
@@ -3631,7 +3631,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I taxi a powered sailplane with wingtip awareness first—speed second.
 
-**Student objective:** Taxi with proper brake check, wind-aware controls, safe speed, and clearance from hazards considering wingspan.
+**Learner objective:** Taxi with proper brake check, wind-aware controls, safe speed, and clearance from hazards considering wingspan.
 
 ### 1. Affirmation
 
@@ -3646,7 +3646,7 @@ Taxi with proper brake check, wind-aware controls, safe speed, and clearance fro
 - Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Self-Launch — Taxiing.
 - Explain wind control positions 3 minutes
 - Demonstrate brake check timing 3 minutes
-- Student teaches a taxi route with hazard callouts 3 minutes
+- Learner teaches a taxi route with hazard callouts 3 minutes
 - Flight Lesson 20 minutes — Apply the procedure on the ground and through the launch, with the instructor coaching and intervening as needed.
 - Postflight discussion 5 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
@@ -3664,14 +3664,14 @@ Intervene for excessive taxi speed or wingtip conflict.
 
 ### 5. Instructor Actions
 
-Explain wind control positions → demonstrate brake check timing → student teaches a taxi route with hazard callouts.
+Explain wind control positions → demonstrate brake check timing → learner teaches a taxi route with hazard callouts.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - student teaches a taxi route with hazard callouts.
+  - learner teaches a taxi route with hazard callouts.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -3701,7 +3701,7 @@ Explain wind control positions → demonstrate brake check timing → student te
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area VII Task L*
@@ -3710,7 +3710,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I treat the powered before-takeoff check as a go/no-go gate—engine numbers and the failure plan both have to be honest.
 
-**Student objective:** Position safely, run the checklist, verify engine instruments for takeoff, and review performance and emergencies.
+**Learner objective:** Position safely, run the checklist, verify engine instruments for takeoff, and review performance and emergencies.
 
 ### 1. Affirmation
 
@@ -3723,7 +3723,7 @@ Position safely, run the checklist, verify engine instruments for takeoff, and r
 ### 3. Schedule
 
 - Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Self-Launch — Before Takeoff Check.
-- Student runs checklist aloud 3 minutes
+- Learner runs checklist aloud 3 minutes
 - Flight Lesson 25 minutes — Apply the procedure on the ground and through the launch, with the instructor coaching and intervening as needed.
 - Postflight discussion 5 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
@@ -3742,14 +3742,14 @@ Do not accept marginal engine indications. Intervene/stop launch.
 
 ### 5. Instructor Actions
 
-Student runs checklist aloud; instructor injects a marginal oil-temp or mag issue—student must scrub.
+Learner runs checklist aloud; instructor injects a marginal oil-temp or mag issue—learner must scrub.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Student runs checklist aloud; instructor injects a marginal oil-temp or mag issue—student must scrub.
+  - Learner runs checklist aloud; instructor injects a marginal oil-temp or mag issue—learner must scrub.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -3778,7 +3778,7 @@ Student runs checklist aloud; instructor injects a marginal oil-temp or mag issu
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area VII Task M*
@@ -3787,7 +3787,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I rotate and climb on the numbers—because a self-launch still becomes a glider if the noise stops.
 
-**Student objective:** Perform a normal/crosswind takeoff and climb at recommended speeds with directional control and correct power management.
+**Learner objective:** Perform a normal/crosswind takeoff and climb at recommended speeds with directional control and correct power management.
 
 ### 1. Affirmation
 
@@ -3797,14 +3797,14 @@ I rotate and climb on the numbers—because a self-launch still becomes a glider
 
 Perform a normal/crosswind takeoff and climb at recommended speeds with directional control and correct power management.
 
-**Student flying standard (Commercial PTS often cited for climb):** rotate at recommended speed; climb speed **±5 knots** (FAA-S-8081-23B). Private PTS also requires recommended rotate/climb discipline—use the GFM speeds for the aircraft used.
+**Learner flying standard (Commercial PTS often cited for climb):** rotate at recommended speed; climb speed **±5 knots** (FAA-S-8081-23B). Private PTS also requires recommended rotate/climb discipline—use the GFM speeds for the aircraft used.
 
 ### 3. Schedule
 
 - Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Self-Launch — Normal and Crosswind Takeoff and Climb.
 - Explain power/pitch scan 3 minutes
 - Demonstrate crosswind aileron on roll 3 minutes
-- Student teaches abort options by height 3 minutes
+- Learner teaches abort options by height 3 minutes
 - Flight Lesson 35 minutes — Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed.
 - Postflight discussion 5 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
@@ -3822,21 +3822,21 @@ Intervene on engine failure: pitch for best glide / GFM emergency speed, land ah
 
 ### 5. Instructor Actions
 
-Explain power/pitch scan → demonstrate crosswind aileron on roll → student teaches abort options by height.
+Explain power/pitch scan → demonstrate crosswind aileron on roll → learner teaches abort options by height.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - student teaches abort options by height.
+  - learner teaches abort options by height.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
 
 ### 7. Completion Standards
 
-**Student flying standard (Commercial PTS often cited for climb):** rotate at recommended speed; climb speed **±5 knots** (FAA-S-8081-23B). Private PTS also requires recommended rotate/climb discipline—use the GFM speeds for the aircraft used.
+**Learner flying standard (Commercial PTS often cited for climb):** rotate at recommended speed; climb speed **±5 knots** (FAA-S-8081-23B). Private PTS also requires recommended rotate/climb discipline—use the GFM speeds for the aircraft used.
 
 **Completion:** Aligned takeoff path; proper power; liftoff attitude/speed; climb attitude/power/speed; crosswind track. (CFI-G VII.N.)
 
@@ -3861,7 +3861,7 @@ Explain power/pitch scan → demonstrate crosswind aileron on roll → student t
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area VII Task N*
@@ -3870,7 +3870,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I shut the engine down on the checklist—because a half-feathered prop ruins the glide I planned.
 
-**Student objective:** Shut down and secure the engine/propeller in flight per the manufacturer’s procedure while maintaining aircraft control.
+**Learner objective:** Shut down and secure the engine/propeller in flight per the manufacturer’s procedure while maintaining aircraft control.
 
 ### 1. Affirmation
 
@@ -3905,7 +3905,7 @@ Practice at safe altitude; go-around to restart plan briefed. Intervene if airsp
 
 Teach checklist as a flow with verbal callouts; emphasize positive control throughout.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
@@ -3939,7 +3939,7 @@ Teach checklist as a flow with verbal callouts; emphasize positive control throu
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area VII Task O*
@@ -3948,7 +3948,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I brief a restart ceiling—so I never trade a landable field for an engine that might not light.
 
-**Student objective:** Restart the engine in flight using proper airspeed, altitude judgment, propeller/engine procedures, and warm-up while maintaining control.
+**Learner objective:** Restart the engine in flight using proper airspeed, altitude judgment, propeller/engine procedures, and warm-up while maintaining control.
 
 ### 1. Affirmation
 
@@ -3975,18 +3975,18 @@ Restart the engine in flight using proper airspeed, altitude judgment, propeller
 - Teaching aid: GFM restart checklist + “land anyway” decision tree.
 
 **Setup and safety:**
-Hard deck: if below briefed restart altitude, fly as glider to landing. Intervene if student persists on restart to the exclusion of a safe landing.
+Hard deck: if below briefed restart altitude, fly as glider to landing. Intervene if learner persists on restart to the exclusion of a safe landing.
 
 ### 5. Instructor Actions
 
-Scenario: weak battery vs windmill start; student chooses method from GFM.
+Scenario: weak battery vs windmill start; learner chooses method from GFM.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Scenario: weak battery vs windmill start; student chooses method from GFM.
+  - Scenario: weak battery vs windmill start; learner chooses method from GFM.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -4016,7 +4016,7 @@ Scenario: weak battery vs windmill start; student chooses method from GFM.
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area VII Task P*
@@ -4025,7 +4025,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I treat powered-glider abnormals as glider problems first—engine checklist second.
 
-**Student objective:** Describe recommended pilot actions for power loss/failed restart, smoke/fire, oil/fuel pressure issues, overheat, electrical malfunction, and canopy opening.
+**Learner objective:** Describe recommended pilot actions for power loss/failed restart, smoke/fire, oil/fuel pressure issues, overheat, electrical malfunction, and canopy opening.
 
 ### 1. Affirmation
 
@@ -4052,18 +4052,18 @@ Describe recommended pilot actions for power loss/failed restart, smoke/fire, oi
 - Teaching aid: Emergency checklist pages from that GFM.
 
 **Setup and safety:**
-Use GFM emergency checklists for the aircraft used. Intervene if student troubleshoots below safe altitude.
+Use GFM emergency checklists for the aircraft used. Intervene if learner troubleshoots below safe altitude.
 
 ### 5. Instructor Actions
 
-Tabletop scenarios; student must state “aviate path” before checklist memory items.
+Tabletop scenarios; learner must state “aviate path” before checklist memory items.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Tabletop scenarios; student must state “aviate path” before checklist memory items.
+  - Tabletop scenarios; learner must state “aviate path” before checklist memory items.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -4083,7 +4083,7 @@ Tabletop scenarios; student must state “aviate path” before checklist memory
 
 **Aid:** Emergency checklist pages from that GFM.
 
-**Check:** “Smoke in flight after shutdown—teach your student the first 15 seconds.”
+**Check:** “Smoke in flight after shutdown—teach your learner the first 15 seconds.”
 
 ### 10. References
 
@@ -4092,7 +4092,7 @@ Tabletop scenarios; student must state “aviate path” before checklist memory
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area VII Task Q*
@@ -4101,7 +4101,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I plan the pattern before I enter it, arrive at the initial point with height to spare, and fly downwind, base, and final so I can land where I intend with traffic in sight.
 
-**Student objective:** Plan and fly a glider traffic pattern that accounts for wind, traffic, terrain, and glider performance, and land as intended.
+**Learner objective:** Plan and fly a glider traffic pattern that accounts for wind, traffic, terrain, and glider performance, and land as intended.
 
 ### 1. Affirmation
 
@@ -4130,9 +4130,9 @@ The pattern should bring the glider to the landing area with a safe margin, clea
 - Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Traffic Pattern.
 - Explain the initial point, legs, heights, and right-of-way 6 minutes
 - Diagram the local pattern, including wind and the powered-aircraft pattern 5 minutes
-- Student plans a pattern for the current wind and briefs it 5 minutes
-- Student explains how to adjust the pattern for traffic and sink 4 minutes
-- Flight Lesson 30 minutes — Fly the pattern with the instructor: entry at the initial point, downwind, base, and final, with the student flying and the instructor coaching.
+- Learner plans a pattern for the current wind and briefs it 5 minutes
+- Learner explains how to adjust the pattern for traffic and sink 4 minutes
+- Flight Lesson 30 minutes — Fly the pattern with the instructor: entry at the initial point, downwind, base, and final, with the learner flying and the instructor coaching.
 - Postflight discussion 6 minutes — Compare the pattern with the completion standards, review spacing and height, and set the next practice.
 
 **Total:** 66 minutes (flight lesson 30 minutes).
@@ -4156,11 +4156,11 @@ The pattern should bring the glider to the landing area with a safe margin, clea
 
 1. **Explain:** Field pattern, initial point, leg heights, wind effects, and right-of-way.
 2. **Demonstrate:** Fly a pattern and call out the initial point, the downwind sight picture, the turn to base, and the final approach.
-3. **Student does:** Student plans and flies the pattern; instructor coaches height, spacing, and traffic scan.
+3. **Learner does:** Learner plans and flies the pattern; instructor coaches height, spacing, and traffic scan.
 4. **Variations:** Show how wind, sink, and traffic change the downwind length and the base turn.
 5. **Review:** Compare the flown pattern with the plan and the completion standards.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Sketch the local pattern and mark the initial point, direction, and landing area.
@@ -4208,7 +4208,7 @@ The pattern should bring the glider to the landing area with a safe margin, clea
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area VII, Traffic Pattern*
@@ -4219,7 +4219,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I make the aim point honest—speed with pitch, path with dive brakes, and the stop point before I turn final.
 
-**Student objective:** Fly a normal/crosswind approach and landing to a designated area with correct speed, energy management, and directional control.
+**Learner objective:** Fly a normal/crosswind approach and landing to a designated area with correct speed, energy management, and directional control.
 
 ### 1. Affirmation
 
@@ -4237,7 +4237,7 @@ Fly a normal/crosswind approach and landing to a designated area with correct sp
 - Explain pitch/path split 3 minutes
 - Demonstrate aim-point / brake relationship on whiteboard 3 minutes
 - Crosswind: crab vs wing-low as taught for 2-33 3 minutes
-- Student teaches a full final including stop-point planning 3 minutes
+- Learner teaches a full final including stop-point planning 3 minutes
 - Flight Lesson 35 minutes — Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed.
 - Postflight discussion 8 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
@@ -4258,14 +4258,14 @@ Fly a normal/crosswind approach and landing to a designated area with correct sp
 1. Explain pitch/path split.
 2. Demonstrate aim-point / brake relationship on whiteboard.
 3. Crosswind: crab vs wing-low as taught for 2-33 (GFM: crab then align).
-4. Student teaches a full final including stop-point planning.
+4. Learner teaches a full final including stop-point planning.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Student teaches a full final including stop-point planning.
+  - Learner teaches a full final including stop-point planning.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -4310,7 +4310,7 @@ Fly a normal/crosswind approach and landing to a designated area with correct sp
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area VII Task R*
@@ -4319,7 +4319,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I use the slip as a precision path control—attitude known, ASI doubted, recovery finished before the flare.
 
-**Student objective:** Recognize when a slip is needed and fly a forward, side, or turning slip to landing—demonstration without drag devices—then recover to a smooth touchdown.
+**Learner objective:** Recognize when a slip is needed and fly a forward, side, or turning slip to landing—demonstration without drag devices—then recover to a smooth touchdown.
 
 ### 1. Affirmation
 
@@ -4329,7 +4329,7 @@ I use the slip as a precision path control—attitude known, ASI doubted, recove
 
 Recognize when a slip is needed and fly a forward, side, or turning slip to landing—demonstration without drag devices—then recover to a smooth touchdown.
 
-Student must discuss forward, side, and turning slips **with and without** drag devices.
+Learner must discuss forward, side, and turning slips **with and without** drag devices.
 
 **2-33:** Rudder-limited forward slip (little bank + full rudder). GFM recommends normal approach speed; recover with ≥50 ft remaining; dive brakes usually make low slips unnecessary. ASI may lie in slip—fly known attitude.
 
@@ -4338,7 +4338,7 @@ Student must discuss forward, side, and turning slips **with and without** drag 
 - Discussion 12 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Landings — Slips to Landing.
 - Explain types of slips and when each helps 3 minutes
 - Demonstrate with model: bank/rudder opposition 3 minutes
-- Student practices verbal “recover by __ ft” discipline 3 minutes
+- Learner practices verbal “recover by __ ft” discipline 3 minutes
 - Flight Lesson 35 minutes — Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed.
 - Postflight discussion 7 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
@@ -4358,14 +4358,14 @@ Student must discuss forward, side, and turning slips **with and without** drag 
 
 1. Explain types of slips and when each helps.
 2. Demonstrate with model: bank/rudder opposition; track over ground.
-3. Student practices verbal “recover by __ ft” discipline.
+3. Learner practices verbal “recover by __ ft” discipline.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Student practices verbal “recover by __ ft” discipline.
+  - Learner practices verbal “recover by __ ft” discipline.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -4397,7 +4397,7 @@ Student must discuss forward, side, and turning slips **with and without** drag 
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area VII Task S*
@@ -4406,7 +4406,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I keep indicated approach speed honest downwind—because the groundspeed will already be lying to my eyes.
 
-**Student objective:** Plan and fly a downwind landing at recommended indicated airspeed with correct path control and rollout discipline.
+**Learner objective:** Plan and fly a downwind landing at recommended indicated airspeed with correct path control and rollout discipline.
 
 ### 1. Affirmation
 
@@ -4443,18 +4443,18 @@ Teach:
 
 **Setup and safety:**
 - Ensure enough runway before accepting downwind.
-- Intervene if student adds large extra IAS “for the tailwind” and energy becomes unmanageable.
+- Intervene if learner adds large extra IAS “for the tailwind” and energy becomes unmanageable.
 
 ### 5. Instructor Actions
 
-Compare into-wind vs downwind pictures at same IAS; student estimates rollout difference qualitatively.
+Compare into-wind vs downwind pictures at same IAS; learner estimates rollout difference qualitatively.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Compare into-wind vs downwind pictures at same IAS; student estimates rollout difference qualitatively.
+  - Compare into-wind vs downwind pictures at same IAS; learner estimates rollout difference qualitatively.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -4485,7 +4485,7 @@ Compare into-wind vs downwind pictures at same IAS; student estimates rollout di
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *PTS task: FAA-S-8081-8C Area VII Task T*
@@ -4494,7 +4494,7 @@ Record what was covered, what the student did well, and what to repeat next time
 
 > **Affirmation:** I watch the ground below and ahead, choose a landing area while I still have height, and commit to the approach early enough to land safely.
 
-**Student objective:** Recognize when an off-airport landing is needed, select a suitable field, and plan and fly the approach to a safe simulated landing.
+**Learner objective:** Recognize when an off-airport landing is needed, select a suitable field, and plan and fly the approach to a safe simulated landing.
 
 ### 1. Affirmation
 
@@ -4515,16 +4515,16 @@ In training the landing is simulated: the approach is flown to a decision height
 - **Approach.** The altimeter may not show height above an unknown field, so fly the approach by the angle to the aiming point, as in a normal approach. Use the normal approach speed and configuration, and plan to stop the glider as soon as possible after touchdown.
 - **Search direction.** When looking for a field, flying downwind gives more range and a larger area to search than flying upwind.
 - **After landing.** Secure the glider, check for injuries, report the location with landmarks or coordinates, and follow the club retrieve procedure. Carry survival gear on cross-country flights.
-- **Simulation.** The instructor names the simulated problem and the decision height. The student selects the field, plans the pattern, and flies the approach until the instructor calls for the recovery. The instructor watches for traffic and terrain throughout.
+- **Simulation.** The instructor names the simulated problem and the decision height. The learner selects the field, plans the pattern, and flies the approach until the instructor calls for the recovery. The instructor watches for traffic and terrain throughout.
 
 ### 3. Schedule
 
 - Discussion 12 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Simulated Off-Airport Landing.
 - Explain decision heights, field selection, wind, slope, and obstacles 6 minutes
 - Select fields from the chart and discuss wires, crops, and slope 5 minutes
-- Student briefs the simulated plan and the recovery height 4 minutes
-- Student describes the approach and the after-landing actions 3 minutes
-- Flight Lesson 30 minutes — Simulated off-airport approach: the instructor sets the scenario, the student selects a field and flies the approach to the agreed height, then recovers as briefed. No off-airport landing is made.
+- Learner briefs the simulated plan and the recovery height 4 minutes
+- Learner describes the approach and the after-landing actions 3 minutes
+- Flight Lesson 30 minutes — Simulated off-airport approach: the instructor sets the scenario, the learner selects a field and flies the approach to the agreed height, then recovers as briefed. No off-airport landing is made.
 - Postflight discussion 6 minutes — Compare the field choice and approach with the completion standards and set the next practice.
 
 **Total:** 66 minutes (flight lesson 30 minutes).
@@ -4549,11 +4549,11 @@ In training the landing is simulated: the approach is flown to a decision height
 
 1. **Explain:** Causes of off-airport landings; denial; decision heights; field selection; wind, slope, wires, and crops.
 2. **Demonstrate:** From altitude, select a field, name the wind, and plan the approach, pointing out obstacles.
-3. **Student does:** Student selects a field and flies the simulated approach to the agreed height, then recovers as briefed.
-4. **Vary the scenario:** Change the wind, the height, or the available fields so the student must choose again.
+3. **Learner does:** Learner selects a field and flies the simulated approach to the agreed height, then recovers as briefed.
+4. **Vary the scenario:** Change the wind, the height, or the available fields so the learner must choose again.
 5. **Review:** Compare the choice and the approach with the completion standards.
 
-### 6. Student Actions
+### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Study the practice area on the chart and note typical fields and obstacles.
@@ -4601,7 +4601,7 @@ In training the landing is simulated: the approach is flown to a decision height
 
 ### 11. Notes Log
 
-Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below.
+Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below.
 
 ---
 *Ground lesson: Area VII, Simulated Off-Airport Landing*

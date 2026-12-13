@@ -122,7 +122,7 @@
           "On strong points the manual allows, such as wing roots or strut fittings, never on control surfaces or the trailing edge"
         ],
         "answer": "On strong points the manual allows, such as wing roots or strut fittings, never on control surfaces or the trailing edge",
-        "why": "Control surfaces, gap seals, and the trailing edge are light structures that bend or crack under hand loads. The manual identifies strong points meant to carry pushing loads, and the student should be able to point them out before moving the glider."
+        "why": "Control surfaces, gap seals, and the trailing edge are light structures that bend or crack under hand loads. The manual identifies strong points meant to carry pushing loads, and the learner should be able to point them out before moving the glider."
       },
       {
         "q": "When towing the glider with a vehicle, how long should the tow line be?",
@@ -214,7 +214,7 @@
           "Within the preceding 12 months, by the pilot who will wear it"
         ],
         "answer": "Within the preceding 180 days, by a certificated and appropriately rated rigger",
-        "why": "Under 14 CFR \u00a791.307, a parachute made of nylon or a similar synthetic fiber must have been packed within the preceding 180 days by a certificated and appropriately rated rigger; the interval is 60 days if any part is silk or another natural fiber. A parachute past its date is replaced with one packed within the interval."
+        "why": "Under 14 CFR §91.307, a parachute made of nylon or a similar synthetic fiber must have been packed within the preceding 180 days by a certificated and appropriately rated rigger; the interval is 60 days if any part is silk or another natural fiber. A parachute past its date is replaced with one packed within the interval."
       },
       {
         "q": "What is the bailout sequence briefed with a parachute?",
@@ -229,12 +229,12 @@
       {
         "q": "Who briefs each occupant on fastening and unfastening the belt and shoulder harness?",
         "choices": [
-          "The pilot in command, who also ensures each person is notified to fasten them (14 CFR \u00a791.107)",
+          "The pilot in command, who also ensures each person is notified to fasten them (14 CFR §91.107)",
           "The ground crew, after the canopy is closed",
           "The passenger, who reads the placard before boarding"
         ],
-        "answer": "The pilot in command, who also ensures each person is notified to fasten them (14 CFR \u00a791.107)",
-        "why": "Under \u00a791.107 the pilot in command briefs each person on how to fasten and unfasten the belt and, if installed, the shoulder harness, and ensures each person is notified to fasten them. Each occupant uses an approved seat with the belt and harness secured during surface movement, takeoff, and landing."
+        "answer": "The pilot in command, who also ensures each person is notified to fasten them (14 CFR §91.107)",
+        "why": "Under §91.107 the pilot in command briefs each person on how to fasten and unfasten the belt and, if installed, the shoulder harness, and ensures each person is notified to fasten them. Each occupant uses an approved seat with the belt and harness secured during surface movement, takeoff, and landing."
       },
       {
         "q": "When and how are the seat, cushions, and rudder pedals adjusted?",
@@ -301,11 +301,11 @@
       {
         "q": "Which statement about an emergency locator transmitter in a glider is accurate?",
         "choices": [
-          "An ELT is not required equipment in a glider under 14 CFR \u00a791.207, which applies to airplanes, but carrying a locator is good practice away from the field",
+          "An ELT is not required equipment in a glider under 14 CFR §91.207, which applies to airplanes, but carrying a locator is good practice away from the field",
           "An ELT is required in every glider flown more than 25 miles from its base",
           "An ELT is required in a glider whenever a parachute is carried"
         ],
-        "answer": "An ELT is not required equipment in a glider under 14 CFR \u00a791.207, which applies to airplanes, but carrying a locator is good practice away from the field",
+        "answer": "An ELT is not required equipment in a glider under 14 CFR §91.207, which applies to airplanes, but carrying a locator is good practice away from the field",
         "why": "Section 91.207 applies to airplanes. A 406 MHz ELT or personal locator beacon sends a digital identity, and position when GPS is available, through the search-and-rescue system, which helps a crew find a pilot who lands away from the field."
       },
       {
@@ -585,7 +585,7 @@
         "why": "Direction and destination signs are yellow with black inscriptions. Direction signs name intersecting taxiways with arrows; destination signs point toward a runway, terminal, or other airport destination."
       },
       {
-        "q": "A black sign with a white number \u201c3\u201d beside the runway means what?",
+        "q": "A black sign with a white number “3” beside the runway means what?",
         "choices": [
           "You are on runway 3",
           "About 3,000 feet of runway remain",
@@ -660,10 +660,10 @@
         "q": "When exercising a pilot certificate with a glider category rating in a glider, is a medical certificate required?",
         "choices": [
           "Yes, at least a third-class medical or BasicMed",
-          "No; \u00a761.23(b)(3) excepts that operation from holding a medical certificate",
+          "No; §61.23(b)(3) excepts that operation from holding a medical certificate",
           "Only if carrying passengers"
         ],
-        "answer": "No; \u00a761.23(b)(3) excepts that operation from holding a medical certificate",
+        "answer": "No; §61.23(b)(3) excepts that operation from holding a medical certificate",
         "why": "Section 61.23(b)(3) states that a person is not required to hold a medical certificate when exercising the privileges of a pilot certificate with a glider category rating in a glider. BasicMed is not the path for that already-excepted privilege. Section 61.53(b) still prohibits acting as PIC with a known unsafe medical condition."
       },
       {
@@ -677,7 +677,7 @@
         "why": "Section 61.3 requires the pilot certificate (or authorized temporary document) in physical possession or readily accessible in the aircraft, plus government-issued photo identification."
       },
       {
-        "q": "How may a glider pilot meet the flight portion of a flight review under \u00a761.56?",
+        "q": "How may a glider pilot meet the flight portion of a flight review under §61.56?",
         "choices": [
           "Only with 1 hour of flight training in an airplane",
           "With a minimum of three instructional flights in a glider, each including a flight to traffic-pattern altitude, in lieu of the 1 hour of flight training",
@@ -701,7 +701,7 @@
         "choices": [
           "Registration only, kept in the trailer",
           "Current airworthiness certificate displayed so it is legible, plus effective registration, and compliance with the GFM/placards",
-          "Only the GFM, because gliders are excepted from \u00a791.203"
+          "Only the GFM, because gliders are excepted from §91.203"
         ],
         "answer": "Current airworthiness certificate displayed so it is legible, plus effective registration, and compliance with the GFM/placards",
         "why": "Section 91.203 requires a current airworthiness certificate and effective registration on board, with the airworthiness certificate displayed at the cabin or cockpit entrance. Section 91.9 requires compliance with the flight manual, markings, and placards."
@@ -727,14 +727,14 @@
         "why": "Section 61.56 uses 24 calendar months measured from the beginning of the month before the month of the flight. A review in March remains valid through the end of February two years later, provided the endorsement is in the logbook."
       },
       {
-        "q": "If you hold no medical certificate and fly a glider under \u00a761.23(b), what does \u00a761.53(b) still require?",
+        "q": "If you hold no medical certificate and fly a glider under §61.23(b), what does §61.53(b) still require?",
         "choices": [
           "Nothing; the medical exception removes all medical duties",
           "That you not act as PIC if you know or have reason to know of a condition that would make you unable to operate safely",
-          "That you carry a physician\u2019s note in the glider"
+          "That you carry a physician’s note in the glider"
         ],
         "answer": "That you not act as PIC if you know or have reason to know of a condition that would make you unable to operate safely",
-        "why": "Even without a medical certificate, \u00a761.53(b) prohibits acting as PIC when you know or have reason to know of a medical condition that would make safe operation impossible."
+        "why": "Even without a medical certificate, §61.53(b) prohibits acting as PIC when you know or have reason to know of a medical condition that would make safe operation impossible."
       }
     ],
     "vii-obtaining-weather-information": [
@@ -930,7 +930,7 @@
           "Tow rope strength"
         ],
         "answer": "Full or abrupt control deflections; above Va, limit control inputs",
-        "why": "Maneuvering speed Va is the maximum speed for full or abrupt control deflection. Above Va, large abrupt inputs can overstress the glider. On the 2-33, Va is typically 65 mph\u2014verify in the GFM."
+        "why": "Maneuvering speed Va is the maximum speed for full or abrupt control deflection. Above Va, large abrupt inputs can overstress the glider. On the 2-33, Va is typically 65 mph—verify in the GFM."
       },
       {
         "q": "How does a headwind affect a final glide compared with still air?",

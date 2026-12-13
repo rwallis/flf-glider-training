@@ -10,7 +10,7 @@
   "instructor_affirmation": "I plan the route on a current chart, I know my course and heading, and I can navigate by pilotage and dead reckoning with GPS as a backup—not as my only plan.",
   "student_objective": "Use sectional charts and basic navigation methods—course and heading, pilotage, dead reckoning, and GPS awareness—to plan a cross-country glider flight, including weather-related go/no-go factors that affect the route.",
   "setup_and_safety": "- Plan with current charts and a current weather brief concept.\n- Emphasize landable options continuously—glider XC planning is energy management, not only point-to-point navigation.\n- If demonstrating electronic navigation, keep eyes-outside discipline as a teaching point.",
-  "teaching_sequence": "1. **Explain:** Measuring true course, applying variation and wind to get heading; reading the legend.\n2. **Demonstrate:** Select checkpoints on a local XC route; compute time and distance with a sample wind.\n3. **Explain:** GPS as backup; failure modes; chart cross-check.\n4. **Student does:** Student produces a one-leg plan with course, heading, checkpoints, weather notes, and outs.\n5. **Teach back:** Student explains how the plan changes if cloud base drops 1,000 feet or a headwind increases.",
+  "teaching_sequence": "1. **Explain:** Measuring true course, applying variation and wind to get heading; reading the legend.\n2. **Demonstrate:** Select checkpoints on a local XC route; compute time and distance with a sample wind.\n3. **Explain:** GPS as backup; failure modes; chart cross-check.\n4. **Learner does:** Learner produces a one-leg plan with course, heading, checkpoints, weather notes, and outs.\n5. **Teach back:** Learner explains how the plan changes if cloud base drops 1,000 feet or a headwind increases.",
   "common_errors": [
     {
       "cue": "Confuses true course with magnetic heading",
@@ -97,7 +97,7 @@
       "minutes": 7
     },
     {
-      "item": "Student plans a short dual cross-country leg with checkpoints and outs",
+      "item": "Learner plans a short dual cross-country leg with checkpoints and outs",
       "minutes": 7
     },
     {
@@ -114,8 +114,9 @@
   "schedule_total_minutes": 45,
   "planned_flight_minutes": 0,
   "equipment_setup_safety": "**Equipment:**\n- Current sectional; plotter; flight computer or E6B (electronic or paper)\n- Sample winds-aloft and soaring forecast for a practice route\n- Training GPS or phone app in airplane mode for demonstration only, if used\n- Airport diagrams / Chart Supplement notes for departure and destination\n\n**Setup and safety:**\n- Plan with current charts and a current weather brief concept.\n- Emphasize landable options continuously—glider XC planning is energy management, not only point-to-point navigation.\n- If demonstrating electronic navigation, keep eyes-outside discipline as a teaching point.",
-  "instructor_actions": "1. **Explain:** Measuring true course, applying variation and wind to get heading; reading the legend.\n2. **Demonstrate:** Select checkpoints on a local XC route; compute time and distance with a sample wind.\n3. **Explain:** GPS as backup; failure modes; chart cross-check.\n4. **Student does:** Student produces a one-leg plan with course, heading, checkpoints, weather notes, and outs.\n5. **Teach back:** Student explains how the plan changes if cloud base drops 1,000 feet or a headwind increases.",
+  "instructor_actions": "1. **Explain:** Measuring true course, applying variation and wind to get heading; reading the legend.\n2. **Demonstrate:** Select checkpoints on a local XC route; compute time and distance with a sample wind.\n3. **Explain:** GPS as backup; failure modes; chart cross-check.\n4. **Learner does:** Learner produces a one-leg plan with course, heading, checkpoints, weather notes, and outs.\n5. **Teach back:** Learner explains how the plan changes if cloud base drops 1,000 feet or a headwind increases.",
   "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Measure a true course on the sectional and convert to magnetic course.\n- Select at least three checkpoints on a practice route.\n- Estimate time and distance with a stated wind.\n- List landing options and airspace constraints along the route.\n- State how you would continue if GPS failed mid-route.\n- Teach the plan back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
-  "completion_standards": "- Sectional used to measure course and identify airspace, airports, and obstacles along a sample route.\n- Pilotage and dead reckoning explained and applied to at least one leg.\n- GPS described as a backup that requires chart cross-check and failure planning.\n- Cross-country plan includes weather factors, energy/landing options, and checkpoints.\n- Student can adjust the plan when wind or ceiling changes.",
-  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+  "student_actions_title": "Learner Actions",
+  "completion_standards": "- Sectional used to measure course and identify airspace, airports, and obstacles along a sample route.\n- Pilotage and dead reckoning explained and applied to at least one leg.\n- GPS described as a backup that requires chart cross-check and failure planning.\n- Cross-country plan includes weather factors, energy/landing options, and checkpoints.\n- Learner can adjust the plan when wind or ceiling changes.",
+  "notes_log": "Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below."
 }

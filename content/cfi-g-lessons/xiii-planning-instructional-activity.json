@@ -10,7 +10,7 @@
   "title": "Planning Instructional Activity",
   "instructor_affirmation": "I plan before I teach—objectives, blocks of learning, materials, and evaluation—so every lesson fits a course of training and ends with a measurable result.",
   "student_objective": "Plan instructional activity using lesson plans, blocks of learning, and a course of training so each period of instruction has clear objectives, content, schedule, and evaluation.",
-  "setup_and_safety": "- Plans must include safety setup for any ground or flight activity described—not only academic content.\n- Do not schedule dual flight elements that exceed aircraft, weather, or learner qualifications for the imagined lesson.\n- Keep regulatory and handbook cites accurate; verify before putting them in a plan a flight student will use.\n- Store completed plans with the training record as the school procedure requires.",
+  "setup_and_safety": "- Plans must include safety setup for any ground or flight activity described—not only academic content.\n- Do not schedule dual flight elements that exceed aircraft, weather, or learner qualifications for the imagined lesson.\n- Keep regulatory and handbook cites accurate; verify before putting them in a plan a learner will use.\n- Store completed plans with the training record as the school procedure requires.",
   "teaching_sequence": "1. **Plan:** Identify the syllabus block, prerequisites, objective, and evaluation method before writing timed lines.\n2. **Demonstrate:** Convert a syllabus block into a timed lesson plan with objectives and evaluation.\n3. **Practice:** Draft a complete lesson plan for the assigned objective, including schedule totals that add up.\n4. **Self-evaluate:** Check objectives, standards, equipment/safety, teaching sequence, and evaluation alignment.\n5. **Reinforce:** Explain how the lesson fits the larger course and what evidence ends the lesson.",
   "common_errors": [
     {
@@ -34,12 +34,12 @@
       "correction": "Enforce block order; remediate missing foundations"
     },
     {
-      "cue": "Materials gathered after the student arrives",
+      "cue": "Materials gathered after the learner arrives",
       "cause": "Poor preparation habit",
       "correction": "Complete setup checklist before the brief"
     },
     {
-      "cue": "Lesson plan copied without adapting to the student",
+      "cue": "Lesson plan copied without adapting to the learner",
       "cause": "One-size-fits-all habit",
       "correction": "Adjust for experience, recent errors, and weather"
     },
@@ -72,7 +72,7 @@
     "notes_log"
   ],
   "affirmation": "I plan before I teach—objectives, blocks of learning, materials, and evaluation—so every lesson fits a course of training and ends with a measurable result.",
-  "objective": "Plan instructional activity using lesson plans, blocks of learning, and a course of training so each period of instruction has clear objectives, content, schedule, and evaluation.\n\n- Define a course of training: organized lessons leading to a certificate, rating, or defined competency.\n- Organize content into blocks of learning that build from simple to complex and from known to unknown.\n- Write lesson plans that include objectives, content outline, schedule, equipment, instructor and student actions, completion standards, and evaluation.\n- Use a training syllabus or equivalent outline so lessons do not drift and prerequisites are respected.\n- Select scenario-based elements when decision-making is part of the objective, not only isolated maneuvers.\n- Plan time realistically: discussion, demonstration, practice, critique, and contingency for weather or interruptions.\n- Prepare materials and the training environment before the flight student arrives.\n- After the lesson, update the plan and student record so the next block continues from evidence, not guesswork.",
+  "objective": "Plan instructional activity using lesson plans, blocks of learning, and a course of training so each period of instruction has clear objectives, content, schedule, and evaluation.\n\n- Define a course of training: organized lessons leading to a certificate, rating, or defined competency.\n- Organize content into blocks of learning that build from simple to complex and from known to unknown.\n- Write lesson plans that include objectives, content outline, schedule, equipment, instructor and learner actions, completion standards, and evaluation.\n- Use a training syllabus or equivalent outline so lessons do not drift and prerequisites are respected.\n- Select scenario-based elements when decision-making is part of the objective, not only isolated maneuvers.\n- Plan time realistically: discussion, demonstration, practice, critique, and contingency for weather or interruptions.\n- Prepare materials and the training environment before the learner arrives.\n- After the lesson, update the plan and learner record so the next block continues from evidence, not guesswork.",
   "schedule": [
     {
       "item": "Discussion",
@@ -98,7 +98,7 @@
     {
       "item": "Flight Lesson",
       "minutes": 0,
-      "detail": "Not applicable — instructor ground/FOI lesson; no student flight."
+      "detail": "Not applicable — instructor ground/FOI lesson; no learner flight."
     },
     {
       "item": "Postflight discussion",
@@ -108,7 +108,7 @@
   ],
   "schedule_total_minutes": 57,
   "planned_flight_minutes": 0,
-  "equipment_setup_safety": "**Equipment:**\n- AIH chapter on planning instructional activity / lesson plans\n- Sample syllabus or club training outline; blank lesson-plan template matching the eleven-section club format when used\n- References for the assigned objective (GFM, GFH, PTS/ACS excerpts)\n- Clock or timer for realistic schedule planning\n\n**Setup and safety:**\n- Plans must include safety setup for any ground or flight activity described—not only academic content.\n- Do not schedule dual flight elements that exceed aircraft, weather, or learner qualifications for the imagined lesson.\n- Keep regulatory and handbook cites accurate; verify before putting them in a plan a flight student will use.\n- Store completed plans with the training record as the school procedure requires.",
+  "equipment_setup_safety": "**Equipment:**\n- AIH chapter on planning instructional activity / lesson plans\n- Sample syllabus or club training outline; blank lesson-plan template matching the eleven-section club format when used\n- References for the assigned objective (GFM, GFH, PTS/ACS excerpts)\n- Clock or timer for realistic schedule planning\n\n**Setup and safety:**\n- Plans must include safety setup for any ground or flight activity described—not only academic content.\n- Do not schedule dual flight elements that exceed aircraft, weather, or learner qualifications for the imagined lesson.\n- Keep regulatory and handbook cites accurate; verify before putting them in a plan a learner will use.\n- Store completed plans with the training record as the school procedure requires.",
   "instructor_actions": "1. **Plan:** Identify the syllabus block, prerequisites, objective, and evaluation method before writing timed lines.\n2. **Demonstrate:** Convert a syllabus block into a timed lesson plan with objectives and evaluation.\n3. **Practice:** Draft a complete lesson plan for the assigned objective, including schedule totals that add up.\n4. **Self-evaluate:** Check objectives, standards, equipment/safety, teaching sequence, and evaluation alignment.\n5. **Reinforce:** Explain how the lesson fits the larger course and what evidence ends the lesson.",
   "student_actions": "- Review the affirmation, objective, and completion standards before the discussion block.\n- Study AIH planning material and bring a syllabus excerpt or prior lesson plan to improve.\n- Follow the demonstration of building a plan from a block of learning.\n- Practice writing a lesson plan with timed schedule items that total correctly, including Flight Lesson 0 minutes when the plan is ground-only.\n- Self-check that evaluation matches the stated objective and completion standards.\n- Answer the understanding check and note revisions in the Notes Log.",
   "student_actions_title": "Instructor Practice Actions",

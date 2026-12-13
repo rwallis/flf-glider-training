@@ -10,7 +10,7 @@
   "instructor_affirmation": "I fly only when my pilot certificate, photo identification, logbook currency, and the glider’s required documents are in order, and I know which medical rules apply to glider flight.",
   "student_objective": "Identify the pilot and aircraft documents required for glider flight, and apply the medical, flight-review, and passenger-currency rules that apply to a glider pilot.",
   "setup_and_safety": "- Use samples or copies; do not remove original aircraft documents from the glider for classroom use unless the aircraft is grounded and the club procedure allows it.\n- Emphasize that an expired flight review or missing aircraft document grounds the flight, even if the weather and the glider otherwise look ready.\n- Keep personal data from real certificates private when teaching from examples.",
-  "teaching_sequence": "1. **Explain:** Pilot certificate and photo ID under §61.3; what must be readily accessible in the aircraft.\n2. **Explain:** Logbook contents under §61.51; flight review under §61.56, including the three-flight glider substitute; passenger currency under §61.57.\n3. **Explain:** Medical exception §61.23(b)(3) for a pilot certificate with a glider category rating in a glider; related student, sport, and CFI-G exceptions; §61.53(b) self-assessment.\n4. **Explain:** Aircraft documents under §§91.203 and 91.9; weight and balance; when a radio station license is required.\n5. **Student does:** Student audits a document set and states go/no-go for a dual flight with a passenger.\n6. **Teach back:** Student teaches the glider medical rule and the flight-review substitute.",
+  "teaching_sequence": "1. **Explain:** Pilot certificate and photo ID under §61.3; what must be readily accessible in the aircraft.\n2. **Explain:** Logbook contents under §61.51; flight review under §61.56, including the three-flight glider substitute; passenger currency under §61.57.\n3. **Explain:** Medical exception §61.23(b)(3) for a pilot certificate with a glider category rating in a glider; related learner, sport, and CFI-G exceptions; §61.53(b) self-assessment.\n4. **Explain:** Aircraft documents under §§91.203 and 91.9; weight and balance; when a radio station license is required.\n5. **Learner does:** Learner audits a document set and states go/no-go for a dual flight with a passenger.\n6. **Teach back:** Learner teaches the glider medical rule and the flight-review substitute.",
   "common_errors": [
     {
       "cue": "Assumes a third-class medical is required to fly a glider privately",
@@ -50,7 +50,7 @@
     {
       "cue": "Student pilot solo without checking endorsements",
       "cause": "Focus only on the certificate card",
-      "correction": "Confirm the required solo endorsements and student limitations before solo"
+      "correction": "Confirm the required solo endorsements and learner limitations before solo"
     }
   ],
   "teaching_aid": "Sample pilot and aircraft document kit; §§61.23(b) and 61.56 excerpts; training-glider document locations.",
@@ -97,7 +97,7 @@
       "minutes": 6
     },
     {
-      "item": "Student audits a sample pilot and aircraft document set",
+      "item": "Learner audits a sample pilot and aircraft document set",
       "minutes": 8
     },
     {
@@ -114,8 +114,9 @@
   "schedule_total_minutes": 42,
   "planned_flight_minutes": 0,
   "equipment_setup_safety": "**Equipment:**\n- Sample pilot certificate, photo ID, and logbook with a flight-review endorsement\n- Sample airworthiness certificate, registration, GFM/POH, Flight Limits placard, and weight-and-balance sheet\n- Printed excerpts of §§61.3, 61.23(b), 61.51, 61.56, 61.57, 91.9, and 91.203\n\n**Setup and safety:**\n- Use samples or copies; do not remove original aircraft documents from the glider for classroom use unless the aircraft is grounded and the club procedure allows it.\n- Emphasize that an expired flight review or missing aircraft document grounds the flight, even if the weather and the glider otherwise look ready.\n- Keep personal data from real certificates private when teaching from examples.",
-  "instructor_actions": "1. **Explain:** Pilot certificate and photo ID under §61.3; what must be readily accessible in the aircraft.\n2. **Explain:** Logbook contents under §61.51; flight review under §61.56, including the three-flight glider substitute; passenger currency under §61.57.\n3. **Explain:** Medical exception §61.23(b)(3) for a pilot certificate with a glider category rating in a glider; related student, sport, and CFI-G exceptions; §61.53(b) self-assessment.\n4. **Explain:** Aircraft documents under §§91.203 and 91.9; weight and balance; when a radio station license is required.\n5. **Student does:** Student audits a document set and states go/no-go for a dual flight with a passenger.\n6. **Teach back:** Student teaches the glider medical rule and the flight-review substitute.",
+  "instructor_actions": "1. **Explain:** Pilot certificate and photo ID under §61.3; what must be readily accessible in the aircraft.\n2. **Explain:** Logbook contents under §61.51; flight review under §61.56, including the three-flight glider substitute; passenger currency under §61.57.\n3. **Explain:** Medical exception §61.23(b)(3) for a pilot certificate with a glider category rating in a glider; related learner, sport, and CFI-G exceptions; §61.53(b) self-assessment.\n4. **Explain:** Aircraft documents under §§91.203 and 91.9; weight and balance; when a radio station license is required.\n5. **Learner does:** Learner audits a document set and states go/no-go for a dual flight with a passenger.\n6. **Teach back:** Learner teaches the glider medical rule and the flight-review substitute.",
   "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- List the pilot documents and aircraft documents required for a local dual flight.\n- State the flight-review interval and the glider three-flight substitute.\n- State the passenger takeoff-and-landing currency rule for gliders.\n- Explain §61.23(b)(3) and §61.53(b) in your own words.\n- Locate the airworthiness certificate, registration, GFM, and Flight Limits placard on the training glider.\n- Teach the document set back and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
-  "completion_standards": "- Pilot certificate and photo ID requirements stated correctly under §61.3.\n- Logbook, flight-review (including the glider substitute), and passenger-currency rules stated correctly.\n- Glider medical exception stated as §61.23(b)(3), with §61.53(b) self-assessment.\n- Aircraft documents identified: airworthiness (displayed), registration, GFM/POH and placards, weight and balance; radio station license only when required.\n- Student can give a go/no-go decision from a sample document set.",
-  "notes_log": "Record what was covered, what the student did well, and what to repeat next time. Entries are saved per student and per lesson with the lesson progress notes below."
+  "student_actions_title": "Learner Actions",
+  "completion_standards": "- Pilot certificate and photo ID requirements stated correctly under §61.3.\n- Logbook, flight-review (including the glider substitute), and passenger-currency rules stated correctly.\n- Glider medical exception stated as §61.23(b)(3), with §61.53(b) self-assessment.\n- Aircraft documents identified: airworthiness (displayed), registration, GFM/POH and placards, weight and balance; radio station license only when required.\n- Learner can give a go/no-go decision from a sample document set.",
+  "notes_log": "Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below."
 }

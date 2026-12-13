@@ -8,8 +8,8 @@
   "prototype_order": 1,
   "length_minutes": 90,
   "max_students": 10,
-  "audience": "Private glider students, class ≤10",
-  "objective": "Student can state how to become/act as a private glider pilot (eligibility, documents, medical/sport options, privileges) and where FARs live for glider ops.",
+  "audience": "Private glider learners, class ≤10",
+  "objective": "Learner can state how to become/act as a private glider pilot (eligibility, documents, medical/sport options, privileges) and where FARs live for glider ops.",
   "content_status": "outline",
   "elements": [],
   "schedule": [
@@ -75,7 +75,7 @@
     }
   ],
   "completion_standards": [
-    "Student can state how to become/act as a private glider pilot (eligibility, documents, medical/sport options, privileges) and where FARs live for glider ops."
+    "Learner can state how to become/act as a private glider pilot (eligibility, documents, medical/sport options, privileges) and where FARs live for glider ops."
   ],
   "tags": [
     "61.105(b)(1)",
@@ -87,7 +87,7 @@
       "id": "overview",
       "title": "Session overview",
       "bullets": [
-        "Student can state how to become/act as a private glider pilot (eligibility, documents, medical/sport options, privileges) and where FARs live for glider ops.",
+        "Learner can state how to become/act as a private glider pilot (eligibility, documents, medical/sport options, privileges) and where FARs live for glider ops.",
         "Full teaching package forthcoming — scheduleable now for enrollment."
       ]
     }

@@ -8,7 +8,7 @@
   "instructor_only": true,
   "pts_task": "Area XIII instructor lesson",
   "title": "The Learning Process",
-  "instructor_affirmation": "I teach so that learning sticks—I use the laws of learning, build insight from perceptions, and move the flight student from rote toward application and correlation.",
+  "instructor_affirmation": "I teach so that learning sticks—I use the laws of learning, build insight from perceptions, and move the learner from rote toward application and correlation.",
   "student_objective": "Apply the Aviation Instructor’s Handbook learning-process concepts (definition and characteristics of learning; laws of learning; perceptions and insights; motivation; memory and forgetting; transfer; habit formation; learning theories; levels and domains of learning) when planning and delivering glider flight instruction.",
   "setup_and_safety": "- Study from the current AIH PDF; do not invent chapter numbers from memory.\n- Keep practice-teaching short and standards-focused; silence phones during rehearsal.\n- If examples use the hangar or ship, treat them as ground operations: canopy secure, people clear of control surfaces.",
   "teaching_sequence": "1. **Plan:** Restate the definition of learning and list the six laws of learning with one glider example each.\n2. **Demonstrate:** Teach a short segment (positive control check or checklist item) that intentionally moves from rote recall to understanding and a brief application.\n3. **Practice:** Map an aerotow or pattern lesson to levels of learning and identify where primacy and habit formation matter most.\n4. **Self-evaluate:** Check that motivation, transfer, and memory load were addressed—not only content coverage.\n5. **Reinforce:** Restate why correlation (connecting this lesson to other blocks of learning) is the instructional goal for safe glider pilots.",
@@ -44,13 +44,13 @@
       "correction": "Insert questions, teach-back, or do steps every few minutes"
     },
     {
-      "cue": "Treats motivation as the flight student’s job alone",
+      "cue": "Treats motivation as the learner’s job alone",
       "cause": "Incomplete FOI application",
       "correction": "Set clear goals, give honest credit, and connect tasks to meaningful outcomes"
     }
   ],
   "teaching_aid": "AIH Chapter 3 summary of laws of learning and levels of learning; sample glider lesson cards for mapping examples.",
-  "understanding_check": "“As an instructor, you are introducing aerotow for the first time. Which law of learning most obligates you to demonstrate the correct release and tow position before the flight student practices, and how will you move the lesson beyond rote?”",
+  "understanding_check": "“As an instructor, you are introducing aerotow for the first time. Which law of learning most obligates you to demonstrate the correct release and tow position before the learner practices, and how will you move the lesson beyond rote?”",
   "references": [
     "AIH (FAA-H-8083-9) Chapter 3 — The Learning Process — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf",
     "AIH (FAA-H-8083-9) Chapter 2 — Human Behavior (motivation and learner differences context) — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/04_aih_chapter_2.pdf",
@@ -71,8 +71,8 @@
     "references",
     "notes_log"
   ],
-  "affirmation": "I teach so that learning sticks—I use the laws of learning, build insight from perceptions, and move the flight student from rote toward application and correlation.",
-  "objective": "Apply the Aviation Instructor’s Handbook learning-process concepts (definition and characteristics of learning; laws of learning; perceptions and insights; motivation; memory and forgetting; transfer; habit formation; learning theories; levels and domains of learning) when planning and delivering glider flight instruction.\n\n- Define learning as a change in behavior as a result of experience, and recognize that the change may be physical, intellectual, or attitudinal.\n- Use the characteristics of learning: purposeful, based on experience, multifaceted, and an active process—so dual and ground lessons create meaningful experiences, not passive listening.\n- Apply the laws of learning—readiness, exercise, effect, primacy, intensity, and recency—when sequencing glider lessons (for example, teach correct aerotow habits first; rehearse rope-break decisions near the decision altitude while intensity is high).\n- Guide perceptions and build insight so the flight student groups sensations into meaningful wholes (air sounds, sight picture, and feel of the tow) instead of memorizing isolated steps.\n- Use motivation deliberately: keep goals clear, give credit when due, and connect each task to safe solo or practical-test performance.\n- Teach with memory in mind: limit short-term overload, rehearse and encode into long-term memory, and fight forgetting with meaningful practice and retrieval.\n- Promote positive transfer (prior experience that helps) and prevent negative transfer (habits that hurt); insist on correct habit formation from the first dual flight.\n- Distinguish behaviorism (observable stimulus–response practice) from cognitivism (internal thinking, schemas, problem solving) and use both where they fit glider training.\n- Move instruction through levels of learning—rote, understanding, application, correlation—and address cognitive, affective, and psychomotor domains.\n- Link each concept to a concrete glider teaching example (checklist, tow, pattern, stall recognition, or launch abort).",
+  "affirmation": "I teach so that learning sticks—I use the laws of learning, build insight from perceptions, and move the learner from rote toward application and correlation.",
+  "objective": "Apply the Aviation Instructor’s Handbook learning-process concepts (definition and characteristics of learning; laws of learning; perceptions and insights; motivation; memory and forgetting; transfer; habit formation; learning theories; levels and domains of learning) when planning and delivering glider flight instruction.\n\n- Define learning as a change in behavior as a result of experience, and recognize that the change may be physical, intellectual, or attitudinal.\n- Use the characteristics of learning: purposeful, based on experience, multifaceted, and an active process—so dual and ground lessons create meaningful experiences, not passive listening.\n- Apply the laws of learning—readiness, exercise, effect, primacy, intensity, and recency—when sequencing glider lessons (for example, teach correct aerotow habits first; rehearse rope-break decisions near the decision altitude while intensity is high).\n- Guide perceptions and build insight so the learner groups sensations into meaningful wholes (air sounds, sight picture, and feel of the tow) instead of memorizing isolated steps.\n- Use motivation deliberately: keep goals clear, give credit when due, and connect each task to safe solo or practical-test performance.\n- Teach with memory in mind: limit short-term overload, rehearse and encode into long-term memory, and fight forgetting with meaningful practice and retrieval.\n- Promote positive transfer (prior experience that helps) and prevent negative transfer (habits that hurt); insist on correct habit formation from the first dual flight.\n- Distinguish behaviorism (observable stimulus–response practice) from cognitivism (internal thinking, schemas, problem solving) and use both where they fit glider training.\n- Move instruction through levels of learning—rote, understanding, application, correlation—and address cognitive, affective, and psychomotor domains.\n- Link each concept to a concrete glider teaching example (checklist, tow, pattern, stall recognition, or launch abort).",
   "schedule": [
     {
       "item": "Discussion",
@@ -98,7 +98,7 @@
     {
       "item": "Flight Lesson",
       "minutes": 0,
-      "detail": "Not applicable — instructor ground/FOI lesson; no student flight."
+      "detail": "Not applicable — instructor ground/FOI lesson; no learner flight."
     },
     {
       "item": "Postflight discussion",

@@ -8,8 +8,8 @@
   "prototype_order": 4,
   "length_minutes": 90,
   "max_students": 10,
-  "audience": "Private glider students, class ≤10",
-  "objective": "Student can explain gliding performance (min sink, best L/D, polar idea) and stall/spin awareness for gliders.",
+  "audience": "Private glider learners, class ≤10",
+  "objective": "Learner can explain gliding performance (min sink, best L/D, polar idea) and stall/spin awareness for gliders.",
   "content_status": "outline",
   "elements": [],
   "schedule": [
@@ -75,7 +75,7 @@
     }
   ],
   "completion_standards": [
-    "Student can explain gliding performance (min sink, best L/D, polar idea) and stall/spin awareness for gliders."
+    "Learner can explain gliding performance (min sink, best L/D, polar idea) and stall/spin awareness for gliders."
   ],
   "tags": [
     "61.105(b)(10)",
@@ -87,7 +87,7 @@
       "id": "overview",
       "title": "Session overview",
       "bullets": [
-        "Student can explain gliding performance (min sink, best L/D, polar idea) and stall/spin awareness for gliders.",
+        "Learner can explain gliding performance (min sink, best L/D, polar idea) and stall/spin awareness for gliders.",
         "Full teaching package forthcoming — scheduleable now for enrollment."
       ]
     }
