@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" role="img" aria-label="Airport sign color chart">
+  <rect width="720" height="280" fill="#0b1c2c"/>
+  <text x="24" y="36" fill="#7dd3fc" font-family="system-ui,sans-serif" font-size="18" font-weight="700">Sign colors at a glance</text>
+  <g font-family="system-ui,sans-serif" font-weight="800">
+    <rect x="24" y="60" width="150" height="90" rx="10" fill="#C41E3A"/>
+    <text x="99" y="115" text-anchor="middle" fill="#fff" font-size="28">15-33</text>
+    <text x="99" y="185" text-anchor="middle" fill="#e2e8f0" font-size="14" font-weight="600">Mandatory</text>
+    <text x="99" y="205" text-anchor="middle" fill="#94a3b8" font-size="12" font-weight="500">red / white</text>
+
+    <rect x="198" y="60" width="150" height="90" rx="10" fill="#F5D76E"/>
+    <text x="273" y="115" text-anchor="middle" fill="#111" font-size="28">A →</text>
+    <text x="273" y="185" text-anchor="middle" fill="#e2e8f0" font-size="14" font-weight="600">Direction</text>
+    <text x="273" y="205" text-anchor="middle" fill="#94a3b8" font-size="12" font-weight="500">yellow / black</text>
+
+    <rect x="372" y="60" width="150" height="90" rx="10" fill="#111" stroke="#F5D76E" stroke-width="4"/>
+    <text x="447" y="115" text-anchor="middle" fill="#F5D76E" font-size="32">A</text>
+    <text x="447" y="185" text-anchor="middle" fill="#e2e8f0" font-size="14" font-weight="600">Location</text>
+    <text x="447" y="205" text-anchor="middle" fill="#94a3b8" font-size="12" font-weight="500">black / yellow</text>
+
+    <rect x="546" y="60" width="150" height="90" rx="10" fill="#111"/>
+    <text x="621" y="115" text-anchor="middle" fill="#fff" font-size="36">3</text>
+    <text x="621" y="185" text-anchor="middle" fill="#e2e8f0" font-size="14" font-weight="600">Distance left</text>
+    <text x="621" y="205" text-anchor="middle" fill="#94a3b8" font-size="12" font-weight="500">black / white</text>
+  </g>
+  <text x="24" y="255" fill="#64748b" font-family="system-ui,sans-serif" font-size="12">Original teaching diagram · AIM Ch. 2 sign color rules</text>
+</svg>

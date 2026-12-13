@@ -43,8 +43,23 @@ test('airport signs presentation exists and follows the lesson schedule', async 
 
   assert.ok(presentation.slides.some((slide) => /figure-65\.jpg/.test(slide.figure || '')));
   assert.ok(presentation.slides.some((slide) => /figure-66\.jpg/.test(slide.figure || '')));
+  assert.ok(
+    presentation.slides.some((slide) => /figures\/presentations\//.test(slide.figure || '')),
+    'expected original SVG teaching diagrams'
+  );
+  const withVisual = presentation.slides.filter(
+    (slide) => slide.figure || (slide.swatches && slide.swatches.length)
+  );
+  assert.ok(
+    withVisual.length / presentation.slides.length >= 0.85,
+    `expected visuals on nearly every slide, got ${withVisual.length}/${presentation.slides.length}`
+  );
+  assert.ok(presentation.slides.every((slide) => slide.notes), 'expected instructor notes on every slide');
+  const spoken = presentation.slides.map((slide) => `${slide.title} ${slide.body.join(' ')}`).join('\n');
+  assert.match(spoken, /Today we|When you|Your turn|Teach it back/i);
+  assert.doesNotMatch(spoken, /Emphasize that a red mandatory|Teach the figure and diagram indoors/i);
   const refs = presentation.slides[presentation.slides.length - 1];
-  assert.match(refs.title, /Sources|References/i);
+  assert.match(refs.title, /sources|keep these/i);
   assert.ok(refs.links.length >= 3);
   assert.ok(refs.links.every((link) => /^https:\/\//.test(link.url)));
 });
@@ -84,4 +99,6 @@ test('index.html wires Presentation button and full-screen viewer', () => {
   assert.match(html, /startLessonPresentation/);
   assert.match(html, /ArrowRight/);
   assert.match(html, /\/api\/presentations/);
+  assert.match(html, /Instructor notes/);
+  assert.match(html, /presentation-slide-grid/);
 });

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" role="img" aria-label="Airport rotating beacon colors">
+  <rect width="720" height="240" fill="#0b1c2c"/>
+  <text x="24" y="34" fill="#7dd3fc" font-family="system-ui,sans-serif" font-size="17" font-weight="700">Rotating beacon — what the flashes mean</text>
+  <g font-family="system-ui,sans-serif" text-anchor="middle">
+    <circle cx="120" cy="100" r="28" fill="#f8fafc"/><circle cx="160" cy="100" r="28" fill="#22c55e"/>
+    <text x="140" y="160" fill="#e2e8f0" font-size="13" font-weight="700">Civil land</text>
+    <text x="140" y="180" fill="#94a3b8" font-size="12">white + green</text>
+    <circle cx="320" cy="100" r="28" fill="#f8fafc"/><circle cx="360" cy="100" r="28" fill="#F5D76E"/>
+    <text x="340" y="160" fill="#e2e8f0" font-size="13" font-weight="700">Water</text>
+    <text x="340" y="180" fill="#94a3b8" font-size="12">white + yellow</text>
+    <circle cx="500" cy="100" r="22" fill="#22c55e"/><circle cx="535" cy="100" r="22" fill="#F5D76E"/><circle cx="570" cy="100" r="22" fill="#f8fafc"/>
+    <text x="535" y="160" fill="#e2e8f0" font-size="13" font-weight="700">Heliport</text>
+    <text x="535" y="180" fill="#94a3b8" font-size="12">green · yellow · white</text>
+  </g>
+  <text x="24" y="220" fill="#64748b" font-family="system-ui,sans-serif" font-size="12">Original teaching diagram · AIM 2-1 beacons</text>
+</svg>

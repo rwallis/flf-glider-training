@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" role="img" aria-label="Runway white paint and taxiway yellow paint">
+  <rect width="720" height="260" fill="#0b1c2c"/>
+  <text x="24" y="34" fill="#7dd3fc" font-family="system-ui,sans-serif" font-size="17" font-weight="700">Paint color = surface job</text>
+  <rect x="24" y="55" width="320" height="150" rx="10" fill="#374151"/>
+  <line x1="40" y1="130" x2="328" y2="130" stroke="#fff" stroke-width="6" stroke-dasharray="28 14"/>
+  <text x="184" y="95" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="22" font-weight="800">WHITE</text>
+  <text x="184" y="185" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="14">Runway markings</text>
+  <rect x="376" y="55" width="320" height="150" rx="10" fill="#374151"/>
+  <line x1="392" y1="130" x2="680" y2="130" stroke="#F5D76E" stroke-width="6"/>
+  <text x="536" y="95" text-anchor="middle" fill="#F5D76E" font-family="system-ui,sans-serif" font-size="22" font-weight="800">YELLOW</text>
+  <text x="536" y="185" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="14">Taxiway / hold / closed</text>
+  <text x="24" y="240" fill="#64748b" font-family="system-ui,sans-serif" font-size="12">Original teaching diagram · AIM 2-3 marking colors</text>
+</svg>

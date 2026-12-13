@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" role="img" aria-label="Runway edge lighting colors">
+  <rect width="720" height="280" fill="#0b1c2c"/>
+  <text x="24" y="34" fill="#7dd3fc" font-family="system-ui,sans-serif" font-size="17" font-weight="700">Runway edge lights (MIRL / HIRL style)</text>
+  <rect x="80" y="70" width="560" height="110" fill="#374151"/>
+  <!-- threshold green -->
+  <circle cx="95" cy="90" r="7" fill="#22c55e"/><circle cx="95" cy="160" r="7" fill="#22c55e"/>
+  <!-- white edges -->
+  <g fill="#f8fafc">
+    <circle cx="150" cy="90" r="6"/><circle cx="210" cy="90" r="6"/><circle cx="270" cy="90" r="6"/><circle cx="330" cy="90" r="6"/><circle cx="390" cy="90" r="6"/>
+    <circle cx="150" cy="160" r="6"/><circle cx="210" cy="160" r="6"/><circle cx="270" cy="160" r="6"/><circle cx="330" cy="160" r="6"/><circle cx="390" cy="160" r="6"/>
+  </g>
+  <!-- yellow caution last portion -->
+  <g fill="#F5D76E">
+    <circle cx="460" cy="90" r="6"/><circle cx="520" cy="90" r="6"/><circle cx="580" cy="90" r="6"/>
+    <circle cx="460" cy="160" r="6"/><circle cx="520" cy="160" r="6"/><circle cx="580" cy="160" r="6"/>
+  </g>
+  <circle cx="625" cy="90" r="7" fill="#22c55e"/><circle cx="625" cy="160" r="7" fill="#22c55e"/>
+  <text x="95" y="210" text-anchor="middle" fill="#22c55e" font-family="system-ui,sans-serif" font-size="12">Threshold green</text>
+  <text x="270" y="210" text-anchor="middle" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="12">White edge lights</text>
+  <text x="520" y="210" text-anchor="middle" fill="#F5D76E" font-family="system-ui,sans-serif" font-size="12">Yellow near rollout end</text>
+  <text x="24" y="255" fill="#64748b" font-family="system-ui,sans-serif" font-size="12">Original teaching diagram · AIM 2-1 runway edge lights</text>
+</svg>

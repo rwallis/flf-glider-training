@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-label="Displaced versus relocated threshold">
+  <rect width="720" height="340" fill="#0b1c2c"/>
+  <text x="24" y="32" fill="#7dd3fc" font-family="system-ui,sans-serif" font-size="17" font-weight="700">Displaced threshold vs relocated threshold</text>
+  <!-- displaced -->
+  <text x="24" y="70" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="14" font-weight="700">Displaced</text>
+  <rect x="24" y="85" width="670" height="70" rx="6" fill="#4b5563"/>
+  <rect x="24" y="85" width="160" height="70" fill="#64748b"/>
+  <line x1="184" y1="85" x2="184" y2="155" stroke="#22c55e" stroke-width="4"/>
+  <text x="100" y="125" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="12">OK for takeoff</text>
+  <text x="420" y="125" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="13">Landing starts at green line →</text>
+  <text x="24" y="175" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="12">Pavement behind the threshold stays usable for takeoff / opposite landing</text>
+  <!-- relocated -->
+  <text x="24" y="215" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="14" font-weight="700">Relocated</text>
+  <rect x="24" y="230" width="670" height="70" rx="6" fill="#4b5563"/>
+  <rect x="24" y="230" width="160" height="70" fill="#7f1d1d"/>
+  <line x1="184" y1="230" x2="184" y2="300" stroke="#ef4444" stroke-width="4"/>
+  <text x="100" y="270" text-anchor="middle" fill="#fecaca" font-family="system-ui,sans-serif" font-size="12">CLOSED</text>
+  <text x="420" y="270" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="13">Both directions shortened</text>
+  <text x="24" y="325" fill="#64748b" font-family="system-ui,sans-serif" font-size="12">Original teaching diagram · AIM threshold concepts</text>
+</svg>

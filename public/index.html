@@ -1400,6 +1400,41 @@
     body.presentation-open {
       overflow: hidden;
     }
+
+    .presentation-visual-stack {
+      display: grid;
+      gap: 12px;
+      margin-top: 8px;
+    }
+    @media (min-width: 860px) {
+      .presentation-slide-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+        gap: 18px;
+        align-items: start;
+      }
+      .presentation-visual-stack { margin-top: 0; }
+    }
+    .presentation-notes {
+      margin-top: 16px;
+      max-width: 42rem;
+      border: 1px dashed rgba(125,211,252,0.45);
+      border-radius: 12px;
+      padding: 10px 12px;
+      background: rgba(15, 23, 42, 0.55);
+    }
+    .presentation-notes summary {
+      cursor: pointer;
+      font-weight: 800;
+      color: #7dd3fc;
+      font-size: 0.9rem;
+    }
+    .presentation-notes p {
+      margin: 8px 0 0;
+      font-size: 0.95rem;
+      line-height: 1.4;
+      color: #e2e8f0;
+    }
     .lessons-menu {
       position: relative;
       display: inline-flex;
@@ -5261,6 +5296,15 @@
       const calloutHtml = slide?.callout
         ? `<div class="presentation-callout">${escapeHtml(slide.callout)}</div>`
         : '';
+      const notesHtml = slide?.notes
+        ? `<details class="presentation-notes"><summary>Instructor notes</summary><p>${escapeHtml(slide.notes)}</p></details>`
+        : '';
+      const hasVisual = Boolean(slide?.figure) || (slide?.swatches || []).length > 0;
+      const visualHtml = `
+              <div class="presentation-visual-stack">
+                ${swatchesHtml}
+                ${figureHtml}
+              </div>`;
       const stage = state.presentation.error
         ? `<div class="empty" style="color:#fff">${escapeHtml(state.presentation.error)}</div>`
         : state.presentation.status
@@ -5270,14 +5314,16 @@
             : `
               ${slide.kicker ? `<div class="presentation-kicker">${escapeHtml(slide.kicker)}</div>` : ''}
               <h3 class="presentation-slide-title">${escapeHtml(slide.title || '')}</h3>
-              <div class="presentation-body">
-                ${bodyHtml}
-                ${bulletsHtml}
+              <div class="${hasVisual ? 'presentation-slide-grid' : ''}">
+                <div class="presentation-body">
+                  ${bodyHtml}
+                  ${bulletsHtml}
+                  ${calloutHtml}
+                  ${linksHtml}
+                  ${notesHtml}
+                </div>
+                ${hasVisual ? visualHtml : ''}
               </div>
-              ${swatchesHtml}
-              ${calloutHtml}
-              ${figureHtml}
-              ${linksHtml}
             `;
       return `
         <div class="presentation-overlay" role="dialog" aria-modal="true" aria-label="Lesson presentation">

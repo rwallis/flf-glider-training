@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" role="img" aria-label="LAHSO hold short sign and lights">
+  <rect width="720" height="260" fill="#0b1c2c"/>
+  <text x="24" y="34" fill="#7dd3fc" font-family="system-ui,sans-serif" font-size="17" font-weight="700">LAHSO — land and hold short</text>
+  <rect x="60" y="70" width="160" height="90" rx="10" fill="#C41E3A"/>
+  <text x="140" y="125" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="36" font-weight="900">HS</text>
+  <text x="140" y="190" text-anchor="middle" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="13">Mandatory sign</text>
+  <rect x="280" y="85" width="400" height="60" fill="#4b5563"/>
+  <g fill="#f8fafc">
+    <circle cx="320" cy="115" r="10"/><circle cx="380" cy="115" r="10"/><circle cx="440" cy="115" r="10"/><circle cx="500" cy="115" r="10"/><circle cx="560" cy="115" r="10"/><circle cx="620" cy="115" r="10"/>
+  </g>
+  <text x="480" y="180" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="13">Pulsing white lights across the runway when LAHSO is on</text>
+  <text x="24" y="230" fill="#fca5a5" font-family="system-ui,sans-serif" font-size="14" font-weight="700">Accept only if you can stop by that point in this glider.</text>
+  <text x="24" y="250" fill="#64748b" font-family="system-ui,sans-serif" font-size="12">Original teaching diagram · AIM LAHSO</text>
+</svg>

@@ -76,6 +76,7 @@ export async function getPresentation(id, { force = false } = {}) {
       body: Array.isArray(slide.body) ? slide.body.map(String) : [],
       bullets: Array.isArray(slide.bullets) ? slide.bullets.map(String) : [],
       callout: slide.callout ? String(slide.callout) : '',
+      notes: slide.notes ? String(slide.notes) : '',
       figure: slide.figure ? String(slide.figure) : '',
       figure_alt: slide.figure_alt ? String(slide.figure_alt) : '',
       figure_caption: slide.figure_caption ? String(slide.figure_caption) : '',
