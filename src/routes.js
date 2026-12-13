@@ -16,6 +16,11 @@ import {
 } from './lessonPlans.js';
 import { lessonIdFromTopic, loadLessonQuizContent } from './lessonQuizzes.js';
 import {
+  denyPresentationForViewer,
+  getPresentation,
+  listPresentationSummaries
+} from './presentations.js';
+import {
   nextProgress,
   parseImportPayload,
   progressLooksDifficult,
@@ -123,6 +128,41 @@ export function registerGliderApi(app, { store, config }) {
         lesson_count: content.lessonCount,
         question_count: content.questionCount
       });
+    } catch (error) {
+      res.status(500).json({ error: error.message || String(error) });
+    }
+  });
+
+
+  app.get('/api/presentations', async (req, res) => {
+    try {
+      const isInstructor = resolveIsAdmin(req, config);
+      const catalog = await listPresentationSummaries();
+      const visible = [];
+      for (const summary of catalog.presentations || []) {
+        const gate = await denyPresentationForViewer(summary.id, { isInstructor });
+        if (gate.missing || gate.forbidden) continue;
+        visible.push(summary);
+      }
+      res.json({ presentations: visible, count: visible.length });
+    } catch (error) {
+      res.status(500).json({ error: error.message || String(error) });
+    }
+  });
+
+  app.get('/api/presentations/:id', async (req, res) => {
+    try {
+      const isInstructor = resolveIsAdmin(req, config);
+      const gate = await denyPresentationForViewer(req.params.id, { isInstructor });
+      if (gate.missing) {
+        res.status(404).json({ error: 'presentation not found' });
+        return;
+      }
+      if (gate.forbidden) {
+        res.status(404).json({ error: 'presentation not found' });
+        return;
+      }
+      res.json({ presentation: gate.presentation });
     } catch (error) {
       res.status(500).json({ error: error.message || String(error) });
     }

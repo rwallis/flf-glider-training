@@ -1202,6 +1202,204 @@
       font-weight: 800;
       font-size: 0.85rem;
     }
+
+    .lesson-presentation-btn {
+      background: #0F766E;
+      color: #fff;
+      border: 0;
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-weight: 800;
+      font-size: 0.85rem;
+    }
+    .presentation-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background: #0b1c2c;
+      color: #f4f7fb;
+      display: flex;
+      flex-direction: column;
+      padding: env(safe-area-inset-top, 0) env(safe-area-inset-right, 0) env(safe-area-inset-bottom, 0) env(safe-area-inset-left, 0);
+    }
+    .presentation-top {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 12px;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+      flex-wrap: wrap;
+    }
+    .presentation-top h2 {
+      margin: 0;
+      font-size: 0.95rem;
+      font-weight: 800;
+      flex: 1 1 140px;
+      line-height: 1.25;
+    }
+    .presentation-top button {
+      border: 0;
+      border-radius: 999px;
+      padding: 8px 12px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      background: rgba(255,255,255,0.12);
+      color: #fff;
+    }
+    .presentation-top button.primary {
+      background: #38bdf8;
+      color: #0b1c2c;
+    }
+    .presentation-progress-wrap {
+      padding: 0 12px 8px;
+    }
+    .presentation-progress-meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.78rem;
+      opacity: 0.85;
+      margin-bottom: 6px;
+    }
+    .presentation-progress-bar {
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.12);
+      overflow: hidden;
+    }
+    .presentation-progress-bar > span {
+      display: block;
+      height: 100%;
+      background: #38bdf8;
+      border-radius: 999px;
+    }
+    .presentation-stage {
+      flex: 1 1 auto;
+      overflow: auto;
+      padding: 16px 16px 24px;
+      -webkit-overflow-scrolling: touch;
+    }
+    .presentation-kicker {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #7dd3fc;
+      margin-bottom: 8px;
+    }
+    .presentation-slide-title {
+      margin: 0 0 12px;
+      font-size: clamp(1.35rem, 4vw, 2rem);
+      line-height: 1.2;
+      font-weight: 800;
+    }
+    .presentation-body p {
+      margin: 0 0 10px;
+      font-size: 1.05rem;
+      line-height: 1.45;
+      max-width: 42rem;
+    }
+    .presentation-body ul {
+      margin: 0 0 12px;
+      padding-left: 1.15rem;
+      max-width: 42rem;
+    }
+    .presentation-body li {
+      margin: 0 0 8px;
+      font-size: 1.02rem;
+      line-height: 1.4;
+    }
+    .presentation-callout {
+      margin: 14px 0;
+      padding: 12px 14px;
+      border-left: 4px solid #38bdf8;
+      background: rgba(56,189,248,0.12);
+      border-radius: 0 12px 12px 0;
+      max-width: 42rem;
+      line-height: 1.4;
+    }
+    .presentation-swatches {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 10px;
+      margin: 14px 0;
+      max-width: 48rem;
+    }
+    .presentation-swatch {
+      border-radius: 14px;
+      padding: 14px 12px;
+      min-height: 88px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.18);
+    }
+    .presentation-swatch .sample {
+      font-size: 1.45rem;
+      font-weight: 900;
+      letter-spacing: 0.02em;
+    }
+    .presentation-swatch .label {
+      font-size: 0.8rem;
+      font-weight: 700;
+      opacity: 0.92;
+    }
+    .presentation-figure {
+      margin: 14px 0 8px;
+      max-width: min(720px, 100%);
+    }
+    .presentation-figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      background: #fff;
+    }
+    .presentation-figure figcaption {
+      margin-top: 6px;
+      font-size: 0.85rem;
+      opacity: 0.8;
+    }
+    .presentation-links {
+      display: grid;
+      gap: 8px;
+      margin-top: 12px;
+      max-width: 42rem;
+    }
+    .presentation-links a {
+      color: #7dd3fc;
+      font-weight: 700;
+      text-decoration: underline;
+      word-break: break-word;
+    }
+    .presentation-nav {
+      display: flex;
+      gap: 8px;
+      padding: 10px 12px calc(10px + env(safe-area-inset-bottom, 0));
+      border-top: 1px solid rgba(255,255,255,0.12);
+      background: rgba(0,0,0,0.25);
+    }
+    .presentation-nav button {
+      flex: 1 1 0;
+      border: 0;
+      border-radius: 12px;
+      padding: 14px 12px;
+      font-weight: 800;
+      font-size: 1rem;
+      background: rgba(255,255,255,0.12);
+      color: #fff;
+    }
+    .presentation-nav button.primary {
+      background: #38bdf8;
+      color: #0b1c2c;
+    }
+    .presentation-nav button:disabled {
+      opacity: 0.35;
+    }
+    body.presentation-open {
+      overflow: hidden;
+    }
     .lessons-menu {
       position: relative;
       display: inline-flex;
@@ -2573,7 +2771,17 @@
         noteDraft: '',
         shareDraft: false,
         statusSaving: false,
-        noteSaving: false
+        noteSaving: false,
+        presentationIds: null
+      },
+      presentation: {
+        open: false,
+        lessonId: '',
+        title: '',
+        slides: [],
+        index: 0,
+        status: '',
+        error: null
       },
       imports: [],
       admin: {
@@ -3438,6 +3646,7 @@
       render();
       try {
         await loadLessonPlansIndex();
+        await ensurePresentationCatalog();
         await loadLessonStudents();
         await loadLessonProgressMap();
       } catch (_) {
@@ -3460,6 +3669,7 @@
         if (!state.lessons.index) {
           loadLessonPlansIndex().catch(() => {});
         }
+        await ensurePresentationCatalog();
         const data = await api('/api/lesson-plans/' + encodeURIComponent(id));
         state.lessons.detail = data.lesson;
         await loadLessonProgressDetail(id);
@@ -3685,6 +3895,7 @@
         <div class="lesson-toolbar">
           <button type="button" class="secondary" data-lesson-back>← All lessons</button>
           <button type="button" class="lesson-quiz-btn" data-lesson-quiz="${escapeHtml(lesson.id)}">Quiz</button>
+          ${lessonHasPresentation(lesson.id) ? `<button type="button" class="lesson-presentation-btn" data-lesson-presentation="${escapeHtml(lesson.id)}">Presentation</button>` : ''}
           <button type="button" class="secondary copy-link-btn" data-copy-link>Copy link</button>
         </div>
         <p class="hint" style="margin:0 0 4px">${lesson.display_code ? `Area ${escapeHtml(lesson.area)} · ${escapeHtml(lesson.display_code)}` : `Area ${escapeHtml(lesson.area)} Task ${escapeHtml(lesson.task)}`} · ${escapeHtml(lesson.area_title || '')}</p>
@@ -3851,6 +4062,7 @@
                       ${statusExtra}
                     </button>
                     <button type="button" class="lesson-quiz-btn lesson-row-quiz" data-lesson-quiz="${escapeHtml(l.id)}" aria-label="Quiz for ${escapeHtml(l.title)}">Quiz</button>
+                    ${lessonHasPresentation(l.id) ? `<button type="button" class="lesson-presentation-btn lesson-row-quiz" data-lesson-presentation="${escapeHtml(l.id)}" aria-label="Presentation for ${escapeHtml(l.title)}">Presentation</button>` : ''}
                     </div>`;
                   })
                   .join('')}
@@ -4932,6 +5144,159 @@
               ${body}
             </div>
           ` : ''}
+        </div>`;
+    }
+
+
+    async function ensurePresentationCatalog() {
+      if (Array.isArray(state.lessons.presentationIds)) return state.lessons.presentationIds;
+      try {
+        const data = await api('/api/presentations');
+        state.lessons.presentationIds = (data.presentations || []).map((row) => row.id);
+      } catch {
+        state.lessons.presentationIds = [];
+      }
+      return state.lessons.presentationIds;
+    }
+
+    function lessonHasPresentation(lessonId) {
+      const id = String(lessonId || '');
+      return Array.isArray(state.lessons.presentationIds) && state.lessons.presentationIds.includes(id);
+    }
+
+    function presentationSlide() {
+      const slides = state.presentation.slides || [];
+      return slides[state.presentation.index] || null;
+    }
+
+    function closePresentation({ keepLesson = true } = {}) {
+      state.presentation.open = false;
+      state.presentation.status = '';
+      state.presentation.error = null;
+      document.body.classList.remove('presentation-open');
+      if (keepLesson && state.presentation.lessonId) {
+        state.view = 'lessons';
+        state.lessons.selectedId = state.presentation.lessonId;
+      }
+      render();
+    }
+
+    function setPresentationIndex(next) {
+      const slides = state.presentation.slides || [];
+      if (!slides.length) return;
+      const clamped = Math.max(0, Math.min(slides.length - 1, Number(next) || 0));
+      state.presentation.index = clamped;
+      render();
+      const stage = document.querySelector('.presentation-stage');
+      if (stage) stage.scrollTop = 0;
+    }
+
+    async function startLessonPresentation(lessonId) {
+      const id = String(lessonId || '').trim();
+      if (!id) return;
+      state.presentation.open = true;
+      state.presentation.lessonId = id;
+      state.presentation.status = 'Loading presentation…';
+      state.presentation.error = null;
+      state.presentation.slides = [];
+      state.presentation.index = 0;
+      state.presentation.title = '';
+      document.body.classList.add('presentation-open');
+      render();
+      try {
+        const data = await api('/api/presentations/' + encodeURIComponent(id));
+        const presentation = data.presentation;
+        if (!presentation?.slides?.length) throw new Error('Presentation not found');
+        state.presentation.title = presentation.title || id;
+        state.presentation.slides = presentation.slides;
+        state.presentation.index = 0;
+        state.presentation.status = '';
+        state.view = 'lessons';
+        state.lessons.selectedId = presentation.lesson_id || id;
+        if (!state.lessons.detail || state.lessons.detail.id !== state.lessons.selectedId) {
+          await openLessonDetail(state.lessons.selectedId);
+        }
+      } catch (error) {
+        state.presentation.error = error.message || 'Failed to load presentation';
+        state.presentation.status = '';
+        toast(state.presentation.error);
+      }
+      render();
+    }
+
+    function renderPresentationOverlay() {
+      if (!state.presentation.open) return '';
+      const slides = state.presentation.slides || [];
+      const total = slides.length;
+      const index = state.presentation.index || 0;
+      const slide = slides[index];
+      const pct = total ? Math.round(((index + 1) / total) * 100) : 0;
+      const scheduleBits = [];
+      if (slide?.schedule_item) scheduleBits.push(escapeHtml(slide.schedule_item));
+      if (slide?.schedule_minutes != null && slide.schedule_minutes !== '') {
+        scheduleBits.push(escapeHtml(String(slide.schedule_minutes)) + ' min');
+      }
+      const bodyHtml = (slide?.body || []).map((p) => `<p>${escapeHtml(p)}</p>`).join('');
+      const bulletsHtml = (slide?.bullets || []).length
+        ? `<ul>${slide.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('')}</ul>`
+        : '';
+      const swatchesHtml = (slide?.swatches || []).length
+        ? `<div class="presentation-swatches">${slide.swatches.map((s) => `
+            <div class="presentation-swatch" style="background:${escapeHtml(s.background)};color:${escapeHtml(s.color)}">
+              <div class="sample">${escapeHtml(s.sample || '')}</div>
+              <div class="label">${escapeHtml(s.label || '')}</div>
+            </div>`).join('')}</div>`
+        : '';
+      const figureHtml = slide?.figure
+        ? `<figure class="presentation-figure">
+            <img src="${escapeHtml(slide.figure)}" alt="${escapeHtml(slide.figure_alt || slide.title || 'Lesson figure')}" />
+            ${slide.figure_caption ? `<figcaption>${escapeHtml(slide.figure_caption)}</figcaption>` : ''}
+          </figure>`
+        : '';
+      const linksHtml = (slide?.links || []).length
+        ? `<div class="presentation-links">${slide.links.map((link) => `
+            <a href="${escapeHtml(link.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(link.label || link.url)}</a>
+          `).join('')}</div>`
+        : '';
+      const calloutHtml = slide?.callout
+        ? `<div class="presentation-callout">${escapeHtml(slide.callout)}</div>`
+        : '';
+      const stage = state.presentation.error
+        ? `<div class="empty" style="color:#fff">${escapeHtml(state.presentation.error)}</div>`
+        : state.presentation.status
+          ? `<div class="empty" style="color:#fff">${escapeHtml(state.presentation.status)}</div>`
+          : !slide
+            ? `<div class="empty" style="color:#fff">No slides in this presentation.</div>`
+            : `
+              ${slide.kicker ? `<div class="presentation-kicker">${escapeHtml(slide.kicker)}</div>` : ''}
+              <h3 class="presentation-slide-title">${escapeHtml(slide.title || '')}</h3>
+              <div class="presentation-body">
+                ${bodyHtml}
+                ${bulletsHtml}
+              </div>
+              ${swatchesHtml}
+              ${calloutHtml}
+              ${figureHtml}
+              ${linksHtml}
+            `;
+      return `
+        <div class="presentation-overlay" role="dialog" aria-modal="true" aria-label="Lesson presentation">
+          <div class="presentation-top">
+            <button type="button" data-presentation-close>Close</button>
+            <h2>${escapeHtml(state.presentation.title || 'Presentation')}</h2>
+          </div>
+          <div class="presentation-progress-wrap">
+            <div class="presentation-progress-meta">
+              <span>${total ? `Slide ${index + 1} of ${total}` : 'Loading…'}</span>
+              <span>${scheduleBits.join(' · ')}</span>
+            </div>
+            <div class="presentation-progress-bar" aria-hidden="true"><span style="width:${pct}%"></span></div>
+          </div>
+          <div class="presentation-stage">${stage}</div>
+          <div class="presentation-nav">
+            <button type="button" data-presentation-prev ${index <= 0 || !total ? 'disabled' : ''}>← Previous</button>
+            <button type="button" class="primary" data-presentation-next ${!total || index >= total - 1 ? 'disabled' : ''}>Next →</button>
+          </div>
         </div>`;
     }
 
@@ -6786,6 +7151,15 @@
         };
       }
       if (state.view === 'lessons') {
+        if (state.presentation.open && state.presentation.lessonId) {
+          return {
+            view: 'lessons',
+            lessonId: state.presentation.lessonId,
+            lessonPresentationId: state.presentation.lessonId,
+            section: '',
+            lessonFilter: ''
+          };
+        }
         return {
           view: 'lessons',
           lessonId: state.lessons.selectedId || '',
@@ -6974,6 +7348,19 @@
         state.view = 'lessons';
         state.lessons.filter = route.lessonFilter || '';
         state.lessons.pendingSection = route.section || '';
+        await ensurePresentationCatalog();
+        const presentationId = route.lessonPresentationId || '';
+        if (presentationId) {
+          await startLessonPresentation(presentationId);
+          if (!state.presentation.open || state.presentation.error) {
+            toast(state.presentation.error || 'That presentation is not available');
+            state.presentation.open = false;
+            document.body.classList.remove('presentation-open');
+            await openLessonPlansView();
+          }
+          return;
+        }
+        if (state.presentation.open) closePresentation({ keepLesson: false });
         if (!route.lessonId) {
           await openLessonPlansView();
           state.lessons.filter = route.lessonFilter || '';
@@ -7131,7 +7518,9 @@
         }
       }
       if (state.view === 'lessons') {
-        if (state.lessons.detail?.title) {
+        if (state.presentation.open && state.presentation.title) {
+          sub.textContent = `Presentation · ${state.presentation.title}`;
+        } else if (state.lessons.detail?.title) {
           sub.textContent = `Lesson · ${state.lessons.detail.title}`;
         } else {
           sub.textContent = 'Lesson plans · Areas VII–XIII';
@@ -7209,6 +7598,25 @@
           await startLessonQuiz(btn.dataset.lessonQuiz, 'lesson');
         });
       });
+      app.querySelectorAll('[data-lesson-presentation]').forEach((btn) => {
+        btn.addEventListener('click', async (event) => {
+          event.preventDefault();
+          event.stopPropagation();
+          await startLessonPresentation(btn.dataset.lessonPresentation);
+        });
+      });
+      const presentationClose = app.querySelector('[data-presentation-close]');
+      if (presentationClose) {
+        presentationClose.addEventListener('click', () => closePresentation({ keepLesson: true }));
+      }
+      const presentationPrev = app.querySelector('[data-presentation-prev]');
+      if (presentationPrev) {
+        presentationPrev.addEventListener('click', () => setPresentationIndex(state.presentation.index - 1));
+      }
+      const presentationNext = app.querySelector('[data-presentation-next]');
+      if (presentationNext) {
+        presentationNext.addEventListener('click', () => setPresentationIndex(state.presentation.index + 1));
+      }
       const lessonsMenuBtn = app.querySelector('[data-lessons-menu]');
       if (lessonsMenuBtn) {
         lessonsMenuBtn.addEventListener('click', async () => {
@@ -8529,6 +8937,23 @@
         return;
       }
       render();
+    });
+
+
+    document.addEventListener('keydown', (event) => {
+      if (!state.presentation.open) return;
+      const tag = String(event.target && event.target.tagName || '').toLowerCase();
+      if (tag === 'input' || tag === 'textarea' || tag === 'select' || event.target?.isContentEditable) return;
+      if (event.key === 'ArrowRight' || event.key === 'PageDown' || event.key === ' ') {
+        event.preventDefault();
+        setPresentationIndex(state.presentation.index + 1);
+      } else if (event.key === 'ArrowLeft' || event.key === 'PageUp') {
+        event.preventDefault();
+        setPresentationIndex(state.presentation.index - 1);
+      } else if (event.key === 'Escape') {
+        event.preventDefault();
+        closePresentation({ keepLesson: true });
+      }
     });
 
     (function watchNavOffset() {

@@ -1,0 +1,271 @@
+{
+  "id": "vii-airport-signs-lighting-markings",
+  "lesson_id": "vii-airport-signs-lighting-markings",
+  "title": "Airport, Runway, & Taxiway Signs, Lighting, & Markings",
+  "subtitle": "Follows the lesson schedule — Area VII · SM",
+  "slides": [
+    {
+      "id": "discussion-open",
+      "schedule_item": "Discussion",
+      "schedule_minutes": 12,
+      "kicker": "Discussion · 12 min",
+      "title": "What this lesson is for",
+      "body": [
+        "Identify airport, runway, and taxiway signs, markings, and lighting, and explain what each requires of the pilot."
+      ],
+      "callout": "Affirmation: I read the signs and markings on the airport surface and I know what the lights mean, so I hold short when I must, taxi where I am cleared, and land on the runway I intend."
+    },
+    {
+      "id": "discussion-safety",
+      "schedule_item": "Discussion",
+      "schedule_minutes": 12,
+      "kicker": "Discussion · setup & safety",
+      "title": "Before you walk the field",
+      "bullets": [
+        "Teach the figure and diagram indoors or beside the glider before walking the airport surface.",
+        "On the field, stay clear of the movement area unless escorted and cleared.",
+        "Do not step onto a runway or past a hold-short marking.",
+        "A red mandatory sign and the solid hold-short lines mean stop until cleared—or until the runway is confirmed clear at a non-towered field.",
+        "Accept a LAHSO clearance only when a stop by that point is assured in this glider."
+      ]
+    },
+    {
+      "id": "signs-colors",
+      "schedule_item": "Explain sign color rules and each sign type",
+      "schedule_minutes": 6,
+      "kicker": "Signs · 6 min",
+      "title": "Sign color rules at a glance",
+      "body": [
+        "Color tells you the job of the sign before you read the letters."
+      ],
+      "swatches": [
+        {
+          "label": "Mandatory",
+          "background": "#C41E3A",
+          "color": "#FFFFFF",
+          "sample": "15-33"
+        },
+        {
+          "label": "Direction / destination",
+          "background": "#F5D76E",
+          "color": "#111111",
+          "sample": "A →"
+        },
+        {
+          "label": "Location",
+          "background": "#111111",
+          "color": "#F5D76E",
+          "sample": "A"
+        },
+        {
+          "label": "Distance remaining",
+          "background": "#111111",
+          "color": "#FFFFFF",
+          "sample": "3"
+        }
+      ]
+    },
+    {
+      "id": "signs-mandatory",
+      "schedule_item": "Explain sign color rules and each sign type",
+      "schedule_minutes": 6,
+      "kicker": "Signs · mandatory",
+      "title": "Mandatory instruction signs",
+      "bullets": [
+        "Red background with white inscription.",
+        "Mark an entrance to a runway or critical area, or a place aircraft must not enter.",
+        "A runway holding-position sign shows the runway designation (for example, 15-33).",
+        "Numbers are arranged so the left number is the threshold to the left.",
+        "Do not cross the hold-short marking without a clearance at a towered airport, or without ensuring the runway is clear at a non-towered airport."
+      ],
+      "swatches": [
+        {
+          "label": "Holding position",
+          "background": "#C41E3A",
+          "color": "#FFFFFF",
+          "sample": "15-33"
+        }
+      ]
+    },
+    {
+      "id": "signs-direction-location",
+      "schedule_item": "Explain sign color rules and each sign type",
+      "schedule_minutes": 6,
+      "kicker": "Signs · direction, destination, location",
+      "title": "Yellow for where to go; black for where you are",
+      "bullets": [
+        "Direction and destination signs: yellow background, black letters. Direction signs name intersecting taxiways with an arrow; destination signs point toward a runway, terminal, or other airport destination.",
+        "Location signs: black background, yellow letters and border. They identify the taxiway or runway you are on—“you are here.”",
+        "Common mix-up: a yellow direction sign is not a location sign. Location is black with yellow letters."
+      ]
+    },
+    {
+      "id": "signs-distance-lahso",
+      "schedule_item": "Explain sign color rules and each sign type",
+      "schedule_minutes": 6,
+      "kicker": "Signs · distance remaining & LAHSO",
+      "title": "Distance remaining and LAHSO hold-short",
+      "bullets": [
+        "Runway distance-remaining signs: black background with white numbers. Each number is thousands of feet of runway left—not the runway heading.",
+        "LAHSO hold-short signs use HS on a mandatory red/white sign at the land-and-hold-short point when land and hold short operations are in effect.",
+        "Decline LAHSO unless you can stop by that point in this glider and these conditions."
+      ]
+    },
+    {
+      "id": "markings-colors",
+      "schedule_item": "Explain runway and taxiway markings and holding-position markings",
+      "schedule_minutes": 6,
+      "kicker": "Markings · 6 min",
+      "title": "Paint colors on the surface",
+      "bullets": [
+        "Runway markings are white.",
+        "Taxiway, holding-position, and closed or hazardous-area markings are yellow—even when a holding position is painted on a runway.",
+        "Runway markings can include the designator, centerline, threshold, aiming point, touchdown zone, and side stripes, depending on the runway type."
+      ]
+    },
+    {
+      "id": "markings-thresholds",
+      "schedule_item": "Explain runway and taxiway markings and holding-position markings",
+      "schedule_minutes": 6,
+      "kicker": "Markings · thresholds",
+      "title": "Displaced versus relocated threshold",
+      "bullets": [
+        "Displaced threshold: shortens the landing distance from that direction; the pavement behind it remains available for takeoff and for landing from the opposite direction.",
+        "Relocated threshold: closes a portion of the runway and shortens the opposite direction as well.",
+        "Similar words—different effect on what pavement you may use."
+      ]
+    },
+    {
+      "id": "markings-hold-short",
+      "schedule_item": "Explain runway and taxiway markings and holding-position markings",
+      "schedule_minutes": 6,
+      "kicker": "Markings · hold short",
+      "title": "Runway holding-position markings",
+      "bullets": [
+        "Four yellow lines—two solid and two dashed.",
+        "The solid lines are on the side where the aircraft must hold.",
+        "Stop so that no part of the aircraft extends beyond the solid lines.",
+        "An aircraft exiting a runway is not clear until all parts have crossed the holding position marking.",
+        "Taxiway centerline is a continuous yellow line; enhanced centerlines warn that a runway holding position is ahead."
+      ],
+      "callout": "The red/white sign and the solid yellow lines work together—stop before the solid lines."
+    },
+    {
+      "id": "lighting-runway-taxi",
+      "schedule_item": "Explain airport and runway lighting, REIL, PAPI/VASI, and the beacon",
+      "schedule_minutes": 5,
+      "kicker": "Lighting · 5 min",
+      "title": "Runway and taxiway lights",
+      "bullets": [
+        "Runway edge lights outline the runway (white; instrument runways may show yellow near the rollout end). Threshold lights look green from the approach.",
+        "Runway centerline lights are white, then alternate red and white, then red as remaining runway decreases on some instrument runways.",
+        "Taxiway edge lights are blue; taxiway centerline lights, where installed, are green—not green edges."
+      ]
+    },
+    {
+      "id": "lighting-aids",
+      "schedule_item": "Explain airport and runway lighting, REIL, PAPI/VASI, and the beacon",
+      "schedule_minutes": 5,
+      "kicker": "Lighting · REIL, PAPI, beacon",
+      "title": "Approach aids and the beacon",
+      "bullets": [
+        "REIL: a pair of synchronized flashing lights at the threshold to help identify the approach end.",
+        "PAPI: two or four lights beside the runway—all white too high, all red too low, equal mix on path. VASI uses bars of lights with a similar white-over-red on-path picture.",
+        "Civil land-airport beacon: white and green. Water: white and yellow. Heliport: green, yellow, and white. Military land: two quick white flashes between the green flashes.",
+        "LAHSO lights, where installed, are pulsing white lights across the runway at the hold-short point when LAHSO is in effect."
+      ]
+    },
+    {
+      "id": "practice-figure-65",
+      "schedule_item": "Learner identifies signs and markings on the figure legend and an airport diagram",
+      "schedule_minutes": 8,
+      "kicker": "Learner practice · 8 min",
+      "title": "Match each sign on the legend",
+      "body": [
+        "Use the private-bank airport-sign legend. Name each sign by color and purpose: red mandatory, yellow direction or destination, black location, black with white numbers for distance remaining."
+      ],
+      "figure": "/figures/private/figure-65.jpg",
+      "figure_alt": "FAA private-bank airport sign legend Figure 65",
+      "figure_caption": "Figure 65 — airport sign legend"
+    },
+    {
+      "id": "practice-figure-66",
+      "schedule_item": "Learner identifies signs and markings on the figure legend and an airport diagram",
+      "schedule_minutes": 8,
+      "kicker": "Learner practice · continued",
+      "title": "Read a taxi route on the diagram",
+      "body": [
+        "Trace a taxi route on the home-field airport diagram. Call out hold-short points and destination signs. State when the aircraft is clear of the runway."
+      ],
+      "figure": "/figures/private/figure-66.jpg",
+      "figure_alt": "FAA private-bank airport sign legend Figure 66",
+      "figure_caption": "Figure 66 — airport sign legend (continued)"
+    },
+    {
+      "id": "practice-check",
+      "schedule_item": "Learner identifies signs and markings on the figure legend and an airport diagram",
+      "schedule_minutes": 8,
+      "kicker": "Learner practice · understanding check",
+      "title": "Check your reading",
+      "body": [
+        "On the sign legend, which figure is a taxiway location sign, which is a direction sign, and which is a runway holding-position sign—and what do you do at the holding-position marking?"
+      ],
+      "callout": "Then teach the color rules and the hold-short marking back to another learner."
+    },
+    {
+      "id": "flight-lesson",
+      "schedule_item": "Flight Lesson",
+      "schedule_minutes": 0,
+      "kicker": "Flight Lesson · 0 min",
+      "title": "No flight required for this block",
+      "body": [
+        "This is a ground lesson on airport signs, markings, and lighting."
+      ],
+      "callout": "Apply the knowledge on later taxi and pattern flights."
+    },
+    {
+      "id": "postflight",
+      "schedule_item": "Postflight discussion",
+      "schedule_minutes": 5,
+      "kicker": "Postflight discussion · 5 min",
+      "title": "Close the lesson",
+      "bullets": [
+        "Review any signs or markings that were missed.",
+        "Set practice for the next airport visit—walk the hold-short marking when traffic allows.",
+        "Record what was covered and what to repeat in the Notes Log."
+      ]
+    },
+    {
+      "id": "references",
+      "schedule_item": "Postflight discussion",
+      "schedule_minutes": 5,
+      "kicker": "References",
+      "title": "Sources to keep open",
+      "body": [
+        "Open these when you want the full AIM, AC, or handbook text."
+      ],
+      "links": [
+        {
+          "label": "AIM Chapter 2 — Airport Lighting Aids",
+          "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html"
+        },
+        {
+          "label": "AC 150/5340-18 Standards for Airport Sign Systems",
+          "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/150_5340_18F.pdf"
+        },
+        {
+          "label": "AC 150/5340-1 Standards for Airport Markings",
+          "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/150_5340_1L.pdf"
+        },
+        {
+          "label": "FAA Pilot’s Guide to Airport Signs & Markings",
+          "url": "https://www.faa.gov/airports/runway_safety/publications/"
+        },
+        {
+          "label": "PHAK Chapter 14 Airport Operations",
+          "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf"
+        }
+      ]
+    }
+  ]
+}

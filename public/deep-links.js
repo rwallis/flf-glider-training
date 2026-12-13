@@ -178,7 +178,8 @@
       leagueUser: '',
       unknownCourse: false,
       lessonQuizId: '',
-      lessonQuizOrigin: ''
+      lessonQuizOrigin: '',
+      lessonPresentationId: ''
     };
   }
 
@@ -302,6 +303,11 @@
         route.mode = 'all';
         return route;
       }
+      if (parts[2] === 'presentation') {
+        route.lessonPresentationId = route.lessonId;
+        route.view = 'lessons';
+        return route;
+      }
       route.section = hashSection || querySection || resolveSection(parts[2] || '');
       if (parts[2] && !resolveSection(parts[2])) {
         route.fallback = true;
@@ -416,6 +422,9 @@
       return '/study/' + encodeURIComponent(slug) + studyParams(r);
     }
     if (view === 'lessons') {
+      if (r.lessonPresentationId) {
+        return '/lessons/' + encodeURIComponent(r.lessonPresentationId) + '/presentation';
+      }
       if (r.lessonId) {
         let path = '/lessons/' + encodeURIComponent(r.lessonId);
         if (r.section && SECTION_HASH[r.section]) path += '#' + SECTION_HASH[r.section];
@@ -474,6 +483,18 @@
       return home;
     }
     if (!isAdmin && next.view === 'lessons' && next.lessonId && instructorOnly.has(next.lessonId)) {
+      const lessons = emptyRoute('lessons');
+      lessons.fallback = true;
+      lessons.fallbackTo = 'lessons';
+      lessons.denied = 'instructor_lesson';
+      return lessons;
+    }
+    if (
+      !isAdmin &&
+      next.view === 'lessons' &&
+      next.lessonPresentationId &&
+      instructorOnly.has(next.lessonPresentationId)
+    ) {
       const lessons = emptyRoute('lessons');
       lessons.fallback = true;
       lessons.fallbackTo = 'lessons';
