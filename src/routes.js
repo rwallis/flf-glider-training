@@ -192,7 +192,8 @@ export function registerGliderApi(app, { store, config }) {
     }
   });
 
-  // --- Per-student lesson progress (instructors = is_admin) ---
+  // --- Per-learner lesson progress (instructors = is_admin app role) ---
+  // Learner picker lists every signed-in member, including co-admins.
 
   app.get('/api/lesson-progress/students', async (req, res) => {
     try {

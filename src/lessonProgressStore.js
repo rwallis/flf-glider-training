@@ -90,14 +90,18 @@ export function createMemoryLessonProgressMethods(state) {
 
   return {
     async listLessonStudents() {
-      return [...state.profiles.values()]
-        .filter((p) => !p.is_admin)
-        .map((p) => ({
-          user_key: p.userKey,
+      // Every signed-in member belongs in the Lessons learner picker — including
+      // co-admins. Admin is an app permission, not "not a learner." Filtering
+      // is_admin out hid people like CFIs who were also granted Admin.
+      return [...state.profiles.entries()]
+        .map(([key, p]) => ({
+          user_key: p.userKey || key,
           email: p.email || '',
           name: p.name || '',
-          picture: p.picture || null
+          picture: p.picture || null,
+          is_admin: Boolean(p.is_admin)
         }))
+        .filter((p) => p.user_key)
         .sort((a, b) =>
           String(a.name || a.email).localeCompare(String(b.name || b.email), undefined, {
             sensitivity: 'base'
@@ -256,17 +260,19 @@ export function createMemoryLessonProgressMethods(state) {
 export function createPgLessonProgressMethods(db) {
   return {
     async listLessonStudents() {
+      // Include every signed-in user (admins too). Admin access must not remove
+      // someone from the Lessons learner picker / progress target list.
       const { rows } = await db.query(
-        `SELECT google_sub, email, name, picture
+        `SELECT google_sub, email, name, picture, COALESCE(is_admin, FALSE) AS is_admin
          FROM glider_users
-         WHERE COALESCE(is_admin, FALSE) = FALSE
          ORDER BY lower(COALESCE(NULLIF(name, ''), email)), google_sub`
       );
       return rows.map((r) => ({
         user_key: `g:${r.google_sub}`,
         email: r.email || '',
         name: r.name || '',
-        picture: r.picture || null
+        picture: r.picture || null,
+        is_admin: Boolean(r.is_admin)
       }));
     },
 

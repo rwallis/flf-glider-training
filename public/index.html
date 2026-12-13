@@ -4051,7 +4051,8 @@
               ${(state.lessons.students || [])
                 .map((s) => {
                   const selected = s.user_key === state.lessons.selectedStudentKey ? 'selected' : '';
-                  const label = s.name || s.email || s.user_key;
+                  const base = s.name || s.email || s.user_key;
+                  const label = s.is_admin ? `${base} (admin)` : base;
                   return `<option value="${escapeHtml(s.user_key)}" ${selected}>${escapeHtml(label)}</option>`;
                 })
                 .join('') || '<option value="">No learners yet</option>'}

@@ -833,11 +833,15 @@ export function createMemoryStore(seed) {
     },
     async setUserProfile(profile) {
       if (!profile?.userKey) return;
+      const prev = state.profiles.get(profile.userKey) || {};
       state.profiles.set(profile.userKey, {
         userKey: profile.userKey,
         name: profile.name || '',
         email: profile.email || '',
-        picture: profile.picture || null
+        picture: profile.picture || null,
+        // Preserve admin flag — overwriting it to undefined made Boolean checks flaky
+        // and previously interacted badly with the learner-picker filter.
+        is_admin: Boolean(profile.is_admin ?? prev.is_admin)
       });
     },
     async leagueSummary(userKey, { days = 7 } = {}) {

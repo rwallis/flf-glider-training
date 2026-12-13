@@ -175,19 +175,50 @@ test('student notes visible to instructors; unshared instructor notes hidden fro
   assert.ok(instructorView.notes.some((n) => n.author_role === 'student'));
 });
 
-test('listLessonStudents returns non-admin profiles only', async () => {
+test('listLessonStudents includes every signed-in member, including admins', async () => {
   const store = createMemoryStore({
     tracks: [],
     topics: [],
     cards: [],
     profiles: {
       'g:student1': { name: 'Sam', email: 'sam@example.com', is_admin: false },
+      'g:lawrence': { name: 'Lawrence', email: 'lawrence@example.com', is_admin: true },
       'g:inst1': { name: 'Ron', email: 'ron@example.com', is_admin: true }
     }
   });
   const students = await store.listLessonStudents();
+  assert.equal(students.length, 3);
+  const byKey = new Map(students.map((s) => [s.user_key, s]));
+  assert.ok(byKey.has('g:student1'));
+  assert.ok(byKey.has('g:lawrence'), 'admin co-instructors must remain in the learner picker');
+  assert.ok(byKey.has('g:inst1'));
+  assert.equal(byKey.get('g:lawrence').is_admin, true);
+  assert.equal(byKey.get('g:student1').is_admin, false);
+  assert.deepEqual(
+    students.map((s) => s.name),
+    ['Lawrence', 'Ron', 'Sam']
+  );
+});
+
+test('listLessonStudents keeps profiles after setUserProfile preserves admin', async () => {
+  const store = createMemoryStore({
+    tracks: [],
+    topics: [],
+    cards: [],
+    profiles: {
+      'g:lawrence': { name: 'Lawrence', email: 'lawrence@example.com', is_admin: true }
+    }
+  });
+  await store.setUserProfile({
+    userKey: 'g:lawrence',
+    name: 'Lawrence Updated',
+    email: 'lawrence@example.com',
+    picture: null
+  });
+  const students = await store.listLessonStudents();
   assert.equal(students.length, 1);
-  assert.equal(students[0].user_key, 'g:student1');
+  assert.equal(students[0].name, 'Lawrence Updated');
+  assert.equal(students[0].is_admin, true);
 });
 
 test('nextCompletedAt retains prior completion when reopening', () => {
@@ -367,6 +398,39 @@ test('API: student response omits unshared instructor notes', async () => {
     assert.equal(res.status, 200);
     assert.equal(res.data.notes.length, 2);
     assert.ok(res.data.notes.some((n) => n.body === 'secret'));
+  } finally {
+    await instructorSrv.close();
+  }
+});
+
+test('API: lesson learner picker includes co-admins such as Lawrence', async () => {
+  const store = createMemoryStore({
+    tracks: [],
+    topics: [],
+    cards: [],
+    profiles: {
+      'g:student1': { name: 'Sam', email: 'sam@example.com', is_admin: false },
+      'g:lawrence': { name: 'Lawrence', email: 'lawrence@example.com', is_admin: true },
+      'g:inst1': { name: 'Ron', email: 'ron@example.com', is_admin: true }
+    }
+  });
+  const instructorApp = buildTestApp({
+    store,
+    asAdmin: true,
+    userKey: 'g:inst1',
+    name: 'Ron'
+  });
+  const instructorSrv = await listen(instructorApp);
+  try {
+    const res = await jsonRequest(instructorSrv.base, '/api/lesson-progress/students');
+    assert.equal(res.status, 200);
+    const keys = (res.data.students || []).map((s) => s.user_key);
+    assert.ok(keys.includes('g:student1'));
+    assert.ok(keys.includes('g:lawrence'));
+    assert.ok(keys.includes('g:inst1'));
+    const lawrence = res.data.students.find((s) => s.user_key === 'g:lawrence');
+    assert.equal(lawrence.name, 'Lawrence');
+    assert.equal(lawrence.is_admin, true);
   } finally {
     await instructorSrv.close();
   }
