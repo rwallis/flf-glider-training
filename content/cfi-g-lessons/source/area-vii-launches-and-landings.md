@@ -904,24 +904,24 @@ Record what was covered, what the learner did well, and what to repeat next time
 
 ## Cockpit Resource Management
 
-> **Affirmation:** I set up the cockpit before I launch—seat and pedals adjusted, belts and harness fastened, canopy closed and latched, ballast as the placard requires, and every loose item stowed—so nothing in the cockpit can distract me or jam a control.
+> **Affirmation:** I set up the cockpit before I launch—seat and pedals adjusted, belts and harness fastened, canopy closed and latched, ballast as the weight and balance (W&B) requires, and every loose item stowed—so nothing in the cockpit can distract me or jam a control.
 
-**Learner objective:** Prepare the cockpit and its occupants for flight: belts, harnesses, canopy, seating and pedal adjustment, ballast, parachutes, and stowage of loose items.
+**Learner objective:** Prepare the cockpit and its occupants for flight: belts, harnesses, canopy, seating and pedal adjustment, ballast as the weight and balance requires, parachutes, and stowage of loose items.
 
 ### 1. Affirmation
 
-I set up the cockpit before I launch—seat and pedals adjusted, belts and harness fastened, canopy closed and latched, ballast as the placard requires, and every loose item stowed—so nothing in the cockpit can distract me or jam a control.
+I set up the cockpit before I launch—seat and pedals adjusted, belts and harness fastened, canopy closed and latched, ballast as the weight and balance (W&B) requires, and every loose item stowed—so nothing in the cockpit can distract me or jam a control.
 
 ### 2. Objective
 
-Prepare the cockpit and its occupants for flight: belts, harnesses, canopy, seating and pedal adjustment, ballast, parachutes, and stowage of loose items.
+Prepare the cockpit and its occupants for flight: belts, harnesses, canopy, seating and pedal adjustment, ballast as the weight and balance requires, parachutes, and stowage of loose items.
 
 The glider is then safe to launch, and nothing in the cockpit can interfere with the controls or the occupants.
 
 - **Safety belts and shoulder harnesses.** The pilot in command briefs each person on how to fasten and unfasten the belt and, if installed, the shoulder harness, and ensures each person is notified to fasten them (14 CFR §91.107). Each occupant occupies an approved seat with the belt and harness secured during surface movement, takeoff, and landing. Check that the belts attach to the structure, are not frayed, and release freely.
 - **Canopy.** Close and latch the canopy before launch and confirm the latch with the checklist. Know how the canopy opens, how it is jettisoned, and that the canopy must be closed and latched while the glider is moved on the ground. Clean the canopy so the view is clear; do not use solvents the manual does not allow.
 - **Seat and pedal adjustments.** Adjust the seat, cushions, and rudder pedals so the pilot can reach full rudder travel and full control travel, see the instruments, and look outside. Adjust them on the ground, before launch, and check that the pedal adjustment is locked. Cushions that raise or move the pilot change the seating position and the weight and balance.
-- **Ballast.** Keep the glider within its weight and center-of-gravity limits. On the 2-33 the Flight Limits placard gives minimum and maximum pilot weights; seat ballast is added if the pilot weighs less than the placard minimum, and removable nose ballast, when installed, is a steel bar held by a snap-in pin with its own placard. A cushion or a parachute is payload. The 2-33 has no water ballast. **Placard weights and ballast for this ship: verify in this ship’s GFM.**
+- **Ballast.** Add seat or removable ballast as the weight and balance (W&B) requires for the pilot’s weight, so total weight and center of gravity stay inside limits. Use the Flight Limits data and this ship’s loading information to decide how much ballast and where it goes. On the 2-33, removable nose ballast is a steel bar held by a snap-in pin; use the loading placard that matches the ballast installed. A cushion or a parachute is payload. The 2-33 has no water ballast. **Verify weights, stations, and ballast for this ship in its GFM.**
 - **Parachutes.** A parachute carried for emergency use must be an approved type, packed by a certificated and appropriately rated rigger within the preceding 180 days when made of nylon or similar synthetic fiber, or 60 days if any part is silk or other natural fiber (14 CFR §91.307). Fit the harness, know the ripcord location, and brief the bailout: canopy jettison, release the belts, clear the glider, then pull. Parachutes are worn for aerobatic and spin training as the regulations and the instructor require.
 - **Water bottle and personal items.** Carry drinking water for longer flights, secured so it cannot spill onto instruments or move the controls. Sunglasses, charts, and a hat belong where they cannot fall into the controls.
 - **Stowage.** Loose items can shift in turbulence, in low-G flight, or in a hard landing, and can jam the stick, rudder pedals, release, or dive-brake handle. Stow or secure every item, including the rear seat, before launch.
@@ -934,7 +934,7 @@ The glider is then safe to launch, and nothing in the cockpit can interfere with
 - Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Cockpit Resource Management.
 - Explain belts, canopy, seat and pedal adjustment, ballast, parachutes, and stowage 6 minutes
 - Demonstrate cockpit setup in the front and rear seats 6 minutes
-- Learner sets up the cockpit, computes ballast from the placard, and stows loose items 8 minutes
+- Learner sets up the cockpit, installs ballast as the weight and balance requires, and stows loose items 8 minutes
 - Learner briefs a passenger on belts, canopy, and bailout 5 minutes
 - Flight Lesson 0 minutes — Not applicable — cockpit setup is completed on the ground before launch and is checked again on the next scheduled flight lesson.
 - Postflight discussion 5 minutes — Review the cockpit setup against the completion standards and note anything left unsecured.
@@ -957,13 +957,13 @@ The glider is then safe to launch, and nothing in the cockpit can interfere with
 - Do not place loose objects on the glare shield, seat, or floor.
 - Confirm full control movement with the belts fastened and the seat and pedals adjusted.
 - Check the parachute packing date and condition before it is worn.
-- Treat ballast as part of the preflight: the wrong ballast, or a missing pin, can put the glider outside its limits.
+- Treat ballast as part of the preflight: add ballast as the weight and balance requires for the pilot’s weight; the wrong amount, or a missing pin, can put the glider outside its limits.
 
 ### 5. Instructor Actions
 
-1. **Explain:** Why cockpit setup matters; §91.107 belt briefing; canopy latch and jettison; seat and pedal adjustment; ballast and the placard; parachute requirements; stowage.
+1. **Explain:** Why cockpit setup matters; §91.107 belt briefing; canopy latch and jettison; seat and pedal adjustment; ballast as the weight and balance requires; parachute requirements; stowage.
 2. **Demonstrate:** Adjust the seat and pedals, fasten and release the belts, close and latch the canopy, show the jettison handle, fit a parachute, and show where loose items can jam controls.
-3. **Ballast:** Work the placard with the learner’s weight and show when seat ballast or removable ballast is required and how it is secured.
+3. **Ballast:** Work the weight and balance with the learner’s weight and show how much seat or removable ballast the loading requires and how it is secured.
 4. **Learner does:** Learner sets up both seats, briefs a passenger, and completes the cockpit portion of the before-takeoff checklist while the instructor checks each item.
 5. **Teach back:** Learner explains the setup to a new learner and answers the understanding check.
 
@@ -974,7 +974,7 @@ The glider is then safe to launch, and nothing in the cockpit can interfere with
 - Adjust the seat, cushions, and pedals, then confirm full control and rudder travel with the belts fastened.
 - Fasten the belts and harness and brief the passenger on fastening and releasing them.
 - Close and latch the canopy and point out the jettison handle.
-- Determine whether ballast is required, and secure it as the manual describes.
+- Add ballast as the weight and balance requires for the pilot’s weight, and secure it so it cannot shift.
 - Fit a parachute if one is used, check its packing date, and state the bailout sequence.
 - Stow the water bottle, charts, and any other loose item in both seats.
 - Teach the cockpit setup back and answer the understanding check.
@@ -985,7 +985,7 @@ The glider is then safe to launch, and nothing in the cockpit can interfere with
 - Belts and harnesses inspected, fastened, and briefed to the passenger.
 - Seat, cushions, and pedals adjusted so full control travel is available and the adjustment is secure.
 - Canopy closed, latched, and checked; jettison handle identified.
-- Ballast determined from the placard and the pilot’s weight, and secured correctly when required.
+- Ballast added as the weight and balance requires for the pilot’s weight, and secured so it cannot shift.
 - Parachute, when used, is approved, within its packing interval, and fitted; bailout sequence stated.
 - Loose items stowed in both seats; cockpit checklist completed in order.
 
@@ -996,8 +996,8 @@ The glider is then safe to launch, and nothing in the cockpit can interfere with
 | Launches with the belt or harness loose or twisted | Hurrying the checklist | Stop; refasten and tighten the belts, and brief the passenger before launch |
 | Cannot reach full rudder or the pedals move in flight | Seat or pedals not adjusted, or the pedal lock not set | Readjust on the ground and confirm the pedal adjustment is locked before launch |
 | Canopy not fully latched | Latch checked by feel only | Check the latch visually and by the checklist callout; do not launch until it is secure |
-| Flies below the placard minimum weight without ballast | Placard not read or pilot weight guessed | Use the pilot’s actual weight and add seat ballast or install removable ballast as the placard requires |
-| Removable ballast installed but the pin left out | Ballast treated as cargo, not as a secured installation | Insert and check the snap-in pin, and use the placard that matches the ballast installed |
+| Flies without the ballast the weight and balance requires | Weight and balance not worked for this pilot’s weight | Use the pilot’s actual weight and add seat or removable ballast as the weight and balance requires |
+| Removable ballast installed but the pin left out | Ballast treated as cargo, not as a secured installation | Insert and check the snap-in pin, and use the loading data that matches the ballast installed |
 | Parachute past its packing date | Packing date not checked | Do not wear it; replace it with a parachute packed within the required interval |
 | Water bottle, chart, or phone left loose | Convenience | Stow every item before launch and check the rear seat as well as the front |
 | Cushion added without considering weight and balance | Cushion treated as comfort only | Count the cushion as payload at its seat and confirm the glider stays within limits |
@@ -1006,7 +1006,7 @@ The glider is then safe to launch, and nothing in the cockpit can interfere with
 
 **Aid:** Training glider cockpit; Flight Limits placard; seat ballast or removable ballast; practice parachute; checklist.
 
-**Check:** “The front-seat pilot weighs less than the placard minimum and wants a thick cushion and a water bottle on the seat—what do you check, and what do you change before launch?”
+**Check:** “The front-seat pilot’s weight and balance needs ballast, and the pilot wants a thick cushion and a water bottle on the seat—what do you check, and what do you change before launch?”
 
 ### 10. References
 
@@ -1292,7 +1292,7 @@ Describe the operation of the glider’s flight instruments and primary systems,
 - **Spoilers / dive brakes:** add drag and reduce lift for path control. On many trainers, including the 2-33, the dive-brake handle also applies the **wheel brake** at the end of its travel. Do not confuse path control with pitch for airspeed.
 - **Trim:** relieves pitch pressure. Bungee or ratchet-lock systems both must be set for takeoff as the GFM specifies.
 - **Flaps:** where fitted, change camber for climb, cruise, or landing. The 2-33 has no flaps.
-- **Ballast:** seat or removable nose ballast for CG and minimum pilot weight; **water ballast** on some sailplanes to increase wing loading for cross-country speed, with dump procedures in the GFM. The 2-33 has no water ballast.
+- **Ballast:** seat or removable nose ballast added as the weight and balance (W&B) requires for the pilot’s weight and CG; **water ballast** on some sailplanes to increase wing loading for cross-country speed, with dump procedures in the GFM. The 2-33 has no water ballast.
 - **Radio:** set to the CTAF or tower frequency; volume and squelch usable in flight.
 - **Oxygen:** required for prolonged flight at higher altitudes under part 91; know the system, masks, and quantity if this glider is oxygen-equipped.
 
@@ -1360,7 +1360,7 @@ Describe the operation of the glider’s flight instruments and primary systems,
 | Trim left at the cruise setting for takeoff | Habit from the last flight | Set takeoff trim as the GFM specifies before launch |
 | Opens the wrong release or cannot find the handle | Hook briefing skipped | Brief nose versus CG hook and the release path before takeup |
 | Ignores a stuck or noisy variometer | Instrument treated as optional | Note the discrepancy on preflight; do not rely on a failed vario for energy management |
-| Adds water-ballast procedures to the 2-33 briefing | Generic sailplane habit | The 2-33 has no water ballast; brief seat or nose ballast only |
+| Adds water-ballast procedures to the 2-33 briefing | Generic sailplane habit | The 2-33 has no water ballast; brief seat or nose ballast as the weight and balance requires |
 | Radio left on the wrong frequency | Setup rushed | Set and check the CTAF or tower frequency before launch |
 
 ### 9. Teaching Aid and Understanding Check
@@ -1905,7 +1905,7 @@ Complete a thorough aerotow before-takeoff check, brief the crew on signals/spee
 
 The learner will, with the glider configured for aerotow and the crew briefed:
 
-- Explain why each checklist item matters (canopy, dive brakes/spoilers locked, ballast, harnesses, altimeter, controls free).
+- Explain why each checklist item matters (canopy, dive brakes/spoilers locked, ballast as the weight and balance requires, harnesses, altimeter, controls free).
 - Establish course of action with crewmembers: visual signals, tow speed, wind, and takeoff emergencies.
 - Use the **nose/aerotow hitch** (not a CG-only habit that can kite on aerotow).
 - Check towline hookup and release under tension.
@@ -2481,7 +2481,7 @@ Apply the glider’s performance data and operating limitations, including the p
 - **Vne (never exceed):** red line. On the 2-33, 98 mph at 1,040 lb.
 - **Vfe (flap extension):** maximum with flaps extended, if flaps are fitted.
 - **Vw / ground-launch and Vt / aerotow limits:** maximum aerotow and auto/winch tow speeds from the GFM (2-33: max aerotow 98 mph; max auto/winch 69 mph at 1,040 lb).
-- **Weight and CG limits:** stay within maximum gross weight and the published CG range (2-33 stations 78.20 to 86.10). Solo from the front seat only on the 2-33; use seat or removable ballast when below the placard minimum.
+- **Weight and CG limits:** stay within maximum gross weight and the published CG range (2-33 stations 78.20 to 86.10). Solo from the front seat only on the 2-33; add seat or removable ballast as the weight and balance requires for the pilot’s weight.
 - **Placards:** Flight Limits, speeds, and solo-front-seat placards are operating limitations under §91.9.
 
 **ACS/PTS:** determine takeoff, climb, glide, and landing performance from available data; compute or verify weight and balance; identify the consequences of exceeding limitations.
@@ -2543,7 +2543,7 @@ Apply the glider’s performance data and operating limitations, including the p
 | Plans a final glide with still-air L/D into a headwind | Wind ignored | Increase speed-to-fly and expect less ground distance into a headwind |
 | Makes abrupt full deflections above Va | Startle or steep turn habit | Limit control inputs above Va; slow to Va or below before full deflection |
 | Exceeds max aerotow or ground-launch speed | Chasing the towplane | Release or signal as briefed; stay at or below the placarded tow speed |
-| Flies below placard minimum pilot weight without ballast | Weight-and-balance skipped | Add seat or removable ballast and recompute before launch |
+| Flies without the ballast the weight and balance requires | Weight and balance skipped or guessed | Add seat or removable ballast as the weight and balance requires and recompute before launch |
 | Treats yellow arc as normal cruise in turbulence | ASI colors misunderstood | Yellow arc is caution range in smooth air; slow toward Va or below in turbulence |
 | Ignores density altitude on a hot day | Elevation only considered | Expect weaker tow climb and plan accordingly |
 | Quotes a polar number without naming weight or configuration | Single magic L/D | State the weight and configuration that go with the performance number |
@@ -2572,13 +2572,13 @@ Record what was covered, what the learner did well, and what to repeat next time
 
 ## Glider Weight & Balance
 
-> **Affirmation:** I compute weight and balance before I fly, I stay inside the CG range, and I use ballast correctly for dual and solo loadings in this glider.
+> **Affirmation:** I compute weight and balance before I fly, I stay inside the CG range, and I add ballast as the weight and balance (W&B) requires for dual and solo loadings in this glider.
 
 **Learner objective:** Compute and verify glider weight and balance—empty weight, CG, stations, ballast, and dual versus solo loading—using the Flight Limits data for this ship (including 2-33 CG stations 78.20–86.10 when that range applies), with emphasis on how loading affects performance and handling.
 
 ### 1. Affirmation
 
-I compute weight and balance before I fly, I stay inside the CG range, and I use ballast correctly for dual and solo loadings in this glider.
+I compute weight and balance before I fly, I stay inside the CG range, and I add ballast as the weight and balance (W&B) requires for dual and solo loadings in this glider.
 
 ### 2. Objective
 
@@ -2589,11 +2589,11 @@ Compute and verify glider weight and balance—empty weight, CG, stations, balla
 - **Station / arm:** location of a weight along the longitudinal axis, measured from the datum. **Moment** = weight × arm. Total moment ÷ total weight = CG.
 - **Maximum gross weight:** never exceed the placarded limit.
 - **CG range:** approved forward and aft limits. For the Schweizer 2-33, the published CG range commonly taught is stations **78.20 to 86.10**—**verify on this ship’s Flight Limits placard and GFM.**
-- **Ballast:** seat cushions or removable nose/seat ballast to meet minimum pilot weight and keep CG in range. Some sailplanes use water ballast for performance; the 2-33 does not.
+- **Ballast:** seat or removable nose/seat ballast added as the weight and balance (W&B) requires for the pilot’s weight, so total weight and CG stay in range. Some sailplanes use water ballast for performance; the 2-33 does not.
 
 **Dual versus solo**
 - Dual: two occupants shift total weight and usually move CG; compute both seats, parachutes if worn, and handheld equipment.
-- Solo on the 2-33: **front seat only** as placarded; add ballast when the pilot is below the minimum weight on the Flight Limits placard.
+- Solo on the 2-33: **front seat only** as placarded; add ballast as the weight and balance requires for that solo loading.
 - Changing from dual to solo without recomputing is a common error—always recompute for the actual loading.
 
 **Performance and handling links**
@@ -2635,7 +2635,7 @@ Compute and verify glider weight and balance—empty weight, CG, stations, balla
 2. **Demonstrate:** Dual calculation into the 78.20–86.10 range (or this ship’s placard range); then a solo front-seat case with ballast.
 3. **Explain:** Handling and performance effects of forward/aft CG and high weight.
 4. **Learner does:** Learner computes a third loading and states go/no-go with corrections (move ballast / change seats / reduce baggage).
-5. **Teach back:** Learner teaches solo-front-seat and minimum-weight ballast rules for the 2-33.
+5. **Teach back:** Learner teaches solo-front-seat rules and how ballast is set from the weight and balance for the 2-33.
 
 ### 6. Learner Actions
 
@@ -2651,7 +2651,7 @@ Compute and verify glider weight and balance—empty weight, CG, stations, balla
 
 - Empty weight, arm, moment, and CG computed correctly on sample loadings.
 - Gross weight and CG shown inside limits, including 2-33 stations 78.20–86.10 when that placard applies.
-- Dual versus solo (front seat only on 2-33) and ballast use explained.
+- Dual versus solo (front seat only on 2-33) and ballast as the weight and balance requires explained.
 - Performance/handling effects of weight and CG stated.
 - Learner gives a clear go/no-go from a computed loading.
 
@@ -2661,7 +2661,7 @@ Compute and verify glider weight and balance—empty weight, CG, stations, balla
 | --- | --- | --- |
 | Uses another glider’s empty weight | Assumed all 2-33s match | Open this ship’s current weight-and-balance record |
 | Flies solo from the rear seat | Airplane dual-control habit | 2-33 solo is front seat only per placard |
-| Skips ballast when under minimum pilot weight | Placard not read | Add required seat/nose ballast and recompute CG |
+| Skips ballast the weight and balance requires | Loading not worked for this pilot’s weight | Add seat or nose ballast as the weight and balance requires and recompute CG |
 | Adds moments incorrectly or mixes units | Rushed arithmetic | Rewrite the table; weight × arm = moment; sum; divide |
 | Treats “within gross weight” as enough | CG forgotten | Check both gross weight and CG station limits |
 | Does not recompute when swapping dual for solo | Same-day habit | New loading means new calculation |

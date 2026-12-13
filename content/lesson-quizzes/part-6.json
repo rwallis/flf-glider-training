@@ -686,17 +686,17 @@
           "From the rear seat only when dual controls are installed"
         ],
         "answer": "From the front seat only, within placarded weight and CG limits",
-        "why": "The 2-33 is placarded for solo flight from the front seat. Weight and CG must still fall inside the Flight Limits data, using ballast when required."
+        "why": "The 2-33 is placarded for solo flight from the front seat. Weight and CG must still fall inside the Flight Limits data, with ballast added as the weight and balance requires."
       },
       {
         "q": "What should a light solo pilot do when below the placarded minimum pilot weight?",
         "choices": [
-          "Add the required seat or nose ballast and recompute weight and CG",
+          "Add seat or nose ballast as the weight and balance requires and recompute weight and CG",
           "Sit in the rear seat to move the CG forward without ballast",
           "Ignore the minimum weight if the flight is short"
         ],
-        "answer": "Add the required seat or nose ballast and recompute weight and CG",
-        "why": "Minimum pilot weight and CG limits protect controllability. Ballast restores both the weight floor and a legal CG when used and secured as the GFM describes."
+        "answer": "Add seat or nose ballast as the weight and balance requires and recompute weight and CG",
+        "why": "Weight and CG limits protect controllability. Ballast added as the weight and balance requires for the pilot’s weight restores a legal loading when secured as the GFM describes."
       },
       {
         "q": "Why must empty weight and empty CG come from this aircraft’s current record?",

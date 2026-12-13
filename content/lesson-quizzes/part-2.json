@@ -65,12 +65,12 @@
       {
         "q": "Which checklist items does the aerotow before-takeoff check confirm?",
         "choices": [
-          "Canopy closed, dive brakes/spoilers locked, ballast, harnesses, altimeter, and controls free",
+          "Canopy closed, dive brakes/spoilers locked, ballast as the weight and balance requires, harnesses, altimeter, and controls free",
           "Fuel quantity, mixture, and carburetor heat",
           "Transponder code, radios tuned, and landing light on"
         ],
-        "answer": "Canopy closed, dive brakes/spoilers locked, ballast, harnesses, altimeter, and controls free",
-        "why": "Each item protects the launch: a closed canopy, locked dive brakes so they cannot open on tow, correct ballast, secured harnesses, a set altimeter, and controls that move freely. The learner should be able to explain why each one matters."
+        "answer": "Canopy closed, dive brakes/spoilers locked, ballast as the weight and balance requires, harnesses, altimeter, and controls free",
+        "why": "Each item protects the launch: a closed canopy, locked dive brakes so they cannot open on tow, ballast as the weight and balance requires for the pilot’s weight, secured harnesses, a set altimeter, and controls that move freely. The learner should be able to explain why each one matters."
       },
       {
         "q": "What must be confirmed about crew signals before takeoff?",

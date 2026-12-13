@@ -187,14 +187,14 @@
     ],
     "vii-cockpit-resource-management": [
       {
-        "q": "The front-seat pilot weighs less than the 2-33 Flight Limits placard minimum. What is required before launch?",
+        "q": "The front-seat pilot’s weight and balance for this 2-33 loading needs ballast. What is required before launch?",
         "choices": [
-          "Seat ballast is added, or removable ballast is installed and secured as the placard requires",
+          "Seat ballast is added, or removable ballast is installed and secured as the weight and balance requires",
           "Nothing, because a thick cushion makes up the difference",
           "The rear seat is left empty so the glider stays light"
         ],
-        "answer": "Seat ballast is added, or removable ballast is installed and secured as the placard requires",
-        "why": "The placard gives the minimum and maximum pilot weights that keep the center of gravity within limits. A pilot below the minimum needs ballast sized from the pilot's actual weight, not a guess. Verify placard weights and ballast for this ship in its GFM."
+        "answer": "Seat ballast is added, or removable ballast is installed and secured as the weight and balance requires",
+        "why": "Weight and balance for the pilot's actual weight shows whether seat or removable ballast is needed and how much, so total weight and center of gravity stay inside limits. Use this ship's Flight Limits data and GFM loading information; do not guess the ballast."
       },
       {
         "q": "On the 2-33, how is removable nose ballast held in place?",
@@ -204,7 +204,7 @@
           "It is a steel bar held by a snap-in pin, and it has its own placard"
         ],
         "answer": "It is a steel bar held by a snap-in pin, and it has its own placard",
-        "why": "Removable ballast is an installation, not cargo. The snap-in pin keeps the steel bar from shifting, and the placard that matches the ballast installed is the one used for limits. A missing pin leaves the ballast unsecured."
+        "why": "Removable ballast is an installation, not cargo. The snap-in pin keeps the steel bar from shifting, and the loading data that matches the ballast installed is the one used for weight and balance. A missing pin leaves the ballast unsecured."
       },
       {
         "q": "A nylon parachute is carried for emergency use. How recently must it have been packed?",
@@ -864,11 +864,11 @@
         "q": "Does the Schweizer 2-33 carry water ballast?",
         "choices": [
           "Yes, in the wings for cross-country flights",
-          "No; it uses seat or removable nose ballast only when required for weight and CG",
+          "No; it uses seat or removable nose ballast only as the weight and balance requires for weight and CG",
           "Yes, but only for dual flights"
         ],
-        "answer": "No; it uses seat or removable nose ballast only when required for weight and CG",
-        "why": "The 2-33 has no water ballast. Ballast, when used, is seat ballast or a removable nose weight to meet the Flight Limits placard and CG limits."
+        "answer": "No; it uses seat or removable nose ballast only as the weight and balance requires for weight and CG",
+        "why": "The 2-33 has no water ballast. Ballast, when used, is seat ballast or a removable nose weight added as the weight and balance requires so weight and CG stay inside limits."
       },
       {
         "q": "Before an aerotow, which release is normally used on a 2-33?",
@@ -970,7 +970,7 @@
           "No CG check is required under 1,040 lb"
         ],
         "answer": "Solo from the front seat only, within the Flight Limits placard weights and CG stations 78.20 to 86.10",
-        "why": "The 2-33 is placarded solo front seat only. Weight and CG must stay within the Flight Limits placard and the published CG range (stations 78.20 to 86.10). Add ballast if below the minimum."
+        "why": "The 2-33 is placarded solo front seat only. Weight and CG must stay within the Flight Limits data and the published CG range (stations 78.20 to 86.10). Add ballast as the weight and balance requires for that solo loading."
       },
       {
         "q": "Speed-to-fly between thermals depends on what?",

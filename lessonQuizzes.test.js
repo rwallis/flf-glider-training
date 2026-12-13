@@ -100,6 +100,16 @@ test('airport signs lighting markings quiz has ten questions on colors and hold 
   assert.match(text, /green/);
 });
 
+test('CRM quiz ballast follows weight and balance for the pilot weight', async () => {
+  const content = await loadLessonQuizContent();
+  const cards = content.cards.filter((card) => card.topic_id === lessonQuizTopicId('vii-cockpit-resource-management'));
+  const ballast = cards.find((card) => /ballast/i.test(card.question) && /weight and balance/i.test(card.question));
+  assert.ok(ballast);
+  assert.match(ballast.answer, /weight and balance requires/i);
+  assert.doesNotMatch(ballast.answer, /as the placard requires/i);
+  assert.match(ballast.details.summary, /Weight and balance/i);
+});
+
 test('ground handling quiz parks facing the wind with spoilers open and no tie-down', async () => {
   const content = await loadLessonQuizContent();
   const cards = content.cards.filter((card) => card.topic_id === lessonQuizTopicId('vii-ground-handling'));

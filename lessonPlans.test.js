@@ -437,6 +437,12 @@ test('new ground lessons sit in Area VII in teaching order and keep existing ids
   const assembly = await getLessonPlan('vii-assembly', { force: true });
   assert.match(assembly.objective, /positive control check/i);
   assert.match(assembly.objective, /critical assembly checklist/i);
+  const crm = await getLessonPlan('vii-cockpit-resource-management', { force: true });
+  assert.match(crm.affirmation, /ballast as the weight and balance \(W&B\) requires/i);
+  assert.doesNotMatch(crm.affirmation, /ballast as the placard requires/i);
+  assert.match(crm.objective, /ballast as the weight and balance \(W&B\) requires/i);
+  const wb = await getLessonPlan('vii-glider-weight-balance', { force: true });
+  assert.match(wb.affirmation, /ballast as the weight and balance \(W&B\) requires/i);
   const handling = await getLessonPlan('vii-ground-handling', { force: true });
   assert.match(handling.objective, /half the wingspan/);
   assert.match(handling.objective, /brisk walk/);
@@ -456,7 +462,6 @@ test('new ground lessons sit in Area VII in teaching order and keep existing ids
   assert.match(handling.completion_standards, /spoilers\/dive brakes open/i);
   assert.match(handling.completion_standards, /upwind wing up/i);
   assert.match(handling.student_actions, /upwind wing up/i);
-  const crm = await getLessonPlan('vii-cockpit-resource-management', { force: true });
   assert.match(crm.setup_and_safety, /upwind wing up/i);
   assert.match(crm.setup_and_safety, /SSA Ground Handling/i);
   assert.match(crm.references.join('\n'), /ssa\.org\/ground-handling/);
