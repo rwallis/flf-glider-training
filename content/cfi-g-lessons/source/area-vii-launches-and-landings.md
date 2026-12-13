@@ -3327,7 +3327,7 @@ Same instructional skeleton as aerotow before-takeoff (VII.A), plus ground-tow s
 - Cable layout; max placarded ground-launch speed; weak link; winch/car crew; flag/paddle signals.
 - If launch starts before ready signal → release immediately.
 
-**2-33:** Max auto/winch 69 mph (1,040 lb); normal 55–60 mph; CG or forward release allowed per GFM for 2-33/2-33A (not 2-33B forward-release rule). Do not full-aft climb until safe recovery height (GFM ~75–100 ft).
+**2-33:** Max auto/winch 69 mph (1,040 lb); normal 55–60 mph; CG or forward release allowed per GFM for 2-33/2-33A (not 2-33B forward-release rule). Do not climb at **full aft stick** until a safe recovery height (**about 75–100 ft** per GFM)—carry this limit into the climb lesson (VII.I). Include the auto-tow driver / winch operator in the emergency and signals brief (detail expanded in VII.I).
 
 ### 3. Schedule
 
@@ -3345,7 +3345,7 @@ Same instructional skeleton as aerotow before-takeoff (VII.A), plus ground-tow s
 **Equipment:**
 - Training glider with its flight manual (GFM), checklist, and airspeed/limit placards
 - Towplane, towline with the correct weak link, and a briefed wing runner / tow pilot
-- Ground-launch equipment (winch or automobile), cable, weak link, and briefed launch crew
+- Ground-launch equipment (winch or automobile), cable, weak link, and briefed launch crew / auto-tow driver
 - Teaching aid: Hook diagram on 2-33; signal card for ground launch.
 
 **Setup and safety:**
@@ -3354,23 +3354,23 @@ Same instructional skeleton as aerotow before-takeoff (VII.A), plus ground-tow s
 
 ### 5. Instructor Actions
 
-1. Explain differences from aerotow (CG hook, speed signals, back-release concept).
-2. Demonstrate flag/paddle meanings; cable layout in crosswind (slightly into wind / glider angled).
-3. Learner teaches the brief back.
+1. Explain differences from aerotow (CG hook, speed signals, back-release concept). Stress the 2-33 **75–100 ft** full-aft limit as part of the climb brief.
+2. Demonstrate flag/paddle meanings; cable layout in crosswind (slightly into wind / glider angled). Point to the auto-tow driver brief that VII.I expands.
+3. Learner teaches the brief back—including max ground-launch speed, stop signals, and the 75–100 ft full-aft caution.
 
 ### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Learner teaches the brief back.
+  - Teach the brief back, including the 2-33 75–100 ft full-aft limit and who is at the car or winch.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
 
 ### 7. Completion Standards
 
-**Completion:** Checklist + ground-tow emergency brief complete; correct hitch verified. (CFI-G VII.H.)
+**Completion:** Checklist + ground-tow emergency brief complete; correct hitch verified; states 2-33 full-aft only after about 75–100 ft. (CFI-G VII.H.)
 
 ### 8. Common Errors
 
@@ -3379,12 +3379,13 @@ Same instructional skeleton as aerotow before-takeoff (VII.A), plus ground-tow s
 | Nose hook for winch/auto | Aerotow habit | Stop; identify CG hook and why |
 | No max-speed callout plan | Incomplete brief | Add placard speed and signal for less speed |
 | Crew not briefed on stop signal | Assumed knowledge | Confirm stop/release signals before takeup |
+| Plans full-aft climb right after liftoff | Forgot GFM caution | Restate 75–100 ft before full aft on the 2-33 |
 
 ### 9. Teaching Aid and Understanding Check
 
 **Aid:** Hook diagram on 2-33; signal card for ground launch.
 
-**Check:** “Contrast aerotow vs winch before-takeoff checks on the 2-33.”
+**Check:** “Contrast aerotow vs winch before-takeoff checks on the 2-33—and when may you use full aft stick on a ground launch?”
 
 ### 10. References
 
@@ -3404,7 +3405,7 @@ Record what was covered, what the learner did well, and what to repeat next time
 
 > **Affirmation:** I climb on a ground tow with airspeed as the truth—pitch is backwards from free flight until I release.
 
-**Learner objective:** Execute a controlled ground-tow takeoff and climb within placarded speeds, with correct pitch, track, and release technique.
+**Learner objective:** Execute a controlled ground-tow takeoff and climb within placarded speeds, with correct pitch, track, and release technique—and brief the auto-tow driver before launch.
 
 ### 1. Affirmation
 
@@ -3412,78 +3413,108 @@ I climb on a ground tow with airspeed as the truth—pitch is backwards from fre
 
 ### 2. Objective
 
-Execute a controlled ground-tow takeoff and climb within placarded speeds, with correct pitch, track, and release technique.
+Execute a controlled ground-tow takeoff and climb within placarded speeds, with correct pitch, track, and release technique—and brief the auto-tow driver before launch.
 
 The learner will:
 
+- Complete a **pre-launch briefing with the auto-tow driver** (or winch operator when that is the launch) covering who briefs whom, signals and radio (and what to do if radio fails), launch speed and limits, acceleration, abort and cable-break criteria and signals, release and post-release cable/vehicle actions, crosswind plan, and stop / clear-the-runway.
 - Calculate/brief launch airspeed; configure and position; correct controls and signals.
 - Directional/crosswind control; pitch/groundtrack in climb; adjust for porpoising; proper release (lower nose, reduce tension, multiple release pulls, watch cable).
 
-**Pitch vs speed on powered ground tow:** raising nose can increase speed; easing forward can reduce speed—opposite of free-flight intuition (teach explicitly).
+**Pitch vs speed on powered ground tow (GFH):** raising nose can increase speed; easing forward can reduce speed—opposite of free-flight intuition (teach explicitly).
 
-**2-33:** Establish climb by ~200 ft with stall margin and below max ground-launch speed; crosswind crab so cable falls back toward runway.
+**GFH climb profile:** stick forward at the start to avoid kiting; after liftoff, raise the nose smoothly; establish the **optimum climb pitch attitude by about 200 feet AGL**; keep a stall margin and stay **below the placarded maximum ground-launch speed**.
+
+**Pitch ladder (Soaring Flight Manual guide—not GFH):** as a guide, do not exceed about **15° at 50 ft**, **30° at 100 ft**, and **45° at 200 ft** AGL. Progressive pitch protects against an early break while steep. Label the source when teaching; do **not** teach winch-driver elevation angles (30°/60°/70° on the horizon from the winch) as pilot pitch.
+
+**2-33:** Do not climb at **full aft stick** until a safe recovery height (**about 75–100 ft** per GFM). By about **200 ft**, climb attitude is established with stall margin and below max ground-launch speed. Crosswind: **crab** toward the upwind side so the cable falls back toward the runway after release—**no published crab or bank degrees** in GFH.
+
+**Cable break / launch failure (GFH Ch. 8):** pull the release, **lower the nose immediately** to the approach attitude, and maintain a safe airspeed; **land ahead when low**. Plan the landing path by height, wind, and the field (abbreviated pattern only when height and the field allow). Do not use an aerotow-style 50/150/400 ft table for ground tow.
 
 ### 3. Schedule
 
 - Discussion 12 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Ground Tow — Normal and Crosswind Takeoff.
-- Explain reverse pitch-speed relationship 3 minutes
-- Demonstrate climb profile sketch 3 minutes
-- Practice: learner narrates cable-break response at 50/150/400… 3 minutes
+- Brief with the auto-tow driver 5 minutes — Who briefs whom; signals and radio (and radio failure); speeds and limits; acceleration; abort and cable-break criteria and signals; release and post-release cable/vehicle actions; crosswind plan; stop / clear the runway.
+- Explain reverse pitch-speed and the climb profile 4 minutes — GFH stick-forward start, smooth nose raise, optimum climb by ~200 ft, placard limit; SFM 15°/30°/45° guide (not GFH); 2-33 full-aft only after ~75–100 ft.
+- Practice: cable-break response per GFH 3 minutes — Learner narrates: break → release → nose down to approach speed → land ahead when low; higher only when height and field allow a briefed abbreviated pattern.
 - Flight Lesson 35 minutes — Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed.
 - Postflight discussion 7 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
-**Total:** 63 minutes (flight lesson 35 minutes).
+**Total:** 66 minutes (flight lesson 35 minutes).
 
 ### 4. Equipment, Setup and Safety
 
 **Equipment:**
 - Training glider with its flight manual (GFM), checklist, and airspeed/limit placards
-- Ground-launch equipment (winch or automobile), cable, weak link, and briefed launch crew
-- Teaching aid: ASI placard photo / speed card; pitch-speed “opposite” sketch.
+- Ground-launch equipment (winch or automobile), cable, weak link, and briefed launch crew / auto-tow driver
+- Teaching aid: ASI placard photo / speed card; climb-profile sketch with SFM pitch ladder labeled; auto-tow driver briefing card
 
 **Setup and safety:**
 - Stick forward initially to avoid kite; abort/release if overspeed or critically slow low.
+- No full-aft climb on the 2-33 until about 75–100 ft.
 - Intervene on porpoising or overspeed through placard.
+- Do not begin takeup until the pilot–driver (or winch) brief is complete and stop signals are confirmed.
 
 ### 5. Instructor Actions
 
-1. Explain reverse pitch-speed relationship; signals (yaw = less speed; wing rock = more).
-2. Demonstrate climb profile sketch (shallow → climb attitude by ~200 ft).
-3. Practice: learner narrates cable-break response at 50/150/400 ft during climb discussion.
+1. **Auto-tow driver briefing (pilot and driver together; wing runner / launch crew listen).** Cover, in plain terms:
+   - **Who briefs whom:** pilot and auto-tow driver agree the plan before the first launch of the session (GFH: pilot and vehicle driver determine and agree vehicle tow speeds and a maximum vehicle speed as a safety factor). Wing runner relays flags/paddles.
+   - **Signals and radio:** ground prelaunch flags/paddles (take up slack, hold, begin takeoff, stop, release/cut now); in flight, yaw repeatedly = less speed, rock wings = more speed. Radio or other voice between stations augments visual signals when available (GFH). **FLF practice if radio fails:** continue with visual flags/paddles and the briefed stop signal; if any signal is unclear, stop the launch / release.
+   - **Launch speed and limits:** placarded max ground-launch speed for this glider (2-33: 69 mph at 1,040 lb; normal 55–60 mph); agree the driver’s groundspeed target after wind, climb increase, wind gradient, and a safety factor (GFH auto-tow speed calculation).
+   - **Acceleration profile:** smooth, progressive pull—not a sudden jerk that kites the glider or snatches the cable (**FLF practice** wording for “smooth acceleration”; GFH stresses stick forward at the start and a brief launch).
+   - **Abort / cable-break criteria and signals:** stop / release-now signals before takeup; if the launch starts before ready → release immediately; if break or power loss → release, nose down immediately, land ahead when low (GFH Ch. 8); tow vehicle clears the runway on a very early break so the glider can land ahead (GFH Fig. 8-10).
+   - **Release and post-release:** near the top, lower the nose to unload, pull release two or three times, watch the cable fall. If the towline has a drag parachute, avoid flying into it when lowering the nose (GFH). **FLF practice for auto tow:** confirm whether this cable uses a parachute; driver recovers/stops clear of the landing path after release per club SOP.
+   - **Crosswind plan:** cable laid so the initial roll is slightly into wind; glider slightly downwind and angled into wind; after liftoff, crab toward the upwind side so the released cable falls toward the runway (GFH)—no published crab/bank degrees.
+   - **Stop / clear the runway:** who stops the launch, who clears the vehicle and cable from the landing path, and where the glider lands ahead.
+2. Explain reverse pitch-speed; teach the GFH climb profile and the SFM 15°/30°/45° guide as a guide only (not GFH); 2-33 full-aft only after ~75–100 ft. Do **not** teach winch-driver 30°/60°/70° elevation as pilot pitch.
+3. Practice: learner narrates a cable break using GFH order (break → release → nose to approach speed → land ahead when low; higher options only when height and field allow).
 
 ### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Practice: learner narrates cable-break response at 50/150/400 ft during climb discussion.
+  - Give (or teach back) the auto-tow driver briefing covering speeds, signals/radio and radio failure, abort and break plan, release/cable recovery, crosswind, and stop/clear-the-runway.
+  - State the GFH climb profile and the SFM pitch ladder with the correct source; state the 2-33 75–100 ft full-aft limit.
+  - Narrate a cable break: nose down first, land ahead when low.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
 
 ### 7. Completion Standards
 
-**Completion:** Controlled climb profile; does not exceed max launch airspeed; proper release timing/technique. (CFI-G VII.I.)
+**Completion:**
+- Auto-tow driver (or winch operator) briefing complete before takeup: speeds/limits, signals and radio/backup, abort and cable-break plan, release and clear-the-runway, crosswind plan.
+- Controlled climb profile: stick forward at the start; smooth pitch; SFM guide not exceeded when used; optimum climb attitude by about 200 ft AGL; ASI between stall margin and placarded max; on the 2-33, no full aft stick below about 75–100 ft.
+- Crosswind crab so the cable falls toward the runway (no degree standard).
+- Proper release timing/technique; states GFH cable-break first actions (nose down, land ahead when low).
+
+(CFI-G VII.I.)
 
 ### 8. Common Errors
 
 | Cue you notice | Likely cause | Correction you coach |
 | --- | --- | --- |
-| Big pitch-up right after liftoff | Impatience / kite risk | Smooth pitch; safe recovery height first |
+| Big pitch-up right after liftoff / full aft below ~75–100 ft on the 2-33 | Impatience / kite risk | Stick forward at start; smooth pitch; full aft only after safe recovery height |
+| Exceeds SFM pitch guide low (steep below 100 ft) | Treating 45° as the start attitude | Use 15°/30°/45° by height; cite SFM, not GFH |
 | Exceeds max launch speed | Wrong pitch mental model | Ease nose down slightly; signal less speed; release if needed |
 | Porpoising | Large pitch corrections | Freeze smaller attitude; stabilize |
 | Releases under high tension | Forgot to unload cable | Lower nose; release 2–3 times; watch cable fall |
+| No driver brief / assumed shared plan | Habit from aerotow-only ops | Stop; run the auto-tow briefing card before takeup |
+| Turns after a low cable break | Optimism / wrong height table | Nose down first; land ahead when low (GFH) |
 
 ### 9. Teaching Aid and Understanding Check
 
-**Aid:** ASI placard photo / speed card; pitch-speed “opposite” sketch.
+**Aid:** ASI placard / speed card; climb-profile sketch with GFH ~200 ft optimum and SFM 15°/30°/45° ladder labeled “Soaring Flight Manual—not GFH”; auto-tow driver briefing card (speeds, signals/radio, abort, release, crosswind, clear runway).
 
-**Check:** “On winch, you’re fast toward redline—what do you do with the stick and signals?”
+**Check:** “Brief the auto-tow driver for today’s launch—then tell me your pitch plan by height and what you do if the cable breaks at 80 feet.”
 
 ### 10. References
 
-- GFH Ch. 7 Ground Launch Takeoff & Climb (~7-19 to 7-24) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
-- 2-33 GFM speeds; FLF commercial study guide Ground tow I — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
+- GFH Ch. 7 Ground Launch (signals, auto-tow speeds, crosswind crab, takeoff/climb ~200 ft optimum) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
+- GFH Ch. 8 Ground launch towline break (release, nose down, land ahead) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf
+- Soaring Flight Manual ~p. 13-9 pitch guide (15°/50 ft, 30°/100 ft, 45°/200 ft; not in GFH) — https://studysoaring.stlsoar.org/launch.htm
+- 2-33 GFM: max auto/winch 69 mph; full-aft only after ~75–100 ft — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
 - PTS: FAA-S-8081-8C VII.I; Private FAA-S-8081-22A IV.I — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
@@ -3509,9 +3540,9 @@ State and apply correct responses to overrunning the towline, launch power failu
 
 Cover CFI-G VII.J elements:
 
-- Agree course of action with crewmembers before launch.
+- Agree course of action with crewmembers before launch (including the auto-tow driver or winch operator).
 - Overrunning towline → release; don’t settle onto slack cable.
-- Power failure/break → nose to approach attitude/speed immediately; land ahead or abbreviated pattern by height.
+- Power failure/break → **release, nose to approach attitude/speed immediately**; **land ahead when low** (GFH Ch. 8). Abbreviated pattern only when height, wind, and the field allow—**not** an aerotow-style 50/150/400 ft table.
 - Cannot release → CG back-release expectation; GFM procedure if it fails.
 - Porpoising → stabilize with smaller inputs.
 - Emergency release/severance methods.
@@ -3530,7 +3561,7 @@ Cover CFI-G VII.J elements:
 **Equipment:**
 - Training glider with its flight manual (GFM), checklist, and airspeed/limit placards
 - Ground-launch equipment (winch or automobile), cable, weak link, and briefed launch crew
-- Teaching aid: Emergency card for winch/auto.
+- Teaching aid: Emergency card for winch/auto (GFH: nose down, land ahead when low).
 
 **Setup and safety:**
 - Same intervention philosophy as aerotow abnormals.
@@ -3538,38 +3569,40 @@ Cover CFI-G VII.J elements:
 
 ### 5. Instructor Actions
 
-Scenario drill with timed answers; whiteboard height bands identical in spirit to aerotow.
+Scenario drill with timed answers; whiteboard GFH actions (break → release → nose down → land ahead when low; higher options only when height and field allow). Do not teach a fixed 50/150/400 ft ground-tow table.
 
 ### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - Follow each instructor demonstration, then practice the maneuver while naming the cues you use.
+- State first actions for a low cable break without using an aerotow height table.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
 
 ### 7. Completion Standards
 
-**Completion:** Rapid correct first actions; no low unsafe turn. (CFI-G VII.J.)
+**Completion:** Rapid correct first actions (nose down to approach speed); land ahead when low; no low unsafe turn. (CFI-G VII.J.)
 
 ### 8. Common Errors
 
 | Cue you notice | Likely cause | Correction you coach |
 | --- | --- | --- |
 | Delays nose-down after break | Startle | Drill: break → pitch → speed → decide |
-| Turns without energy/height | Optimism bias | Land-ahead default when uncertain |
+| Turns without energy/height | Optimism bias / wrong height table | Land-ahead default when low or uncertain (GFH) |
 | No plan if back-release fails | Assumed automatic | Open GFM procedure and teach it |
 
 ### 9. Teaching Aid and Understanding Check
 
-**Aid:** Emergency card for winch/auto.
+**Aid:** Emergency card for winch/auto (GFH nose-down, land-ahead).
 
-**Check:** “Cable breaks at 100 feet—speak your actions out loud while you move the model.”
+**Check:** “Cable breaks at 100 feet—speak your actions out loud while you move the model. Do you turn?”
 
 ### 10. References
 
-- GFH Ch. 8 ground-launch emergencies — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf
+- GFH Ch. 8 ground-launch emergencies (towline break: release, lower nose, land ahead) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf
+- GFH Ch. 7 ground launch climb and signals — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
 - FLF commercial study guide Ground tow J
 - PTS: FAA-S-8081-8C VII.J; Private FAA-S-8081-22A IV.J — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 

@@ -241,6 +241,38 @@ test('aerotow slack line lesson teaches outside rudder recovery', async () => {
   );
 });
 
+test('ground tow normal takeoff teaches pitch ladder, GFH profile, and auto-tow brief', async () => {
+  const lesson = await getLessonPlan('vii-i-ground-tow-normal-and-crosswind-takeoff', { force: true });
+  const text = [
+    lesson.objective,
+    lesson.instructor_actions,
+    lesson.student_actions,
+    lesson.completion_standards,
+    lesson.teaching_aid,
+    lesson.understanding_check,
+    ...(lesson.references || [])
+  ].join('\n');
+  assert.match(text, /15°.?at 50|15° at 50/i);
+  assert.match(text, /30°.?at 100|30° at 100/i);
+  assert.match(text, /45°.?at 200|45° at 200/i);
+  assert.match(text, /Soaring Flight Manual/i);
+  assert.match(text, /not GFH|not in GFH|not from the GFH|—not GFH/i);
+  assert.match(text, /200 feet|200 ft/i);
+  assert.match(text, /75–100|75-100/);
+  assert.match(text, /auto-tow driver|auto tow driver/i);
+  assert.match(text, /land ahead when low/i);
+  assert.match(text, /Do not use an aerotow-style 50\/150\/400|not an aerotow-style 50\/150\/400/i);
+  assert.match(text, /gfh_chapter_7\.pdf/i);
+  assert.match(text, /gfh_chapter_8\.pdf/i);
+  assert.ok((lesson.schedule || []).some((row) => /auto-tow driver/i.test(row.item || '')));
+  assert.ok((lesson.schedule || []).some((row) => /cable-break response per GFH/i.test(row.item || '')));
+  const before = await getLessonPlan('vii-h-ground-tow-before-takeoff-check', { force: true });
+  assert.match(
+    [before.objective, before.instructor_actions, before.completion_standards].join('\n'),
+    /75–100|75-100/
+  );
+});
+
 test('earlier requested lesson edits survive the restructure', async () => {
   const landing = await getLessonPlan('vii-r-landings-normal-and-crosswind-landing', { force: true });
   const cues = landing.common_errors.map((e) => e.cue);

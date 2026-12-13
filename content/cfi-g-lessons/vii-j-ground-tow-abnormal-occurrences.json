@@ -8,9 +8,9 @@
   "title": "Ground Tow — Abnormal Occurrences",
   "instructor_affirmation": "I rehearse the cable break until the nose-down response is automatic.",
   "student_objective": "State and apply correct responses to overrunning the towline, launch power failure/towline break, inability to release, and porpoising; know emergency severance methods.",
-  "objective_and_completion_standard": "Cover CFI-G VII.J elements:\n\n- Agree course of action with crewmembers before launch.\n- Overrunning towline → release; don’t settle onto slack cable.\n- Power failure/break → nose to approach attitude/speed immediately; land ahead or abbreviated pattern by height.\n- Cannot release → CG back-release expectation; GFM procedure if it fails.\n- Porpoising → stabilize with smaller inputs.\n- Emergency release/severance methods.\n\n**Completion:** Rapid correct first actions; no low unsafe turn. (CFI-G VII.J.)",
+  "objective_and_completion_standard": "Cover CFI-G VII.J elements:\n\n- Agree course of action with crewmembers before launch (including the auto-tow driver or winch operator).\n- Overrunning towline → release; don’t settle onto slack cable.\n- Power failure/break → release, nose to approach attitude/speed immediately; land ahead when low (GFH Ch. 8). Abbreviated pattern only when height, wind, and the field allow—not an aerotow-style 50/150/400 ft table.\n- Cannot release → CG back-release expectation; GFM procedure if it fails.\n- Porpoising → stabilize with smaller inputs.\n- Emergency release/severance methods.\n\n**Completion:** Rapid correct first actions (nose down to approach speed); land ahead when low; no low unsafe turn. (CFI-G VII.J.)",
   "setup_and_safety": "- Same intervention philosophy as aerotow abnormals.\n- 2-33 max ground launch 69 mph—overspeed is both failed task and structural concern.",
-  "teaching_sequence": "Scenario drill with timed answers; whiteboard height bands identical in spirit to aerotow.",
+  "teaching_sequence": "Scenario drill with timed answers; whiteboard GFH actions (break → release → nose down → land ahead when low; higher options only when height and field allow). Do not teach a fixed 50/150/400 ft ground-tow table.",
   "common_errors": [
     {
       "cue": "Delays nose-down after break",
@@ -19,8 +19,8 @@
     },
     {
       "cue": "Turns without energy/height",
-      "cause": "Optimism bias",
-      "correction": "Land-ahead default when uncertain"
+      "cause": "Optimism bias / wrong height table",
+      "correction": "Land-ahead default when low or uncertain (GFH)"
     },
     {
       "cue": "No plan if back-release fails",
@@ -28,10 +28,11 @@
       "correction": "Open GFM procedure and teach it"
     }
   ],
-  "teaching_aid": "Emergency card for winch/auto.",
-  "understanding_check": "“Cable breaks at 100 feet—speak your actions out loud while you move the model.”",
+  "teaching_aid": "Emergency card for winch/auto (GFH nose-down, land-ahead).",
+  "understanding_check": "“Cable breaks at 100 feet—speak your actions out loud while you move the model. Do you turn?”",
   "references": [
-    "GFH Ch. 8 ground-launch emergencies — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf",
+    "GFH Ch. 8 ground-launch emergencies (towline break: release, lower nose, land ahead) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf",
+    "GFH Ch. 7 ground launch climb and signals — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf",
     "FLF commercial study guide Ground tow J",
     "PTS: FAA-S-8081-8C VII.J; Private FAA-S-8081-22A IV.J — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"
   ],
@@ -50,7 +51,7 @@
     "notes_log"
   ],
   "affirmation": "I rehearse the cable break until the nose-down response is automatic.",
-  "objective": "State and apply correct responses to overrunning the towline, launch power failure/towline break, inability to release, and porpoising; know emergency severance methods.\n\nCover CFI-G VII.J elements:\n\n- Agree course of action with crewmembers before launch.\n- Overrunning towline → release; don’t settle onto slack cable.\n- Power failure/break → nose to approach attitude/speed immediately; land ahead or abbreviated pattern by height.\n- Cannot release → CG back-release expectation; GFM procedure if it fails.\n- Porpoising → stabilize with smaller inputs.\n- Emergency release/severance methods.",
+  "objective": "State and apply correct responses to overrunning the towline, launch power failure/towline break, inability to release, and porpoising; know emergency severance methods.\n\nCover CFI-G VII.J elements:\n\n- Agree course of action with crewmembers before launch (including the auto-tow driver or winch operator).\n- Overrunning towline → release; don’t settle onto slack cable.\n- Power failure/break → **release, nose to approach attitude/speed immediately**; **land ahead when low** (GFH Ch. 8). Abbreviated pattern only when height, wind, and the field allow—**not** an aerotow-style 50/150/400 ft table.\n- Cannot release → CG back-release expectation; GFM procedure if it fails.\n- Porpoising → stabilize with smaller inputs.\n- Emergency release/severance methods.",
   "schedule": [
     {
       "item": "Discussion",
@@ -74,10 +75,10 @@
   ],
   "schedule_total_minutes": 50,
   "planned_flight_minutes": 30,
-  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Ground-launch equipment (winch or automobile), cable, weak link, and briefed launch crew\n- Teaching aid: Emergency card for winch/auto.\n\n**Setup and safety:**\n- Same intervention philosophy as aerotow abnormals.\n- 2-33 max ground launch 69 mph—overspeed is both failed task and structural concern.",
-  "instructor_actions": "Scenario drill with timed answers; whiteboard height bands identical in spirit to aerotow.",
-  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- Follow each instructor demonstration, then practice the maneuver while naming the cues you use.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
+  "equipment_setup_safety": "**Equipment:**\n- Training glider with its flight manual (GFM), checklist, and airspeed/limit placards\n- Ground-launch equipment (winch or automobile), cable, weak link, and briefed launch crew\n- Teaching aid: Emergency card for winch/auto (GFH: nose down, land ahead when low).\n\n**Setup and safety:**\n- Same intervention philosophy as aerotow abnormals.\n- 2-33 max ground launch 69 mph—overspeed is both failed task and structural concern.",
+  "instructor_actions": "Scenario drill with timed answers; whiteboard GFH actions (break → release → nose down → land ahead when low; higher options only when height and field allow). Do not teach a fixed 50/150/400 ft ground-tow table.",
+  "student_actions": "- Review the affirmation, objective, and completion standards before the discussion.\n- Ask questions during the briefing and restate the key points in your own words.\n- Follow each instructor demonstration, then practice the maneuver while naming the cues you use.\n- State first actions for a low cable break without using an aerotow height table.\n- In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.\n- After landing, compare your performance with the completion standards and answer the understanding check.\n- Add questions or reflections to the Notes Log.",
   "student_actions_title": "Learner Actions",
-  "completion_standards": "**Completion:** Rapid correct first actions; no low unsafe turn. (CFI-G VII.J.)",
+  "completion_standards": "**Completion:** Rapid correct first actions (nose down to approach speed); land ahead when low; no low unsafe turn. (CFI-G VII.J.)",
   "notes_log": "Record what was covered, what the learner did well, and what to repeat next time. Entries are saved per learner and per lesson with the lesson progress notes below."
 }

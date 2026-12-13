@@ -112,6 +112,23 @@ test('aerotow slack line quiz covers outside rudder technique', async () => {
   assert.equal(/\b(is correct|is wrong|incorrect)\b/i.test(text), false);
 });
 
+test('ground tow normal takeoff quiz covers pitch ladder, break actions, and driver brief', async () => {
+  const content = await loadLessonQuizContent();
+  const cards = content.cards.filter(
+    (card) => card.topic_id === lessonQuizTopicId('vii-i-ground-tow-normal-and-crosswind-takeoff')
+  );
+  assert.ok(cards.length >= 8 && cards.length <= 10);
+  const text = cards.map((card) => `${card.question} ${card.answer} ${card.details.summary}`).join('\n');
+  assert.match(text, /15°.?at 50|15° at 50/i);
+  assert.match(text, /Soaring Flight Manual/i);
+  assert.match(text, /200/);
+  assert.match(text, /75–100|75-100/);
+  assert.match(text, /auto-tow|auto tow|driver/i);
+  assert.match(text, /land ahead when low|land ahead/i);
+  assert.match(text, /crab/i);
+  assert.equal(/\b(is correct|is wrong|incorrect)\b/i.test(text), false);
+});
+
 test('normal and crosswind landing quiz covers crab and wing-low techniques', async () => {
   const content = await loadLessonQuizContent();
   const cards = content.cards.filter(

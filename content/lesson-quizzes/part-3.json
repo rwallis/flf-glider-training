@@ -13,24 +13,74 @@
         "why": "On a powered ground tow, raising the nose can increase speed and easing the nose forward can reduce it, which is the opposite of free-flight habit. Easing down slightly, signaling for less speed, and releasing if the speed cannot be controlled keeps the launch within the placarded limit."
       },
       {
-        "q": "Why is a large pitch-up right after liftoff on a ground launch avoided?",
+        "q": "What pitch guide comes from the Soaring Flight Manual (not the Glider Flying Handbook)?",
         "choices": [
-          "It makes the glider too slow to release",
-          "It can make the glider kite, and a cable break low leaves little height to recover; pitch is increased smoothly after a safe recovery height",
-          "It reduces the load on the weak link too much"
+          "About 15° at 50 ft, 30° at 100 ft, and 45° at 200 ft AGL",
+          "Winch-driver elevation of 30°, 60°, and 70° above the horizon",
+          "A fixed 45° pitch from liftoff to release"
         ],
-        "answer": "It can make the glider kite, and a cable break low leaves little height to recover; pitch is increased smoothly after a safe recovery height",
-        "why": "Pulling up sharply just after liftoff points the glider steeply upward while it is still low. If the cable breaks or the pull fails, there is little height to lower the nose and regain speed, so the pitch is increased smoothly once a safe recovery height is reached."
+        "answer": "About 15° at 50 ft, 30° at 100 ft, and 45° at 200 ft AGL",
+        "why": "The Soaring Flight Manual gives that progressive pitch guide for knowledge tests. The Glider Flying Handbook does not publish those degrees; it teaches stick forward at the start, a smooth nose raise, and optimum climb attitude by about 200 feet. The winch driver’s 30°/60°/70° figures are elevation angles for power cuts, not pilot pitch."
       },
       {
-        "q": "By what height should the 2-33 have its climb established on a ground launch?",
+        "q": "By what height should the climb attitude be established on a ground launch, per the Glider Flying Handbook?",
         "choices": [
           "By about 50 feet",
           "By about 500 feet",
-          "By about 200 feet, with a stall margin and below the maximum ground-launch speed"
+          "By about 200 feet AGL, with a stall margin and below the maximum ground-launch speed"
         ],
-        "answer": "By about 200 feet, with a stall margin and below the maximum ground-launch speed",
-        "why": "The climb is established by about 200 feet, fast enough to keep a margin above the stall and slow enough to stay below the maximum ground-launch speed."
+        "answer": "By about 200 feet AGL, with a stall margin and below the maximum ground-launch speed",
+        "why": "The handbook says the optimum climb pitch attitude occurs with the glider about 200 feet above the ground, fast enough for a stall margin and slower than the placarded maximum."
+      },
+      {
+        "q": "On the 2-33, when may the pilot use full aft stick in the ground-launch climb?",
+        "choices": [
+          "Immediately after liftoff",
+          "Not until a safe recovery height, about 75–100 feet according to the flight manual",
+          "Only after release"
+        ],
+        "answer": "Not until a safe recovery height, about 75–100 feet according to the flight manual",
+        "why": "Full aft stick early makes a steep climb while still low. The 2-33 flight manual says to wait until about 75–100 feet so there is height to recover if the cable breaks or the launch fails."
+      },
+      {
+        "q": "The cable breaks low during a ground launch. What is the correct first response?",
+        "choices": [
+          "Turn back toward the launch point at once",
+          "Hold the climb attitude and open the dive brakes",
+          "Pull the release, lower the nose immediately to the approach attitude and speed, and land ahead when low"
+        ],
+        "answer": "Pull the release, lower the nose immediately to the approach attitude and speed, and land ahead when low",
+        "why": "The Glider Flying Handbook says to release, lower the nose at once, and keep a safe airspeed. When low, land ahead. Turning without enough height or speed is unsafe; there is no fixed 50/150/400 foot table for ground tow in the handbook."
+      },
+      {
+        "q": "Who agrees the auto-tow vehicle speeds and maximum before launch?",
+        "choices": [
+          "Only the wing runner, after the launch starts",
+          "The glider pilot and the auto-tow driver, before the first launch of the session",
+          "Only the tower or CTAF controller"
+        ],
+        "answer": "The glider pilot and the auto-tow driver, before the first launch of the session",
+        "why": "The handbook says the pilot and vehicle driver determine and agree the vehicle tow speeds—and a maximum as a safety factor—before the first launch, using wind, climb speed increase, and wind gradient."
+      },
+      {
+        "q": "What belongs in the pre-launch briefing with the auto-tow driver?",
+        "choices": [
+          "Signals and radio (and what to do if radio fails), speeds and limits, abort and cable-break plan, release and clear-the-runway, and the crosswind plan",
+          "Only the planned release altitude",
+          "Only the towplane fuel state"
+        ],
+        "answer": "Signals and radio (and what to do if radio fails), speeds and limits, abort and cable-break plan, release and clear-the-runway, and the crosswind plan",
+        "why": "A ground launch happens in seconds. Agreeing signals, speeds, abort and break actions, release and vehicle/cable recovery, and the crosswind plan before takeup means everyone acts without debate if something goes wrong. Radio failure is handled with the briefed visual stop signals (FLF practice)."
+      },
+      {
+        "q": "In a crosswind ground launch, why does the glider crab?",
+        "choices": [
+          "So the cable falls back toward the runway after release instead of drifting away—there are no published crab or bank degrees for this",
+          "So the glider climbs at exactly 30 degrees of bank",
+          "So the winch operator can see a 70-degree elevation angle"
+        ],
+        "answer": "So the cable falls back toward the runway after release instead of drifting away—there are no published crab or bank degrees for this",
+        "why": "Crabbing into the crosswind keeps the cable over the launch path so it drops toward the runway after release. The handbook teaches that idea without giving crab or bank degree numbers."
       },
       {
         "q": "The glider begins porpoising during the ground-launch climb. What is the correction?",
@@ -51,26 +101,6 @@
         ],
         "answer": "Lower the nose to reduce cable tension, pull the release two or three times, and watch the cable fall away",
         "why": "Releasing under high tension can make the cable whip or fail to fall clear. Lowering the nose unloads the cable, repeated pulls make sure it releases, and watching it fall confirms separation."
-      },
-      {
-        "q": "In a crosswind ground launch on the 2-33, why does the glider crab?",
-        "choices": [
-          "So the cable falls back toward the runway after release instead of drifting away",
-          "So the glider climbs faster",
-          "So the winch operator can see the glider better"
-        ],
-        "answer": "So the cable falls back toward the runway after release instead of drifting away",
-        "why": "Crabbing into the crosswind keeps the cable over the launch path, so when it is released it drops back toward the runway rather than onto obstacles or people beside it."
-      },
-      {
-        "q": "What must the ground-launch climb not exceed?",
-        "choices": [
-          "The best glide speed",
-          "The maximum placarded ground-launch airspeed",
-          "The minimum sink speed"
-        ],
-        "answer": "The maximum placarded ground-launch airspeed",
-        "why": "Above the placarded ground-launch speed the cable loads the glider more than it was designed for. The pilot watches the airspeed and corrects or releases before the limit is passed."
       }
     ],
     "vii-j-ground-tow-abnormal-occurrences": [
@@ -87,12 +117,12 @@
       {
         "q": "The cable breaks at 100 feet during a ground launch. What is the first action?",
         "choices": [
-          "Turn back toward the launch point",
+          "Turn back toward the launch point using a 50/150/400 foot aerotow table",
           "Pull the release and hold the climb attitude",
-          "Lower the nose to the approach attitude and speed immediately, then land ahead or fly an abbreviated pattern depending on height"
+          "Lower the nose to the approach attitude and speed immediately, then land ahead when low; use an abbreviated pattern only if height and the field allow"
         ],
-        "answer": "Lower the nose to the approach attitude and speed immediately, then land ahead or fly an abbreviated pattern depending on height",
-        "why": "The glider is climbing steeply when the cable breaks, so speed decays quickly. Lowering the nose at once restores approach speed; then the pilot decides between landing ahead and an abbreviated pattern based on height."
+        "answer": "Lower the nose to the approach attitude and speed immediately, then land ahead when low; use an abbreviated pattern only if height and the field allow",
+        "why": "The Glider Flying Handbook says to release, lower the nose at once, and keep a safe airspeed. At low height, land ahead. There is no aerotow-style 50/150/400 foot table for ground tow; turn only when height and the field make it safe."
       },
       {
         "q": "The release does not open at the top of the ground launch. What is expected to happen?",
