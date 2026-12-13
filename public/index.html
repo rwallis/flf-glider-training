@@ -7556,6 +7556,13 @@
       else if (state.view === 'progress') app.innerHTML = renderProgress();
       else if (state.view === 'admin') app.innerHTML = renderAdmin();
 
+      if (state.presentation.open) {
+        document.body.classList.add('presentation-open');
+        app.insertAdjacentHTML('beforeend', renderPresentationOverlay());
+      } else {
+        document.body.classList.remove('presentation-open');
+      }
+
       bind();
       if ((state.view === 'classes' || state.view === 'adminClass') && state.class.session?.id) {
         startClassPoll();
