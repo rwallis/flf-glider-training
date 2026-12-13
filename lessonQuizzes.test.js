@@ -84,6 +84,20 @@ test('four knowledge lesson quizzes each have 5 to 10 questions', async () => {
   assert.match(perf, /minimum sink/i);
 });
 
+test('aerotow slack line quiz covers outside rudder technique', async () => {
+  const content = await loadLessonQuizContent();
+  const cards = content.cards.filter(
+    (card) => card.topic_id === lessonQuizTopicId('vii-d-aerotow-slack-line')
+  );
+  assert.ok(cards.length >= 6 && cards.length <= 10);
+  const text = cards.map((card) => `${card.question} ${card.answer} ${card.details.summary}`).join('\n');
+  assert.match(text, /outside rudder/i);
+  assert.match(text, /yaw away from the bow|outside of the bow/i);
+  assert.match(text, /skid/i);
+  assert.match(text, /release/i);
+  assert.equal(/\b(is correct|is wrong|incorrect)\b/i.test(text), false);
+});
+
 test('normal and crosswind landing quiz covers crab and wing-low techniques', async () => {
   const content = await loadLessonQuizContent();
   const cards = content.cards.filter(

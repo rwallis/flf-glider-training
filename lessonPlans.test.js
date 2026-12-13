@@ -200,6 +200,27 @@ test('getLessonPlan returns structured sections and common errors', async () => 
   assert.match(lesson.pts_task, /VIII Task A/);
 });
 
+test('aerotow slack line lesson teaches outside rudder recovery', async () => {
+  const slack = await getLessonPlan('vii-d-aerotow-slack-line', { force: true });
+  const text = [
+    slack.instructor_actions,
+    slack.student_actions,
+    slack.completion_standards,
+    slack.teaching_aid,
+    slack.understanding_check,
+    ...(slack.references || [])
+  ].join('\n');
+  assert.match(text, /outside rudder/i);
+  assert.match(text, /yaw away from the bow|outside of the slack/i);
+  assert.match(text, /skid/i);
+  assert.match(text, /gfh_chapter_7\.pdf/i);
+  assert.match(text, /gfh_chapter_8\.pdf/i);
+  assert.ok(slack.common_errors.some((e) => /outside rudder|Pulls or climbs|Rudder into the bow/i.test(e.cue + e.correction)));
+  assert.ok(
+    (slack.schedule || []).some((row) => /Outside rudder/i.test(row.item || ''))
+  );
+});
+
 test('earlier requested lesson edits survive the restructure', async () => {
   const landing = await getLessonPlan('vii-r-landings-normal-and-crosswind-landing', { force: true });
   const cues = landing.common_errors.map((e) => e.cue);

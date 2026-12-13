@@ -344,11 +344,31 @@
         "q": "Slack develops and the rope bows. What is the first correction?",
         "choices": [
           "Make large rudder swings to shake the slack out",
-          "Dive toward the towplane to catch up",
-          "Slip back into alignment, and if needed use a little dive brake to sit back, easing it off as the rope tightens"
+          "Dive toward the towplane or pull to catch the rope",
+          "Use outside rudder to yaw away from the bow (skid so the rope takes up gradually), then a little dive brake if needed, easing it off as the rope tightens"
         ],
-        "answer": "Slip back into alignment, and if needed use a little dive brake to sit back, easing it off as the rope tightens",
-        "why": "A coordinated slip moves the glider back into line, and a small amount of dive brake slows it so the rope takes up gently. Easing the brakes off as the rope straightens avoids a sudden snatch."
+        "answer": "Use outside rudder to yaw away from the bow (skid so the rope takes up gradually), then a little dive brake if needed, easing it off as the rope tightens",
+        "why": "Outside rudder means rudder on the outside of the slack loop so the nose yaws away from the bow and the glider skids, taking rope out gently. That matches the Glider Flying Handbook idea of yawing or slipping away from the bow. A little dive brake can help if needed; ease it off as the rope straightens so it does not snatch."
+      },
+      {
+        "q": "What does “outside rudder” mean when taking slack out of the towline?",
+        "choices": [
+          "Rudder toward the towplane so the nose points at the tug",
+          "Rudder on the outside of the bow in the rope, so the nose yaws away from the slack and the glider skids to tighten the line gradually",
+          "Full opposite aileron with the feet off the pedals"
+        ],
+        "answer": "Rudder on the outside of the bow in the rope, so the nose yaws away from the slack and the glider skids to tighten the line gradually",
+        "why": "Look at the bow. Put rudder on the outside of that loop so you yaw away from the slack. The skid shortens the path of the rope and takes slack out without climbing into it. Neutralize the rudder as tension returns."
+      },
+      {
+        "q": "Why not pull or climb to take slack out of the towline?",
+        "choices": [
+          "Because climbing always causes a stall on tow",
+          "Because pulling or climbing into a bow can let the rope snatch tight and shock-load the hook, weak link, or glider",
+          "Because the towplane expects the glider to stay in low tow only"
+        ],
+        "answer": "Because pulling or climbing into a bow can let the rope snatch tight and shock-load the hook, weak link, or glider",
+        "why": "Climbing or diving into slack can make the bow worse and then snap the rope tight. Outside rudder / a slip takes the slack out gradually; spoilers add drag if needed."
       },
       {
         "q": "When is an immediate release called for because of slack?",

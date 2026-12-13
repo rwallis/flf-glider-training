@@ -2890,7 +2890,7 @@ Record what was covered, what the learner did well, and what to repeat next time
 
 > **Affirmation:** I treat the first bow in the rope as an emergency in slow motion—fix it early or release.
 
-**Learner objective:** Recognize situations that create slack, correct with the proper technique, and release immediately when the slack is hazardous.
+**Learner objective:** Recognize situations that create slack, correct with outside rudder (yaw away from the bow) and spoilers as needed, and release immediately when the slack is hazardous.
 
 ### 1. Affirmation
 
@@ -2898,80 +2898,98 @@ I treat the first bow in the rope as an emergency in slow motion—fix it early 
 
 ### 2. Objective
 
-Recognize situations that create slack, correct with the proper technique, and release immediately when the slack is hazardous.
+Recognize situations that create slack, correct with outside rudder (yaw away from the bow) and spoilers as needed, and release immediately when the slack is hazardous.
 
 The learner will:
 
 - List causes: inside bank in turns, towplane descent/speed-up, diving from high tow, abrupt wake-box corners, gusts.
-- Apply correction: slip back into alignment; if needed, small dive-brake to sit back, then ease brakes off as rope tightens (avoid snatch).
+- Apply correction: **outside rudder**—yaw/skid away from the bow so the towrope tightens gradually (do not pull or climb into the rope); if needed, small dive-brake, then ease brakes off as the rope tightens.
 - State immediate-release criteria: severe bow, wrap risk, loss of rope/towplane sight.
+
+**Source note (teach this honestly):** The Glider Flying Handbook says to **slip / yaw away from the bow**, then use spoilers if needed, then release if unsafe. It does **not** use the exact words “outside rudder”—that is the plain teaching cue for yawing away from the bow (rudder on the outside of the slack loop).
 
 ### 3. Schedule
 
 - Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Aerotow — Slack Line.
 - Explain: Why slack is dangerous 3 minutes
-- Demonstrate: Model the bow 3 minutes
-- Feel: Tension returning gradually vs crack of a snatch 3 minutes
+- Demonstrate: Outside rudder — yaw away from the bow 5 minutes — Model the bow; show rudder on the outside of the slack so the glider skids and takes rope out gradually; neutralize as tension returns; do not climb into the bow.
+- Demonstrate: Spoilers and when to release 3 minutes — Brief dive brakes if yaw/slip is not enough; ease off as the rope straightens; release for severe bow, wrap risk, or lost sight of rope/towplane.
+- Feel: Tension returning gradually vs crack of a snatch 2 minutes
 - Practice: Scenario cards 3 minutes
 - Flight Lesson 35 minutes — Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed.
 - Postflight discussion 7 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
-**Total:** 64 minutes (flight lesson 35 minutes).
+**Total:** 68 minutes (flight lesson 35 minutes).
 
 ### 4. Equipment, Setup and Safety
 
 **Equipment:**
 - Training glider with its flight manual (GFM), checklist, and airspeed/limit placards
 - Towplane, towline with the correct weak link, and a briefed wing runner / tow pilot
-- Teaching aid: Rope/string on models to show bow vs taut line.
+- Teaching aid: Rope/string on models to show bow vs taut line; mark the outside of the bow and the rudder that yaws away from it.
 
 **Setup and safety:**
 - Practice only with altitude and briefed tow pilot; prefer discussion + controlled mild slack if demonstrated in flight later.
 - Limits: never snatch a large bow; structural risk to hook/weak link/glider.
-- Intervene: learner freezes or yaws wildly; bow growing—take controls and release if needed.
+- Intervene: learner freezes, yaws wildly, or climbs/pulls into a bow—take controls and release if needed.
 
 ### 5. Instructor Actions
 
 1. **Explain:** Why slack is dangerous (snatch loads; rope over wing/tail).
-2. **Demonstrate:** Model the bow; show slip-back path; show “spoilers on briefly, then off smoothly.”
-3. **Feel:** Tension returning gradually vs crack of a snatch (describe; do not demonstrate snatch).
-4. **Practice:** Scenario cards—learner picks correction or “release now.”
+2. **Demonstrate — outside rudder:** Model the bow. Point to the **outside** of the slack loop. Put **rudder toward that outside** so the nose yaws away from the bow and the glider **skids** back, taking rope out gradually—not by pulling or climbing. Neutralize the rudder as tension returns so you do not whip the line. Cite GFH: yaw/slip away from the bow, then spoilers if needed, then release if beyond you.
+3. **Demonstrate — spoilers / release:** If yaw/slip is not enough, brief gentle dive brakes to sit back; ease them off as the rope straightens. Release immediately for a severe bow, wrap risk, or lost sight of rope/towplane—do not wait for a snatch.
+4. **Feel:** Tension returning gradually vs crack of a snatch (describe; do not demonstrate snatch).
+5. **Practice:** Scenario cards—learner picks outside rudder, spoilers, or “release now.”
 
 ### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Practice: Scenario cards—learner picks correction or “release now.”
+  - Teach back **outside rudder**: find the bow, put rudder on the outside of that loop, skid to take slack out gradually, neutralize as the rope tightens—do not climb into the bow.
+  - Say when spoilers help and when you **release now**.
+  - Practice: Scenario cards—pick outside rudder, spoilers, or “release now.”
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
 
 ### 7. Completion Standards
 
-**Completion:** Corrective action at first indication; no shock-loading; release decision verbalized correctly. (CFI-G VII.D; Private PTS IV.D.)
+**Completion:**
+- Corrective action at the first indication of slack.
+- Uses **outside rudder** (yaw/skid away from the bow) to take slack out gradually; does not pull or climb into the rope; no shock-loading / snatch.
+- Adds brief dive brakes only if needed and eases them off as the rope straightens.
+- Verbalizes immediate **release** for severe bow, wrap risk, or loss of rope/towplane sight.
+
+(CFI-G VII.D; Private PTS IV.D.)
 
 ### 8. Common Errors
 
 | Cue you notice | Likely cause | Correction you coach |
 | --- | --- | --- |
 | Watches a growing bow | Hope / delayed decision | Call “slack—correct or release”; act at first bow |
+| Pulls or climbs to “catch” the rope | Thinks more pitch/tension will fix the bow | Do not climb into slack—yaw/skid with outside rudder (away from the bow) so the rope takes up gradually |
+| Rudder into the bow (wrong side) | Confused which way is “outside” the slack loop | Look at the bow; put rudder on the **outside** of that loop so the nose yaws away from the slack and the skid shortens the rope |
 | Closes dive brakes late after using them | Timing error | Ease drag off as rope straightens; avoid sudden acceleration |
-| Large rudder swings | Trying to “shake” slack out | Small lateral realignment; coordinated slip |
-| Dives at towplane from high position | Overfix for position | Shallow reposition; release if closing fast |
+| Large rudder swings | Trying to “shake” slack out | One smooth outside-rudder yaw/slip; neutralize as the line comes tight—no wild pedals |
+| Dives at towplane from high position | Overfix for position | Shallow reposition; outside rudder/spoilers for slack; release if closing fast |
+| Holds a big bow hoping spoilers alone will fix it | Skipped the yaw/slip step | Start with outside rudder / slip; add brief dive brakes only if still needed; release if beyond you |
 
 ### 9. Teaching Aid and Understanding Check
 
-**Aid:** Rope/string on models to show bow vs taut line.
+**Aid:** Rope/string on models to show bow vs taut line; mark the outside of the bow and the rudder direction that yaws the nose away from it.
 
-**Check:** “Name three causes of slack and your first correction for each—when do you release?”
+**Check:** “The rope bows to the left of the fuselage—which rudder takes the slack out, and when do you release instead?”
 
 ### 10. References
 
-- GFH Ch. 7 Slack Line (~7-14) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
-- AIH Ch. 7 — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf
-- FLF commercial study guide Aerotow D
+- GFH Ch. 7 Slack Line — slip back into alignment; if needed, careful spoilers/dive brakes; release when slack is excessive or beyond safe recovery — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
+- GFH Ch. 8 Slack Line (same recovery: slip / increase drag, then spoilers, then release) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf
+- GFH full handbook — https://www.faa.gov/sites/faa.gov/files/Glider-Flying-Handbook.pdf
+- Older GFH wording (NTSB excerpt of FAA-H-8083): initial action is to “yaw away from the bow in the line,” then spoilers if needed — https://data.ntsb.gov/Docket/Document/docBLOB?FileExtension=.PDF&FileName=FAA+Glider+Flying+Handbook+--+Excerpts-Master.PDF&ID=40364917
+- SSA launching / take-up-slack ground signals (ground crew signal; not the in-flight recovery technique) — https://www.ssa.org/launching-the-glider/
 - PTS: FAA-S-8081-8C VII.D; Private FAA-S-8081-22A IV.D — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
+- FLF commercial study guide Aerotow D
 
 ### 11. Notes Log
 
