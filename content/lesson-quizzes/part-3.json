@@ -750,7 +750,7 @@
           "25 mph"
         ],
         "answer": "17 mph",
-        "why": "The 2-33 maximum demonstrated crosswind is 17 mph. Above that, the pilot may not be able to keep the glider aligned and without drift."
+        "why": "The 2-33 maximum demonstrated crosswind is 17 mph. Stay within that demonstrated value and your own comfort; stronger or gusty crosswind is a common reason to pick another runway or wait."
       },
       {
         "q": "The aim point is short and the glider is fast. What is changed?",
@@ -793,24 +793,24 @@
         "why": "With the brakes open and low airspeed, the glider sinks quickly and can land firmly. Restoring approach speed first gives control, and then the path is corrected."
       },
       {
-        "q": "The glider is diving toward the landing point with the dive brakes closed. What is the correction?",
+        "q": "In a crab-then-align crosswind landing on final, how does the glider track the centerline?",
         "choices": [
-          "Continue the dive and flare late",
-          "Lower the nose further to reach the point",
-          "Raise the nose to regain approach speed, and open the dive brakes to control the path"
+          "With the nose pointed straight down the runway and a large bank into the wind the whole way",
+          "With the nose pointed into the wind enough to hold the ground track on centerline in coordinated flight, then the nose is straightened with rudder at roundout or flare while upwind aileron checks drift",
+          "With the dive brakes closed and no heading change until after touchdown"
         ],
-        "answer": "Raise the nose to regain approach speed, and open the dive brakes to control the path",
-        "why": "Diving at the point uses pitch to control the path, which builds speed. Raising the nose restores approach speed, and opening the dive brakes controls the descent path."
+        "answer": "With the nose pointed into the wind enough to hold the ground track on centerline in coordinated flight, then the nose is straightened with rudder at roundout or flare while upwind aileron checks drift",
+        "why": "Crab then align means a coordinated crab on final so the track stays on centerline, then rudder aligns the nose with the runway at roundout or flare while upwind aileron keeps the wind from lifting the wing or drifting the glider. The 2-33 GFM describes crabbing into the wind and straightening at the last moment before touchdown."
       },
       {
-        "q": "How should braking be planned for the stop?",
+        "q": "In the wing-low (sideslip) crosswind technique, what picture is held?",
         "choices": [
-          "Plan the stop early and use light-to-medium braking",
-          "Brake hard at the last moment",
-          "Do not brake until the glider stops by itself"
+          "Nose into the wind, wings level, yaw string centered all the way to touchdown",
+          "Upwind wing low with opposite rudder so the nose stays aligned with the runway while the bank stops drift",
+          "Downwind wing low with rudder into the wind so the glider weathervanes onto centerline"
         ],
-        "answer": "Plan the stop early and use light-to-medium braking",
-        "why": "Late, hard braking risks nosing over. Planning where to stop early lets the pilot use light-to-medium braking and stop within the required distance."
+        "answer": "Upwind wing low with opposite rudder so the nose stays aligned with the runway while the bank stops drift",
+        "why": "Wing-low keeps the nose pointed down the runway. The upwind wing is lowered into the wind, and opposite rudder holds that alignment while the bank stops sideways drift. The yaw string shows a slip; that is expected. Use only the bank needed, and watch tip clearance."
       },
       {
         "q": "When should the wind be read for a crosswind landing?",
@@ -823,14 +823,14 @@
         "why": "Reading the wind early shows how much drift to expect. Planning the base leg and the turn to final for the wind lets the glider roll out aligned; the turn is moved earlier or later for the wind."
       },
       {
-        "q": "The glider is too low on final in a headwind. What should have been done?",
+        "q": "How do crab-then-align and wing-low differ, and which does the 2-33 GFM describe for crosswind landing?",
         "choices": [
-          "Flown a faster approach",
-          "Flown a longer final",
-          "Allowed for the slower groundspeed in the headwind by planning the approach angle, and used the dive brakes and pattern height early"
+          "They are the same technique with different names; the GFM only mentions wing-low",
+          "Crab-then-align points the nose into the wind on final and straightens near touchdown; wing-low keeps the nose on the runway with upwind wing low and opposite rudder—the 2-33 GFM describes crab then straighten at the last moment",
+          "Wing-low is used only on takeoff; crab is used only after landing"
         ],
-        "answer": "Allowed for the slower groundspeed in the headwind by planning the approach angle, and used the dive brakes and pattern height early",
-        "why": "A headwind slows the groundspeed, so the glider descends more steeply over the ground. Allowing for that in the approach angle, and managing the dive brakes and pattern height early, avoids trying to fix the path with pitch."
+        "answer": "Crab-then-align points the nose into the wind on final and straightens near touchdown; wing-low keeps the nose on the runway with upwind wing low and opposite rudder—the 2-33 GFM describes crab then straighten at the last moment",
+        "why": "Crab-then-align holds a coordinated crab on final, then aligns at roundout or flare. Wing-low already has the nose on the runway with upwind wing low and opposite rudder. The 2-33 GFM strong-wind procedure says to crab into the wind and straighten at the last moment. The Glider Flying Handbook describes crabbing on final, then transitioning to a sideslip before roundout—often a blend of both ideas."
       }
     ]
   }

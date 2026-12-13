@@ -84,6 +84,22 @@ test('four knowledge lesson quizzes each have 5 to 10 questions', async () => {
   assert.match(perf, /minimum sink/i);
 });
 
+test('normal and crosswind landing quiz covers crab and wing-low techniques', async () => {
+  const content = await loadLessonQuizContent();
+  const cards = content.cards.filter(
+    (card) => card.topic_id === lessonQuizTopicId('vii-r-landings-normal-and-crosswind-landing')
+  );
+  assert.equal(cards.length, 10);
+  const text = cards.map((card) => `${card.question} ${card.answer} ${card.details.summary}`).join('\n');
+  assert.match(text, /crab/i);
+  assert.match(text, /wing-low|upwind wing low/i);
+  assert.match(text, /opposite rudder/i);
+  assert.match(text, /roundout|flare/i);
+  assert.match(text, /17 mph/);
+  assert.match(text, /2-33 GFM|GFM/i);
+  assert.equal(/\b(is correct|is wrong|incorrect)\b/i.test(text), false);
+});
+
 test('airport signs lighting markings quiz has ten questions on colors and hold short', async () => {
   const content = await loadLessonQuizContent();
   const cards = content.cards.filter(

@@ -206,7 +206,26 @@ test('earlier requested lesson edits survive the restructure', async () => {
   assert.ok(cues.some((c) => /Late wind awareness on base/.test(c)));
   assert.ok(cues.some((c) => /Overshoots centerline/.test(c)));
   assert.ok(cues.some((c) => /Too low on final in a headwind/.test(c)));
-  assert.equal(landing.common_errors.length, 7);
+  assert.ok(cues.some((c) => /Touches down still crabbed/.test(c)));
+  assert.ok(cues.some((c) => /Wing-low too much/.test(c)));
+  assert.ok(cues.some((c) => /Weathervanes on rollout/.test(c)));
+  assert.equal(landing.common_errors.length, 11);
+  const landingText = [
+    landing.instructor_actions,
+    landing.student_actions,
+    landing.completion_standards,
+    landing.teaching_aid,
+    landing.understanding_check,
+    ...(landing.references || [])
+  ].join('\n');
+  assert.match(landingText, /crab into the wind to maintain desired path/i);
+  assert.match(landingText, /upwind wing/i);
+  assert.match(landingText, /opposite rudder/i);
+  assert.match(landingText, /faasafety\.gov.*schweizer_2_33_manual/i);
+  assert.match(landingText, /gfh_chapter_7\.pdf/i);
+  assert.ok(
+    (landing.schedule || []).some((row) => /crab then align vs wing-low/i.test(row.item || ''))
+  );
 
   for (const id of [
     'vii-k-self-launch-engine-starting',

@@ -4222,7 +4222,7 @@ Record what was covered, what the learner did well, and what to repeat next time
 
 > **Affirmation:** I make the aim point honest—speed with pitch, path with dive brakes, and the stop point before I turn final.
 
-**Learner objective:** Fly a normal/crosswind approach and landing to a designated area with correct speed, energy management, and directional control.
+**Learner objective:** Fly a normal/crosswind approach and landing to a designated area with correct speed, energy management, and directional control—including crab-then-align and wing-low/sideslip technique.
 
 ### 1. Affirmation
 
@@ -4230,45 +4230,76 @@ I make the aim point honest—speed with pitch, path with dive brakes, and the s
 
 ### 2. Objective
 
-Fly a normal/crosswind approach and landing to a designated area with correct speed, energy management, and directional control.
+Fly a normal/crosswind approach and landing to a designated area with correct speed, energy management, and directional control—including crab-then-align and wing-low/sideslip technique.
 
 **2-33:** Normal approach **55 mph** (~48 kt). Wind factor per GFM: add ~1 mph IAS per 1 mph wind. Max demonstrated crosswind **17 mph**. Dive brakes = path control; pitch = speed. Flare with brakes open ~2–5 ft at ~43–47 mph.
+
+**Crosswind (both techniques):** Learn **crab then align** (2-33 GFM teaching for this ship) and **wing-low / sideslip** (GFH)—setup, inputs, flare, rollout, errors, limits, and when each fits.
 
 ### 3. Schedule
 
 - Discussion 13 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Landings — Normal and Crosswind Landing.
 - Explain pitch/path split 3 minutes
 - Demonstrate aim-point / brake relationship on whiteboard 3 minutes
-- Crosswind: crab vs wing-low as taught for 2-33 3 minutes
+- Crosswind: crab then align vs wing-low, step by step 10 minutes — Teach each technique: setup on final, control inputs and why, flare/touchdown, rollout, common errors, crosswind limits, how the two differ, and when to use each. Cite 2-33 GFM (crab then straighten) and GFH (crab, then sideslip before roundout).
 - Learner teaches a full final including stop-point planning 3 minutes
-- Flight Lesson 35 minutes — Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed.
+- Flight Lesson 35 minutes — Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed. Include crosswind correction when wind allows; otherwise oral teach-back of both techniques.
 - Postflight discussion 8 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
-**Total:** 68 minutes (flight lesson 35 minutes).
+**Total:** 75 minutes (flight lesson 35 minutes).
 
 ### 4. Equipment, Setup and Safety
 
 **Equipment:**
 - Training glider with its flight manual (GFM), checklist, and airspeed/limit placards
-- Teaching aid: Aim-point diagram; 2-33 speed card.
+- Teaching aid: Aim-point diagram; 2-33 speed card; model glider + runway sketch (crab track vs wing-low).
 
 **Setup and safety:**
 - Stabilized final; bank ≤45° to final (pattern standard).
-- Intervene: low energy / high sink with brakes open in unsafe band (2-33: 38–45 mph with brakes open called unsafe in GFM); wing drop in crosswind—take controls.
+- Stay within this ship’s and the learner’s crosswind limits (2-33 max demonstrated **17 mph**); stronger or gusty crosswind is a common no-go for training.
+- Intervene: low energy / high sink with brakes open in unsafe band (2-33: 38–45 mph with brakes open called unsafe in GFM); wing drop or drift toward obstacles in crosswind; touchdown still crabbed with side load—take controls.
 
 ### 5. Instructor Actions
 
-1. Explain pitch/path split.
-2. Demonstrate aim-point / brake relationship on whiteboard.
-3. Crosswind: crab vs wing-low as taught for 2-33 (GFM: crab then align).
-4. Learner teaches a full final including stop-point planning.
+1. **Explain pitch/path split.** Pitch holds approach speed; dive brakes hold the aim-point path. Stop-point planning happens before turning final.
+
+2. **Demonstrate aim-point / brake relationship on whiteboard.** Show how opening brakes steepens the path without “diving” with the nose.
+
+3. **Crosswind techniques—teach both step by step (primary for the 2-33: crab then align).**
+
+   **A. Limits first.** Read the wind early (downwind/base). Stay within the **2-33 max demonstrated crosswind of 17 mph** and the learner’s comfort. Gusty or above-limit crosswind → different runway, delay, or no-go for training.
+
+   **B. Crab then align (2-33 GFM / FLF teaching for this ship).**
+   - **Setup on final:** Point the nose into the wind enough that the **ground track** stays on the extended centerline while you fly **coordinated** (yaw string centered). The fuselage looks “crabbed” relative to the runway; that is normal.
+   - **Why:** A coordinated crab holds track with less sink than a long sideslip and matches the 2-33 GFM strong-wind procedure.
+   - **2-33 GFM wording (cite):** “In crosswind landing, crab into the wind to maintain desired path over the ground and at the last moment, straighten ship to line of flight and touch down. Be careful while the ship is rolling.”
+   - **Flare / touchdown:** On short final or as you begin the **roundout/flare**, use **rudder** to align the nose with the runway. Hold **upwind aileron** (into the wind) so the upwind wing does not lift and so drift stays checked as the crab comes out. Touch down with the longitudinal axis aligned and little or no side drift—avoid side-loading the gear.
+   - **GFH bridge (same idea, more detail):** GFH says crosswind landings rely on a crab on final, then **transition from crab to a sideslip on short final or before roundout/flare**—align the nose with **rudder first**, then lower the **upwind wing** as needed to stop drift; use dive brakes to offset the extra sink from the slip.
+   - **Rollout:** Keep flying—rudder against weathervane, upwind aileron as needed, dive brakes/wheel brake as planned until stopped.
+
+   **C. Wing-low / sideslip (hold alignment with bank + opposite rudder).**
+   - **Setup on final (or after early align):** Keep the **nose pointed down the runway**. Lower the **upwind wing** into the wind and hold **opposite rudder** so the nose stays aligned while the bank stops drift. Yaw string will show a slip—that is expected.
+   - **Why:** The longitudinal axis stays parallel to the runway through approach and touchdown, so you are not timing a last-second straighten. Bank amount matches the crosswind; more wind → more wing-low.
+   - **Flare / touchdown:** Hold the wing-low / opposite-rudder picture through roundout; touch down aligned with drift stopped. Use only the bank needed—watch tip clearance on the 2-33.
+   - **Rollout:** Same as crab method—rudder and aileron keep straight and wings controlled to a stop. A slip adds sink; trim path with dive brakes.
+
+   **D. How they differ / when to use each.**
+   - **Crab then align:** Nose into wind on final (coordinated), then straighten at roundout/flare. **Default teaching for the 2-33** per GFM. Best when you want a coordinated final and will align late.
+   - **Wing-low:** Nose already aligned; upwind wing low + opposite rudder. Useful when you want alignment early, when practicing the sideslip GFH describes for touchdown, or when a longer slip also helps path control—always with tip clearance and sink in mind.
+   - Many landings **combine** them the GFH way: crab down final, then wing-low sideslip for the last segment and touchdown.
+
+4. **Learner teaches a full final** including stop-point planning and narrating which crosswind method they will use and why.
 
 ### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
-  - Learner teaches a full final including stop-point planning.
+  - Restate pitch vs dive brakes and the aim-point picture.
+  - Teach back **crab then align** step by step (final → align at flare → rollout), citing the 2-33 idea: crab to hold path, straighten at the last moment, careful on the roll.
+  - Teach back **wing-low**: upwind wing low, opposite rudder, nose on the runway—and say how that differs from crab-then-align.
+  - Say the crosswind limit for this ship (17 mph demonstrated) and when you would pick one method or a crab-then-sideslip blend.
+  - Teach a full final including stop-point planning.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -4284,7 +4315,12 @@ Fly a normal/crosswind approach and landing to a designated area with correct sp
 
 **Commercial PTS (FAA-S-8081-23B):** approach **±5 knots**; stop within **100 feet** of designated point.
 
-**If no crosswind:** crosswind knowledge oral.
+**Crosswind technique (oral and/or flight):**
+- Explains **crab then align**: coordinated crab on final to track centerline; rudder align at roundout/flare with upwind aileron; rollout control against weathervane—matching 2-33 GFM teaching for this ship.
+- Explains **wing-low / sideslip**: upwind wing low, opposite rudder, nose aligned; knows tip-clearance and extra-sink tradeoffs.
+- States **when** each (or a crab-then-sideslip blend) fits, and stays within **max demonstrated crosswind (17 mph on the 2-33)** and personal limits.
+
+**If no crosswind:** crosswind knowledge oral (both techniques).
 
 ### 8. Common Errors
 
@@ -4297,17 +4333,23 @@ Fly a normal/crosswind approach and landing to a designated area with correct sp
 | Late wind awareness on base (drift/crab surprise) | Didn’t read wind early on downwind/base | Check drift and ground track on downwind and base; plan the base and turn-to-final for that wind |
 | Overshoots centerline / turns final late or low | Turn point not adjusted for wind / delayed decision | Move the turn-to-final earlier or later for wind so you roll out aligned and stable |
 | Too low on final in a headwind | Pattern/path not planned for slower groundspeed | Allow for headwind on the approach angle; use spoilers/dive brakes and pattern-altitude judgment early—don’t chase path with pitch |
+| Touches down still crabbed (side load) | Late or incomplete align at roundout/flare; held the crab too long | On short final or as you start the roundout, use rudder to straighten the nose to the runway; add upwind aileron so the wind does not lift the upwind wing or drift you—touch down aligned with little or no side drift |
+| Aligns too early, then drifts off centerline | Straightened the nose high on final without enough wing-low / into-wind aileron | After the nose is aligned, lower the upwind wing (or hold upwind aileron) and use opposite rudder as needed so the track stays on centerline—don’t leave the glider weathercocked or drifting |
+| Wing-low too much / tip scrape risk | Banked more than needed for the crosswind, or held large bank into touchdown on a low-wing glider | Use only the bank needed to stop drift; keep tip clearance in mind on the 2-33; if the required bank feels excessive for tip clearance, use crab longer and align late, or go around / choose another runway within limits |
+| Weathervanes on rollout | Relaxed rudder/aileron as airspeed bled off; wind on the fin swings the nose into the wind | Keep flying the glider on the roll—rudder to stay straight, upwind aileron as needed, dive brakes/wheel brake as planned; don’t quit on the controls until stopped |
 
 ### 9. Teaching Aid and Understanding Check
 
-**Aid:** Aim-point diagram; 2-33 speed card.
+**Aid:** Aim-point diagram; 2-33 speed card; model glider + runway sketch showing crab track vs wing-low (nose aligned, upwind wing down).
 
-**Check:** “Your aim point is short and you’re fast—what do you change first, pitch or dive brakes?”
+**Check:** “On the 2-33 in a crosswind, talk me through crab then align from final to rollout—then tell me how wing-low differs and when you would use each.”
 
 ### 10. References
 
-- GFH Ch. 7 Normal Approach & Landing / Crosswind (~7-33 to 7-37) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
-- 2-33 GFM; FLF 2-33 supplement landing section — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
+- GFH Ch. 7 Normal Approach & Landing / Crosswind Landing (crab on final; transition to sideslip before roundout/flare; rudder align first, then upwind wing) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
+- GFH full handbook (same Crosswind Landing section) — https://www.faa.gov/sites/faa.gov/files/Glider-Flying-Handbook.pdf
+- Schweizer 2-33 / 2-33A Flight–Erection–Maintenance Manual, General Flight Procedure in Strong Winds (crab into wind, straighten at last moment, careful on rollout) — FAASafety scan — https://www.faasafety.gov/files/events/GL/GL09/2018/GL0983174/schweizer_2_33_manual.pdf
+- 2-33 GFM (club copy) — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
 - FLF commercial study guide Landings Q (note: guide’s ±5 / 100 ft reflects commercial; private differs as above)
 - PTS: FAA-S-8081-8C VII.R; Private IV.Q; Commercial landing task — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
