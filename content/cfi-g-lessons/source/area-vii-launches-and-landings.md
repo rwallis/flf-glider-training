@@ -177,13 +177,13 @@ Record what was covered, what the learner did well, and what to repeat next time
 
 ## Ground Handling
 
-> **Affirmation:** I move the glider slowly and deliberately—crew briefed, canopy latched, wingtips watched—and I park it facing the wind with the spoilers open and the upwind wing lowered before I walk away.
+> **Affirmation:** I move the glider slowly and deliberately—crew briefed, canopy latched, wingtips watched—and I park it facing the wind with the spoilers open and the upwind wing up (downwind tip resting on the ground) before I walk away.
 
 **Learner objective:** Move, position, and park the glider safely by hand or with a tow vehicle, including in wind, with a briefed crew.
 
 ### 1. Affirmation
 
-I move the glider slowly and deliberately—crew briefed, canopy latched, wingtips watched—and I park it facing the wind with the spoilers open and the upwind wing lowered before I walk away.
+I move the glider slowly and deliberately—crew briefed, canopy latched, wingtips watched—and I park it facing the wind with the spoilers open and the upwind wing up (downwind tip resting on the ground) before I walk away.
 
 ### 2. Objective
 
@@ -195,11 +195,11 @@ Move, position, and park the glider safely by hand or with a tow vehicle, includ
 - A tow bar for the trailer or a similar towing rig makes guiding the glider easier and lets wing walkers focus on tip clearance.
 - Keep the canopy closed and latched while moving; wind or prop wash can slam an open canopy and damage the frame or glazing.
 - In strong wind, two or more helpers hold the wingtips and a pilot sits at the controls, holds them appropriately for the wind, and uses the spoilers/dive brakes as needed.
-- Park facing into the wind. Open the spoilers/dive brakes fully. On these gliders, including the 2-33, the spoilers actuate the wheel brake at the end of their travel, so opening them holds the glider. Lower and hold the upwind wing so a gust cannot lift it. Close and latch the canopy.
-- Never leave the glider unattended unless it is parked facing the wind, the spoilers are open so the wheel brake is engaged, and the upwind wing is lowered. In gusts, a wing runner or wingtip holder stays with the glider or returns before the wind can move it. Do not walk away from a glider that is free to roll or whose upwind wing can rise.
+- Park facing into the wind. Open the spoilers/dive brakes fully. On these gliders, including the 2-33, the spoilers actuate the wheel brake at the end of their travel, so opening them holds the glider. Keep the upwind wing up, with the downwind tip resting on the ground, so a gust cannot lift the lowered upwind tip and slam the other wing. Close and latch the canopy.
+- Never leave the glider unattended unless it is parked facing the wind, the spoilers are open so the wheel brake is engaged, and the upwind wing is up (downwind tip on the ground). In gusts, a wing runner or wingtip holder stays with the glider or returns before the wind can move it. Do not walk away from a glider that is free to roll or whose upwind tip is lowered so a gust can lift it.
 - Position the glider on the launch line without blocking other launches, and keep the tail or nose oriented as the club procedure requires while waiting.
 
-**2-33 ground handling (verify in this ship’s GFM and club procedure):** Tow the glider by the nose hook, with at least the upwind wing walked; downhill, add a person at the nose or on the other wing. In a high wind, put a person on each tip and a pilot in the seat to hold the nose down and run the dive brakes, and move the glider backward by hand if the wind is strong. Empty, the 2-33 sits tail-down; with a pilot in the seat it sits nose-down. When climbing out, keep weight on the cockpit side until the tail can be lowered gently. For parking during ground handling, face the glider into the wind, open the dive brakes so the wheel brake holds it, and lower the upwind wing. Leaving the dive brakes open also reduces the lifting force on the wing. In a strong or gusty wind, keep a wingtip holder with the glider and do not leave it unattended unless it is parked this way.
+**2-33 ground handling (verify in this ship’s GFM and club procedure):** Tow the glider by the nose hook, with at least the upwind wing walked; downhill, add a person at the nose or on the other wing. In a high wind, put a person on each tip and a pilot in the seat to hold the nose down and run the dive brakes, and move the glider backward by hand if the wind is strong. Empty, the 2-33 sits tail-down; with a pilot in the seat it sits nose-down. When climbing out, keep weight on the cockpit side until the tail can be lowered gently. For parking during ground handling, face the glider into the wind, open the dive brakes so the wheel brake holds it, and keep the upwind wing up (downwind tip on the ground). Leaving the dive brakes open also reduces the lifting force on the wing. In a strong or gusty wind, keep a wingtip holder with the glider and do not leave it unattended unless it is parked this way.
 
 ### 3. Schedule
 
@@ -207,7 +207,7 @@ Move, position, and park the glider safely by hand or with a tow vehicle, includ
 - Explain moving by hand, towing with a vehicle, signals, and wind precautions 5 minutes
 - Demonstrate hand signals, wing walking, and parking facing the wind 5 minutes
 - Learner briefs a helper and moves the glider by hand to the line 6 minutes
-- Parking practice: face the wind, open the spoilers to engage the wheel brake, and lower the upwind wing 4 minutes
+- Parking practice: face the wind, open the spoilers to engage the wheel brake, and keep the upwind wing up (downwind tip on the ground) 4 minutes
 - Flight Lesson 15 minutes — Ground-handling practice period on the flight line: learner moves, positions, and secures the glider under instructor supervision between launches. No flight is required.
 - Postflight discussion 5 minutes — Review the ground handling against the completion standards, note any clearance or signal problems, and set the next practice.
 
@@ -222,17 +222,17 @@ Move, position, and park the glider safely by hand or with a tow vehicle, includ
 **Setup and safety:**
 - Walk the route first and note obstacles, slopes, soft ground, aircraft, and people.
 - Brief helpers on positions and signals; one person leads and gives commands.
-- Canopy closed and latched. When the glider is parked, face it into the wind, open the spoilers/dive brakes so the wheel brake holds it, and lower the upwind wing.
+- Canopy closed and latched. When the glider is parked, face it into the wind, open the spoilers/dive brakes so the wheel brake holds it, and keep the upwind wing up (downwind tip on the ground).
 - Keep hands off control surfaces, gap seals, and the trailing edge.
 - Stop immediately on any signal or if a wingtip or tail could strike anything.
 - In strong or gusty wind, add helpers on the wingtips and a pilot at the controls; do not move the glider alone.
-- Do not leave the glider unattended unless it is parked facing the wind with the spoilers open and the upwind wing lowered. In gusts, keep a wing runner or wingtip holder with it.
+- Do not leave the glider unattended unless it is parked facing the wind with the spoilers open and the upwind wing up. In gusts, keep a wing runner or wingtip holder with it.
 
 ### 5. Instructor Actions
 
-1. **Explain:** Why ground damage happens; strong points for pushing; canopy latch; tow-line length and speed; signals; parking facing the wind with the spoilers open and the upwind wing lowered; gusts and wingtip holders.
-2. **Demonstrate:** Signals and wing-walker positions; correct push points on the glider; parking facing the wind, opening the spoilers so the wheel brake engages, and lowering the upwind wing; how the glider sits empty and with a pilot aboard.
-3. **Learner does:** Learner briefs a helper, moves the glider by hand along a planned route, positions it on the line, then parks it facing the wind, opens the spoilers to engage the wheel brake, and lowers the upwind wing; instructor supervises clearances and signals.
+1. **Explain:** Why ground damage happens; strong points for pushing; canopy latch; tow-line length and speed; signals; parking facing the wind with the spoilers open and the upwind wing up; gusts and wingtip holders.
+2. **Demonstrate:** Signals and wing-walker positions; correct push points on the glider; parking facing the wind, opening the spoilers so the wheel brake engages, and keeping the upwind wing up (downwind tip on the ground); how the glider sits empty and with a pilot aboard.
+3. **Learner does:** Learner briefs a helper, moves the glider by hand along a planned route, positions it on the line, then parks it facing the wind, opens the spoilers to engage the wheel brake, and keeps the upwind wing up (downwind tip on the ground); instructor supervises clearances and signals.
 4. **Wind scenario:** Discuss or, if conditions allow, practice moving with helpers on the wingtips and a pilot at the controls; cover vehicle towing roles.
 5. **Teach back:** Learner briefs the procedure to a new helper, then answers the understanding check.
 
@@ -244,8 +244,8 @@ Move, position, and park the glider safely by hand or with a tow vehicle, includ
 - Move the glider by pushing only on approved strong points, watching both wingtips and the tail.
 - Give and respond to signals; stop if anything is unclear.
 - Position the glider on the launch line as the club procedure requires.
-- Park facing into the wind, open the spoilers/dive brakes so the wheel brake holds the glider, lower the upwind wing, and latch the canopy. Do not leave the glider unattended without this method.
-- During the ground-handling practice period, move the glider between launches and park it facing the wind with the spoilers open and the upwind wing lowered, under supervision.
+- Park facing into the wind, open the spoilers/dive brakes so the wheel brake holds the glider, keep the upwind wing up (downwind tip on the ground), and latch the canopy. Do not leave the glider unattended without this method.
+- During the ground-handling practice period, move the glider between launches and park it facing the wind with the spoilers open and the upwind wing up, under supervision.
 - Teach the procedure back to a helper and answer the understanding check.
 - Add questions or reflections to the Notes Log.
 
@@ -256,8 +256,8 @@ Move, position, and park the glider safely by hand or with a tow vehicle, includ
 - Canopy closed and latched while moving; control surfaces and trailing edges not used for pushing.
 - Vehicle towing, when used, follows the tow-line length, slow slack take-up, brisk-walk speed, and wing-walker rules.
 - Wind precautions applied when conditions require them.
-- Glider parked facing into the wind, spoilers/dive brakes open so the wheel brake is engaged, upwind wing lowered, and canopy latched before it is left unattended.
-- In gusts, a wing runner or wingtip holder is used, and the glider is not left free to roll or with the upwind wing able to rise.
+- Glider parked facing into the wind, spoilers/dive brakes open so the wheel brake is engaged, upwind wing up, and canopy latched before it is left unattended.
+- In gusts, a wing runner or wingtip holder is used, and the glider is not left free to roll or with the upwind tip lowered so a gust can lift it and slam the other wing.
 
 ### 8. Common Errors
 
@@ -269,8 +269,8 @@ Move, position, and park the glider safely by hand or with a tow vehicle, includ
 | Starts moving before briefing helpers | Assumes everyone knows the plan | Stop; brief the route, positions, and signals, then start again |
 | Tow line too short or vehicle too fast | Convenience or wrong equipment | Use a line longer than half the wingspan; tow no faster than a brisk walk with a wing walker |
 | Moves alone in strong wind | Underestimates wind effect on a light glider | Get helpers on the wingtips and a pilot at the controls; move backward by hand if the wind is strong |
-| Leaves the glider unattended without parking it into the wind with the spoilers open | Intends to return soon | Park facing the wind, open the spoilers so the wheel brake holds the glider, lower the upwind wing, and latch the canopy before leaving it |
-| Parks with the spoilers closed or the upwind wing raised | Treats parking as simply stopping | Open the spoilers fully so the wheel brake engages, and lower the upwind wing so a gust cannot lift it |
+| Leaves the glider unattended without parking it into the wind with the spoilers open | Intends to return soon | Park facing the wind, open the spoilers so the wheel brake holds the glider, keep the upwind wing up (downwind tip on the ground), and latch the canopy before leaving it |
+| Parks with the spoilers closed or the upwind wing lowered | Treats parking as simply stopping | Open the spoilers fully so the wheel brake engages, and keep the upwind wing up (downwind tip on the ground) so a gust cannot lift a lowered upwind tip and slam the other wing |
 | Leaves the glider in gusts with no one at the wingtip | Underestimates a gust on a light glider | Keep a wing runner or wingtip holder with the glider until it is parked facing the wind with the spoilers open |
 | Tail or nose swings into another aircraft on the line | No one watching the tail during turns | Turn slowly with a helper watching the tail; keep spacing on the line |
 
@@ -950,7 +950,7 @@ The glider is then safe to launch, and nothing in the cockpit can interfere with
 - Water bottle, charts, and a stowage bag or pocket; the items a learner might otherwise leave loose
 
 **Setup and safety:**
-- Set up the cockpit with the glider parked facing the wind, spoilers open so the wheel brake holds it, and the upwind wing lowered; canopy supported when open.
+- Set up the cockpit with the glider parked facing the wind, spoilers open so the wheel brake holds it, and the upwind wing up; canopy supported when open.
 - Keep hands clear of the canopy frame and latch; lower the canopy, do not drop it.
 - Do not place loose objects on the glare shield, seat, or floor.
 - Confirm full control movement with the belts fastened and the seat and pedals adjusted.

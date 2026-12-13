@@ -107,6 +107,9 @@ test('ground handling quiz parks facing the wind with spoilers open and no tie-d
   assert.match(text, /facing into the wind|facing the wind/);
   assert.match(text, /spoiler/);
   assert.match(text, /wheel brake/);
+  assert.match(text, /upwind wing up/);
+  assert.match(text, /downwind tip/);
+  assert.doesNotMatch(text, /upwind wing lowered|lower the upwind wing|lowering the upwind wing/);
   assert.equal(/tie[- ]?down/.test(text), false);
 });
 

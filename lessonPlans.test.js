@@ -442,12 +442,15 @@ test('new ground lessons sit in Area VII in teaching order and keep existing ids
   assert.match(handling.objective, /brisk walk/);
   assert.match(handling.objective, /facing into the wind/i);
   assert.match(handling.objective, /wheel brake/i);
-  assert.match(handling.objective, /upwind wing/i);
+  assert.match(handling.objective, /upwind wing up/i);
+  assert.match(handling.objective, /downwind tip/i);
   assert.match(handling.objective, /unattended/i);
   const handlingText = JSON.stringify(handling);
   assert.doesNotMatch(handlingText, /tie-down|tied down|tiedown|tie down|untied/i);
+  assert.doesNotMatch(handling.objective, /lower the upwind wing|upwind wing lowered|lowering the upwind wing/i);
   assert.match(handling.completion_standards, /spoilers\/dive brakes open/i);
-  assert.match(handling.student_actions, /upwind wing/i);
+  assert.match(handling.completion_standards, /upwind wing up/i);
+  assert.match(handling.student_actions, /upwind wing up/i);
   assert.match(handling.understanding_check, /spoilers/i);
   const controls = await getLessonPlan('vii-introduction-to-flight-controls', { force: true });
   assert.match(controls.objective, /adverse yaw/i);
