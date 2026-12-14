@@ -121,6 +121,8 @@ Teach factors: sink between thermals → faster than best L/D; expected next cli
 
 **2-33 note:** No MacCready ring in GFM. Use: min sink in lift; best glide (~45 solo / 50 dual mph for published 23:1) in still air; GFM headwind example adds wind to best-glide for penetration. Digitised polar peak dual L/D ≈22.2 at 54 mph (FLF polar JSON)—**if quoting L/D, prefer GFM statement vs measured polar and flag the difference.**
 
+**In-app polar:** Open the FLF **2-33 dynamic polar** at /aircraft/sgs-233 to see how the polar, best L/D, min sink, and speed-to-fly change with solo or dual weight, MacCready setting, and wind.
+
 ### 3. Schedule
 
 - Discussion 12 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Performance Airspeeds — Speed-to-Fly.
@@ -136,7 +138,7 @@ Teach factors: sink between thermals → faster than best L/D; expected next cli
 
 **Equipment:**
 - Training glider with its flight manual (GFM), checklist, and airspeed/limit placards
-- Teaching aid: Polar sketch; optional MacCready ring photo; 2-33 speed card for practical substitutes.
+- Teaching aid: Polar sketch; optional MacCready ring photo; 2-33 speed card; in-app 2-33 dynamic polar (/aircraft/sgs-233).
 
 **Setup and safety:**
 - Give a concrete scenario (e.g., 3 kt sink, next thermal expected weak/strong).
@@ -144,7 +146,7 @@ Teach factors: sink between thermals → faster than best L/D; expected next cli
 
 ### 5. Instructor Actions
 
-1. Polar tangent constructions (sink / headwind).
+1. Polar tangent constructions (sink / headwind). Show the in-app polar at /aircraft/sgs-233 so the learner can move MacCready and wind and watch speed-to-fly change.
 2. Learner computes/selects a speed for your scenario and flies/holds it.
 3. Contrast “pretty vario” vs correct cruise decision.
 
@@ -153,6 +155,7 @@ Teach factors: sink between thermals → faster than best L/D; expected next cli
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - During the lesson parts:
+  - Open /aircraft/sgs-233 and try solo/dual, MacCready, and wind so you see how the polar and speed-to-fly change.
   - Learner computes/selects a speed for your scenario and flies/holds it.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
@@ -172,14 +175,15 @@ Teach factors: sink between thermals → faster than best L/D; expected next cli
 
 ### 9. Teaching Aid and Understanding Check
 
-**Aid:** Polar sketch; optional MacCready ring photo; 2-33 speed card for practical substitutes.
+**Aid:** Polar sketch; optional MacCready ring photo; 2-33 speed card; in-app 2-33 dynamic polar (/aircraft/sgs-233) to try weight, MacCready, and wind.
 
 **Check:** “Between thermals you’re in sink and the next climb looks strong—do you fly faster or slower than best glide, and why?”
 
 ### 10. References
 
 - GFH Ch. 5 speed-to-fly / polar (~5-11 to 5-13); Ch. 4 instruments (MacCready) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_5.pdf
-- FLF polar JSON; 2-33 supplement speed-to-fly discussion; commercial study guide V.B
+- FLF 2-33 dynamic polar (solo/dual, MacCready, wind) — /aircraft/sgs-233
+- FLF commercial study guide V.B; FLF polar JSON; 2-33 supplement speed-to-fly discussion
 - PTS: FAA-S-8081-8C IX.B; Private V.B; Commercial V.B — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log

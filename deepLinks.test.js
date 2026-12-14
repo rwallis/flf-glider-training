@@ -187,12 +187,20 @@ test('role limits send admin and class links home', () => {
 test('aircraft detail and class detail paths round-trip', () => {
   assert.equal(links.pathForRoute({ view: 'aircraft', aircraftPage: 'sgs233' }), '/aircraft/sgs-233');
   assert.equal(links.parseAppLocation('/aircraft/sgs-233').aircraftPage, 'sgs233');
+  assert.equal(links.parseAppLocation('/aircraft/sgs-233').view, 'aircraft');
   assert.equal(
     links.pathForRoute({ view: 'classes', classId: 'class-1', classLive: true }),
     '/classes/class-1/live'
   );
   assert.equal(links.parseAppLocation('/classes-admin').view, 'adminClass');
   assert.equal(links.slugTerm('Angle of attack'), 'angle-of-attack');
+});
+
+test('index.html linkifies in-app SPA paths in lesson body and references', () => {
+  const html = readFileSync(path.join(root, 'public/index.html'), 'utf8');
+  assert.match(html, /function isAppSpaPath/);
+  assert.match(html, /aircraft\|lessons\|study\|vocab\|classes\|ground/);
+  assert.match(html, /formatLessonReferenceHtml/);
 });
 
 test('index.html wires deep links, copy buttons, and login return path', () => {

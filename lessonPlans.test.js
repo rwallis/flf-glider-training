@@ -241,6 +241,24 @@ test('aerotow slack line lesson teaches outside rudder recovery', async () => {
   );
 });
 
+test('speed-to-fly lesson links the in-app 2-33 dynamic polar', async () => {
+  const lesson = await getLessonPlan('ix-b-performance-airspeeds-speed-to-fly', { force: true });
+  const text = [
+    lesson.objective,
+    lesson.instructor_actions,
+    lesson.student_actions,
+    lesson.teaching_aid,
+    lesson.equipment_setup_safety,
+    ...(lesson.references || [])
+  ].join('\n');
+  assert.match(text, /\/aircraft\/sgs-233/);
+  assert.match(text, /dynamic polar/i);
+  assert.match(text, /MacCready/i);
+  assert.ok(
+    (lesson.references || []).some((r) => /\/aircraft\/sgs-233/.test(r) && /polar/i.test(r))
+  );
+});
+
 test('ground tow normal takeoff teaches pitch ladder, GFH profile, and auto-tow brief', async () => {
   const lesson = await getLessonPlan('vii-i-ground-tow-normal-and-crosswind-takeoff', { force: true });
   const text = [

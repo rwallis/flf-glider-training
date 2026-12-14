@@ -2952,14 +2952,24 @@
       return html;
     }
 
-    /** Lesson References: citation label is the link text; URL opens in a new tab. */
+    /** True for in-app SPA paths (not static files like .pdf / .png). */
+    function isAppSpaPath(url) {
+      const path = String(url || '').split(/[?#]/)[0];
+      if (!path.startsWith('/') || path.startsWith('//')) return false;
+      return !/\.[a-z0-9]{2,5}$/i.test(path);
+    }
+
+    /** Lesson References: citation label is the link text; external/file URLs open in a new tab; SPA paths stay in-app. */
     function formatLessonReferenceHtml(raw) {
       const text = String(raw || '').trim();
       const m = text.match(/^(.*?)\s+[—–]\s+((?:https?:\/\/|\/)[^\s]+)\s*$/);
       if (m) {
         const label = escapeHtml(m[1].trim());
-        const url = escapeHtml(m[2].replace(/[.,;)]+$/, ''));
-        return `<li><a href="${url}" target="_blank" rel="noopener noreferrer">${label}</a></li>`;
+        const urlRaw = m[2].replace(/[.,;)]+$/, '');
+        const url = escapeHtml(urlRaw);
+        const spa = isAppSpaPath(urlRaw);
+        const target = spa ? '' : ' target="_blank" rel="noopener noreferrer"';
+        return `<li><a href="${url}"${target}>${label}</a></li>`;
       }
       const escaped = escapeHtml(text);
       const linked = escaped.replace(
@@ -2981,8 +2991,20 @@
     function formatLessonText(value) {
       const raw = String(value ?? '').trim();
       if (!raw) return '';
-      const inline = (text) =>
-        escapeHtml(text).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+      const inline = (text) => {
+        const withBold = escapeHtml(text).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+        return withBold
+          .replace(
+            /(https?:\/\/[^\s<]+)/g,
+            '<a href="$1" target="_blank" rel="noopener noreferrer">$1</a>'
+          )
+          .replace(/(\/(?:aircraft|lessons|study|vocab|classes|ground)\/[a-z0-9][a-z0-9\-/.]*)/gi, (path) => {
+            const clean = path.replace(/[.,;:]+$/, '');
+            const spa = isAppSpaPath(clean);
+            const target = spa ? '' : ' target="_blank" rel="noopener noreferrer"';
+            return `<a href="${clean}"${target}>${clean}</a>`;
+          });
+      };
       const listLineRe = /^(\s*)([-*]|\d+\.)\s+(.*)$/;
       const renderNestedList = (items) => {
         if (!items.length) return '';
