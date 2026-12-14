@@ -2064,7 +2064,7 @@ Explain the four forces, lift (Bernoulli and Newton), angle of attack, stalls, a
 - **Angle of attack (AoA)** is the angle between the **chord line** and the **relative wind**—not the angle between the nose and the horizon (**pitch attitude**), and not the slope of the flight path alone (**glide-path angle**).
 - A glider can look “nose low” to the horizon and still have a useful AoA, or look “nose high” and be near the stall, depending on where the relative wind is. Stall still means **critical AoA**, at any attitude or airspeed.
 
-![Steady descending glide to the right: horizon, flight path sloping down, nose and chord slightly nose-down but above the path, relative wind from ahead and below opposite the path, AoA between chord and relative wind, lift perpendicular to relative wind and slightly aft of vertical, weight straight down, drag along the relative wind](/figures/lessons/pf-aoa-relative-wind.svg)
+![Steady descending glide (angles exaggerated for clarity): large side-view glider nose-down to the right, horizon, flight path sloping down-right, relative wind opposite arrow from ahead and below, chord a few degrees above the path, pitch and glide-angle arcs, AoA between chord and relative wind, lift perpendicular to relative wind and aft of vertical, weight straight down, drag along the relative wind](/figures/lessons/pf-aoa-relative-wind.svg)
 
 **Stalls and stability**
 - **Stall:** critical AoA exceeded; airflow separates; lift decreases sharply and drag rises. A stall can occur at any attitude and any airspeed if AoA is high enough (including in a turn or pull-up).
