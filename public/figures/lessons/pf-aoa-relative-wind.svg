@@ -1,81 +1,122 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 440" role="img" aria-labelledby="pf-aoa-title pf-aoa-desc">
-  <title id="pf-aoa-title">Steady glide: relative wind, lift, and angle of attack</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 660" role="img" aria-labelledby="pf-aoa-title pf-aoa-desc">
+  <title id="pf-aoa-title">Steady descending glide: relative wind, lift, and angle of attack</title>
   <desc id="pf-aoa-desc">
-    Side view of a glider in a steady glide. A horizon line runs across the page.
-    The flight path slopes downward through the wing. The relative-wind arrow lies on
-    that same sloping line, opposite the flight path, so it points slightly upward
-    relative to the horizon. Lift is drawn perpendicular to the relative wind and
-    leans slightly aft of vertical. Weight points straight down. Drag points aft
-    along the flight path. The wing chord line sits a few degrees above the relative
-    wind; that wedge is the angle of attack. Pitch attitude is the nose relative to
-    the horizon, which is not the same as angle of attack.
+    Side view of a glider in a steady descending glide, flying to the right.
+    An obvious horizon line crosses the page. The flight path slopes clearly down
+    to the right through the wing (glide-path angle below the horizon). The nose
+    and chord line also point slightly down relative to the horizon, but less steeply
+    than the flight path. The relative-wind arrow lies on the same sloping line,
+    opposite the flight path: it approaches from ahead and below and points up and
+    aft toward the tail relative to the horizon. Angle of attack is the small wedge
+    between the chord line and the relative wind. Lift is perpendicular to the
+    relative wind and tilts slightly aft of vertical. Weight points straight down.
+    Drag points along the relative wind (opposite the flight-path direction).
   </desc>
 
-  <rect width="780" height="440" fill="#f7fafc"/>
+  <rect width="1000" height="660" fill="#f7fafc"/>
+
+  <!-- Left key -->
+  <rect x="24" y="24" width="272" height="456" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="40" y="54" fill="#0f172a" font-family="system-ui,sans-serif" font-size="16" font-weight="800">Steady descending glide</text>
+
+  <rect x="40" y="72" width="14" height="14" rx="3" fill="#64748b"/>
+  <text x="64" y="84" fill="#475569" font-family="system-ui,sans-serif" font-size="14" font-weight="700">Flight path</text>
+  <text x="64" y="102" fill="#334155" font-family="system-ui,sans-serif" font-size="13">Slopes down to the right</text>
+
+  <rect x="40" y="118" width="14" height="14" rx="3" fill="#0369a1"/>
+  <text x="64" y="130" fill="#0369a1" font-family="system-ui,sans-serif" font-size="14" font-weight="700">Relative wind</text>
+  <text x="64" y="148" fill="#334155" font-family="system-ui,sans-serif" font-size="13">Opposite the flight path</text>
+  <text x="64" y="166" fill="#334155" font-family="system-ui,sans-serif" font-size="13">From ahead and below</text>
+
+  <rect x="40" y="182" width="14" height="14" rx="3" fill="#b45309"/>
+  <text x="64" y="194" fill="#b45309" font-family="system-ui,sans-serif" font-size="14" font-weight="700">Chord line</text>
+  <text x="64" y="212" fill="#334155" font-family="system-ui,sans-serif" font-size="13">Nose slightly down vs horizon</text>
+  <text x="64" y="230" fill="#334155" font-family="system-ui,sans-serif" font-size="13">A few degrees above the path</text>
+
+  <rect x="40" y="246" width="14" height="14" rx="3" fill="#c2410c"/>
+  <text x="64" y="258" fill="#c2410c" font-family="system-ui,sans-serif" font-size="14" font-weight="700">Angle of attack</text>
+  <text x="64" y="276" fill="#334155" font-family="system-ui,sans-serif" font-size="13">Chord ↔ relative wind</text>
+
+  <rect x="40" y="292" width="14" height="14" rx="3" fill="#64748b"/>
+  <text x="64" y="304" fill="#475569" font-family="system-ui,sans-serif" font-size="14" font-weight="700">Pitch attitude</text>
+  <text x="64" y="322" fill="#334155" font-family="system-ui,sans-serif" font-size="13">Nose ↔ horizon — not AoA</text>
+
+  <rect x="40" y="338" width="14" height="14" rx="3" fill="#15803d"/>
+  <text x="64" y="350" fill="#15803d" font-family="system-ui,sans-serif" font-size="14" font-weight="700">Lift</text>
+  <text x="64" y="368" fill="#334155" font-family="system-ui,sans-serif" font-size="13">⊥ relative wind, aft of vertical</text>
+
+  <rect x="40" y="384" width="14" height="14" rx="3" fill="#7c2d12"/>
+  <text x="64" y="396" fill="#7c2d12" font-family="system-ui,sans-serif" font-size="14" font-weight="700">Weight</text>
+  <text x="64" y="414" fill="#334155" font-family="system-ui,sans-serif" font-size="13">Straight down</text>
+
+  <rect x="40" y="430" width="14" height="14" rx="3" fill="#9333ea"/>
+  <text x="64" y="442" fill="#7e22ce" font-family="system-ui,sans-serif" font-size="14" font-weight="700">Drag</text>
+  <text x="64" y="460" fill="#334155" font-family="system-ui,sans-serif" font-size="13">Along the relative wind</text>
+
+  <!-- Geometry: C=(640,300), γ=22° down-right, pitch θ=10° down, AoA=12° -->
 
   <!-- Horizon -->
-  <line x1="40" y1="150" x2="740" y2="150" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 6"/>
-  <text x="48" y="142" fill="#64748b" font-family="system-ui,sans-serif" font-size="12">Horizon</text>
+  <line x1="320" y1="220" x2="970" y2="220" stroke="#64748b" stroke-width="2.25"/>
+  <text x="958" y="206" fill="#475569" font-family="system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="end">Horizon</text>
 
-  <!--
-    Flight path / relative-wind line: ~20° down from horizontal.
-    Wing center at (370, 220). Path through center.
-  -->
-  <line x1="80" y1="115" x2="640" y2="318" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
-  <polygon points="632,304 652,324 622,324" fill="#64748b"/>
-  <text x="560" y="330" fill="#475569" font-family="system-ui,sans-serif" font-size="13" font-weight="600">Flight path</text>
+  <!-- Glide-path angle (horizon ↔ path) -->
+  <path d="M 800 220 A 64 64 0 0 1 828 246" fill="none" stroke="#94a3b8" stroke-width="1.75"/>
+  <text x="838" y="238" fill="#64748b" font-family="system-ui,sans-serif" font-size="13" font-weight="600">glide angle</text>
 
-  <!-- Relative wind opposite the path (arrow toward leading edge / ahead-left) -->
-  <line x1="560" y1="290" x2="200" y2="158" stroke="#0369a1" stroke-width="3.5"/>
-  <polygon points="200,158 224,148 220,172" fill="#0369a1"/>
-  <text x="210" y="130" fill="#0369a1" font-family="system-ui,sans-serif" font-size="14" font-weight="700">Relative wind</text>
-  <text x="210" y="146" fill="#0284c7" font-family="system-ui,sans-serif" font-size="11">(opposite the flight path · slightly up vs horizon)</text>
+  <!-- Flight path (dashed): descending to the right; starts near wing so left side stays clear of Drag -->
+  <line x1="560" y1="268" x2="860" y2="389" stroke="#475569" stroke-width="2.5" stroke-dasharray="10 7"/>
+  <polygon points="848,372 872,398 836,400" fill="#475569"/>
+  <text x="760" y="438" fill="#475569" font-family="system-ui,sans-serif" font-size="15" font-weight="700">Flight path (descending)</text>
 
-  <!-- Glider: chord tilted ~32° (path ~20°) so AoA ≈ 12° is visible -->
-  <g transform="translate(370 220) rotate(32)">
-    <ellipse cx="8" cy="2" rx="48" ry="8" fill="#334155"/>
-    <polygon points="-40,2 -58,-2 -58,6" fill="#334155"/>
-    <path d="M-26,-2 C-8,-17 20,-15 40,-1 C18,5 -6,7 -26,3 Z" fill="#0f766e" stroke="#115e59" stroke-width="1.5"/>
-    <path d="M42,-1 L60,-14 L60,0 Z" fill="#475569"/>
-    <!-- Chord line along local x -->
-    <line x1="-34" y1="0" x2="44" y2="0" stroke="#b45309" stroke-width="2.8"/>
-  </g>
+  <!-- Relative wind: ahead-and-below → up-and-aft into the nose (opposite path).
+       Placed on the path line ahead of the nose; label above the shaft. -->
+  <line x1="930" y1="417" x2="760" y2="348" stroke="#0369a1" stroke-width="4.5"/>
+  <polygon points="760,348 790,338 782,368" fill="#0369a1"/>
+  <text x="860" y="340" fill="#0369a1" font-family="system-ui,sans-serif" font-size="15" font-weight="700" text-anchor="middle">Relative wind</text>
+  <text x="860" y="358" fill="#0284c7" font-family="system-ui,sans-serif" font-size="12" text-anchor="middle">from ahead &amp; below</text>
 
-  <!-- Dashed chord extension for labeling -->
-  <line x1="318" y1="188" x2="430" y2="258" stroke="#b45309" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.7"/>
-  <text x="436" y="268" fill="#b45309" font-family="system-ui,sans-serif" font-size="13" font-weight="700">Chord line</text>
+  <!-- Vertical -->
+  <line x1="640" y1="300" x2="640" y2="95" stroke="#86efac" stroke-width="1.75" stroke-dasharray="4 4"/>
+  <text x="652" y="112" fill="#65a30d" font-family="system-ui,sans-serif" font-size="13" font-weight="600">vertical</text>
 
-  <!-- AoA wedge between RW (~20°) and chord (~32°) near leading edge -->
-  <path d="M 320 202 A 48 48 0 0 1 336 172" fill="none" stroke="#c2410c" stroke-width="2.8"/>
-  <text x="346" y="168" fill="#c2410c" font-family="system-ui,sans-serif" font-size="14" font-weight="800">Angle of attack</text>
-  <text x="346" y="184" fill="#ea580c" font-family="system-ui,sans-serif" font-size="11">(chord ↔ relative wind)</text>
-
-  <!-- Lift ⊥ to RW: path ~20° so lift direction is 20°+90° = up/aft (~110° from +x) -->
-  <line x1="370" y1="220" x2="330" y2="95" stroke="#15803d" stroke-width="3.5"/>
-  <polygon points="330,95 346,112 318,110" fill="#15803d"/>
-  <text x="238" y="86" fill="#15803d" font-family="system-ui,sans-serif" font-size="14" font-weight="700">Lift</text>
-  <text x="238" y="102" fill="#16a34a" font-family="system-ui,sans-serif" font-size="11">(⊥ relative wind · slightly aft of vertical)</text>
-
-  <!-- Vertical reference -->
-  <line x1="370" y1="220" x2="370" y2="70" stroke="#86efac" stroke-width="1.5" stroke-dasharray="3 4"/>
-  <text x="376" y="80" fill="#65a30d" font-family="system-ui,sans-serif" font-size="10">vertical</text>
+  <!-- Lift ⊥ RW (aft of vertical) -->
+  <line x1="640" y1="300" x2="575" y2="105" stroke="#15803d" stroke-width="4.25"/>
+  <polygon points="575,105 598,124 564,126" fill="#15803d"/>
+  <text x="560" y="90" fill="#15803d" font-family="system-ui,sans-serif" font-size="15" font-weight="700" text-anchor="middle">Lift</text>
 
   <!-- Weight -->
-  <line x1="370" y1="220" x2="370" y2="345" stroke="#7c2d12" stroke-width="3.5"/>
-  <polygon points="370,345 360,326 380,326" fill="#7c2d12"/>
-  <text x="382" y="338" fill="#7c2d12" font-family="system-ui,sans-serif" font-size="14" font-weight="700">Weight</text>
+  <line x1="640" y1="300" x2="640" y2="500" stroke="#7c2d12" stroke-width="4.25"/>
+  <polygon points="640,500 626,476 654,476" fill="#7c2d12"/>
+  <text x="658" y="498" fill="#7c2d12" font-family="system-ui,sans-serif" font-size="15" font-weight="700">Weight</text>
 
-  <!-- Drag aft along path -->
-  <line x1="370" y1="220" x2="485" y2="262" stroke="#9333ea" stroke-width="3"/>
-  <polygon points="485,262 464,252 470,274" fill="#9333ea"/>
-  <text x="494" y="270" fill="#7e22ce" font-family="system-ui,sans-serif" font-size="13" font-weight="700">Drag</text>
+  <!-- Drag along relative wind (= opposite flight-path direction = up-aft / left-up) -->
+  <line x1="640" y1="300" x2="505" y2="245" stroke="#9333ea" stroke-width="3.75"/>
+  <polygon points="505,245 529,258 521,228" fill="#9333ea"/>
+  <text x="420" y="220" fill="#7e22ce" font-family="system-ui,sans-serif" font-size="15" font-weight="700">Drag</text>
 
-  <!-- Pitch attitude callout -->
-  <path d="M 300 150 A 36 36 0 0 0 328 128" fill="none" stroke="#64748b" stroke-width="1.5"/>
-  <text x="160" y="118" fill="#475569" font-family="system-ui,sans-serif" font-size="11">Pitch attitude</text>
-  <text x="160" y="132" fill="#64748b" font-family="system-ui,sans-serif" font-size="10">(nose ↔ horizon — not AoA)</text>
+  <!-- Glider: nose RIGHT, pitch −10° (nose-down vs horizon) -->
+  <g transform="translate(640 300) rotate(-10)">
+    <ellipse cx="6" cy="1" rx="62" ry="9" fill="#334155"/>
+    <polygon points="68,1 92,-4 92,6" fill="#334155"/>
+    <path d="M-28,0 C-6,-18 30,-16 54,0 C28,7 -4,8 -28,4 Z" fill="#0f766e" stroke="#115e59" stroke-width="1.5"/>
+    <path d="M-62,0 L-84,-18 L-84,2 Z" fill="#475569"/>
+    <line x1="-70" y1="0" x2="88" y2="0" stroke="#b45309" stroke-width="3"/>
+  </g>
 
-  <text x="40" y="382" fill="#0f172a" font-family="system-ui,sans-serif" font-size="13" font-weight="700">Steady glide — lift is not straight up the page.</text>
-  <text x="40" y="404" fill="#475569" font-family="system-ui,sans-serif" font-size="12">In a steady glide, a forward component of weight along the path balances drag.</text>
-  <text x="40" y="424" fill="#64748b" font-family="system-ui,sans-serif" font-size="11">GFH Ch. 3 · PHAK Ch. 5 · Original teaching diagram</text>
+  <!-- Chord label (aft / left, clear of Drag) -->
+  <line x1="560" y1="314" x2="500" y2="360" stroke="#b45309" stroke-width="1.75" stroke-dasharray="5 4" opacity="0.9"/>
+  <text x="490" y="378" fill="#b45309" font-family="system-ui,sans-serif" font-size="15" font-weight="700" text-anchor="end">Chord line</text>
+
+  <!-- AoA between chord (−10°) and path (−22°) ahead of nose -->
+  <path d="M 718 288 A 52 52 0 0 1 734 312" fill="none" stroke="#c2410c" stroke-width="3.25"/>
+  <text x="748" y="298" fill="#c2410c" font-family="system-ui,sans-serif" font-size="15" font-weight="800">AoA</text>
+
+  <!-- Pitch: chord vs horizon (label above horizon, clear of the line) -->
+  <path d="M 705 220 A 40 40 0 0 1 726 236" fill="none" stroke="#64748b" stroke-width="2"/>
+  <text x="736" y="208" fill="#475569" font-family="system-ui,sans-serif" font-size="14" font-weight="700">Pitch</text>
+
+  <!-- Caption -->
+  <text x="24" y="580" fill="#0f172a" font-family="system-ui,sans-serif" font-size="16" font-weight="700">Steady descending glide — lift is not straight up the page.</text>
+  <text x="24" y="606" fill="#475569" font-family="system-ui,sans-serif" font-size="14">Nose and path both point down; relative wind comes from ahead and below; lift leans aft of vertical.</text>
+  <text x="24" y="630" fill="#64748b" font-family="system-ui,sans-serif" font-size="13">GFH Ch. 3 · PHAK Ch. 5 · Original teaching diagram</text>
 </svg>

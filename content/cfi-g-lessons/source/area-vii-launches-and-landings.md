@@ -2057,13 +2057,14 @@ Explain the four forces, lift (Bernoulli and Newton), angle of attack, stalls, a
 
 **Relative wind, flight path, and angle of attack**
 - **Relative wind** is the airflow the wing feels because the glider is moving through the air. It is **opposite** the glider’s **flight path** through the air (GFH Ch. 3; PHAK Ch. 5).
-- In a **steady glide**, the flight path slopes **downward**. On a side-view diagram, draw the flight-path arrow down the slope; draw the **relative-wind arrow** back along that same sloping line (so the relative-wind arrow points **slightly upward** relative to the horizon).
+- In a **steady descending glide**, the flight path slopes **downward** (on the figure: down to the right). Draw an obvious horizon; the **glide-path angle** is between the path and the horizon. The nose / **chord line** also points **slightly down** relative to the horizon, but **less steeply** than the path.
+- Draw the **relative-wind arrow** on that same sloping line, **opposite** the flight path: it comes from **ahead and below** and points **up and aft** relative to the horizon (toward the tail).
 - **Lift** acts **perpendicular to the relative wind** (and to the flight path), through the center of lift—not straight “up” the page unless the path is level (GFH: lift ⊥ flight path; PHAK same).
-- Because the path slopes down, that lift vector is **tilted slightly aft of vertical**. **Weight** still acts straight down. **Drag** acts aft along the flight path. A **forward component of weight** along the path balances drag in a steady glide (same four-forces idea already taught above).
-- Draw the wing **chord line**. **Angle of attack (AoA)** is the angle between the **chord line** and the **relative wind**—not the angle between the nose and the horizon (**pitch attitude**), and not the slope of the flight path alone (**glide-path angle**).
+- Because the path slopes down, that lift vector is **tilted slightly aft of vertical**. **Weight** still acts straight down. **Drag** acts aft **along the relative wind** (same line as the flight path). A **forward component of weight** along the path balances drag in a steady glide (same four-forces idea already taught above).
+- **Angle of attack (AoA)** is the angle between the **chord line** and the **relative wind**—not the angle between the nose and the horizon (**pitch attitude**), and not the slope of the flight path alone (**glide-path angle**).
 - A glider can look “nose low” to the horizon and still have a useful AoA, or look “nose high” and be near the stall, depending on where the relative wind is. Stall still means **critical AoA**, at any attitude or airspeed.
 
-![Steady glide side view: horizon, sloping flight path, relative wind opposite the path, chord line, angle of attack between chord and relative wind, lift perpendicular to relative wind and slightly aft of vertical, weight straight down, and drag aft along the path](/figures/lessons/pf-aoa-relative-wind.svg)
+![Steady descending glide to the right: horizon, flight path sloping down, nose and chord slightly nose-down but above the path, relative wind from ahead and below opposite the path, AoA between chord and relative wind, lift perpendicular to relative wind and slightly aft of vertical, weight straight down, drag along the relative wind](/figures/lessons/pf-aoa-relative-wind.svg)
 
 **Stalls and stability**
 - **Stall:** critical AoA exceeded; airflow separates; lift decreases sharply and drag rises. A stall can occur at any attitude and any airspeed if AoA is high enough (including in a turn or pull-up).
@@ -2098,7 +2099,7 @@ Explain the four forces, lift (Bernoulli and Newton), angle of attack, stalls, a
 
 1. **Explain:** Four forces in a powered climb versus a steady glide.
 2. **Explain:** Bernoulli and Newton contributions to lift; density, speed, area, Cl.
-3. **Demonstrate:** On the board or figure: horizon, sloping flight path, relative-wind arrow, chord line, AoA wedge, lift ⊥ relative wind (slightly aft of vertical), weight down, drag aft along the path. Then change AoA on the model wing to critical; relate buffet and recovery to reducing AoA.
+3. **Demonstrate:** On the board or figure: horizon, descending flight path (down to the right), nose slightly down, relative wind from ahead and below (opposite the path), chord a few degrees above the path, AoA wedge, lift ⊥ relative wind (slightly aft of vertical), weight down, drag along the relative wind. Then change AoA on the model wing to critical; relate buffet and recovery to reducing AoA.
 4. **Explain:** Stability axes and why CG position matters.
 5. **Teach back:** Learner explains why a stall can occur in a turn at a higher indicated airspeed.
 
