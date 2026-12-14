@@ -85,12 +85,12 @@
       {
         "q": "The glider begins porpoising during the ground-launch climb. What is the correction?",
         "choices": [
-          "Make larger pitch corrections to stop the motion quickly",
-          "Hold a smaller, steady attitude and let the glider stabilize",
-          "Open the dive brakes fully"
+          "Add more aft stick to stop the nose from dropping",
+          "Relax back pressure and shallow the climb until the oscillation stops",
+          "Open the dive brakes fully and keep climbing steeply"
         ],
-        "answer": "Hold a smaller, steady attitude and let the glider stabilize",
-        "why": "Porpoising is often driven by large pitch corrections that overshoot. Holding a smaller, steady attitude with gentle inputs lets the oscillation die out."
+        "answer": "Relax back pressure and shallow the climb until the oscillation stops",
+        "why": "Soaring Flight Manual / FAA written guidance: porpoising near the top of the climb comes from the horizontal stabilizer stalling and unstalling with cable download. Relax or release back pressure and shallow the climb; do not add aft stick."
       },
       {
         "q": "How is the release made at the top of a ground launch?",
@@ -173,6 +173,16 @@
         ],
         "answer": "The emergency release and cable severance methods available if a normal release does not work",
         "why": "If the glider cannot release normally, there are emergency methods to release or sever the cable. Knowing them in advance lets the pilot act if the normal release fails."
+      },
+      {
+        "q": "What causes porpoising near the top of a ground-launch climb, and how is it stopped?",
+        "choices": [
+          "Not enough up-elevator; add aft stick until the bobble stops",
+          "Horizontal-stabilizer stall/unstall with cable download on a steep climb; relax back pressure and shallow the climb",
+          "Dive brakes stuck closed; open them fully while holding full aft stick"
+        ],
+        "answer": "Horizontal-stabilizer stall/unstall with cable download on a steep climb; relax back pressure and shallow the climb",
+        "why": "The Soaring Flight Manual links porpoising to the tail stalling and unstalling with the downward pull of the tow cable on a steep climb. The fix is to relax back pressure and shallow the climb—not to pull harder. GFH also frames related pitch oscillations as overcontrol."
       }
     ],
     "vii-k-self-launch-engine-starting": [

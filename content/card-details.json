@@ -4090,11 +4090,15 @@
     },
     {
       "card_id": "cfi_g_bank_556",
-      "summary": "Winch-launch pitch oscillations are most often from insufficient up-elevator (or porpoising corrections). Smooth, adequate pitch control and correct climb schedule reduce oscillations.",
+      "summary": "Do not teach “insufficient up-elevator” as the cause of winch-launch pitch oscillations. Soaring Flight Manual / FAA written guidance links porpoising to a steep climb with the horizontal stabilizer stalling and unstalling under cable download—stop it by relaxing back pressure and shallowing the climb. Among the printed choices, “winching speed too fast” is the better selection; adding aft stick makes the bobble worse. GFH also frames related pitch oscillations as overcontrol.",
       "links": [
         {
-          "label": "Glider Flying Handbook — Winch Launch",
-          "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_ch07.pdf"
+          "label": "Glider Flying Handbook — Chapter 8 (pitch oscillations / emergencies)",
+          "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf"
+        },
+        {
+          "label": "Glider Flying Handbook — Chapter 7 (ground launch)",
+          "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf"
         }
       ]
     },

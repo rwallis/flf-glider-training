@@ -435,6 +435,8 @@ Locate and use the regulations and publications that govern glider flight—14 C
 - **Part 91** covers general operating and flight rules: carelessness and reckless operation, right-of-way, VFR weather minima by airspace class, preflight action, aircraft documents and placards, and oxygen and other operating rules that apply when flying a glider.
 - Other parts appear as needed (for example NTSB Part 830 for accident and incident reporting), but parts 61 and 91 are the daily working set for a private glider applicant.
 
+**Towpilot (§61.69):** No person may act as PIC towing a glider unless that person holds a private, commercial, or ATP certificate with a category rating for powered aircraft; has logged at least **100 hours PIC** in the aircraft category, class, and type (if a type rating is required) used for the tow; has a logbook endorsement from an authorized instructor certifying ground and flight training in towing techniques, emergencies, signals, and maximum bank; has logged at least three flights as sole manipulator while towing (or simulated towing with a qualified pilot) **and** has the matching endorsement from that pilot; and, within the preceding **24 calendar months**, has made at least three actual or simulated tows with a qualified tow pilot, **or** three flights as PIC of a glider towed by an aircraft. Read the live eCFR text before teaching numbers—do not rely on memory for the exact hour and endorsement paths.
+
 **AIM, ACS/PTS, and handbooks**
 - **AIM (Aeronautical Information Manual):** recommended procedures and explanations for airspace, weather services, airport operations, collision avoidance, and light signals. The AIM is not regulation, but it is the FAA’s primary procedural reference and is tested on knowledge exams.
 - **ACS / PTS:** the Airman Certification Standards (or Practical Test Standards still in use for some glider tasks) define what the examiner expects on the knowledge and practical tests. Use the current private or commercial glider standard that applies to the certificate sought.
@@ -451,10 +453,10 @@ Locate and use the regulations and publications that govern glider flight—14 C
 ### 3. Schedule
 
 - Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Regulations & Publications.
-- Explain parts 61 and 91 topics that apply to glider pilots 8 minutes
+- Explain parts 61 and 91 topics that apply to glider pilots, including §61.69 towpilot rules 8 minutes
 - Walk through AIM, ACS/PTS, PHAK, and GFH roles and how they differ 7 minutes
 - Demonstrate finding a current regulation and handbook revision online or in club references 6 minutes
-- Learner maps a sample question to the correct source and edition 6 minutes
+- Learner maps a sample question to the correct source and edition; teach-back §61.69 currency 6 minutes
 - Flight Lesson 0 minutes — Not applicable — ground/knowledge lesson; apply source-finding before the knowledge test and next dual briefing.
 - Postflight discussion 5 minutes — Review which sources the learner used correctly and list any outdated copies to replace.
 
@@ -495,6 +497,7 @@ Locate and use the regulations and publications that govern glider flight—14 C
 
 - Parts 61 and 91 identified as the primary FAR working set for glider training and operations.
 - AIM, ACS/PTS, PHAK, and GFH roles stated correctly.
+- §61.69 towpilot experience, endorsement, and 24-calendar-month currency stated from the regulation.
 - Learner can state how to confirm a regulation or handbook is current (official source and revision date).
 - Learner maps sample questions to the correct publication.
 - Learner does not treat study-guide paraphrase as the controlling text.
@@ -511,16 +514,18 @@ Locate and use the regulations and publications that govern glider flight—14 C
 | Treats club SOP as replacing part 91 | Local procedure overemphasized | SOP adds detail; it does not waive the FARs or the GFM |
 | Quotes an outdated ACS change number | Copy never checked | Confirm edition and change on FAA.gov before the practical test |
 | Mixes part 61 privileges with part 91 operating rules | Categories blurred | Ask “certificate rule or operating rule?” before answering |
+| Cannot state §61.69 towpilot currency | Never opened the section | Open eCFR §61.69 and teach the 24-calendar-month tow/glider-PIC options |
 
 ### 9. Teaching Aid and Understanding Check
 
-**Aid:** Source map (61 / 91 / AIM / ACS / PHAK / GFH); dated title pages; eCFR lookup demo.
+**Aid:** Source map (61 / 91 / AIM / ACS / PHAK / GFH); dated title pages; eCFR lookup demo; §61.69 bookmark.
 
-**Check:** “You need the rule on VFR cloud clearance in Class E below 10,000 feet MSL, and you also need the explanation of how collision avoidance scanning works—which sources do you open for each, and how do you know they are current?”
+**Check:** “You need the rule on VFR cloud clearance in Class E below 10,000 feet MSL, and you also need §61.69 towpilot currency—which sources do you open for each, and how do you know they are current?”
 
 ### 10. References
 
 - 14 CFR parts 61 and 91 (eCFR / FAA.gov — confirm current text) — https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61
+- 14 CFR §61.69 Glider and unpowered ultralight vehicle towing: Experience and training requirements — https://www.ecfr.gov/current/title-14/section-61.69
 - AIM — Aeronautical Information Manual — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/
 - PHAK (FAA-H-8083-25); GFH (FAA-H-8083-13B) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf
 - FAA-S-8081-22A / current Private Pilot Glider ACS or PTS; Commercial Glider standard as applicable — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
@@ -556,6 +561,8 @@ Identify Classes A through G airspace, special-use airspace, and TFRs relevant t
 - **Class D:** surface area around towered airports; two-way radio communication required before entry.
 - **Class E:** controlled airspace that is not A–D; often begins at 700 or 1,200 feet AGL, or at the surface at some airports. Most soaring occurs in Class E and G.
 - **Class G:** uncontrolled airspace. Still subject to VFR weather minima and see-and-avoid.
+
+**Mode C veil / transponder (§91.215):** Class A, B, and C, and the **30 NM Mode C veil** around listed airports, normally require an operable Mode C (or Mode S) transponder with altitude reporting. Under §91.215(b)(3), a **glider** (or balloon, or aircraft not originally certificated with an engine-driven electrical system) may operate in that 30 NM veil **outside** Class A/B/C and below the Class B/C ceiling (or 10,000 feet MSL, whichever is lower) without that equipment. Separate exceptions also appear in §91.215(b)(5) for certain high-altitude and listed-airport airspace. The veil exemption does **not** waive ATC clearance for Class B or the usual radio rules for Class C/D—read the live eCFR before briefing a route near Class B.
 
 **Special use and temporary**
 - **Prohibited, Restricted, Warning, MOA, Alert, and Controlled Firing Areas:** know chart symbology and whether entry is allowed, and how to get status (NOTAMs, Flight Service, SUA websites).
@@ -599,9 +606,9 @@ Identify Classes A through G airspace, special-use airspace, and TFRs relevant t
 
 1. **Explain:** Each class with entry requirements and typical glider exposure.
 2. **Demonstrate:** Trace local Class D/E/G boundaries and any nearby Class B/C or SUA on the sectional.
-3. **Explain:** TFR/NOTAM briefing habit; special-use status checks.
+3. **Explain:** TFR/NOTAM briefing habit; special-use status checks; §91.215 Mode C veil and the glider exemption limits.
 4. **Learner does:** Learner states weather minima and entry rules for a sample route that clips two airspace classes.
-5. **Teach back:** Learner teaches Class E versus G near the home field and the applicable visibility/cloud clearances.
+5. **Teach back:** Learner teaches Class E versus G near the home field, the applicable visibility/cloud clearances, and whether a glider without a transponder may use the Mode C veil outside Class B/C.
 
 ### 6. Learner Actions
 
@@ -618,6 +625,7 @@ Identify Classes A through G airspace, special-use airspace, and TFRs relevant t
 - Classes A–G identified with basic entry/communication requirements.
 - Special-use airspace types recognized on the chart; TFR briefing habit stated.
 - Applicable §91.155 VFR weather minima stated for typical glider training altitudes and classes.
+- §91.215 Mode C veil stated, including the glider (and similar) exemption limits outside Class A/B/C.
 - Learner can brief airspace and minima for a local dual flight using the sectional.
 - Learner applies the more restrictive of FAR or club minima.
 
@@ -633,6 +641,7 @@ Identify Classes A through G airspace, special-use airspace, and TFRs relevant t
 | Confuses MOA entry rules with Restricted Area rules | Special-use types blurred | Review AIM special-use definitions; MOAs do not prohibit VFR but demand caution and status awareness |
 | Uses an expired sectional | Club chart not replaced | Replace the chart; airspace and frequencies change |
 | Applies Class B clear-of-clouds rule in Class E | Minima mixed across classes | Recite minima by class from the §91.155 table |
+| Treats the Mode C veil exemption as a Class B entry pass | Misreads §91.215(b)(3) | Exemption is outside Class A/B/C only; Class B still needs clearance |
 
 ### 9. Teaching Aid and Understanding Check
 
@@ -645,6 +654,7 @@ Identify Classes A through G airspace, special-use airspace, and TFRs relevant t
 - AIM Chapter 3 — Airspace; Chapter 5 — Air Traffic Procedures (as applicable) — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap_3.html
 - PHAK airspace chapter — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf
 - 14 CFR §91.126–§91.135 airspace operating rules; §91.155 Basic VFR weather minima — https://www.ecfr.gov/current/title-14/section-91.126
+- 14 CFR §91.215 ATC transponder and altitude reporting equipment and use (Mode C veil; glider exceptions) — https://www.ecfr.gov/current/title-14/section-91.215
 - Sectional Chart / TAC legend; NOTAMs and TFR sources — https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/vfr/
 - FAA-S-8081-22A / ACS Preflight Preparation — national airspace system — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
 
@@ -685,6 +695,12 @@ Obtain and interpret aviation weather information for a glider flight, including
 - **Area forecast / graphical forecasts:** ceiling and visibility trends along the route when TAFs do not cover the soaring area.
 - **Soaring-specific information:** expected thermal strength and height, wind shear, wave potential, dust-devil risk, and overdevelopment. Cross-check with soundings and surface heating.
 
+**Stability indices and cumulus base (PHAK / GFH soaring weather)**
+- **Lifted Index (LI):** compares a lifted parcel to the ambient temperature aloft (commonly near 500 mb / about 18,000 feet). **Positive** tends toward stable; **near zero** more neutral; **negative** unstable. GFH uses LI mainly as a thunderstorm-*severity* guide if storms form, not as a simple “will it storm?” switch.
+- **Thermal Index (TI):** ambient temperature at a level minus the temperature of a surface parcel raised dry-adiabatically to that level (GFH). **Negative TI** favors thermal lift; GFH notes experience that about **−2** or more negative is often needed for useful soaring thermals.
+- Use LI/TI and soundings **with** METARs/TAFs—not instead of them.
+- **Cumulus base estimate (PHAK):** temperature and dew point converge in a rising unsaturated parcel at about **4.4 °F per 1,000 feet**. Approximate cloud base AGL ≈ ((T − Td) in °F ÷ 4.4) × 1,000. Example from PHAK: 85 °F and 71 °F → about 3,180 feet AGL. Confirm the formula against the current PHAK edition before teaching a number as absolute.
+
 **Go/no-go for glider flight**
 - Ceiling and visibility must support VFR and the planned pattern and retrieve. Thermals or wave must match the lesson or cross-country plan. Surface wind and gusts must be within the glider’s and the pilot’s limits for launch and landing. Know the club wind limits and the 2-33 crosswind comfort for training.
 - ACS/PTS expectation: obtain weather information and analyze how it affects the planned glider flight; state a sound go/no-go decision.
@@ -719,9 +735,9 @@ Obtain and interpret aviation weather information for a glider flight, including
 
 1. **Explain:** Standard, abbreviated, and outlook briefings; how to call Flight Service; what to provide.
 2. **Demonstrate:** Pull METARs, TAFs, winds aloft, and hazards from aviationweather.gov for the home field.
-3. **Explain:** Soaring forecasts and soundings, and how they supplement official products.
+3. **Explain:** Soaring forecasts and soundings, Lifted Index vs Thermal Index, and the PHAK cumulus-base estimate; how they supplement official products.
 4. **Learner does:** Learner obtains or reads a briefing and states a go/no-go with reasons.
-5. **Teach back:** Learner explains which product answers wind, ceiling, convection, and thermal height.
+5. **Teach back:** Learner explains which product answers wind, ceiling, convection, and thermal height, and what a negative TI suggests.
 
 ### 6. Learner Actions
 
@@ -738,7 +754,7 @@ Obtain and interpret aviation weather information for a glider flight, including
 
 - Briefing sources named: Flight Service / 1-800-WX-BRIEF, aviationweather.gov, and soaring forecasts.
 - METAR, TAF, winds aloft, and hazard products interpreted for the planned flight.
-- Soaring-specific weather considered with the official products.
+- Soaring-specific weather considered with the official products, including LI vs TI and a PHAK cumulus-base estimate when useful.
 - Clear go/no-go decision given with weather reasons.
 - Learner can update the briefing when departure is delayed.
 
@@ -749,6 +765,7 @@ Obtain and interpret aviation weather information for a glider flight, including
 | Launches on yesterday’s briefing | Weather looked stable | Get a current briefing; update if the flight is delayed |
 | Reads only the METAR and ignores the TAF and hazards | Surface observation treated as enough | Read forecast and AIRMET/SIGMET products for the flight period |
 | Ignores the soaring forecast on a cross-country day | Official products treated as complete for soaring | Add thermal height, wind shear, and overdevelopment from soaring products |
+| Confuses Lifted Index with Thermal Index | Similar “negative = unstable” language | LI ≈ thunderstorm severity guide; TI ≈ thermal lift at a level (GFH) |
 | Misreads gusts or thunder in the METAR/TAF | Decoding incomplete | Parse gust groups and weather codes before the go/no-go call |
 | Plans a wave flight without checking winds aloft | Surface wind used alone | Check winds and temperatures aloft at the altitudes to be flown |
 | Calls Flight Service without route or time | Unprepared request | Give aircraft, departure, time, altitude, route, and destination |
@@ -765,8 +782,9 @@ Obtain and interpret aviation weather information for a glider flight, including
 
 - AIM Chapter 7 — Safety of Flight; Section 7-1 Meteorology (briefings, METAR, TAF, winds aloft, AIRMET/SIGMET) — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_7.html
 - aviationweather.gov; Flight Service 1-800-WX-BRIEF (1-800-992-7433) — https://aviationweather.gov/
-- PHAK (FAA-H-8083-25) weather theory and aviation weather services chapters — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf
-- SSA / local soaring forecasts and Skew-T products as teaching aids
+- PHAK (FAA-H-8083-25) weather theory — temperature/dew-point spread and cumulus-base estimate — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/phak/14_phak_ch12.pdf
+- GFH Ch. 9 Soaring Weather — Lifted Index and Thermal Index — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_9.pdf
+- SSA / local soaring forecasts and Skew-T products as teaching aids (**FLF practice:** which local products the club prefers)
 - FAA-S-8081-22A / ACS Preflight Preparation — weather information; club weather minima — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
 
 ### 11. Notes Log
@@ -3498,7 +3516,7 @@ The learner will:
 | Big pitch-up right after liftoff / full aft below ~75–100 ft on the 2-33 | Impatience / kite risk | Stick forward at start; smooth pitch; full aft only after safe recovery height |
 | Exceeds SFM pitch guide low (steep below 100 ft) | Treating 45° as the start attitude | Use 15°/30°/45° by height; cite SFM, not GFH |
 | Exceeds max launch speed | Wrong pitch mental model | Ease nose down slightly; signal less speed; release if needed |
-| Porpoising | Large pitch corrections | Freeze smaller attitude; stabilize |
+| Porpoising | Steep climb / back pressure with cable download (SFM) | Relax back pressure and shallow the climb; do not add aft stick |
 | Releases under high tension | Forgot to unload cable | Lower nose; release 2–3 times; watch cable fall |
 | No driver brief / assumed shared plan | Habit from aerotow-only ops | Stop; run the auto-tow briefing card before takeup |
 | Turns after a low cable break | Optimism / wrong height table | Nose down first; land ahead when low (GFH) |
@@ -3544,7 +3562,7 @@ Cover CFI-G VII.J elements:
 - Overrunning towline → release; don’t settle onto slack cable.
 - Power failure/break → **release, nose to approach attitude/speed immediately**; **land ahead when low** (GFH Ch. 8). Abbreviated pattern only when height, wind, and the field allow—**not** an aerotow-style 50/150/400 ft table.
 - Cannot release → CG back-release expectation; GFM procedure if it fails.
-- Porpoising → stabilize with smaller inputs.
+- **Porpoising:** Rapid pitch oscillation near the top of the climb from the horizontal stabilizer stalling/unstalling with cable download (Soaring Flight Manual / FAA written PLT line). **Correction:** relax/release back pressure and shallow the climb until oscillations stop—then resume a shallower climb. Do **not** add more aft stick, and do **not** teach that porpoising is caused by “not enough back pressure” or “insufficient up-elevator.” (GFH Ch. 8 frames related pitch oscillations as overcontrol/PIO.)
 - Emergency release/severance methods.
 
 ### 3. Schedule
@@ -3592,17 +3610,19 @@ Scenario drill with timed answers; whiteboard GFH actions (break → release →
 | Delays nose-down after break | Startle | Drill: break → pitch → speed → decide |
 | Turns without energy/height | Optimism bias / wrong height table | Land-ahead default when low or uncertain (GFH) |
 | No plan if back-release fails | Assumed automatic | Open GFM procedure and teach it |
+| Adds aft stick when the glider porpoises | Thinks “not enough elevator” | Relax back pressure and shallow the climb (SFM); do not pull |
 
 ### 9. Teaching Aid and Understanding Check
 
-**Aid:** Emergency card for winch/auto (GFH nose-down, land-ahead).
+**Aid:** Emergency card for winch/auto (GFH nose-down, land-ahead); porpoising cue card (relax back pressure / shallow climb).
 
-**Check:** “Cable breaks at 100 feet—speak your actions out loud while you move the model. Do you turn?”
+**Check:** “Cable breaks at 100 feet—speak your actions out loud while you move the model. Do you turn? If the glider porpoises near the top of the climb, what do you do with the stick?”
 
 ### 10. References
 
-- GFH Ch. 8 ground-launch emergencies (towline break: release, lower nose, land ahead) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf
+- GFH Ch. 8 ground-launch emergencies (towline break: release, lower nose, land ahead; pitch oscillations / overcontrol) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf
 - GFH Ch. 7 ground launch climb and signals — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
+- Soaring Flight Manual — porpoising: relax back pressure and shallow the climb (FAA written PLT line) — https://studysoaring.stlsoar.org/launch.htm
 - FLF commercial study guide Ground tow J
 - PTS: FAA-S-8081-8C VII.J; Private FAA-S-8081-22A IV.J — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 

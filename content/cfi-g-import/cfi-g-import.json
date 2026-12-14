@@ -5973,7 +5973,7 @@
     {
       "id": "cfi_g_bank_556",
       "question": "During a winch launch, which factor would most likely result in pitch oscillations?",
-      "answer": "Insuffrcient up-elevator control.",
+      "answer": "Winching speed too fast.",
       "choices": [
         "Winching speed too fast.",
         "Winching speed too slow.",

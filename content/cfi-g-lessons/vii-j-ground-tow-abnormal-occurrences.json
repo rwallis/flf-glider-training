@@ -26,13 +26,19 @@
       "cue": "No plan if back-release fails",
       "cause": "Assumed automatic",
       "correction": "Open GFM procedure and teach it"
+    },
+    {
+      "cue": "Adds aft stick when the glider porpoises",
+      "cause": "Thinks “not enough elevator”",
+      "correction": "Relax back pressure and shallow the climb (SFM); do not pull"
     }
   ],
-  "teaching_aid": "Emergency card for winch/auto (GFH nose-down, land-ahead).",
-  "understanding_check": "“Cable breaks at 100 feet—speak your actions out loud while you move the model. Do you turn?”",
+  "teaching_aid": "Emergency card for winch/auto (GFH nose-down, land-ahead); porpoising cue card (relax back pressure / shallow climb).",
+  "understanding_check": "“Cable breaks at 100 feet—speak your actions out loud while you move the model. Do you turn? If the glider porpoises near the top of the climb, what do you do with the stick?”",
   "references": [
-    "GFH Ch. 8 ground-launch emergencies (towline break: release, lower nose, land ahead) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf",
+    "GFH Ch. 8 ground-launch emergencies (towline break: release, lower nose, land ahead; pitch oscillations / overcontrol) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf",
     "GFH Ch. 7 ground launch climb and signals — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf",
+    "Soaring Flight Manual — porpoising: relax back pressure and shallow the climb (FAA written PLT line) — https://studysoaring.stlsoar.org/launch.htm",
     "FLF commercial study guide Ground tow J",
     "PTS: FAA-S-8081-8C VII.J; Private FAA-S-8081-22A IV.J — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"
   ],
@@ -51,7 +57,7 @@
     "notes_log"
   ],
   "affirmation": "I rehearse the cable break until the nose-down response is automatic.",
-  "objective": "State and apply correct responses to overrunning the towline, launch power failure/towline break, inability to release, and porpoising; know emergency severance methods.\n\nCover CFI-G VII.J elements:\n\n- Agree course of action with crewmembers before launch (including the auto-tow driver or winch operator).\n- Overrunning towline → release; don’t settle onto slack cable.\n- Power failure/break → **release, nose to approach attitude/speed immediately**; **land ahead when low** (GFH Ch. 8). Abbreviated pattern only when height, wind, and the field allow—**not** an aerotow-style 50/150/400 ft table.\n- Cannot release → CG back-release expectation; GFM procedure if it fails.\n- Porpoising → stabilize with smaller inputs.\n- Emergency release/severance methods.",
+  "objective": "State and apply correct responses to overrunning the towline, launch power failure/towline break, inability to release, and porpoising; know emergency severance methods.\n\nCover CFI-G VII.J elements:\n\n- Agree course of action with crewmembers before launch (including the auto-tow driver or winch operator).\n- Overrunning towline → release; don’t settle onto slack cable.\n- Power failure/break → **release, nose to approach attitude/speed immediately**; **land ahead when low** (GFH Ch. 8). Abbreviated pattern only when height, wind, and the field allow—**not** an aerotow-style 50/150/400 ft table.\n- Cannot release → CG back-release expectation; GFM procedure if it fails.\n- **Porpoising:** Rapid pitch oscillation near the top of the climb from the horizontal stabilizer stalling/unstalling with cable download (Soaring Flight Manual / FAA written PLT line). **Correction:** relax/release back pressure and shallow the climb until oscillations stop—then resume a shallower climb. Do **not** add more aft stick, and do **not** teach that porpoising is caused by “not enough back pressure” or “insufficient up-elevator.” (GFH Ch. 8 frames related pitch oscillations as overcontrol/PIO.)\n- Emergency release/severance methods.",
   "schedule": [
     {
       "item": "Discussion",

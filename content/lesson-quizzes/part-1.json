@@ -817,6 +817,26 @@
         ],
         "answer": "Ceiling and visibility, wind and gusts, convection, and whether conditions match the lesson plan and club limits",
         "why": "A sound glider go/no-go weighs VFR ceiling and visibility, surface wind and gusts for launch and landing, convective hazards, and whether the soaring conditions match the planned lesson and club minima."
+      },
+      {
+        "q": "What does a negative Thermal Index (TI) generally indicate for soaring?",
+        "choices": [
+          "Stable air with little chance of thermals",
+          "Thermal lift is favored at that level; GFH notes about −2 or more negative is often needed for useful soaring",
+          "An automatic thunderstorm warning for the next hour"
+        ],
+        "answer": "Thermal lift is favored at that level; GFH notes about −2 or more negative is often needed for useful soaring",
+        "why": "GFH defines TI from the ambient temperature and a dry-adiabatic parcel from the forecast surface maximum. Negative values favor thermal lift. Use TI with soundings and official weather products, not alone."
+      },
+      {
+        "q": "Using the PHAK temperature/dew-point method, how is an approximate cumulus cloud base found?",
+        "choices": [
+          "((Temperature − dew point in °F) ÷ 4.4) × 1,000 feet AGL",
+          "Temperature plus dew point, times 100 feet",
+          "Only from the METAR altimeter setting"
+        ],
+        "answer": "((Temperature − dew point in °F) ÷ 4.4) × 1,000 feet AGL",
+        "why": "PHAK teaches that temperature and dew point converge at about 4.4 °F per 1,000 feet in a rising unsaturated parcel. Divide the surface spread by 4.4 and multiply by 1,000 for an approximate base AGL. Confirm the current PHAK edition when teaching."
       }
     ],
     "vii-operations-of-glider-systems": [

@@ -29,8 +29,8 @@
     },
     {
       "cue": "Porpoising",
-      "cause": "Large pitch corrections",
-      "correction": "Freeze smaller attitude; stabilize"
+      "cause": "Steep climb / back pressure with cable download (SFM)",
+      "correction": "Relax back pressure and shallow the climb; do not add aft stick"
     },
     {
       "cue": "Releases under high tension",

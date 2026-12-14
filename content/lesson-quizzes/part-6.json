@@ -81,6 +81,26 @@
         ],
         "answer": "It may omit wording or lag behind amendments, so the primary FAR or handbook text should be confirmed",
         "why": "Condensed guides help memory but can miss conditions or become outdated. Confirming the primary text prevents learning a rule that is incomplete or no longer current."
+      },
+      {
+        "q": "Under 14 CFR §61.69, what must a tow pilot have done within the preceding 24 calendar months?",
+        "choices": [
+          "Made at least three actual or simulated tows with a qualified tow pilot, or three flights as PIC of a glider towed by an aircraft",
+          "Completed any single dual glider flight of any length",
+          "Renewed only the medical certificate, with no tow activity required"
+        ],
+        "answer": "Made at least three actual or simulated tows with a qualified tow pilot, or three flights as PIC of a glider towed by an aircraft",
+        "why": "Section 61.69 requires experience, training endorsements, and recent towing or towed-glider PIC flights within 24 calendar months. Read the live eCFR for the full certificate, hour, and endorsement paths."
+      },
+      {
+        "q": "Besides recent flights, what else does §61.69 require before someone may act as PIC towing a glider?",
+        "choices": [
+          "A private, commercial, or ATP certificate with a powered category rating; required PIC time in the tow aircraft’s category/class; and the towing training/endorsement path in the rule",
+          "Only a student pilot certificate and a verbal club checkout",
+          "Only an instrument rating, with no towing endorsement"
+        ],
+        "answer": "A private, commercial, or ATP certificate with a powered category rating; required PIC time in the tow aircraft’s category/class; and the towing training/endorsement path in the rule",
+        "why": "Section 61.69 sets certificate, PIC-time, instructor training endorsement, and initial tow-flight endorsement requirements in addition to the 24-month currency. Confirm numbers on eCFR before teaching."
       }
     ],
     "vii-national-airspace-system": [
@@ -163,6 +183,26 @@
         ],
         "answer": "3 statute miles visibility and clear of clouds",
         "why": "Class B uses 3 miles visibility and clear of clouds, which differs from the 500/1,000/2,000 pattern used in Class C, D, and E below 10,000 feet MSL. Mixing the tables is a common exam error."
+      },
+      {
+        "q": "Under §91.215(b)(3), when may a glider without a Mode C transponder operate inside a 30 NM Mode C veil?",
+        "choices": [
+          "Outside Class A, B, and C, and below the Class B/C ceiling or 10,000 feet MSL, whichever is lower",
+          "Anywhere in the veil, including Class B, without ATC clearance",
+          "Only above 18,000 feet MSL"
+        ],
+        "answer": "Outside Class A, B, and C, and below the Class B/C ceiling or 10,000 feet MSL, whichever is lower",
+        "why": "Section 91.215(b)(3) allows gliders (and balloons, and aircraft not originally certificated with an engine-driven electrical system) to use the veil without Mode C only outside Class A/B/C and below that altitude limit. Class B still requires an ATC clearance."
+      },
+      {
+        "q": "Does the Mode C veil glider exemption under §91.215 remove the need for a Class B clearance?",
+        "choices": [
+          "No—the exemption is for the veil outside Class A/B/C; Class B entry still needs ATC clearance",
+          "Yes—any glider may enter Class B without talking to anyone",
+          "Yes—but only on weekends"
+        ],
+        "answer": "No—the exemption is for the veil outside Class A/B/C; Class B entry still needs ATC clearance",
+        "why": "The veil exception does not rewrite Class B operating rules. Brief both §91.215 and the Class B clearance requirement when flying near a Mode C veil."
       }
     ],
     "vii-navigation-flight-planning": [

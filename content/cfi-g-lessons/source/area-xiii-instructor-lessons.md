@@ -587,10 +587,11 @@ Recognize, introduce, and manage distractions during dual flight training; apply
 
 - Distinguish productive training distractions (deliberate, brief, and debriefed) from harmful interruptions that steal attention from aviate/navigate/communicate priorities.
 - Apply sterile-cockpit concept during critical phases: launch, tow, pattern, landing, and any low-altitude or high-workload segment—nonessential talk and tasks wait.
-- Brief who has the controls, how transfer is spoken (“I have the aircraft” / “You have the aircraft”), and when the instructor will intervene.
+- **Positive exchange of flight controls (AFH / AIH teaching standard):** Use a clear three-step verbal exchange so both instructor and learner always know who is flying—“You have the flight controls” / “I have the flight controls” / “You have the flight controls” (same three-step pattern when the instructor takes control). Confirm by feel on the stick/rudder. Pair the exchange with sterile-cockpit discipline during critical phases.
+- Brief who has the controls, rehearse the three-step exchange before launch, and state when the instructor will intervene.
 - Introduce distractions only at safe altitude and workload, after the learner can perform the basic task, and always with a clear learning purpose (for example scan discipline or task prioritization).
 - Monitor learner workload; stop the distraction and simplify when fixation, confusion, or unsafe trends appear.
-- Take the controls immediately for conflicting traffic, loss of positional awareness, unsafe airspeed/attitude, tow emergencies, or any doubt about who is flying.
+- Take the controls immediately for conflicting traffic, loss of positional awareness, unsafe airspeed/attitude, tow emergencies, or any doubt about who is flying—using the positive exchange (or a clear emergency take-over call if time is critical, then debrief the exchange).
 - Use AFH/GFH and AIM guidance on distractions, sterile cockpit, and see-and-avoid as the authority frame for glider dual instruction.
 - Debrief every intentional distraction: what happened to the scan, what priority rule applies next time, and how the learner should self-manage interruptions.
 
@@ -642,7 +643,7 @@ Recognize, introduce, and manage distractions during dual flight training; apply
 - Defines sterile-cockpit phases for typical glider dual flights (launch, tow, pattern, landing, other high workload).
 - Briefs control transfer and intervention criteria before a dual lesson.
 - Distinguishes intentional training distractions from harmful interruptions and places them only in appropriate phases.
-- Demonstrates clear take-over and return-of-controls phraseology.
+- Demonstrates the three-step positive exchange of flight controls and clear emergency take-over when needed.
 - Explains AFH/GFH/AIM-aligned reasons to stop a distraction and fly the aircraft.
 
 ### 8. Common Errors
@@ -650,7 +651,7 @@ Recognize, introduce, and manage distractions during dual flight training; apply
 | Cue you notice | Likely cause | Correction you coach |
 | --- | --- | --- |
 | Continues teaching talk through the flare | No sterile-cockpit discipline | Enforce quiet, essential calls only in the pattern and landing |
-| Ambiguous who is flying | Weak transfer phraseology | Use clear “I have / you have” and confirm control feel |
+| Ambiguous who is flying | Weak transfer phraseology | Use the three-step positive exchange and confirm control feel |
 | Delays taking the controls | Hope the learner will fix it | Take over at the first unsafe trend; teach later |
 | Drops a map or phone as a “distraction” on tow | Poor scenario design | Use only briefed, safe distractions at appropriate altitude |
 | Overloads a primary learner with multitasking | Misjudged readiness | Master the basic task first; add distractions gradually |
@@ -659,17 +660,17 @@ Recognize, introduce, and manage distractions during dual flight training; apply
 
 ### 9. Teaching Aid and Understanding Check
 
-**Aid:** Sterile-cockpit phase card for glider ops; control-transfer phrase card; distraction scenario cards; AFH/GFH/AIM excerpt on distractions.
+**Aid:** Sterile-cockpit phase card for glider ops; three-step positive-exchange phrase card; distraction scenario cards; AFH/GFH/AIM excerpt on distractions.
 
-**Check:** “As an instructor, on downwind your learner drops a water bottle and reaches for it. What do you do immediately, what do you say about controls if needed, and when—if ever—do you use that event as a teaching distraction?”
+**Check:** “As an instructor, on downwind your learner drops a water bottle and reaches for it. What do you do immediately, how do you complete the positive exchange of flight controls if you take over, and when—if ever—do you use that event as a teaching distraction?”
 
 ### 10. References
 
-- Airplane Flying Handbook (FAA-H-8083-3) — instructor responsibilities / distractions during flight training (as applicable to dual instruction technique) — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf
+- Airplane Flying Handbook (FAA-H-8083-3) — positive exchange of flight controls; instructor responsibilities / distractions during flight training — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf
 - Glider Flying Handbook (FAA-H-8083-13B) — aeronautical decision-making, CRM, and high-workload phases as they apply to glider dual instruction — https://www.faa.gov/sites/faa.gov/files/Glider-Flying-Handbook.pdf
 - AIM — sterile cockpit / sterile flight deck concept and related operational guidance — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html
 - AIH (FAA-H-8083-9) — teaching methods and learner supervision during practice — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf
-- Local dual-instruction SOP for control transfer and pattern sterility
+- Local dual-instruction SOP for control transfer and pattern sterility (**FLF practice:** exact club phrase if it matches the three-step intent)
 
 ### 11. Notes Log
 

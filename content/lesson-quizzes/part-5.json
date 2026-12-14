@@ -354,11 +354,21 @@
         "q": "As an instructor, what control-transfer practice should dual crews use?",
         "choices": [
           "Silent assumption that whoever moves first owns the glider",
-          "Clear spoken transfer such as “I have the aircraft” / “You have the aircraft,” with confirmation",
+          "The three-step positive exchange: “You have the flight controls” / “I have the flight controls” / “You have the flight controls,” confirmed by feel",
           "Hand signals only, even when both pilots can hear each other"
         ],
-        "answer": "Clear spoken transfer such as “I have the aircraft” / “You have the aircraft,” with confirmation",
-        "why": "Ambiguity about who is flying is itself a hazard. Explicit transfer and confirmation keep authority clear before and after an intervention."
+        "answer": "The three-step positive exchange: “You have the flight controls” / “I have the flight controls” / “You have the flight controls,” confirmed by feel",
+        "why": "AFH/AIH teaching uses a three-step positive exchange of flight controls so both pilots know who is flying. Confirm by feel on the stick and rudder. Ambiguity about control is itself a hazard."
+      },
+      {
+        "q": "As an instructor, why use a three-step positive exchange of flight controls instead of a one-word “yours”?",
+        "choices": [
+          "So the transfer is stated, acknowledged, and confirmed—leaving no doubt who is flying",
+          "Because examiners require Latin phrasing",
+          "Because the learner should never acknowledge the transfer"
+        ],
+        "answer": "So the transfer is stated, acknowledged, and confirmed—leaving no doubt who is flying",
+        "why": "The three steps close the loop: the first pilot offers control, the second accepts, and the first confirms. That sequence prevents both pilots from flying—or neither flying—after a handoff."
       },
       {
         "q": "As an instructor, when should you take the controls during dual instruction?",
