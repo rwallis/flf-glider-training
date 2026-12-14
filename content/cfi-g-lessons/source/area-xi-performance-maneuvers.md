@@ -108,13 +108,13 @@ Record what was covered, what the learner did well, and what to repeat next time
 
 ## Performance Maneuvers — Recovery from a Spiral Dive
 
-> **Affirmation:** I name the spiral early—reduce bank, then unload—because pulling only digs the grave deeper.
+> **Affirmation:** I name the spiral early—**level the wings first**, then ease out of the dive—because pulling while steep only tightens the spiral.
 
 **Learner objective:** Recognize a developing high-speed spiral and recover with the correct smooth control sequence.
 
 ### 1. Affirmation
 
-I name the spiral early—reduce bank, then unload—because pulling only digs the grave deeper.
+I name the spiral early—**level the wings first**, then ease out of the dive—because pulling while steep only tightens the spiral.
 
 ### 2. Objective
 
@@ -123,10 +123,12 @@ Recognize a developing high-speed spiral and recover with the correct smooth con
 Teach: causes (steep turn gone wrong, disorientation, chasing nose with elevator while banked); recognition (high bank, rapidly increasing IAS, high sink, G onset); recovery; smooth controls.
 
 **Recovery sequence (instructional standard from GFH spiral-dive guidance):**  
-1) Reduce bank with coordinated aileron/rudder  
+1) **Level the wings first**—reduce bank with coordinated aileron/rudder  
 2) Ease out of the dive (smooth back-pressure once wings nearer level)  
 3) Avoid abrupt pullup (overstress / accelerated stall)  
 4) Return to stable glide
+
+Pulling while steeply banked only tightens the spiral—name it early and get the wings level before unloading.
 
 **2-33:** Vne 98 mph; Va 65 mph; limit load +4.67g—spiral can reach dangerous speed/load quickly.
 

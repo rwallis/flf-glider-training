@@ -199,6 +199,7 @@ Move, position, and park the glider safely by hand or with a tow vehicle, includ
 - Never leave the glider unattended unless it is parked facing the wind, the spoilers are open so the wheel brake is engaged, and the upwind wing is up (downwind tip on the ground). In gusts, a wing runner or wingtip holder stays with the glider or returns before the wind can move it. Do not walk away from a glider that is free to roll or whose upwind tip is lowered so a gust can lift it.
 - **SSA note (contrast with FLF practice):** SSA Ground Handling recommends parking with the upwind wing on the ground (upwind tip lowered) and holding the upwind wing low while moving the glider. FLF keeps the upwind wing up when the glider is left unattended: if the upwind tip is down and nobody is holding it, the wind can lift that wing and slam the downwind wing into the ground. Follow FLF parking for unattended gliders on this field; know that SSA’s written guidance differs.
 - Position the glider on the launch line without blocking other launches, and keep the tail or nose oriented as the club procedure requires while waiting.
+- **After landing / securing (PTS Postflight):** Clear the landing area promptly; keep flying the glider until it stops (rudder for alignment, wings level). After stop: inspect the fuselage belly and tailskid/wheel for landing damage, remove personal gear, install control locks as used by the club, then park facing the wind with spoilers open (wheel brake) and **upwind wing up** (FLF unattended rule). Do **not** reverse FLF unattended parking to match SSA’s upwind-tip-low guidance for attended movement/parking—teach the contrast already stated above.
 
 **2-33 ground handling (verify in this ship’s GFM and club procedure):** Tow the glider by the nose hook, with at least the upwind wing walked; downhill, add a person at the nose or on the other wing. In a high wind, put a person on each tip and a pilot in the seat to hold the nose down and run the dive brakes, and move the glider backward by hand if the wind is strong. Empty, the 2-33 sits tail-down; with a pilot in the seat it sits nose-down. When climbing out, keep weight on the cockpit side until the tail can be lowered gently. For parking during ground handling, face the glider into the wind, open the dive brakes so the wheel brake holds it, and keep the upwind wing up (downwind tip on the ground). Leaving the dive brakes open also reduces the lifting force on the wing. In a strong or gusty wind, keep a wingtip holder with the glider and do not leave it unattended unless it is parked this way.
 
@@ -208,11 +209,12 @@ Move, position, and park the glider safely by hand or with a tow vehicle, includ
 - Explain moving by hand, towing with a vehicle, signals, and wind precautions 5 minutes
 - Demonstrate hand signals, wing walking, and parking facing the wind 5 minutes
 - Learner briefs a helper and moves the glider by hand to the line 6 minutes
-- Parking practice: face the wind, open the spoilers to engage the wheel brake, and keep the upwind wing up (downwind tip on the ground) 4 minutes
+- Parking practice: face the wind, open the spoilers to engage the wheel brake, and keep the upwind wing up (downwind tip on the ground) 3 minutes
+- After-landing securing: clear the runway, inspect belly/tailskid, remove gear, control locks, then FLF park 3 minutes
 - Flight Lesson 15 minutes — Ground-handling practice period on the flight line: learner moves, positions, and secures the glider under instructor supervision between launches. No flight is required.
 - Postflight discussion 5 minutes — Review the ground handling against the completion standards, note any clearance or signal problems, and set the next practice.
 
-**Total:** 50 minutes (flight lesson 15 minutes).
+**Total:** 52 minutes (flight lesson 15 minutes).
 
 ### 4. Equipment, Setup and Safety
 
@@ -231,11 +233,11 @@ Move, position, and park the glider safely by hand or with a tow vehicle, includ
 
 ### 5. Instructor Actions
 
-1. **Explain:** Why ground damage happens; strong points for pushing; canopy latch; tow-line length and speed; signals; parking facing the wind with the spoilers open and the upwind wing up; SSA’s upwind-tip-low guidance versus FLF unattended parking; gusts and wingtip holders.
-2. **Demonstrate:** Signals and wing-walker positions; correct push points on the glider; parking facing the wind, opening the spoilers so the wheel brake engages, and keeping the upwind wing up (downwind tip on the ground); how the glider sits empty and with a pilot aboard.
+1. **Explain:** Why ground damage happens; strong points for pushing; canopy latch; tow-line length and speed; signals; parking facing the wind with the spoilers open and the upwind wing up; SSA’s upwind-tip-low guidance versus FLF unattended parking; after-landing clear/inspect/locks/park; gusts and wingtip holders.
+2. **Demonstrate:** Signals and wing-walker positions; correct push points on the glider; parking facing the wind, opening the spoilers so the wheel brake engages, and keeping the upwind wing up (downwind tip on the ground); how the glider sits empty and with a pilot aboard; postflight belly/tailskid look and control locks if used.
 3. **Learner does:** Learner briefs a helper, moves the glider by hand along a planned route, positions it on the line, then parks it facing the wind, opens the spoilers to engage the wheel brake, and keeps the upwind wing up (downwind tip on the ground); instructor supervises clearances and signals.
 4. **Wind scenario:** Discuss or, if conditions allow, practice moving with helpers on the wingtips and a pilot at the controls; cover vehicle towing roles.
-5. **Teach back:** Learner briefs the procedure to a new helper, then answers the understanding check.
+5. **Teach back:** Learner briefs the procedure to a new helper, including after-landing securing, then answers the understanding check.
 
 ### 6. Learner Actions
 
@@ -246,6 +248,7 @@ Move, position, and park the glider safely by hand or with a tow vehicle, includ
 - Give and respond to signals; stop if anything is unclear.
 - Position the glider on the launch line as the club procedure requires.
 - Park facing into the wind, open the spoilers/dive brakes so the wheel brake holds the glider, keep the upwind wing up (downwind tip on the ground), and latch the canopy. Do not leave the glider unattended without this method.
+- After landing: clear the landing area promptly; keep flying until stop; inspect belly and tailskid/wheel; remove personal gear; install club control locks; then FLF-park with spoilers open and upwind wing up.
 - During the ground-handling practice period, move the glider between launches and park it facing the wind with the spoilers open and the upwind wing up, under supervision.
 - Teach the procedure back to a helper and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -257,7 +260,8 @@ Move, position, and park the glider safely by hand or with a tow vehicle, includ
 - Canopy closed and latched while moving; control surfaces and trailing edges not used for pushing.
 - Vehicle towing, when used, follows the tow-line length, slow slack take-up, brisk-walk speed, and wing-walker rules.
 - Wind precautions applied when conditions require them.
-- Glider parked facing into the wind, spoilers/dive brakes open so the wheel brake is engaged, upwind wing up, and canopy latched before it is left unattended.
+- After landing, the landing area is cleared promptly; belly/tailskid (or wheel) inspected; personal gear removed; control locks installed as used by the club.
+- Glider parked facing into the wind, spoilers/dive brakes open so the wheel brake is engaged, upwind wing up, and canopy latched before it is left unattended (FLF unattended rule; SSA contrast known).
 - In gusts, a wing runner or wingtip holder is used, and the glider is not left free to roll or with the upwind tip lowered so a gust can lift it and slam the other wing.
 
 ### 8. Common Errors
@@ -272,22 +276,23 @@ Move, position, and park the glider safely by hand or with a tow vehicle, includ
 | Moves alone in strong wind | Underestimates wind effect on a light glider | Get helpers on the wingtips and a pilot at the controls; move backward by hand if the wind is strong |
 | Leaves the glider unattended without parking it into the wind with the spoilers open | Intends to return soon | Park facing the wind, open the spoilers so the wheel brake holds the glider, keep the upwind wing up (downwind tip on the ground), and latch the canopy before leaving it |
 | Parks with the spoilers closed or the upwind wing lowered | Treats parking as simply stopping | Open the spoilers fully so the wheel brake engages, and keep the upwind wing up (downwind tip on the ground) so a gust cannot lift a lowered upwind tip and slam the other wing |
+| Walks away after landing without clearing or inspecting | Thinks the lesson ended at touchdown | Clear the landing area; inspect belly/tailskid; remove gear; locks; then FLF park |
 | Leaves the glider in gusts with no one at the wingtip | Underestimates a gust on a light glider | Keep a wing runner or wingtip holder with the glider until it is parked facing the wind with the spoilers open |
 | Tail or nose swings into another aircraft on the line | No one watching the tail during turns | Turn slowly with a helper watching the tail; keep spacing on the line |
 
 ### 9. Teaching Aid and Understanding Check
 
-**Aid:** Glider on the line; sketch of the route with obstacles and wingtip clearances; signal card; parking position facing the wind.
+**Aid:** Glider on the line; sketch of the route with obstacles and wingtip clearances; signal card; parking position facing the wind; postflight securing checklist card.
 
-**Check:** “You have moved the glider to the line in a gusty wind and need to leave it for a moment—how do you park it, what do the spoilers do, and who stays with the wing?”
+**Check:** “You have landed and need to leave the glider for a moment in a gusty wind—what do you do from rollout through parking, what do the spoilers do, and who stays with the wing?”
 
 ### 10. References
 
-- GFH (FAA-H-8083-13B) Ch. 6 Preflight and Ground Operations — Ground Handling (~6-3); Launch Equipment Inspection (~6-4) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_6.pdf
+- GFH (FAA-H-8083-13B) Ch. 6 Preflight and Ground Operations — Ground Handling (~6-3); securing and control locks (~6-2); Launch Equipment Inspection (~6-4) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_6.pdf
 - SSA Ground Handling (Wing Runner Training) — parking with the upwind wing on the ground; upwind wing held low while moving — https://www.ssa.org/ground-handling/
 - Schweizer 2-33 GFM ground handling notes; dive brakes and wheel brake; FLF 2-33 supplement, On the ground — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
-- FLF field procedures for moving, the launching line, and parking with spoilers open (club SOP)
-- FAA-S-8081-8C Area IV Preflight Lesson on a Maneuver to be Performed in Flight (lesson presentation) — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
+- FLF field procedures for moving, the launching line, and parking with spoilers open / upwind wing up when unattended (club SOP)
+- FAA-S-8081-8C / PTS postflight after-landing and securing elements as applicable — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log
 
@@ -318,6 +323,7 @@ Identify the pilot and aircraft documents required for glider flight, and apply 
 - **Flight review (§61.56).** No person may act as PIC unless a flight review has been completed since the beginning of the 24th calendar month before the month of the flight, with a logbook endorsement. A flight review is normally at least 1 hour of flight training and 1 hour of ground training covering part 91 and selected maneuvers. **Glider pilots may substitute a minimum of three instructional flights in a glider, each including a flight to traffic-pattern altitude, for the 1 hour of flight training** (§61.56(b)).
 - **Passenger currency (§61.57).** To act as PIC of an aircraft carrying passengers, the pilot must have made at least three takeoffs and three landings as sole manipulator of the controls within the preceding 90 days in an aircraft of the same category (and class/type if required). For glider passenger flights, those takeoffs and landings are in a glider.
 - **Medical certificate (§61.23(b)(3)).** A person is **not required to hold a medical certificate when exercising the privileges of a pilot certificate with a glider category rating in a glider.** Student pilots seeking a glider rating, sport pilots in a glider, and flight instructors with a glider category rating also have medical exceptions under §61.23(b). BasicMed is not required for glider privileges that already fall under this exception. Under §61.53(b), a pilot who does not hold a medical certificate may not act as PIC while that person knows or has reason to know of a medical condition that would make the person unable to operate the aircraft in a safe manner.
+- **Address change (§61.60).** Notify the FAA in writing of a permanent mailing-address change within **30 days**. After 30 days without notice, the holder may not exercise the privileges of the certificate until the FAA Airman Certification Branch has been notified (include residential address if the mailing address is a P.O. box).
 
 **Aircraft documents (14 CFR part 91)**
 - **Airworthiness certificate (§91.203).** Current and appropriate; displayed at the cabin or cockpit entrance so it is legible to passengers or crew.
@@ -325,15 +331,16 @@ Identify the pilot and aircraft documents required for glider flight, and apply 
 - **Operating limitations / GFM/POH (§91.9).** No person may operate without complying with the operating limitations in the approved Airplane or Rotorcraft Flight Manual, markings, and placards. For a glider, that is the Glider Flight Manual / POH and the placards in the cockpit.
 - **Weight and balance data.** The current empty weight, empty CG, and loading information used with the Flight Limits placard so the flight stays within approved weight and CG limits.
 - **Radio station license.** Required for some international operations; not required for most domestic VFR glider flying. Use ARROW as a teaching memory aid, then name what actually applies to this glider: Airworthiness, Registration, Radio station license if required, Operating limitations (GFM/POH and placards), and Weight and balance data.
+- **Airworthiness checklist (glider-adapted):** Confirm the **annual** inspection (§91.409), a **100-hour** inspection when required for hire or instruction for hire, compliance with applicable **ADs**, and **transponder/static** system checks when the glider is equipped and those checks are required (§91.413). Note **ELT** rules and glider-related exceptions under §91.207 as applicable—read the current eCFR section rather than memorizing a blog checklist.
 
 **2-33 note:** Confirm the airworthiness certificate is displayed, the registration is current, the GFM and Flight Limits placard are on board, and today’s weight and balance (including ballast) stay inside stations 78.20 to 86.10. Verify in this ship’s GFM.
 
 ### 3. Schedule
 
 - Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Certificates & Documentation.
-- Explain pilot certificate, photo ID, logbook, flight review, and passenger currency 8 minutes
+- Explain pilot certificate, photo ID, logbook, flight review, passenger currency, and §61.60 address change 8 minutes
 - Explain the glider medical exception and §61.53(b) 5 minutes
-- Explain aircraft documents: airworthiness, registration, GFM/POH, weight and balance 6 minutes
+- Explain aircraft documents and the glider-adapted airworthiness checklist (annual/100-hour/ADs/transponder/ELT) 6 minutes
 - Learner audits a sample pilot and aircraft document set 8 minutes
 - Flight Lesson 0 minutes — Not applicable — this is a ground documentation lesson; apply the checklist before the next flight.
 - Postflight discussion 5 minutes — Review any missing documents or expired endorsements and set corrections.
@@ -355,11 +362,11 @@ Identify the pilot and aircraft documents required for glider flight, and apply 
 ### 5. Instructor Actions
 
 1. **Explain:** Pilot certificate and photo ID under §61.3; what must be readily accessible in the aircraft.
-2. **Explain:** Logbook contents under §61.51; flight review under §61.56, including the three-flight glider substitute; passenger currency under §61.57.
+2. **Explain:** Logbook contents under §61.51; flight review under §61.56, including the three-flight glider substitute; passenger currency under §61.57; address change under §61.60.
 3. **Explain:** Medical exception §61.23(b)(3) for a pilot certificate with a glider category rating in a glider; related learner, sport, and CFI-G exceptions; §61.53(b) self-assessment.
-4. **Explain:** Aircraft documents under §§91.203 and 91.9; weight and balance; when a radio station license is required.
+4. **Explain:** Aircraft documents under §§91.203 and 91.9; weight and balance; when a radio station license is required; glider-adapted inspections under §§91.409, 91.413, and 91.207 as applicable.
 5. **Learner does:** Learner audits a document set and states go/no-go for a dual flight with a passenger.
-6. **Teach back:** Learner teaches the glider medical rule and the flight-review substitute.
+6. **Teach back:** Learner teaches the glider medical rule, the flight-review substitute, and the 30-day address-change rule.
 
 ### 6. Learner Actions
 
@@ -367,17 +374,19 @@ Identify the pilot and aircraft documents required for glider flight, and apply 
 - List the pilot documents and aircraft documents required for a local dual flight.
 - State the flight-review interval and the glider three-flight substitute.
 - State the passenger takeoff-and-landing currency rule for gliders.
+- State the §61.60 30-day address-change rule.
 - Explain §61.23(b)(3) and §61.53(b) in your own words.
-- Locate the airworthiness certificate, registration, GFM, and Flight Limits placard on the training glider.
+- Locate the airworthiness certificate, registration, GFM, and Flight Limits placard on the training glider; list annual/100-hour/AD/transponder/ELT checks to confirm as applicable.
 - Teach the document set back and answer the understanding check.
 - Add questions or reflections to the Notes Log.
 
 ### 7. Completion Standards
 
 - Pilot certificate and photo ID requirements stated correctly under §61.3.
-- Logbook, flight-review (including the glider substitute), and passenger-currency rules stated correctly.
+- Logbook, flight-review (including the glider substitute), passenger-currency, and §61.60 address-change rules stated correctly.
 - Glider medical exception stated as §61.23(b)(3), with §61.53(b) self-assessment.
 - Aircraft documents identified: airworthiness (displayed), registration, GFM/POH and placards, weight and balance; radio station license only when required.
+- Glider-adapted airworthiness checks stated: annual (§91.409), 100-hour when required, ADs, transponder/static when equipped/required (§91.413), ELT rules/exceptions as applicable (§91.207)—with the live regulation as the authority.
 - Learner can give a go/no-go decision from a sample document set.
 
 ### 8. Common Errors
@@ -388,23 +397,27 @@ Identify the pilot and aircraft documents required for glider flight, and apply 
 | Treats BasicMed as the glider medical path | Confused with airplane BasicMed | BasicMed is not needed for glider privileges already excepted under §61.23(b); still apply §61.53(b) |
 | Cannot find a flight-review endorsement in the logbook | Endorsement not logged or review overdue | Do not act as PIC until a current §61.56 endorsement is in the logbook |
 | Plans passenger flights with no recent takeoffs and landings | Currency forgotten | Complete three takeoffs and three landings in a glider within 90 days before carrying passengers |
+| Changed address months ago and never notified FAA | §61.60 unknown | Within 30 days, notify the Airman Certification Branch in writing; privileges stop after 30 days until notice is given |
 | Airworthiness certificate is in a bag, not displayed | Display rule unknown | Display it at the cabin or cockpit entrance so it is legible (§91.203(b)) |
 | Flies without the GFM or with an outdated weight-and-balance sheet | Documents treated as optional | Comply with §91.9 and use the current loading data before launch |
+| Skips annual/AD/transponder currency on a “documents” lesson | Thinks ARROW is complete | Add the inspection/AD/equipment checks from §§91.409, 91.413, and 91.207 as they apply to this glider |
 | Uses ARROW without naming what applies to this glider | Memory aid treated as the regulation | Name airworthiness, registration, radio license only if required, GFM/placards, and weight and balance |
 | Student pilot solo without checking endorsements | Focus only on the certificate card | Confirm the required solo endorsements and learner limitations before solo |
 
 ### 9. Teaching Aid and Understanding Check
 
-**Aid:** Sample pilot and aircraft document kit; §§61.23(b) and 61.56 excerpts; training-glider document locations.
+**Aid:** Sample pilot and aircraft document kit; §§61.23(b), 61.56, and 61.60 excerpts; inspection/AD checklist card; training-glider document locations.
 
-**Check:** “A private pilot with a glider rating has no medical certificate, a flight-review endorsement dated 20 months ago, and two landings in the last 90 days—may that pilot carry a passenger today, and why?”
+**Check:** “A private pilot with a glider rating has no medical certificate, a flight-review endorsement dated 20 months ago, and two landings in the last 90 days—may that pilot carry a passenger today, and why? If that pilot moved last month and never notified the FAA, what else is wrong?”
 
 ### 10. References
 
 - 14 CFR §61.3 Requirement for certificates, ratings, and authorizations; §61.51 Pilot logbooks — https://www.ecfr.gov/current/title-14/section-61.3
 - 14 CFR §61.23(b)(3) Operations not requiring a medical certificate — glider category rating in a glider; §61.53(b) — https://www.ecfr.gov/current/title-14/section-61.23
 - 14 CFR §61.56 Flight review (including §61.56(b) glider substitute); §61.57 Recent flight experience — https://www.ecfr.gov/current/title-14/section-61.56
+- 14 CFR §61.60 Change of address — https://www.ecfr.gov/current/title-14/section-61.60
 - 14 CFR §91.9 Civil aircraft flight manual, marking, and placard requirements; §91.203 Civil aircraft: certifications required — https://www.ecfr.gov/current/title-14/section-91.9
+- 14 CFR §91.207 Emergency locator transmitters; §91.409 Inspections; §91.413 ATC transponder tests and inspections — https://www.ecfr.gov/current/title-14/section-91.409
 - FAA-S-8081-22A / ACS Preflight Preparation — certificates and documents; Schweizer 2-33 GFM document and Flight Limits placard notes — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
 
 ### 11. Notes Log
@@ -1307,6 +1320,7 @@ Describe the operation of the glider’s flight instruments and primary systems,
 
 **Primary systems**
 - **Tow release:** forward (aerotow) and, where fitted, CG (ground launch) hooks. Check release under tension during the before-takeoff check. Know which hook is used for today’s launch.
+- **Tow fittings (Schweizer / Tost):** GFH describes the two most common tow-hook styles—an over-the-top design such as a Schweizer hook, and a grasping style such as a Tost hook—and shows matching ring types for each hitch (GFH Ch. 6 ~6-7; Ch. 8 Figs. 8-2 to 8-4). European Tost rings and Schweizer-style hooks are **not interchangeable**. Using the wrong ring/hook combination can prevent a secure attach or a clean release. Verify the rope-end fitting matches this glider’s hook (and the towplane hitch when briefing the rope) before every launch. **FLF practice:** which ring/rope inventory the club stocks for the 2-33 and the towplanes—confirm on the line, do not assume every rope end fits every hook.
 - **Spoilers / dive brakes:** add drag and reduce lift for path control. On many trainers, including the 2-33, the dive-brake handle also applies the **wheel brake** at the end of its travel. Do not confuse path control with pitch for airspeed.
 - **Trim:** relieves pitch pressure. Bungee or ratchet-lock systems both must be set for takeoff as the GFM specifies.
 - **Flaps:** where fitted, change camber for climb, cruise, or landing. The 2-33 has no flaps.
@@ -1320,9 +1334,9 @@ Describe the operation of the glider’s flight instruments and primary systems,
 
 - Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Operations of Glider Systems.
 - Explain ASI markings, altimeter, variometer, and yaw string 6 minutes
-- Explain release, spoilers/wheel brake, trim, flaps, and ballast systems 7 minutes
+- Explain release, Schweizer/Tost fittings, spoilers/wheel brake, trim, flaps, and ballast systems 7 minutes
 - Demonstrate each system in the cockpit 6 minutes
-- Learner operates and explains each system on the ground 6 minutes
+- Learner operates and explains each system on the ground; identify the correct ring for this hook 6 minutes
 - Flight Lesson 20 minutes — In flight, learner calls out instrument indications and uses trim, spoilers, and the yaw string under instructor coaching.
 - Postflight discussion 5 minutes — Review system use against the completion standards and note any instrument or spoiler technique to practice.
 
@@ -1343,10 +1357,10 @@ Describe the operation of the glider’s flight instruments and primary systems,
 ### 5. Instructor Actions
 
 1. **Explain:** Each instrument and its use in soaring and pattern flight.
-2. **Explain:** Release hooks, spoilers and wheel brake, trim, flaps if fitted, ballast including water ballast where applicable, radio, oxygen.
-3. **Demonstrate:** Operate each control and show the matching surface or instrument response on the ground.
+2. **Explain:** Release hooks, Schweizer vs Tost fittings and matching rings, spoilers and wheel brake, trim, flaps if fitted, ballast including water ballast where applicable, radio, oxygen.
+3. **Demonstrate:** Operate each control and show the matching surface or instrument response on the ground; show a correct vs wrong ring/hook pairing if samples are available.
 4. **Flight Lesson:** Learner uses instruments, trim, and spoilers in flight and narrates what each shows.
-5. **Teach back:** Learner teaches the ASI color arcs and the spoiler/wheel-brake relationship.
+5. **Teach back:** Learner teaches the ASI color arcs, the spoiler/wheel-brake relationship, and why Tost and Schweizer fittings are not interchangeable.
 
 ### 6. Learner Actions
 
@@ -1354,7 +1368,7 @@ Describe the operation of the glider’s flight instruments and primary systems,
 - Point to each instrument and state what it displays.
 - Open and close the spoilers and state when the wheel brake engages on this glider.
 - Set trim for takeoff as the GFM requires.
-- Identify the release handle and the hook used for today’s launch type.
+- Identify the release handle and the hook used for today’s launch type; state that the rope-end ring must match this hook (Schweizer vs Tost).
 - In flight, call airspeed, climb/sink, and coordination, and use spoilers for path without chasing airspeed with the dive brakes.
 - Teach the systems back and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -1364,6 +1378,7 @@ Describe the operation of the glider’s flight instruments and primary systems,
 - ASI color markings and Vne stated for this glider.
 - Altimeter, variometer, and yaw string used correctly.
 - Release, spoilers (including wheel-brake relationship on this ship), and trim operated and explained.
+- Schweizer vs Tost hook/ring compatibility stated; learner verifies the rope end matches this glider’s hook.
 - Ballast and water-ballast concepts stated; 2-33 has no water ballast.
 - Radio set and checked; oxygen rules stated if the equipment is used.
 - Learner separates pitch-for-speed from spoilers-for-path.
@@ -1377,20 +1392,24 @@ Describe the operation of the glider’s flight instruments and primary systems,
 | Cannot state the yellow-arc and red-line speeds | Placard not reviewed | Read the ASI markings and the GFM speed limits before flight |
 | Trim left at the cruise setting for takeoff | Habit from the last flight | Set takeoff trim as the GFM specifies before launch |
 | Opens the wrong release or cannot find the handle | Hook briefing skipped | Brief nose versus CG hook and the release path before takeup |
+| Accepts any tow ring on this hook | Assumes rings are universal | Stop; match Schweizer or Tost ring to the hitch (GFH Ch. 6/8); check FLF rope inventory |
 | Ignores a stuck or noisy variometer | Instrument treated as optional | Note the discrepancy on preflight; do not rely on a failed vario for energy management |
 | Adds water-ballast procedures to the 2-33 briefing | Generic sailplane habit | The 2-33 has no water ballast; brief seat or nose ballast as the weight and balance requires |
 | Radio left on the wrong frequency | Setup rushed | Set and check the CTAF or tower frequency before launch |
 
 ### 9. Teaching Aid and Understanding Check
 
-**Aid:** Training-glider cockpit; ASI marking card; GFM systems pages; yaw string.
+**Aid:** Training-glider cockpit; ASI marking card; GFM systems pages; yaw string; sample Schweizer and Tost rings if available.
 
-**Check:** “You are high on final with airspeed already correct—what do you move first, the stick or the dive brakes, and when does the wheel brake come in on the 2-33?”
+**Check:** “You are high on final with airspeed already correct—what do you move first, the stick or the dive brakes, and when does the wheel brake come in on the 2-33? Before launch, how do you know the tow ring matches this hook?”
 
 ### 10. References
 
 - GFH (FAA-H-8083-13B) Ch. 2 Components and Systems; Ch. 4 Flight Instruments; Ch. 5 Glider Performance — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_2.pdf
+- GFH Ch. 6 Launch Equipment Inspection — Schweizer vs Tost tow hooks (~6-7) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_6.pdf
+- GFH Ch. 8 — Schweizer and Tost hitches and matching rings (Figs. 8-2 to 8-4) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf
 - Schweizer 2-33 GFM — ASI markings, dive brakes and wheel brake, trim, release; FLF 2-33 supplement — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
+- FLF field procedures for tow-rope and ring inventory (which ends fit which hooks)
 - AIM / Pilot handbook notes on oxygen use when applicable — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html
 - FAA-S-8081-22A Preflight Procedures and aircraft systems knowledge — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
 
@@ -1927,6 +1946,7 @@ The learner will, with the glider configured for aerotow and the crew briefed:
 - Establish course of action with crewmembers: visual signals, tow speed, wind, and takeoff emergencies.
 - Use the **nose/aerotow hitch** (not a CG-only habit that can kite on aerotow).
 - Check towline hookup and release under tension.
+- **Verify the rope-end fitting matches this glider’s hook** (Schweizer vs Tost rings are not interchangeable—GFH Ch. 6/8). **FLF practice:** use the club’s rope inventory that matches the 2-33 and towplane hitch.
 - Ensure traffic clearance before launch.
 
 **2-33 numbers to brief:** normal aero-tow 60–70 mph; max aero tow 98 mph (1,040 lb); weak-link band per 14 CFR §91.309 (at 1,040 lb: 832–2,080 lb)—**club ring color/rating: verify on this ship’s GFM/ops.**
@@ -1984,20 +2004,23 @@ The learner will, with the glider configured for aerotow and the crew briefed:
 | --- | --- | --- |
 | Skipped release check “because we already did one today” | Complacency / primacy of convenience | Reset: every launch gets a tensioned release check—demonstrate once, then learner does it |
 | CG hook selected for aerotow | Habit from ground launch or incomplete brief | Stop launch; point to correct hitch; have learner restate which hook for which launch |
+| Wrong ring on this hook | Assumes any tow ring fits | Stop; match Schweizer or Tost ring to the hitch (GFH); check FLF rope inventory |
 | No rope-break plan below 200 ft | Checklist complete but ADM missing | Require a height-based plan: land ahead / abbreviated return only when briefed and safe |
 | Crew signals not confirmed | Assumed shared mental model | Have wing runner and learner exchange signals before takeup |
 
 ### 9. Teaching Aid and Understanding Check
 
-**Aid:** Checklist card + model glider showing nose vs CG hooks.
+**Aid:** Checklist card + model glider showing nose vs CG hooks; sample correct tow ring for this hitch.
 
-**Check:** “Brief me your aerotow before-takeoff check and the plan if the rope breaks at 50 feet, 150 feet, and 400 feet.”
+**Check:** “Brief me your aerotow before-takeoff check—including how you know the tow ring matches this hook—and the plan if the rope breaks at 50 feet, 150 feet, and 400 feet.”
 
 ### 10. References
 
 - GFH (FAA-H-8083-13B) Ch. 7 launch procedures; Ch. 12 aerotow equipment/abort briefing (~12-1 to 12-4) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
+- GFH Ch. 6 Schweizer vs Tost tow hooks; Ch. 8 matching rings (Figs. 8-2 to 8-4) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_6.pdf
 - AIH (FAA-H-8083-9) Ch. 7 Planning Instructional Activity — lesson plans (~7-7) — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf
 - Schweizer 2-33 GFM / FLF `schweizer-2-33-supplement.md` (checklist, speeds, weak link) — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
+- FLF field procedures for tow-rope and ring inventory matching the 2-33 and towplane hitch
 - FLF `commercial-glider-practical-study-guide.md` Aerotow A
 - PTS: FAA-S-8081-8C VII.A; Private FAA-S-8081-22A IV.A — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
@@ -3238,6 +3261,8 @@ The learner will describe correct response for:
 
 **Height framework (teach as judgment, not a single magic number):** runway remaining → land ahead; too low to turn → land ahead under control; when height/field allow → abbreviated pattern / briefed return. GFH discusses planning altitudes (often cited ~200 ft as a teaching planning number)—**use field SOP and proficiency.**
 
+**Dual release failure (oral — GFH Ch. 8 ~8-4/8-5 and Ch. 12 ~12-12):** Confirm the situation by radio or tow signals (glider release failure: high tow / left of towplane and rock wings so the towplane can release; if the towplane also cannot release, the towplane yaws repeatedly). **Option 1 — land still attached:** glider moves to and maintains **low tow**; uses spoilers/dive brakes to avoid overtaking; towplane plans a shallow, obstacle-free approach (GFH Ch. 12: wide pattern, long final, about **200–300 fpm** descent, land long enough for the glider to clear short-final obstacles) so the **glider touches first**; glider uses the wheel brake only as needed to avoid overtaking (GFH Ch. 8)—Ch. 12 adds that the glider should **not** brake until after the towplane touches, and the towplane brakes gently or not at all. **Option 2 — break the towline** only while within gliding distance of the field (higher risk): fly above, dive to make slack, then fully extend dive brakes/spoilers to overload the line; if the break at the glider weak link cannot be verified, land using the attached-line procedure in the GFM. Teach this as **GFH procedure**, not as a club improvisation. **FLF practice:** confirm any club/towpilot SOP additions with the tow pilot before teaching them as local standard.
+
 **FLF practice:** A rope break / tow failure **below about 200 feet** is practiced in a **simulator**, not in the glider, so the lowered-nose-and-land-ahead response can be repeated safely until it is automatic.
 
 ### 3. Schedule
@@ -3268,9 +3293,9 @@ The learner will describe correct response for:
 ### 5. Instructor Actions
 
 1. **Explain:** Shared mental model with towplane (towplane moves left on abort; glider lands ahead/right as briefed).
-2. **Demonstrate:** Whiteboard heights vs options; rope-still-on-hook after break. Emphasize GFH land-ahead when too low to turn (~200 ft as a planning cue).
+2. **Demonstrate:** Whiteboard heights vs options; rope-still-on-hook after break. Emphasize GFH land-ahead when too low to turn (~200 ft as a planning cue). Board the GFH dual-release sequence (confirm → low tow → spoilers → shallow 200–300 fpm approach → glider touches first; optional slack-line break).
 3. **Simulator practice (below ~200 ft):** Rehearse release/tow failure below about 200 feet **in the simulator**, not in the glider. Repeat: nose to approach attitude/speed → land ahead. Repetition builds the automatic response for a real low break.
-4. **Practice:** Rapid-fire oral scenarios; learner must answer in ≤10 seconds with first action.
+4. **Practice:** Rapid-fire oral scenarios; learner must answer in ≤10 seconds with first action, including dual-release oral.
 
 ### 6. Learner Actions
 
@@ -3288,7 +3313,7 @@ The learner will describe correct response for:
 
 **Completion:**
 - Agreed preflight plan; correct priority (fly the glider, nose down to approach speed before turning).
-- Dual release failure explained orally.
+- Dual release failure explained orally from **GFH Ch. 8/12** (confirm by radio/signals; low tow; spoilers; shallow approach so the glider touches first; optional slack-line break only within glide of the field).
 - States that a rope break / tow failure **below about 200 feet** is rehearsed in the **simulator** (not in the glider) so the land-ahead response can be repeated safely.
 
 (CFI-G VII.G.)
@@ -3300,19 +3325,20 @@ The learner will describe correct response for:
 | Immediate turn-back from very low | Plan was “always return” | Rewrite plan: land ahead when unsafe to turn |
 | Pulls up after break | Startle / energy misconception | Nose to approach attitude first |
 | Follows disabled towplane | Formation habit | Separate; fly own landing plan |
-| Cannot state dual-release plan | Skipped oral item | Teach high-tow left of towplane / wing rock / oral procedures from GFH & signals lesson |
+| Cannot state dual-release plan | Skipped oral item | Teach GFH Ch. 8/12: confirm by radio/signals; low tow; spoilers; shallow approach so glider touches first; optional slack-line break only within glide of the field |
+| Brakes hard while still attached on dual-release landing | Treats rollout like a solo landing | Spoilers for path/stay on runway; wheel brake only as needed (Ch. 8); do not brake before the towplane touches (Ch. 12) |
 | Wants a below-200-foot practice break in the glider | Thinks every height band must be drilled in flight | FLF: rehearse below ~200 ft in the simulator with repetition; keep glider practice for briefed, safer heights |
 
 ### 9. Teaching Aid and Understanding Check
 
-**Aid:** Field diagram with height bands; emergency signal card; simulator session plan for below-~200 ft rope-break drills (nose down, land ahead).
+**Aid:** Field diagram with height bands; emergency signal card; dual-release oral card (low tow / 200–300 fpm / glider first); simulator session plan for below-~200 ft rope-break drills (nose down, land ahead).
 
-**Check:** “Rope breaks at 80 feet over the runway—first three actions. Where do we practice that low break—and why? Same break at 500 feet—first three actions.”
+**Check:** “Rope breaks at 80 feet over the runway—first three actions. Where do we practice that low break—and why? Same break at 500 feet—first three actions. If neither release works, what does GFH say the glider and towplane do?”
 
 ### 10. References
 
-- GFH Ch. 8 Aerotow Abnormal & Emergency (land ahead when too low to turn; typically ~200 ft AGL as a planning cue; nose/approach speed priority) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf
-- GFH Ch. 12 Emergencies (~12-10 to 12-11) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_12.pdf
+- GFH Ch. 8 Aerotow Abnormal & Emergency (land ahead when too low to turn; typically ~200 ft AGL as a planning cue; nose/approach speed priority; dual release failure ~8-4/8-5) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf
+- GFH Ch. 12 Emergencies — neither towplane nor glider can release (~12-12; 200–300 fpm descent; glider lands first) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_12.pdf
 - SSF — Increasing PTL success rates (R. Carlson): begin launch-failure training in a simulator (e.g. Condor); practice land-ahead from multiple heights; avoid starting risky low practice breaks too near the ground — https://www.soaringsafety.org/publications/Mar-2026-Increasing-PTL-success-rates.pdf
 - AIH Ch. 7; risk management emphasis — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf
 - FLF commercial study guide Aerotow G; session `ppg-06-aerotow-emergencies` in repo content

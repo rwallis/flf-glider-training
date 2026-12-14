@@ -23,6 +23,11 @@
       "correction": "Stop launch; point to correct hitch; have learner restate which hook for which launch"
     },
     {
+      "cue": "Wrong ring on this hook",
+      "cause": "Assumes any tow ring fits",
+      "correction": "Stop; match Schweizer or Tost ring to the hitch (GFH); check FLF rope inventory"
+    },
+    {
       "cue": "No rope-break plan below 200 ft",
       "cause": "Checklist complete but ADM missing",
       "correction": "Require a height-based plan: land ahead / abbreviated return only when briefed and safe"
@@ -33,12 +38,14 @@
       "correction": "Have wing runner and learner exchange signals before takeup"
     }
   ],
-  "teaching_aid": "Checklist card + model glider showing nose vs CG hooks.",
-  "understanding_check": "“Brief me your aerotow before-takeoff check and the plan if the rope breaks at 50 feet, 150 feet, and 400 feet.”",
+  "teaching_aid": "Checklist card + model glider showing nose vs CG hooks; sample correct tow ring for this hitch.",
+  "understanding_check": "“Brief me your aerotow before-takeoff check—including how you know the tow ring matches this hook—and the plan if the rope breaks at 50 feet, 150 feet, and 400 feet.”",
   "references": [
     "GFH (FAA-H-8083-13B) Ch. 7 launch procedures; Ch. 12 aerotow equipment/abort briefing (~12-1 to 12-4) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf",
+    "GFH Ch. 6 Schweizer vs Tost tow hooks; Ch. 8 matching rings (Figs. 8-2 to 8-4) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_6.pdf",
     "AIH (FAA-H-8083-9) Ch. 7 Planning Instructional Activity — lesson plans (~7-7) — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf",
     "Schweizer 2-33 GFM / FLF `schweizer-2-33-supplement.md` (checklist, speeds, weak link) — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf",
+    "FLF field procedures for tow-rope and ring inventory matching the 2-33 and towplane hitch",
     "FLF `commercial-glider-practical-study-guide.md` Aerotow A",
     "PTS: FAA-S-8081-8C VII.A; Private FAA-S-8081-22A IV.A — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"
   ],
@@ -57,7 +64,7 @@
     "notes_log"
   ],
   "affirmation": "I brief the launch before the rope tightens—checklist, hook, signals, and the low-altitude plan I will fly.",
-  "objective": "Complete a thorough aerotow before-takeoff check, brief the crew on signals/speeds/emergencies, and confirm the correct hook and release.\n\nThe learner will, with the glider configured for aerotow and the crew briefed:\n\n- Explain why each checklist item matters (canopy, dive brakes/spoilers locked, ballast as the weight and balance requires, harnesses, altimeter, controls free).\n- Establish course of action with crewmembers: visual signals, tow speed, wind, and takeoff emergencies.\n- Use the **nose/aerotow hitch** (not a CG-only habit that can kite on aerotow).\n- Check towline hookup and release under tension.\n- Ensure traffic clearance before launch.\n\n**2-33 numbers to brief:** normal aero-tow 60–70 mph; max aero tow 98 mph (1,040 lb); weak-link band per 14 CFR §91.309 (at 1,040 lb: 832–2,080 lb)—**club ring color/rating: verify on this ship’s GFM/ops.**",
+  "objective": "Complete a thorough aerotow before-takeoff check, brief the crew on signals/speeds/emergencies, and confirm the correct hook and release.\n\nThe learner will, with the glider configured for aerotow and the crew briefed:\n\n- Explain why each checklist item matters (canopy, dive brakes/spoilers locked, ballast as the weight and balance requires, harnesses, altimeter, controls free).\n- Establish course of action with crewmembers: visual signals, tow speed, wind, and takeoff emergencies.\n- Use the **nose/aerotow hitch** (not a CG-only habit that can kite on aerotow).\n- Check towline hookup and release under tension.\n- **Verify the rope-end fitting matches this glider’s hook** (Schweizer vs Tost rings are not interchangeable—GFH Ch. 6/8). **FLF practice:** use the club’s rope inventory that matches the 2-33 and towplane hitch.\n- Ensure traffic clearance before launch.\n\n**2-33 numbers to brief:** normal aero-tow 60–70 mph; max aero tow 98 mph (1,040 lb); weak-link band per 14 CFR §91.309 (at 1,040 lb: 832–2,080 lb)—**club ring color/rating: verify on this ship’s GFM/ops.**",
   "schedule": [
     {
       "item": "Discussion",

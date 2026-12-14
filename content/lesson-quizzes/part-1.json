@@ -183,6 +183,16 @@
         ],
         "answer": "Keep a wing runner or wingtip holder with the glider until it is parked facing the wind with the spoilers open",
         "why": "A gust can lift or roll a light glider before anyone returns. A wing runner or wingtip holder stays with the glider, or returns before the wind can move it, and the glider is never left free to roll or with the upwind tip lowered so a gust can lift it and slam the other wing."
+      },
+      {
+        "q": "After landing, what securing sequence matches this lesson before you walk away?",
+        "choices": [
+          "Clear the landing area, keep flying until stop, inspect belly and tailskid/wheel, remove gear, install club control locks, then park facing the wind with spoilers open and upwind wing up",
+          "Leave the glider wherever it stopped with the spoilers closed and walk to the clubhouse",
+          "Park with the upwind tip down for unattended parking, matching SSA’s attended guidance"
+        ],
+        "answer": "Clear the landing area, keep flying until stop, inspect belly and tailskid/wheel, remove gear, install club control locks, then park facing the wind with spoilers open and upwind wing up",
+        "why": "Postflight securing clears the runway, keeps the glider flying until it stops, checks for landing damage, removes gear, adds club control locks, then uses FLF unattended parking: into the wind, spoilers open for the wheel brake, upwind wing up. SSA’s upwind-tip-low guidance is for contrast on attended movement/parking—do not reverse FLF unattended parking."
       }
     ],
     "vii-cockpit-resource-management": [
@@ -735,6 +745,26 @@
         ],
         "answer": "That you not act as PIC if you know or have reason to know of a condition that would make you unable to operate safely",
         "why": "Even without a medical certificate, §61.53(b) prohibits acting as PIC when you know or have reason to know of a medical condition that would make safe operation impossible."
+      },
+      {
+        "q": "Under §61.60, when must a certificate holder notify the FAA of a permanent mailing-address change?",
+        "choices": [
+          "Within 30 days; after that, privileges may not be exercised until the FAA Airman Certification Branch is notified in writing",
+          "Only at the next flight review",
+          "Within one year, and only if carrying passengers"
+        ],
+        "answer": "Within 30 days; after that, privileges may not be exercised until the FAA Airman Certification Branch is notified in writing",
+        "why": "Section 61.60 requires written notice of a permanent mailing-address change within 30 days. After 30 days without notice, the holder may not exercise certificate privileges until the Airman Certification Branch has been notified (include residential address if the mailing address is a P.O. box)."
+      },
+      {
+        "q": "Besides ARROW documents, what airworthiness items should a glider pilot confirm as applicable?",
+        "choices": [
+          "Annual (§91.409), 100-hour when required for hire/instruction for hire, ADs, transponder/static checks when equipped and required (§91.413), and ELT rules/exceptions under §91.207—read the current regulation",
+          "Only the paint scheme and trailer registration",
+          "Only a current medical certificate"
+        ],
+        "answer": "Annual (§91.409), 100-hour when required for hire/instruction for hire, ADs, transponder/static checks when equipped and required (§91.413), and ELT rules/exceptions under §91.207—read the current regulation",
+        "why": "ARROW covers documents on board. A glider-adapted airworthiness check also confirms inspection status, ADs, and equipment checks that apply to this ship. ELT and other exceptions are section-specific—use the live eCFR text rather than a memorized blog list."
       }
     ],
     "vii-obtaining-weather-information": [
@@ -919,6 +949,16 @@
         ],
         "answer": "Stick-thermal indications when the pilot pitches without a change in air mass lift",
         "why": "Total-energy compensation reduces climb/sink readings caused only by exchanging speed and height with the stick, so the vario better reflects real lift and sink in the air mass."
+      },
+      {
+        "q": "Why must the tow-rope end fitting match this glider’s hook?",
+        "choices": [
+          "European Tost rings and Schweizer-style hooks are not interchangeable; the wrong pairing can prevent a secure attach or a clean release",
+          "Any ring works on any hook if the weak link is strong enough",
+          "Only the towplane hitch matters; the glider hook accepts every ring"
+        ],
+        "answer": "European Tost rings and Schweizer-style hooks are not interchangeable; the wrong pairing can prevent a secure attach or a clean release",
+        "why": "GFH Ch. 6 and Ch. 8 describe Schweizer and Tost hook styles and show matching ring types. Verify the rope end matches this glider’s hook before every launch. FLF practice: use the club rope inventory that fits the 2-33 and the towplanes."
       }
     ],
     "vii-performance-limitations": [

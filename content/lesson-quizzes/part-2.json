@@ -91,6 +91,16 @@
         ],
         "answer": "That the area is clear of traffic before the launch begins",
         "why": "A launch commits the glider and towplane to the runway and climb. Confirming traffic clearance before launch keeps them from starting into another aircraft's path."
+      },
+      {
+        "q": "Before hookup, what must match between the tow rope and this glider?",
+        "choices": [
+          "The rope-end ring must match this glider’s hook type—Schweizer and Tost fittings are not interchangeable",
+          "Only the rope color must match the club logo",
+          "Any ring is fine if the towplane hitch accepts it"
+        ],
+        "answer": "The rope-end ring must match this glider’s hook type—Schweizer and Tost fittings are not interchangeable",
+        "why": "GFH shows different ring types for Schweizer and Tost hitches. The wrong pairing can prevent a secure attach or a clean release. FLF practice: pull a rope from the club inventory that fits this 2-33 hook and the towplane."
       }
     ],
     "vii-introduction-to-flight-controls": [
@@ -621,10 +631,20 @@
         "choices": [
           "It is practiced in flight on every lesson",
           "The glider pulls the release until it works",
-          "It is usually taught orally, including the signals such as high tow left of the towplane and wing rocking"
+          "It is taught orally from GFH: confirm by radio/signals, then either land still attached from low tow or break the line only within glide of the field"
         ],
-        "answer": "It is usually taught orally, including the signals such as high tow left of the towplane and wing rocking",
-        "why": "A dual release failure cannot be practiced safely in flight, so it is taught as discussion. The glider and towplane use agreed signals to show the problem, and the handbook and signals lesson describe the procedures."
+        "answer": "It is taught orally from GFH: confirm by radio/signals, then either land still attached from low tow or break the line only within glide of the field",
+        "why": "A dual release failure is rare and is taught as discussion. GFH Ch. 8 and Ch. 12 cover confirm-by-signal, low-tow attached landing, and an optional slack-line break while within gliding distance of the field."
+      },
+      {
+        "q": "If neither release works and you land still attached, what does the Glider Flying Handbook describe?",
+        "choices": [
+          "Glider to low tow, spoilers/dive brakes to avoid overtaking, shallow approach so the glider touches first, careful wheel-brake use",
+          "Stay in high tow and dive at the runway with full wheel brake from short final",
+          "The towplane must cut the rope with the propeller"
+        ],
+        "answer": "Glider to low tow, spoilers/dive brakes to avoid overtaking, shallow approach so the glider touches first, careful wheel-brake use",
+        "why": "GFH Ch. 8 (~8-4/8-5): move to low tow, use spoilers/dive brakes to avoid overtaking, and let the glider touch first; use the wheel brake only as needed so the towplane is not dragged below flying speed. Ch. 12 (~12-12) adds about a 200–300 fpm shallow descent and that the glider should not brake until after the towplane touches."
       },
       {
         "q": "Before turning after a rope break, what must the glider have?",
