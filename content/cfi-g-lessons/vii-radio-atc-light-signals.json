@@ -56,11 +56,14 @@
   "teaching_aid": "Radio or handheld transceiver; light-signal card; airport diagram; phonetic alphabet card.",
   "understanding_check": "“You are on final at a towered field, the radio has failed, and the tower shines a steady red light—what does it mean, and what do you do?”",
   "references": [
-    "AIM 4-2 Radio Communications Phraseology and Techniques; AIM 4-3-13 Traffic Control Light Signals — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html",
+    "AIM 4-2 Radio Communications Phraseology and Techniques — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html",
+    "AIM 4-3-13 Traffic Control Light Signals — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html#4-3-13",
     "14 CFR §91.125 ATC light signals — https://www.ecfr.gov/current/title-14/section-91.125",
-    "14 CFR §91.126 Operating on or in the vicinity of an airport in Class G airspace; §91.129 operations in Class D airspace — https://www.ecfr.gov/current/title-14/section-91.126",
+    "14 CFR §91.126 Operating on or in the vicinity of an airport in Class G airspace — https://www.ecfr.gov/current/title-14/section-91.126",
+    "14 CFR §91.129 operations in Class D airspace — https://www.ecfr.gov/current/title-14/section-91.129",
     "AC 90-66C Non-Towered Airport Flight Operations — communications — https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_90-66C.pdf",
-    "GFH (FAA-H-8083-13B) Ch. 7 — radio calls in the traffic pattern; Ch. 8 — ATC light signals after a radio failure — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf"
+    "GFH (FAA-H-8083-13B) Ch. 7 — radio calls in the traffic pattern — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf",
+    "GFH (FAA-H-8083-13B) Ch. 8 — ATC light signals after a radio failure — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

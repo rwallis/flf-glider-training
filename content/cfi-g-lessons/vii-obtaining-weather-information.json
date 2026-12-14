@@ -62,8 +62,9 @@
   "understanding_check": "“The METAR is VFR, but a Convective SIGMET covers the area for the next two hours and the soaring forecast shows overdevelopment by noon—what is your go/no-go for a local dual flight, and which products decided it?”",
   "references": [
     "AIM Chapter 7 — Safety of Flight; Section 7-1 Meteorology (briefings, METAR, TAF, winds aloft, AIRMET/SIGMET) — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_7.html",
-    "aviationweather.gov; Flight Service 1-800-WX-BRIEF (1-800-992-7433) — https://aviationweather.gov/",
-    "PHAK (FAA-H-8083-25) weather theory — temperature/dew-point spread and cumulus-base estimate — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/phak/14_phak_ch12.pdf",
+    "aviationweather.gov — https://aviationweather.gov/",
+    "Flight Service 1-800-WX-BRIEF (1-800-992-7433) — https://aviationweather.gov/",
+    "PHAK (FAA-H-8083-25C) weather theory — temperature/dew-point spread and cumulus-base estimate — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/phak/14_phak_ch12.pdf",
     "GFH Ch. 9 Soaring Weather — Lifted Index and Thermal Index — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_9.pdf",
     "SSA / local soaring forecasts and Skew-T products as teaching aids (**FLF practice:** which local products the club prefers)",
     "FAA-S-8081-22A / ACS Preflight Preparation — weather information; club weather minima — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf"

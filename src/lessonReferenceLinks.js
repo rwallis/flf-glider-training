@@ -76,7 +76,8 @@ export const PLAIN_REFERENCE_PATTERNS = [
   /private-bank Figures/i,
   /`schweizer-2-33-supplement\.md`/i,
   /`commercial-glider-practical-study-guide\.md`/i,
-  /content\/cfi-g-import/i
+  /content\/cfi-g-import/i,
+  /^TCDS\b/i
 ];
 
 function ecfrSection(section) {
@@ -209,9 +210,15 @@ function resolveUrl(label) {
   if (/AC\s*90-66/i.test(text)) return URLS.ac9066c;
   if (/AC\s*150\/5340-18/i.test(text)) return URLS.ac150534018;
   if (/AC\s*150\/5340-1\b/i.test(text)) return URLS.ac15053401;
+  if (/AC\s*61-67/i.test(text)) {
+    return `${FAA}/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/61-67`;
+  }
   if (/AC\s*61-94/i.test(text)) {
     // Self-launch / powered-glider related AC — link to AC search page if PDF unknown
     return `${FAA}/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/61-94`;
+  }
+  if (/^Advisory Circulars\b/i.test(text)) {
+    return `${FAA}/regulations_policies/advisory_circulars/`;
   }
 
   // FAASafety / WINGS
@@ -230,17 +237,25 @@ function resolveUrl(label) {
   // SSA public pages we already cite
   if (/SSA Ground Handling/i.test(text)) return 'https://www.ssa.org/ground-handling/';
 
-  // PTS / ACS (before aircraft-manual heuristics so dual-cited lines keep the PTS link)
-  if (/FAA-S-8081-22/i.test(text) && !/8081-8C|8081-23/i.test(text)) return URLS.ptsPrivateGlider;
-  if (/FAA-S-8081-23/i.test(text)) return URLS.ptsCommercialGlider;
-  if (/FAA-S-8081-8C/i.test(text) || (/CFI PTS|CFI-G/i.test(text) && /8081-8/i.test(text))) {
-    return URLS.ptsCfiGlider;
+  // PTS / ACS (prefer the edition named on this — already-split — line)
+  if (/FAA-S-8081-23/i.test(text) || /Commercial Pilot Glider PTS/i.test(text)) {
+    return URLS.ptsCommercialGlider;
   }
-  if (/\bPTS:\s*FAA-S-8081-8C/i.test(text)) return URLS.ptsCfiGlider;
-  if (/Private Pilot Glider ACS or PTS|current Private Pilot Glider/i.test(text)) {
+  if (
+    /FAA-S-8081-22/i.test(text) ||
+    /Private Pilot Glider PTS/i.test(text) ||
+    /Private Pilot Glider ACS or PTS|current Private Pilot Glider/i.test(text)
+  ) {
     return URLS.ptsPrivateGlider;
   }
-  if (/current CFI PTS or ACS/i.test(text)) return URLS.ptsCfiGlider;
+  if (
+    /FAA-S-8081-8C/i.test(text) ||
+    /\bPTS:\s*FAA-S-8081-8C/i.test(text) ||
+    (/CFI PTS|CFI-G/i.test(text) && /8081-8/i.test(text)) ||
+    /current CFI PTS or ACS/i.test(text)
+  ) {
+    return URLS.ptsCfiGlider;
+  }
 
   // Aircraft manual (even when a club FLF note is tagged on the same line)
   if (/Schweizer 2-33|2-33 GFM|SGS 2-33/i.test(text)) return URLS.sgs233;
@@ -297,6 +312,9 @@ function resolveUrl(label) {
     if (/parts?\s+91\b/i.test(text)) {
       return 'https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91';
     }
+    if (/parts?\s+23\b/i.test(text)) {
+      return 'https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-23';
+    }
   }
 
   // Weather / charts / pubs
@@ -350,11 +368,217 @@ export function resolveLessonReference(raw) {
   };
 }
 
+/** Normalize handbook edition labels to match the linked PDF. */
+function normalizeCitationLabel(label) {
+  return String(label || '')
+    .replace(/\bFAA-H-8083-25(?![A-Z])/gi, 'FAA-H-8083-25C')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function detectBookPrefix(text) {
+  const t = String(text);
+  const gfh = t.match(/\bGFH\b(?:\s*\([^)]*\))?/i);
+  if (gfh && citesGfh(t)) return gfh[0];
+  const phak = t.match(/\bPHAK\b(?:\s*\([^)]*\))?/i);
+  if (phak) return phak[0];
+  const aih = t.match(/\bAIH\b(?:\s*\([^)]*\))?/i);
+  if (aih) return aih[0];
+  if (/\bAIM\b/i.test(t)) return 'AIM';
+  return null;
+}
+
+function looksLikeNewCitationSegment(seg) {
+  const s = String(seg || '').trim();
+  if (!s) return false;
+  // Do not treat "commercial study guide" as a PTS Commercial cite.
+  if (/^commercial study guide/i.test(s)) return false;
+  if (
+    /^(?:PHAK|GFH|AIH|AIM|AC\s|14\s*CFR|§|PTS:|FAA-S|Sectional|Chart Supplement|Flight Service|aviationweather|NOTAMs)/i.test(
+      s
+    )
+  ) {
+    return true;
+  }
+  // PTS Private/Commercial task fragments only (not club study guides)
+  if (/^(?:Private|Commercial)\s+(?:Pilot|FAA-S|Glider|V\.|IV\.|VI\.|VII\.|IX\.|X\.|XI\.|XII\.)/i.test(s)) {
+    return true;
+  }
+  // New handbook/AIM chapter on the same book line
+  if (/^Ch(?:apter|\.)?\s*\d{1,2}\b/i.test(s)) return true;
+  return false;
+}
+
+/**
+ * Split a citation that names more than one document into one label per document.
+ * Same-handbook multi-chapter lines become one entry per chapter PDF.
+ */
+export function expandCombinedReference(raw) {
+  const label = normalizeCitationLabel(stripExistingUrl(raw) || String(raw || '').trim());
+  if (!label) return [];
+
+  // 14 CFR parts 61 and 91
+  if (/14\s*CFR\s+parts?\s+61\s+and\s+91/i.test(label)) {
+    return ['14 CFR part 61', '14 CFR part 91'];
+  }
+
+  // Chart Supplement and Advisory Circulars
+  if (/Chart Supplement and Advisory Circulars/i.test(label)) {
+    return [
+      'Chart Supplement',
+      'Advisory Circulars (FAA.gov advisory circular index)'
+    ];
+  }
+
+  // Multiple AIM paragraph cites: "AIM 4-2 …; AIM 4-3-13 …"
+  if (/(?:\bAIM\s+\d+-\d+)/i.test(label) && (label.match(/\bAIM\s+\d+-\d+/gi) || []).length >= 2) {
+    return label
+      .split(/\s*;\s*/)
+      .map((s) => s.trim())
+      .filter(Boolean);
+  }
+
+  // PTS lines that name CFI + Private and/or Commercial standards
+  if (/^PTS:/i.test(label) || (/FAA-S-8081-8C/i.test(label) && /;\s*(?:Private|Commercial)/i.test(label))) {
+    const body = label.replace(/^PTS:\s*/i, '');
+    const bits = body.split(/\s*;\s*/).map((s) => s.trim()).filter(Boolean);
+    if (bits.length >= 2) {
+      return bits.map((bit) => {
+        if (/FAA-S-8081-8C/i.test(bit) || /^CFI\b/i.test(bit)) {
+          const rest = bit.replace(/^FAA-S-8081-8C\s*/i, '').trim();
+          return normalizeCitationLabel(`PTS: FAA-S-8081-8C ${rest}`.trim());
+        }
+        if (/FAA-S-8081-22|^\s*Private\b/i.test(bit)) {
+          const rest = bit
+            .replace(/^\s*Private\s*(?:Pilot\s*)?(?:Glider\s*)?(?:PTS\s*)?(?:FAA-S-8081-22A?\s*)?/i, '')
+            .trim();
+          return normalizeCitationLabel(
+            `Private Pilot Glider PTS (FAA-S-8081-22A)${rest ? ` ${rest}` : ''}`
+          );
+        }
+        if (/FAA-S-8081-23|^\s*Commercial\b/i.test(bit)) {
+          const rest = bit
+            .replace(/^\s*Commercial\s*(?:Pilot\s*)?(?:Glider\s*)?(?:PTS\s*)?(?:FAA-S-8081-23B?\s*)?/i, '')
+            .trim();
+          return normalizeCitationLabel(
+            `Commercial Pilot Glider PTS (FAA-S-8081-23)${rest ? ` ${rest}` : ''}`
+          );
+        }
+        return normalizeCitationLabel(bit);
+      });
+    }
+  }
+
+  // Private + Commercial on a non-PTS: prefix line
+  if (
+    /FAA-S-8081-22/i.test(label) &&
+    /Commercial/i.test(label) &&
+    /;/.test(label) &&
+    !/^PTS:/i.test(label)
+  ) {
+    const bits = label.split(/\s*;\s*/).map((s) => s.trim()).filter(Boolean);
+    if (bits.length >= 2) {
+      return bits.map((bit) => {
+        if (/^Commercial\b/i.test(bit) && !/FAA-S-8081-23/i.test(bit)) {
+          return normalizeCitationLabel(`Commercial Pilot Glider PTS (FAA-S-8081-23): ${bit}`);
+        }
+        return normalizeCitationLabel(bit);
+      });
+    }
+  }
+
+  // Multiple top-level CFR sections separated by "; §"
+  if (/§/.test(label) && /;\s*§/.test(label)) {
+    const chunks = label.split(/\s*;\s*(?=§)/);
+    if (chunks.length >= 2) {
+      return chunks.map((chunk, i) => {
+        let t = chunk.trim();
+        if (i === 0) return normalizeCitationLabel(t);
+        if (!/^14\s*CFR/i.test(t)) t = `14 CFR ${t}`;
+        return normalizeCitationLabel(t);
+      });
+    }
+  }
+
+  let units = [label];
+
+  // Semicolon-separated distinct sources / chapters
+  if (label.includes(';')) {
+    const segments = label.split(/\s*;\s*/);
+    const built = [];
+    let current = segments[0].trim();
+    let bookPrefix = detectBookPrefix(current);
+
+    for (let i = 1; i < segments.length; i += 1) {
+      const seg = segments[i].trim();
+      if (!seg) continue;
+      if (looksLikeNewCitationSegment(seg)) {
+        if (current) built.push(normalizeCitationLabel(current));
+        if (/^Ch(?:apter|\.)?\s*\d{1,2}\b/i.test(seg) && bookPrefix) {
+          current = `${bookPrefix} ${seg}`;
+        } else {
+          current = seg;
+          bookPrefix = detectBookPrefix(seg) || bookPrefix;
+        }
+      } else {
+        current = `${current}; ${seg}`;
+      }
+    }
+    if (current) built.push(normalizeCitationLabel(current));
+    if (built.length >= 2) units = built;
+  }
+
+  // Second pass: "Ch. 5 … and Ch. 6 …" inside any unit
+  return units.flatMap((unit) => splitSameBookChapters(unit));
+}
+
+/** Split one handbook line that names two+ chapter numbers into one unit per chapter. */
+function splitSameBookChapters(label) {
+  const bookPrefix = detectBookPrefix(label);
+  const chapterStarts = [...String(label).matchAll(/\bCh(?:apter|\.)?\s*\d{1,2}\b/gi)];
+  if (!bookPrefix || chapterStarts.length < 2) return [normalizeCitationLabel(label)];
+
+  const units = [];
+  for (let i = 0; i < chapterStarts.length; i += 1) {
+    const start = chapterStarts[i].index ?? 0;
+    const end = i + 1 < chapterStarts.length ? chapterStarts[i + 1].index : label.length;
+    let chunk = label.slice(start, end).replace(/\s+and\s*$/i, '').trim();
+    chunk = chunk.replace(/^[,\s;]+|[,\s;]+$/g, '');
+    chunk = chunk.replace(/\s+and\s*$/i, '').trim();
+    if (!chunk) continue;
+    const escaped = bookPrefix.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    if (!new RegExp(`^${escaped}`, 'i').test(chunk)) chunk = `${bookPrefix} ${chunk}`;
+    units.push(normalizeCitationLabel(chunk));
+  }
+  return units.length >= 2 ? units : [normalizeCitationLabel(label)];
+}
+
 /** Store format with citation as label and URL after an em dash. */
 export function formatStoredReference(raw) {
-  const { label, url, linked } = resolveLessonReference(raw);
-  if (!linked) return label;
-  return `${label} — ${url}`;
+  const expanded = expandCombinedReference(raw);
+  // Single-entry path (most callers); multi-entry goes through formatStoredReferences.
+  const { label, url, linked } = resolveLessonReference(expanded[0] || raw);
+  const normalized = normalizeCitationLabel(label);
+  if (!linked) return normalized;
+  return `${normalized} — ${url}`;
+}
+
+/** Expand combined citations, then format each as a stored reference line. */
+export function formatStoredReferences(raw) {
+  const units = expandCombinedReference(raw);
+  // Single unit: resolve from the original string so in-app / preserved URLs survive.
+  if (units.length <= 1) {
+    const { label, url, linked } = resolveLessonReference(raw);
+    const normalized = normalizeCitationLabel(label);
+    if (!linked) return [normalized];
+    return [`${normalized} — ${url}`];
+  }
+  return units.map((unit) => {
+    const { label, url, linked } = resolveLessonReference(unit);
+    const normalized = normalizeCitationLabel(label);
+    if (!linked) return normalized;
+    return `${normalized} — ${url}`;
+  });
 }
 
 /**

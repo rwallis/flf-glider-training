@@ -91,7 +91,9 @@ Determine minimum-sink airspeed for the situation and maintain it within toleran
 
 - GFH Ch. 5 Glider Performance (polar, min sink ~Figs 5-11+) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_5.pdf
 - 2-33 GFM performance; FLF 2-33 supplement speed card; commercial study guide V.A — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
-- PTS: FAA-S-8081-8C IX.A; Private V.A; Commercial V.A — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
+- PTS: FAA-S-8081-8C IX.A — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
+- Private Pilot Glider PTS (FAA-S-8081-22A) V.A — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
+- Commercial Pilot Glider PTS (FAA-S-8081-23) V.A — https://www.faa.gov/training_testing/testing/acs/commercial_glider_pts_23.pdf
 
 ### 11. Notes Log
 
@@ -181,10 +183,13 @@ Teach factors: sink between thermals → faster than best L/D; expected next cli
 
 ### 10. References
 
-- GFH Ch. 5 speed-to-fly / polar (~5-11 to 5-13); Ch. 4 instruments (MacCready) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_5.pdf
+- GFH Ch. 5 speed-to-fly / polar (~5-11 to 5-13) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_5.pdf
+- GFH Ch. 4 instruments (MacCready) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_4.pdf
 - FLF 2-33 dynamic polar (solo/dual, MacCready, wind) — /aircraft/sgs-233
 - FLF commercial study guide V.B; FLF polar JSON; 2-33 supplement speed-to-fly discussion
-- PTS: FAA-S-8081-8C IX.B; Private V.B; Commercial V.B — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
+- PTS: FAA-S-8081-8C IX.B — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
+- Private Pilot Glider PTS (FAA-S-8081-22A) V.B — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
+- Commercial Pilot Glider PTS (FAA-S-8081-23) V.B — https://www.faa.gov/training_testing/testing/acs/commercial_glider_pts_23.pdf
 
 ### 11. Notes Log
 

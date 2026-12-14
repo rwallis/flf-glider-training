@@ -51,7 +51,8 @@
     "SSF — Increasing PTL success rates (R. Carlson): begin launch-failure training in a simulator (e.g. Condor); practice land-ahead from multiple heights; avoid starting risky low practice breaks too near the ground — https://www.soaringsafety.org/publications/Mar-2026-Increasing-PTL-success-rates.pdf",
     "AIH Ch. 7; risk management emphasis — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf",
     "FLF commercial study guide Aerotow G; session `ppg-06-aerotow-emergencies` in repo content",
-    "PTS: FAA-S-8081-8C VII.G; Private FAA-S-8081-22A IV.G — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"
+    "PTS: FAA-S-8081-8C VII.G — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf",
+    "Private Pilot Glider PTS (FAA-S-8081-22A) IV.G — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

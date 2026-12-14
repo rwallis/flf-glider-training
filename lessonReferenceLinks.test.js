@@ -5,7 +5,9 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   PLAIN_REFERENCE_PATTERNS,
+  expandCombinedReference,
   formatStoredReference,
+  formatStoredReferences,
   parseStoredReference,
   resolveLessonReference
 } from './src/lessonReferenceLinks.js';
@@ -104,6 +106,47 @@ test('PHAK and AIH chapter citations prefer official chapter PDFs', () => {
     resolveLessonReference('Schweizer 2-33 GFM / FLF notes').url,
     '/aircraft/sgs-233-flight-erection-maintenance-manual.pdf'
   );
+});
+
+test('combined multi-document references expand to one link per source', () => {
+  const phakGfh = formatStoredReferences('PHAK (FAA-H-8083-25); GFH (FAA-H-8083-13B)');
+  assert.equal(phakGfh.length, 2);
+  assert.match(phakGfh[0], /^PHAK \(FAA-H-8083-25C\) — .*faa-h-8083-25c\.pdf$/);
+  assert.match(phakGfh[1], /^GFH \(FAA-H-8083-13B\) — .*Glider-Flying-Handbook\.pdf$/);
+
+  const pts = formatStoredReferences('PTS: FAA-S-8081-8C VII.A; Private FAA-S-8081-22A IV.A');
+  assert.equal(pts.length, 2);
+  assert.match(pts[0], /cfi_glider_pts_8\.pdf/);
+  assert.match(pts[1], /private_glider_pts_22\.pdf/);
+
+  const chapters = expandCombinedReference(
+    'GFH Ch. 7 launch procedures; Ch. 12 aerotow equipment/abort briefing'
+  );
+  assert.equal(chapters.length, 2);
+  assert.match(chapters[0], /Ch\. 7/);
+  assert.match(chapters[1], /Ch\. 12/);
+});
+
+test('no stored lesson reference still combines multiple handbook or CFR documents', () => {
+  for (const name of allLessonFiles()) {
+    const lesson = JSON.parse(readFileSync(path.join(lessonsDir, name), 'utf8'));
+    for (const raw of lesson.references || []) {
+      assert.equal(
+        expandCombinedReference(raw).length,
+        1,
+        `${lesson.id} still combined: ${raw}`
+      );
+      const { label, url } = parseStoredReference(raw);
+      const books = [/\bPHAK\b/i, /\bGFH\b/i, /\bAIH\b/i].filter((re) => re.test(label)).length;
+      assert.ok(books <= 1, `${lesson.id} multi-book label: ${label}`);
+      if (url && /\bPHAK\b/i.test(label)) {
+        assert.match(url, /phak|8083-25/i, `${lesson.id} PHAK label → ${url}`);
+      }
+      if (url && /\bGFH\b/i.test(label) && !/\bnot\s+(?:in\s+)?GFH\b/i.test(label)) {
+        assert.match(url, /gfh|Glider-Flying-Handbook|glider_handbook/i, `${lesson.id} GFH label → ${url}`);
+      }
+    }
+  }
 });
 
 test('index.html renders reference labels as new-tab links', () => {

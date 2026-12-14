@@ -38,7 +38,9 @@
   "references": [
     "GFH Ch. 7 Slow Flight (~7-45) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf",
     "FLF commercial study guide IX.A; session `ppg-04-aerodynamics-stalls`",
-    "PTS: FAA-S-8081-8C XII.A; Private IX.A; Commercial MCA task — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"
+    "PTS: FAA-S-8081-8C XII.A — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf",
+    "Private Pilot Glider PTS (FAA-S-8081-22A) IX.A — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf",
+    "Commercial Pilot Glider PTS (FAA-S-8081-23) MCA task — https://www.faa.gov/training_testing/testing/acs/commercial_glider_pts_23.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

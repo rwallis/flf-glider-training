@@ -107,7 +107,8 @@ Teach: thermal production; recognition; entry; structure/turn direction (rising 
 - 14 CFR §91.113 Right-of-way / see-and-avoid — https://www.ecfr.gov/current/title-14/section-91.113
 - SSA tow-pilot note: first glider sets turn; joiners match that direction — https://www.ssa.org/tow-positions-turns-and-release/
 - FLF weather session / commercial study guide VI.A; local radio frequency habits (**FLF practice**)
-- PTS: FAA-S-8081-8C X.A; Private VI.A — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
+- PTS: FAA-S-8081-8C X.A — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
+- Private Pilot Glider PTS (FAA-S-8081-22A) VI.A — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
 
 ### 11. Notes Log
 
@@ -194,9 +195,11 @@ Teach: orographic lift requirements; terrain height estimate; entry; coordinated
 
 ### 10. References
 
-- GFH Ch. 9 Weather for Slope Soaring; Ch. 10 Ridge/Slope (~10-12 to 10-18) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_9.pdf
+- GFH Ch. 9 Weather for Slope Soaring — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_9.pdf
+- GFH Ch. 10 Ridge/Slope (~10-12 to 10-18) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_10.pdf
 - Commercial study guide VI.B
-- PTS: FAA-S-8081-8C X.B; Private VI.B — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
+- PTS: FAA-S-8081-8C X.B — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
+- Private Pilot Glider PTS (FAA-S-8081-22A) VI.B — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
 
 ### 11. Notes Log
 
@@ -283,9 +286,11 @@ Teach CFI-G X.C elements including rotor/wave turbulence recognition and high-al
 
 ### 10. References
 
-- GFH Ch. 9 Mountain Waves; Ch. 10 Wave Soaring (~10-21 to 10-25) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_9.pdf
+- GFH Ch. 9 Mountain Waves — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_9.pdf
+- GFH Ch. 10 Wave Soaring (~10-21 to 10-25) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_10.pdf
 - Commercial study guide VI.C; FLF weather lesson (lenticulars/rotor)
-- PTS: FAA-S-8081-8C X.C; Private VI.C — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
+- PTS: FAA-S-8081-8C X.C — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
+- Private Pilot Glider PTS (FAA-S-8081-22A) VI.C — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
 
 ### 11. Notes Log
 

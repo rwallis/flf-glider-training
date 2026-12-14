@@ -36,10 +36,12 @@
   "teaching_aid": "Model tow pair; point to “look right, look left.”",
   "understanding_check": "“Walk me through release from high tow including what you do if the rope doesn’t leave.”",
   "references": [
-    "GFH Ch. 7 Aerotow Release (~7-16); Ch. 12 Release (~12-7) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf",
+    "GFH Ch. 7 Aerotow Release (~7-16) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf",
+    "GFH Ch. 12 Release (~12-7) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_12.pdf",
     "AIH Ch. 7 — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf",
     "FLF commercial study guide Aerotow F",
-    "PTS: FAA-S-8081-8C VII.F; Private FAA-S-8081-22A IV.F — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"
+    "PTS: FAA-S-8081-8C VII.F — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf",
+    "Private Pilot Glider PTS (FAA-S-8081-22A) IV.F — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

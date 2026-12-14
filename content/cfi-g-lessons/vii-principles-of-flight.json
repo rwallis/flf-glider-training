@@ -71,7 +71,7 @@
   "teaching_aid": "Model wing or ruler-as-wing; four-forces glide diagram; board sketch of relative wind / AoA; PHAK/GFH figures; optional streamer or yarn for relative-wind demo.",
   "understanding_check": "“Draw a steady glide. Where is the relative wind? Where do you draw lift? What two lines make AoA, and how is that different from pitch? In a steep turn the ASI reads well above the wings-level stall speed and the glider still buffets—what caused that, and what do you change first?”",
   "references": [
-    "PHAK (FAA-H-8083-25) Ch. 5 Aerodynamics of Flight — relative wind, AoA, lift ⊥ flight path, glide force components — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/phak/07_phak_ch5.pdf",
+    "PHAK (FAA-H-8083-25C) Ch. 5 Aerodynamics of Flight — relative wind, AoA, lift ⊥ flight path, glide force components — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/phak/07_phak_ch5.pdf",
     "GFH (FAA-H-8083-13B) Ch. 3 Aerodynamics of Flight — AoA Fig. 3-4; lift ⊥ flight path; unpowered glide vector analysis — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_3.pdf",
     "FAA-S-8081-22A / ACS — principles of flight knowledge elements as applicable — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf"
   ],

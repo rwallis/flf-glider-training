@@ -41,13 +41,16 @@
   "teaching_aid": "Checklist card + model glider showing nose vs CG hooks; sample correct tow ring for this hitch.",
   "understanding_check": "“Brief me your aerotow before-takeoff check—including how you know the tow ring matches this hook—and the plan if the rope breaks at 50 feet, 150 feet, and 400 feet.”",
   "references": [
-    "GFH (FAA-H-8083-13B) Ch. 7 launch procedures; Ch. 12 aerotow equipment/abort briefing (~12-1 to 12-4) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf",
-    "GFH Ch. 6 Schweizer vs Tost tow hooks; Ch. 8 matching rings (Figs. 8-2 to 8-4) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_6.pdf",
+    "GFH (FAA-H-8083-13B) Ch. 7 launch procedures — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf",
+    "GFH (FAA-H-8083-13B) Ch. 12 aerotow equipment/abort briefing (~12-1 to 12-4) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_12.pdf",
+    "GFH Ch. 6 Schweizer vs Tost tow hooks — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_6.pdf",
+    "GFH Ch. 8 matching rings (Figs. 8-2 to 8-4) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf",
     "AIH (FAA-H-8083-9) Ch. 7 Planning Instructional Activity — lesson plans (~7-7) — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf",
     "Schweizer 2-33 GFM / FLF `schweizer-2-33-supplement.md` (checklist, speeds, weak link) — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf",
     "FLF field procedures for tow-rope and ring inventory matching the 2-33 and towplane hitch",
     "FLF `commercial-glider-practical-study-guide.md` Aerotow A",
-    "PTS: FAA-S-8081-8C VII.A; Private FAA-S-8081-22A IV.A — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"
+    "PTS: FAA-S-8081-8C VII.A — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf",
+    "Private Pilot Glider PTS (FAA-S-8081-22A) IV.A — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

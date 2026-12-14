@@ -36,11 +36,14 @@
   "teaching_aid": "Model glider + sketch of runway track in crosswind.",
   "understanding_check": "“Talk me through a crosswind aerotow takeoff from signal to 200 feet—what do you do with the stick and why?”",
   "references": [
-    "GFH Ch. 7 Aerotow Takeoff (~7-1 to 7-11); Ch. 12 Takeoff & Climb — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf",
-    "AIH Ch. 7 lesson plans; Ch. 5 teaching process — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf",
+    "GFH Ch. 7 Aerotow Takeoff (~7-1 to 7-11) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf",
+    "GFH Ch. 12 Takeoff & Climb — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_12.pdf",
+    "AIH Ch. 7 lesson plans — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf",
+    "AIH Ch. 5 teaching process — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf",
     "2-33 GFM / FLF 2-33 supplement (liftoff ~35–40 mph; trim) — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf",
     "FLF commercial study guide Aerotow B",
-    "PTS: FAA-S-8081-8C VII.B; Private FAA-S-8081-22A IV.B — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"
+    "PTS: FAA-S-8081-8C VII.B — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf",
+    "Private Pilot Glider PTS (FAA-S-8081-22A) IV.B — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf"
   ],
   "schedule_version": 2,
   "section_order": [

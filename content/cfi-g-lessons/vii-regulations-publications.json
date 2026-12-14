@@ -61,12 +61,16 @@
   "teaching_aid": "Source map (61 / 91 / AIM / ACS / PHAK / GFH); dated title pages; eCFR lookup demo; §61.69 bookmark.",
   "understanding_check": "“You need the rule on VFR cloud clearance in Class E below 10,000 feet MSL, and you also need §61.69 towpilot currency—which sources do you open for each, and how do you know they are current?”",
   "references": [
-    "14 CFR parts 61 and 91 (eCFR / FAA.gov — confirm current text) — https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61",
+    "14 CFR part 61 — https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61",
+    "14 CFR part 91 — https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91",
     "14 CFR §61.69 Glider and unpowered ultralight vehicle towing: Experience and training requirements — https://www.ecfr.gov/current/title-14/section-61.69",
     "AIM — Aeronautical Information Manual — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/",
-    "PHAK (FAA-H-8083-25); GFH (FAA-H-8083-13B) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf",
-    "FAA-S-8081-22A / current Private Pilot Glider ACS or PTS; Commercial Glider standard as applicable — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf",
-    "Chart Supplement and Advisory Circulars as supporting references — https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dafd/"
+    "PHAK (FAA-H-8083-25C) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf",
+    "GFH (FAA-H-8083-13B) — https://www.faa.gov/sites/faa.gov/files/Glider-Flying-Handbook.pdf",
+    "FAA-S-8081-22A / current Private Pilot Glider ACS or PTS — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf",
+    "Commercial Pilot Glider PTS (FAA-S-8081-23): Commercial Glider standard as applicable — https://www.faa.gov/training_testing/testing/acs/commercial_glider_pts_23.pdf",
+    "Chart Supplement — https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dafd/",
+    "Advisory Circulars (FAA.gov advisory circular index) — https://www.faa.gov/regulations_policies/advisory_circulars/"
   ],
   "schedule_version": 2,
   "section_order": [

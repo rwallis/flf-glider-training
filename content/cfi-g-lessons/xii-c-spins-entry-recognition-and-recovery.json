@@ -41,7 +41,10 @@
   "teaching_aid": "Spin-vs-spiral card; GFM spin page; AC 61-67 highlights.",
   "understanding_check": "“Is the 2-33 approved for spins? Teach recovery as a demonstration lesson in 60 seconds.”",
   "references": [
-    "GFH Ch. 3 Spins; Ch. 8 Spins (~8-10 to 8-12); AC 61-67; 14 CFR part 23 / TCDS G2EA — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_3.pdf",
+    "GFH Ch. 3 Spins — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_3.pdf",
+    "GFH Ch. 8 Spins (~8-10 to 8-12) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf",
+    "AC 61-67 — https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/61-67",
+    "14 CFR part 23 / TCDS G2EA — https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-23",
     "2-33 GFM / FLF 2-33 supplement (utility/spin approval note) — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf",
     "CFI-G question bank topics `cfi_stalls` / performance maneuvers in `content/cfi-g-import`",
     "PTS: FAA-S-8081-8C XII.C — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf"

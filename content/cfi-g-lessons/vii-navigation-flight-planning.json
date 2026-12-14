@@ -56,9 +56,11 @@
   "teaching_aid": "Sectional and plotter; sample XC route card; winds-aloft strip; GPS failure scenario card.",
   "understanding_check": "“Halfway to the first turnpoint your GPS blanks, cloud base is lower than briefed, and the yaw string shows a stronger headwind—what do you use to know where you are, and what decides whether you continue or divert to a field?”",
   "references": [
-    "PHAK navigation and charting chapters; AIM chart/navigation guidance as applicable — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/phak/18_phak_ch16.pdf",
+    "PHAK navigation and charting chapters — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/phak/18_phak_ch16.pdf",
+    "AIM chart/navigation guidance as applicable — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/",
     "GFH cross-country and flight-planning discussions — https://www.faa.gov/sites/faa.gov/files/Glider-Flying-Handbook.pdf",
-    "Sectional Chart legend; Chart Supplement — https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dafd/",
+    "Sectional Chart legend — https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/vfr/",
+    "Chart Supplement — https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dafd/",
     "Obtaining Weather Information lesson products (METAR/TAF/winds/soaring forecast) as inputs to the plan",
     "FAA-S-8081-22A / ACS Preflight Preparation — cross-country flight planning / navigation — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf"
   ],
