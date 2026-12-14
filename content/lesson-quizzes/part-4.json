@@ -567,14 +567,14 @@
         "why": "Wind carries a thermal downwind as it rises. After falling out on the downwind side, the glider returns toward where the thermal has drifted."
       },
       {
-        "q": "What prevents climbing in a thermal until the glider can no longer glide to a landing?",
+        "q": "What keeps a landing option open while climbing in a thermal?",
         "choices": [
-          "Climbing only in weak thermals",
-          "Setting a floor altitude and leaving the thermal while still able to reach a landing field",
+          "Always circling only with a field directly under the glider",
+          "Setting a floor altitude and leaving while a landing field is still within reach for this height—closer and with more margin when low",
           "Staying within sight of the airport at all times"
         ],
-        "answer": "Setting a floor altitude and leaving the thermal while still able to reach a landing field",
-        "why": "A strong climb can tempt a pilot to stay with it. Setting a minimum altitude before entering, and leaving while a landing field is still within reach, keeps a landing option open."
+        "answer": "Setting a floor altitude and leaving while a landing field is still within reach for this height—closer and with more margin when low",
+        "why": "A landable field does not have to sit under the circle. Reach depends on altitude and wind: when low, the field must be within easy reach with good margin; with ample height, the out can be farther. A floor altitude and leaving while the field is still reachable keeps the option open."
       },
       {
         "q": "Why is the traffic scan continued while circling?",

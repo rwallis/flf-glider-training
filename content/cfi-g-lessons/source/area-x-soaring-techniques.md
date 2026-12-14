@@ -17,13 +17,13 @@
 ---
 ## Soaring — Thermal Soaring
 
-> **Affirmation:** I clear the thermal before I own it—see, enter, center, and always leave a landable field under the circle.
+> **Affirmation:** I clear the thermal before I own it—see, enter, center, and keep a landable field within reach for this height.
 
 **Learner objective:** Find, enter, center, and remain in a thermal with coordinated flight, orientation, traffic scan, and proper speeds—or demonstrate full instructional knowledge orally if conditions do not permit.
 
 ### 1. Affirmation
 
-I clear the thermal before I own it—see, enter, center, and always leave a landable field under the circle.
+I clear the thermal before I own it—see, enter, center, and keep a landable field within reach for this height.
 
 ### 2. Objective
 
@@ -34,6 +34,8 @@ CFI-G X note: evaluator selects soaring task for geography/conditions; oral allo
 Teach: thermal production; recognition; entry; structure/turn direction (rising wing); coordination; orientation to ground/wind/traffic; speeds in/between thermals; re-entry.
 
 **Speeds:** min sink in thermal; speed-to-fly between. **2-33** spiraling speeds from GFM; bank raises stall/min sink.
+
+**Landing options:** A landable field does **not** have to sit directly under the circle. Keep one within glide for this altitude and wind—when low, it must be within easy reach with good margin; with ample height, the out can be farther and the constraint is looser. Set a floor and leave while the field is still reachable.
 
 ### 3. Schedule
 
@@ -54,11 +56,11 @@ Teach: thermal production; recognition; entry; structure/turn direction (rising 
 
 **Setup and safety:**
 - Collision avoidance primary; circle with traffic direction already established.
-- Intervene if learner thermals beyond glide of landable fields or into traffic conflict.
+- Intervene if the learner climbs past glide to a landable field for this height and wind, or into a traffic conflict. Low means the field must stay within easy reach; high allows more room.
 
 ### 5. Instructor Actions
 
-1. Ground: thermal structure sketch; rising-wing rule.
+1. Ground: thermal structure sketch; rising-wing rule; landable outs depend on altitude (tight when low, looser with height).
 2. Entry: tighten toward core when lift peaks.
 3. Lookout cadence; leave-early decision for overdevelopment (link weather lesson).
 
@@ -81,7 +83,7 @@ Teach: thermal production; recognition; entry; structure/turn direction (rising 
 | --- | --- | --- |
 | Fixed 30° circle never recentered | No structure analysis | Shift circle toward surges; change bank for core size |
 | No traffic scan | Vario fixation | Scan between vario glances; call traffic |
-| Climbs out of glide range | Soar greed | Set a floor altitude; leave with a field |
+| Climbs out of glide range for this height | Soar greed | Set a floor; leave while a field is still within reach—closer when low |
 | Wrong speed between thermals | Always min sink | Apply speed-to-fly in sink |
 
 ### 9. Teaching Aid and Understanding Check

@@ -241,6 +241,21 @@ test('aerotow slack line lesson teaches outside rudder recovery', async () => {
   );
 });
 
+test('thermal soaring affirmation keeps landable outs altitude-dependent', async () => {
+  const lesson = await getLessonPlan('x-a-soaring-thermal-soaring', { force: true });
+  assert.match(lesson.affirmation, /within reach for this height/i);
+  assert.doesNotMatch(lesson.affirmation, /always leave a landable field under the circle/i);
+  const text = [
+    lesson.objective,
+    lesson.instructor_actions,
+    lesson.setup_and_safety,
+    lesson.equipment_setup_safety,
+    ...(lesson.common_errors || []).map((e) => `${e.cue} ${e.correction}`)
+  ].join('\n');
+  assert.match(text, /within (easy )?reach|for this (height|altitude)/i);
+  assert.doesNotMatch(text, /always leave a landable field under the circle/i);
+});
+
 test('speed-to-fly lesson links the in-app 2-33 dynamic polar', async () => {
   const lesson = await getLessonPlan('ix-b-performance-airspeeds-speed-to-fly', { force: true });
   const text = [

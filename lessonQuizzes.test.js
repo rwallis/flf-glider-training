@@ -112,6 +112,18 @@ test('aerotow slack line quiz covers outside rudder technique', async () => {
   assert.equal(/\b(is correct|is wrong|incorrect)\b/i.test(text), false);
 });
 
+test('thermal soaring quiz treats landable outs as altitude-dependent', async () => {
+  const content = await loadLessonQuizContent();
+  const cards = content.cards.filter(
+    (card) => card.topic_id === lessonQuizTopicId('x-a-soaring-thermal-soaring')
+  );
+  assert.ok(cards.length >= 5 && cards.length <= 10);
+  const text = cards.map((card) => `${card.question} ${card.answer} ${card.details.summary}`).join('\n');
+  assert.match(text, /within reach for this height|closer and with more margin when low/i);
+  assert.doesNotMatch(text, /always leave a landable field under the circle/i);
+  assert.equal(/\b(is correct|is wrong|incorrect)\b/i.test(text), false);
+});
+
 test('ground tow normal takeoff quiz covers pitch ladder, break actions, and driver brief', async () => {
   const content = await loadLessonQuizContent();
   const cards = content.cards.filter(
