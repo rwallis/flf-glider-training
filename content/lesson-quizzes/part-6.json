@@ -473,14 +473,24 @@
         "why": "Pressure differences associated with faster upper-surface flow and the downward deflection of air (downwash) are two useful views of lift. Operational teaching uses both without turning it into a theory fight."
       },
       {
-        "q": "What is angle of attack?",
+        "q": "In a steady glide, how should you draw the relative wind and the lift?",
         "choices": [
-          "The angle between the wing chord line and the relative wind",
-          "The angle between the nose and the horizon only",
-          "The angle of bank shown on the yaw string"
+          "Along the sloping flight path opposite the glider’s motion, with lift drawn perpendicular to that relative wind",
+          "Straight up the page from the wing, with relative wind always horizontal",
+          "Only from the towplane’s propwash after release"
         ],
-        "answer": "The angle between the wing chord line and the relative wind",
-        "why": "AoA is aerodynamic, not merely attitude. A glider can have a high AoA in attitudes that do not look “nose high” relative to the horizon."
+        "answer": "Along the sloping flight path opposite the glider’s motion, with lift drawn perpendicular to that relative wind",
+        "why": "Relative wind is opposite the flight path through the air. In a steady glide the path slopes down, so the relative-wind arrow on the diagram tilts slightly up from the horizon. Lift acts perpendicular to the relative wind (and flight path), so it leans a little aft of vertical—not straight “up” unless the path is level. (GFH Ch. 3; PHAK Ch. 5)"
+      },
+      {
+        "q": "What two lines make the angle of attack, and how is that different from pitch attitude?",
+        "choices": [
+          "Chord line and relative wind; pitch attitude is the nose relative to the horizon",
+          "Flight path and the horizon only; they are the same as angle of attack",
+          "Yaw string and the wingtip; pitch is ignored in a glider"
+        ],
+        "answer": "Chord line and relative wind; pitch attitude is the nose relative to the horizon",
+        "why": "Angle of attack is the angle between the wing’s chord line and the relative wind. Pitch attitude compares the nose to the horizon. In a glide those ideas can look different on the same picture, which is why a stall is an AoA event, not a “nose-high only” event. (GFH Ch. 3; PHAK Ch. 5)"
       },
       {
         "q": "A stall occurs when which condition is met?",

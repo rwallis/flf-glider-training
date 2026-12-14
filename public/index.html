@@ -1554,6 +1554,24 @@
     .lesson-body li > ul, .lesson-body li > ol {
       margin: 4px 0 2px;
     }
+    .lesson-body .lesson-figure {
+      margin: 10px 0 14px;
+      max-width: 100%;
+    }
+    .lesson-body .lesson-figure img {
+      display: block;
+      width: 100%;
+      max-width: 780px;
+      height: auto;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: #fff;
+    }
+    .lesson-body .lesson-figure figcaption {
+      margin-top: 6px;
+      font-size: 0.8rem;
+      color: var(--muted, #64748b);
+    }
     .lesson-errors {
       display: grid;
       gap: 8px;
@@ -2991,6 +3009,7 @@
     function formatLessonText(value) {
       const raw = String(value ?? '').trim();
       if (!raw) return '';
+      const figureMarkdownRe = /^!\[([^\]]*)\]\((\/(?:figures|aircraft)\/[^)\s]+)\)$/;
       const inline = (text) => {
         const withBold = escapeHtml(text).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
         return withBold
@@ -3047,6 +3066,14 @@
         .map((block) => {
           const lines = block.split('\n').map((l) => l.trimEnd());
           const nonEmpty = lines.filter((l) => l.trim());
+          if (nonEmpty.length === 1) {
+            const fig = nonEmpty[0].trim().match(figureMarkdownRe);
+            if (fig) {
+              const alt = escapeHtml(fig[1] || 'Lesson figure');
+              const src = escapeHtml(fig[2]);
+              return `<figure class="lesson-figure"><img src="${src}" alt="${alt}" loading="lazy" /></figure>`;
+            }
+          }
           if (nonEmpty.length && nonEmpty.every((l) => listLineRe.test(l))) {
             const html = parseListBlock(lines);
             if (html) return html;
