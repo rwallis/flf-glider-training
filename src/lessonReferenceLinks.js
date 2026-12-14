@@ -6,13 +6,25 @@
 
 const FAA = 'https://www.faa.gov';
 const AIM = `${FAA}/air_traffic/publications/atpubs/aim_html`;
+/** GFH chapter PDFs (FAA-H-8083-13). */
 const GFH_CH = (n) =>
   `${FAA}/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_${n}.pdf`;
+/**
+ * AIH chapter PDFs (FAA-H-8083-9): files are numbered cover=00 … so chapter N → (N+2).
+ * Example: chapter 3 → 05_aih_chapter_3.pdf
+ */
 const AIH_CH = (n) =>
   `${FAA}/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/${String(
     Number(n) + 2
   ).padStart(2, '0')}_aih_chapter_${n}.pdf`;
-// AIH chapter files: 03_aih_chapter_1 ... 09_aih_chapter_7 (cover=00, ack=01, preface=02)
+/**
+ * PHAK chapter PDFs (FAA-H-8083-25): same (N+2) file prefix as AIH.
+ * Example: chapter 5 → 07_phak_ch5.pdf
+ */
+const PHAK_CH = (n) =>
+  `${FAA}/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/phak/${String(
+    Number(n) + 2
+  ).padStart(2, '0')}_phak_ch${n}.pdf`;
 
 const URLS = {
   gfhFull: `${FAA}/sites/faa.gov/files/Glider-Flying-Handbook.pdf`,
@@ -23,6 +35,7 @@ const URLS = {
   aihHub: `${FAA}/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook`,
   afhHub: `${FAA}/regulations_policies/handbooks_manuals/aviation/airplane_handbook`,
   afhPdf: `${FAA}/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf`,
+  riskPdf: `${FAA}/sites/faa.gov/files/2022-06/risk_management_handbook_2A.pdf`,
   riskHub: `${FAA}/regulationspolicies/handbooksmanuals/risk-management-handbook-faa-h-8083-2a`,
   weightBalance: `${FAA}/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-1.pdf`,
   weatherHub: `${FAA}/regulationspolicies/handbooksmanuals/aviation/faa-h-8083-28-aviation-weather-handbook`,
@@ -58,6 +71,7 @@ export const PLAIN_REFERENCE_PATTERNS = [
   /^CFI-G question bank/i,
   /^SSA \/ local soaring/i,
   /^SSA Standard American Soaring Signals/i,
+  /^Soaring Flight Manual/i,
   /^Obtaining Weather Information lesson/i,
   /private-bank Figures/i,
   /`schweizer-2-33-supplement\.md`/i,
@@ -108,26 +122,73 @@ function aimUrlFromText(text) {
   return null;
 }
 
-function gfhChapter(text) {
-  const m = String(text).match(/\b(?:GFH|Glider Flying Handbook)[^\n]*?\bCh\.?\s*(\d+)\b/i);
-  if (m) return Number(m[1]);
-  const m2 = String(text).match(/\bChapter\s+(\d+)\b/i);
-  if (m2 && /GFH|8083-13/i.test(text)) return Number(m2[1]);
+function chapterNumberNear(text, bookRe) {
+  const t = String(text);
+  // "GFH Ch. 7" / "PHAK Chapter 14" / "AIH (FAA-H-8083-9) Chapter 2"
+  const near = t.match(
+    new RegExp(
+      String.raw`(?:${bookRe.source})[^\n]{0,100}?\bCh(?:apter|\.)?\s*(\d{1,2})\b`,
+      'i'
+    )
+  );
+  if (near) return Number(near[1]);
+  // "Chapter 3 — The Learning Process" when the book name appears elsewhere on the line
+  if (bookRe.test(t)) {
+    const bare = t.match(/\bCh(?:apter|\.)?\s*(\d{1,2})\b/i);
+    if (bare) return Number(bare[1]);
+  }
   return null;
 }
 
+/** True when the line cites GFH positively (not only “not in GFH”). */
+function citesGfh(text) {
+  const t = String(text);
+  if (/Glider Flying Handbook|FAA-H-8083-13/i.test(t)) return true;
+  const withoutNegation = t.replace(/\bnot\s+(?:in\s+)?GFH\b/gi, '');
+  return /\bGFH\b/i.test(withoutNegation);
+}
+
+function gfhChapter(text) {
+  if (!citesGfh(text)) return null;
+  return chapterNumberNear(text, /GFH|Glider Flying Handbook|FAA-H-8083-13/i);
+}
+
 function aihChapter(text) {
-  const m = String(text).match(/\b(?:AIH|Aviation Instructor.?s Handbook)[^\n]*?\bCh\.?\s*(\d+)\b/i);
-  if (m) return Number(m[1]);
-  // Topic-based AIH chapter mapping (8083-9B)
-  if (/Teaching Methods/i.test(text)) return 5;
+  const n = chapterNumberNear(text, /AIH|Aviation Instructor.?s Handbook|FAA-H-8083-9/i);
+  if (n) return n;
+  // Topic-based AIH chapter mapping (matches existing lesson link targets for 8083-9)
+  if (/Human Behavior/i.test(text)) return 2;
+  if (/Learning Process/i.test(text)) return 3;
+  if (/Instructional Aids/i.test(text)) return 5;
+  if (/Teaching Methods|teaching methods and student supervision/i.test(text)) return 5;
   if (/Critique and Evaluation|Critique & Evaluation|Assessment of Piloting/i.test(text)) return 6;
   if (/Planning Instructional Activity|Lesson Plans|blocks of learning/i.test(text)) return 7;
   if (/Instructor as a Professional|Responsibilities of Aviation Instructors|professionalism/i.test(text)) {
     return 8;
   }
-  if (/Learning Process|Human Behavior|Instructional Aids/i.test(text)) return 3;
-  if (/teaching methods and student supervision/i.test(text)) return 5;
+  return null;
+}
+
+/** PHAK chapter when Ch./Chapter N is cited, or a well-known topic title. */
+function phakChapter(text) {
+  const t = String(text);
+  if (!/PHAK|Pilot.?s Handbook of Aeronautical Knowledge|FAA-H-8083-25/i.test(t)) return null;
+  const n = chapterNumberNear(t, /PHAK|Pilot.?s Handbook of Aeronautical Knowledge|FAA-H-8083-25/i);
+  if (n) return n;
+  // Prefer GFH when it is named first on a dual-cite line without an explicit PHAK chapter.
+  const phakPos = t.search(/PHAK|Pilot.?s Handbook of Aeronautical Knowledge|FAA-H-8083-25/i);
+  const gfhPos = t.search(/GFH|Glider Flying Handbook|FAA-H-8083-13/i);
+  if (gfhPos >= 0 && (phakPos < 0 || gfhPos < phakPos)) return null;
+  if (/Aeromedical/i.test(t)) return 17;
+  if (/Airport Operations|airport signs/i.test(t)) return 14;
+  if (/airspace/i.test(t)) return 15;
+  if (/weather theory|temperature\/dew-point|cumulus-base/i.test(t)) return 12;
+  if (/Aerodynamics of Flight|relative wind|\bAoA\b/i.test(t)) return 5;
+  if (/principles of flight|primary control/i.test(t)) return 4;
+  if (/weight and balance/i.test(t)) return 10;
+  if (/navigation and charting/i.test(t)) return 16;
+  if (/human factors|collision avoidance/i.test(t)) return 2;
+  if (/high-lift|drag device/i.test(t)) return 6;
   return null;
 }
 
@@ -136,6 +197,15 @@ function resolveUrl(label) {
 
   // Advisory circulars
   if (/AC\s*61-65/i.test(text)) return URLS.ac6165k;
+  if (/AC\s*61-83/i.test(text)) {
+    return `${FAA}/documentLibrary/media/Advisory_Circular/AC_61-83K.pdf`;
+  }
+  if (/AC\s*61-91/i.test(text)) {
+    return `${FAA}/documentLibrary/media/Advisory_Circular/AC_61-91K.pdf`;
+  }
+  if (/AC\s*61-98/i.test(text)) {
+    return `${FAA}/documentLibrary/media/Advisory_Circular/AC_61-98E.pdf`;
+  }
   if (/AC\s*90-66/i.test(text)) return URLS.ac9066c;
   if (/AC\s*150\/5340-18/i.test(text)) return URLS.ac150534018;
   if (/AC\s*150\/5340-1\b/i.test(text)) return URLS.ac15053401;
@@ -143,6 +213,22 @@ function resolveUrl(label) {
     // Self-launch / powered-glider related AC — link to AC search page if PDF unknown
     return `${FAA}/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentNumber/61-94`;
   }
+
+  // FAASafety / WINGS
+  if (/FAASafety\.gov\s+WINGS\s+FAQ/i.test(text)) {
+    return 'https://www.faasafety.gov/onlinehelp/faq.aspx';
+  }
+  if (/FAASafety\.gov\s+WINGS|WINGS.?Pilot Proficiency/i.test(text)) {
+    return 'https://www.faasafety.gov/WINGS/pub/default.aspx';
+  }
+
+  // Federal Register (instructor certificate expiration rule)
+  if (/Federal Register.*Expiration Date on a Flight Instructor/i.test(text)) {
+    return 'https://www.federalregister.gov/documents/2024/10/01/2024-22018/removal-of-expiration-date-on-a-flight-instructor-certificate-additional-qualification-requirements';
+  }
+
+  // SSA public pages we already cite
+  if (/SSA Ground Handling/i.test(text)) return 'https://www.ssa.org/ground-handling/';
 
   // PTS / ACS (before aircraft-manual heuristics so dual-cited lines keep the PTS link)
   if (/FAA-S-8081-22/i.test(text) && !/8081-8C|8081-23/i.test(text)) return URLS.ptsPrivateGlider;
@@ -159,26 +245,36 @@ function resolveUrl(label) {
   // Aircraft manual (even when a club FLF note is tagged on the same line)
   if (/Schweizer 2-33|2-33 GFM|SGS 2-33/i.test(text)) return URLS.sgs233;
 
-  // Handbooks (prefer chapter PDFs; if multiple books named, prefer the first mention)
+  // Handbooks — prefer chapter PDFs when a chapter is cited
   const gfhCh = gfhChapter(text);
   if (gfhCh && gfhCh >= 1 && gfhCh <= 13) return GFH_CH(gfhCh);
 
   const aihCh = aihChapter(text);
   if (aihCh && aihCh >= 1 && aihCh <= 10 && /\bAIH\b|Instructor.?s Handbook|8083-9/i.test(text)) {
-    const fileNum = String(aihCh + 2).padStart(2, '0');
-    return `${FAA}/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/${fileNum}_aih_chapter_${aihCh}.pdf`;
+    return AIH_CH(aihCh);
   }
 
+  // Explicit handbook hubs / landing pages (before full-PDF fallback)
+  if (/AIH handbook landing page|confirm current chapter list/i.test(text)) return URLS.aihHub;
+  if (/GFH full handbook|GFH handbook landing/i.test(text)) return URLS.gfhFull;
+
+  const phakCh = phakChapter(text);
+  if (phakCh && phakCh >= 1 && phakCh <= 25) return PHAK_CH(phakCh);
+
+  // Full handbook / hub when no chapter PDF applies (first named book wins)
   const hits = [
     [/PHAK|Pilot.?s Handbook of Aeronautical Knowledge|FAA-H-8083-25/i, URLS.phakPdf],
-    [/Glider Flying Handbook|\bGFH\b|FAA-H-8083-13/i, URLS.gfhFull],
     [/\bAIH\b|Aviation Instructor.?s Handbook|FAA-H-8083-9/i, URLS.aihPdf],
     [/Airplane Flying Handbook|FAA-H-8083-3/i, URLS.afhPdf],
-    [/Risk Management Handbook|FAA-H-8083-2/i, URLS.riskHub],
+    [/Risk Management Handbook|FAA-H-8083-2/i, URLS.riskPdf],
     [/Weight and Balance Handbook|FAA-H-8083-1/i, URLS.weightBalance],
     [/Aviation Weather Handbook|FAA-H-8083-28/i, URLS.weatherHub]
   ];
   let best = null;
+  if (citesGfh(text)) {
+    const m = text.match(/\bGFH\b|Glider Flying Handbook|FAA-H-8083-13/i);
+    if (m) best = { pos: m.index ?? 0, url: URLS.gfhFull };
+  }
   for (const [re, url] of hits) {
     const m = text.match(re);
     if (!m) continue;
@@ -218,18 +314,38 @@ function resolveUrl(label) {
   return null;
 }
 
+function existingUrlFrom(raw) {
+  const text = String(raw || '').trim();
+  const m = text.match(/\s+[—–]\s+((?:https?:\/\/|\/)[^\s]+)\s*$/);
+  if (m) return m[1].replace(/[.,;)]+$/, '');
+  const only = text.match(/^((?:https?:\/\/|\/aircraft\/)\S+)\s*$/);
+  return only ? only[1] : null;
+}
+
+/** Keep only authoritative / in-app URLs when the mapper has no rewrite. */
+function isPreservableUrl(url) {
+  if (!url) return false;
+  if (url.startsWith('/')) return true;
+  return /^https:\/\/(?:www\.)?(?:faa\.gov|ecfr\.gov|aviationweather\.gov|ssa\.org|soaringsafety\.org|federalregister\.gov|faasafety\.gov)\b/i.test(
+    url
+  );
+}
+
 /**
  * @returns {{ label: string, url: string|null, linked: boolean, original: string }}
  */
 export function resolveLessonReference(raw) {
   const original = String(raw || '').trim();
   const label = stripExistingUrl(original) || original;
-  // Remap from the citation text so stale embedded URLs can be corrected.
-  const url = resolveUrl(label);
+  // Prefer a mapped URL so stale mirrors (NTSB, study sites) can be corrected.
+  const mapped = resolveUrl(label);
+  const prior = mapped ? null : existingUrlFrom(original);
+  const preserved = prior && isPreservableUrl(prior) ? prior : null;
+  const url = mapped || preserved || null;
   return {
     original,
     label,
-    url: url || null,
+    url,
     linked: Boolean(url)
   };
 }
@@ -263,10 +379,19 @@ export function referenceUrlsForVerification() {
   const samples = [
     URLS.gfhFull,
     GFH_CH(6),
+    GFH_CH(7),
     URLS.phakPdf,
+    PHAK_CH(5),
+    PHAK_CH(14),
     URLS.aihPdf,
-    `${FAA}/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/09_aih_chapter_7.pdf`,
+    AIH_CH(2),
+    AIH_CH(3),
+    AIH_CH(7),
     URLS.afhPdf,
+    URLS.riskPdf,
+    URLS.riskHub,
+    URLS.weightBalance,
+    URLS.weatherHub,
     URLS.ptsPrivateGlider,
     URLS.ptsCommercialGlider,
     URLS.ptsCfiGlider,
@@ -286,4 +411,4 @@ export function referenceUrlsForVerification() {
   return samples;
 }
 
-export { URLS, GFH_CH, ecfrSection };
+export { URLS, GFH_CH, AIH_CH, PHAK_CH, ecfrSection };

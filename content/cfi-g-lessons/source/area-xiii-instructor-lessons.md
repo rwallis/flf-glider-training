@@ -227,7 +227,7 @@ Select and apply appropriate teaching methods (lecture, discussion, guided discu
 ### 10. References
 
 - AIH (FAA-H-8083-9) — Teaching Methods (lecture, discussion, guided discussion, demonstration–performance, e-learning / computer-assisted instruction) — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf
-- AIH — Instructional Aids and Training Technologies — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf
+- AIH — Instructional Aids and Training Technologies — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/07_aih_chapter_5.pdf
 - AIH — The Learning Process (levels of learning: rote, understanding, application, correlation) — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf
 - FAA-S-8081-8C / current CFI PTS or ACS — Fundamentals of Instructing knowledge areas, as applicable — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
@@ -446,7 +446,7 @@ Demonstrate the personal characteristics and professional responsibilities of an
 ### 10. References
 
 - AIH (FAA-H-8083-9) — The Instructor as a Professional; Responsibilities of Aviation Instructors; Professionalism and ethics guidance as presented in the handbook — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/10_aih_chapter_8.pdf
-- AIH — Human Behavior / learner reactions and barriers as they affect instruction — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/05_aih_chapter_3.pdf
+- AIH — Human Behavior / learner reactions and barriers as they affect instruction — https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/aviation_instructors_handbook/04_aih_chapter_2.pdf
 - 14 CFR part 61 — flight instructor privileges, limitations, and endorsement duties (overview; detailed logbook work in Logbook Entries & Certificate Endorsements) — https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61
 - FAA-S-8081-8C / current CFI PTS or ACS — instructor responsibilities knowledge, as applicable — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 

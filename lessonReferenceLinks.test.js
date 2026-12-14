@@ -77,6 +77,35 @@ test('reference mapper hits eCFR, AIM, GFH, PTS, and AC patterns', () => {
   assert.match(parsed.url, /chap4_section_3\.html/);
 });
 
+test('PHAK and AIH chapter citations prefer official chapter PDFs', () => {
+  assert.match(
+    resolveLessonReference('PHAK (FAA-H-8083-25) Ch. 5 Aerodynamics of Flight').url,
+    /07_phak_ch5\.pdf$/
+  );
+  assert.match(
+    resolveLessonReference('PHAK Chapter 14 Airport Operations — airport signs').url,
+    /16_phak_ch14\.pdf$/
+  );
+  assert.match(
+    resolveLessonReference(
+      'AIH (FAA-H-8083-9) Chapter 2 — Human Behavior (motivation and learner differences context)'
+    ).url,
+    /04_aih_chapter_2\.pdf$/
+  );
+  assert.match(
+    resolveLessonReference('AIH (FAA-H-8083-9) Chapter 3 — The Learning Process').url,
+    /05_aih_chapter_3\.pdf$/
+  );
+  assert.match(
+    resolveLessonReference('Risk Management Handbook (FAA-H-8083-2)').url,
+    /risk_management_handbook_2A\.pdf$/
+  );
+  assert.equal(
+    resolveLessonReference('Schweizer 2-33 GFM / FLF notes').url,
+    '/aircraft/sgs-233-flight-erection-maintenance-manual.pdf'
+  );
+});
+
 test('index.html renders reference labels as new-tab links', () => {
   const html = readFileSync(path.join(root, 'public', 'index.html'), 'utf8');
   assert.match(html, /function formatLessonReferenceHtml/);

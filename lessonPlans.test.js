@@ -338,7 +338,7 @@ test('earlier requested lesson edits survive the restructure', async () => {
   assert.match(landingText, /crab into the wind to maintain desired path/i);
   assert.match(landingText, /upwind wing/i);
   assert.match(landingText, /opposite rudder/i);
-  assert.match(landingText, /faasafety\.gov.*schweizer_2_33_manual/i);
+  assert.match(landingText, /\/aircraft\/sgs-233-flight-erection-maintenance-manual\.pdf/i);
   assert.match(landingText, /gfh_chapter_7\.pdf/i);
   assert.ok(
     (landing.schedule || []).some((row) => /crab then align vs wing-low/i.test(row.item || ''))
