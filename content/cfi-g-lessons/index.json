@@ -171,7 +171,8 @@
         "xiii-planning-instructional-activity",
         "xiii-use-of-distracted-during-flight-training",
         "xiii-logbook-entries-certificate-endorsements",
-        "xiii-cfi-g-currency"
+        "xiii-cfi-g-currency",
+        "xiii-flight-review-and-wings"
       ]
     }
   ],
@@ -728,6 +729,17 @@
       "title": "Use of Distracted During Flight Training"
     },
     {
+      "id": "xiii-flight-review-and-wings",
+      "area": "XIII",
+      "area_title": "Instructor Lessons",
+      "area_order": 13,
+      "task": "FR",
+      "display_code": "FR",
+      "instructor_only": true,
+      "pts_task": "Area XIII instructor lesson",
+      "title": "Flight Review & WINGS"
+    },
+    {
       "id": "xiii-instructor-characteristics-responsibilities",
       "area": "XIII",
       "area_title": "Instructor Lessons",
@@ -783,5 +795,5 @@
       "title": "Teaching Methods"
     }
   ],
-  "count": 63
+  "count": 64
 }

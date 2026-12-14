@@ -24,7 +24,7 @@ test('every lesson has a quiz of 5 to 10 three-choice questions', async () => {
   for (const area of index.areas || []) {
     for (const id of area.lesson_ids || []) order.push(id);
   }
-  assert.equal(order.length, 63);
+  assert.equal(order.length, 64);
   const content = await loadLessonQuizContent();
   assert.equal(content.track.id, 'lessons');
   assert.equal(content.track.title, 'Lessons');
@@ -211,7 +211,7 @@ test('ground handling quiz parks facing the wind with spoilers open and no tie-d
 test('student quiz catalog omits instructor-only lessons', async () => {
   const full = await loadLessonQuizContent({ includeInstructorOnly: true });
   const student = await loadLessonQuizContent({ includeInstructorOnly: false });
-  assert.equal(full.lessonCount, 63);
+  assert.equal(full.lessonCount, 64);
   assert.equal(student.lessonCount, 55);
   assert.equal(student.catalog.some((lesson) => lesson.id.startsWith('xiii-')), false);
   assert.ok(full.catalog.some((lesson) => lesson.id === 'xiii-teaching-methods'));
@@ -221,7 +221,7 @@ test('student quiz catalog omits instructor-only lessons', async () => {
 test('Area XIII quizzes address the instructor, not a trainee actor', async () => {
   const content = await loadLessonQuizContent({ includeInstructorOnly: true });
   const xiiiIds = content.catalog.filter((lesson) => lesson.id.startsWith('xiii-')).map((l) => l.id);
-  assert.equal(xiiiIds.length, 8);
+  assert.equal(xiiiIds.length, 9);
   for (const id of xiiiIds) {
     const cards = content.cards.filter((card) => card.topic_id === lessonQuizTopicId(id));
     assert.ok(cards.length >= 5, `${id} quiz missing`);
@@ -243,6 +243,7 @@ test('new group A and B lesson quizzes each have 5 to 10 questions', async () =>
     'xiii-use-of-distracted-during-flight-training',
     'xiii-logbook-entries-certificate-endorsements',
     'xiii-cfi-g-currency',
+    'xiii-flight-review-and-wings',
     'vii-regulations-publications',
     'vii-national-airspace-system',
     'vii-navigation-flight-planning',
@@ -272,6 +273,16 @@ test('new group A and B lesson quizzes each have 5 to 10 questions', async () =>
     .map((card) => `${card.question} ${card.answer}`)
     .join('\n');
   assert.match(learningQuiz, /rote|primacy|laws of learning/i);
+  const flightReviewQuiz = content.cards
+    .filter((card) => card.topic_id === lessonQuizTopicId('xiii-flight-review-and-wings'))
+    .map((card) => `${card.question} ${card.answer} ${card.details.summary}`)
+    .join('\n');
+  assert.match(flightReviewQuiz, /61\.56|flight review/i);
+  assert.match(flightReviewQuiz, /three instructional|traffic-pattern altitude/i);
+  assert.match(flightReviewQuiz, /WINGS|61\.56\(e\)/i);
+  assert.match(flightReviewQuiz, /A\.69|A\.70|61-65/i);
+  assert.match(flightReviewQuiz, /FLF practice|FAASafety/i);
+  assert.equal(/\b(is correct|is wrong|incorrect)\b/i.test(flightReviewQuiz), false);
 });
 
 test('lesson quiz deep links parse and rebuild', () => {

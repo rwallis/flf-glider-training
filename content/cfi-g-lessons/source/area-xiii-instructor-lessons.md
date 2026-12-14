@@ -5,7 +5,7 @@
 
 **Instructor standards.** Completion standards match the knowledge and practical teaching skills expected in the Aviation Instructor’s Handbook (FAA-H-8083-9) and 14 CFR part 61 for flight instructor applicants. Measure yourself against those standards.
 
-**Area XIII note:** Instructor Lessons cover the learning process, teaching methods, critique and evaluation, instructor characteristics and responsibilities, planning instructional activity, managing distractions during dual instruction, logbook entries with certificate endorsements, and CFI-G currency. These are ground/FOI lessons; Flight Lesson time is not applicable.
+**Area XIII note:** Instructor Lessons cover the learning process, teaching methods, critique and evaluation, instructor characteristics and responsibilities, planning instructional activity, managing distractions during dual instruction, logbook entries with certificate endorsements, CFI-G currency, and conducting a flight review with FAA WINGS. These are ground/FOI lessons; Flight Lesson time is not applicable. When you study Flight Review & WINGS, the person under review is the pilot/learner; Section 6 is still your own Instructor Practice Actions.
 
 ## Lessons in this file
 - [The Learning Process](#the-learning-process)
@@ -16,6 +16,7 @@
 - [Use of Distracted During Flight Training](#use-of-distracted-during-flight-training)
 - [Logbook Entries & Certificate Endorsements](#logbook-entries--certificate-endorsements)
 - [CFI-G Currency](#cfi-g-currency)
+- [Flight Review & WINGS](#flight-review--wings)
 
 ---
 ## The Learning Process
@@ -923,5 +924,129 @@ Record what you practiced, what went well, and what to reinforce next time. Entr
 *Ground lesson: Area XIII, CFI-G Currency*
 *Lesson id: xiii-cfi-g-currency*
 *Display code: CC*
+*Instructor only: yes*
+
+---
+## Flight Review & WINGS
+
+> **Affirmation:** I conduct a flight review that proves the learner can fly safely—Part 91 and the needed maneuvers, an honest endorsement when earned, and WINGS recorded correctly when that path replaces the review.
+
+**Instructor objective:** Plan and conduct a glider flight review under 14 CFR §61.56 (including the glider three-flight option), complete the correct AC 61-65 logbook endorsement, retain instructor records as required, and complete or record an FAA WINGS phase that can satisfy §61.56(e) in place of a traditional flight review.
+
+### 1. Affirmation
+
+I conduct a flight review that proves the learner can fly safely—Part 91 and the needed maneuvers, an honest endorsement when earned, and WINGS recorded correctly when that path replaces the review.
+
+### 2. Objective
+
+Plan and conduct a glider flight review under 14 CFR §61.56 (including the glider three-flight option), complete the correct AC 61-65 logbook endorsement, retain instructor records as required, and complete or record an FAA WINGS phase that can satisfy §61.56(e) in place of a traditional flight review.
+
+In this lesson, **you** are the instructor studying the topic. The person under review is the **learner** (the certificated pilot).
+
+- **§61.56(a) contents (default):** minimum **1 hour ground** and **1 hour flight** training. Include a review of current **part 91** general operating and flight rules, and a review of the maneuvers and procedures that, **at your discretion**, are necessary for the learner to demonstrate safe exercise of the privileges of the pilot certificate. AC 61-98E: this is a training event with proficiency evaluated—not a practical test; more than the minimum hours may be required.
+- **Glider option — §61.56(b):** glider pilots may substitute a minimum of **three instructional flights** in a glider, **each** including a flight to traffic-pattern altitude, **in lieu of the 1 hour of flight training** in (a). The **1 hour of ground** still applies unless another exception in §61.56 applies (for example (f) for certain flight instructors).
+- **PIC requirement — §61.56(c):** within the preceding 24 calendar months, a satisfactory flight review in an aircraft for which the pilot is rated, given by an authorized instructor, **and** a logbook endorsement certifying satisfactory completion—except when (d), (e), or (g) applies.
+- **Other exceptions (know, do not invent):** (d) certain proficiency checks / practical tests; (e) **one or more phases** of an FAA-sponsored pilot proficiency program (**WINGS**); (f) flight-instructor ground-hour relief when recent experience / FIRC paths apply; (g) student pilots with current solo endorsement in training. Sources do **not** replace your duty to read the current eCFR text for the exact exception you claim.
+- **WINGS (AC 61-91K / FAASafety.gov):** levels **Basic**, **Advanced**, and **Master**; phases within each level. A phase generally needs the knowledge and flight credits listed on the learner’s My WINGS checklist (commonly **3 knowledge + 3 flight** credits for Basic), completed within **12 months**. Flight activities are flown with a qualified instructor to ACS/PTS standards; you **validate** credit on FAASafety.gov (CFI portal or credit-request email). Online knowledge courses often credit automatically. **§61.56(e):** satisfactorily completing **one or more phases** within the 24-calendar-month window means the learner need not accomplish a separate §61.56(a) flight review. Each new phase resets that relief. AC 61-91K: current task lists live on **https://www.FAASafety.gov**—minor program changes may appear there without a new AC revision.
+- **Endorsements (AC 61-65K current samples):**
+  - **A.69** flight review: *I certify that [name], [grade], [certificate number], has satisfactorily completed a flight review of 14 CFR § 61.56(a) on [date].* No logbook entry reflecting unsatisfactory performance is required—log dual given and plan more training.
+  - **A.70** WINGS phase: *I certify that [name], [grade], [certificate number], has satisfactorily completed Level: [Basic/Advanced/Master], PHASE NO. [..] OF A WINGS PROGRAM ON [DATE].* AC 61-91K also offers optional phase-completion wording tied to §61.56(e); the FAASafety completion record is the primary proof of the phase.
+- **§61.189 records:** sign the learner’s logbook for flight/ground training you give ((a)). Keep the instructor record required for **solo** and **knowledge/practical-test** endorsements ((b)) and retain required records **at least 3 years** ((c)). **AC 61-98E:** keeping a copy of the flight-review plan of action is recommended but **not required by §61.189**. **Where sources do not say:** §61.189 does not list a separate mandatory instructor-file entry just for a §61.56 flight-review or WINGS endorsement—still sign the learner’s book for training given.
+- **Instructor qualifications (AC 61-98E):** hold category/class (and type if needed) on your pilot certificate and the matching flight instructor rating/privilege for the aircraft used; observe §61.195 limits; get current in an unfamiliar make/model before giving the review in it.
+- **FLF practice (not a regulation):** club choice of which FAASafety glider flight activities to use; whether club members are steered toward a traditional §61.56 endorsement, a WINGS phase, or both; any local checklist beyond AC 61-98 appendices; optional retention of flight-review plans and WINGS validation screenshots in the instructor file.
+
+### 3. Schedule
+
+- Discussion 10 minutes — Review the objective, equipment, setup and safety, common errors, and understanding check for Flight Review & WINGS.
+- Self-study §61.56, AC 61-98E Chapter 4, AC 61-65K A.69/A.70, AC 61-91K / FAASafety WINGS overview 15 minutes
+- Practice building a glider flight-review plan (ground Part 91 + flight or three-flight option) and drafting endorsements 15 minutes
+- Practice-teaching the WINGS path: credits, CFI validation, and when a phase replaces §61.56(a) 10 minutes
+- Self-check against completion standards and answer the understanding check 5 minutes
+- Flight Lesson 0 minutes — Not applicable — instructor ground/FOI lesson; no learner flight in this study block.
+- Postflight discussion 5 minutes — Instructor self-review: which path you will offer next (traditional review vs WINGS) and what records you will keep.
+
+**Total:** 60 minutes (flight lesson 0 minutes).
+
+### 4. Equipment, Setup and Safety
+
+**Equipment:**
+- Current eCFR access for §§61.56 and 61.189 (and §61.195 rating limits as needed)
+- AC 61-98E (flight review guidance); AC 61-65K endorsement samples A.69 / A.70; AC 61-91K WINGS overview
+- FAASafety.gov account access (or screenshots of My WINGS / CFI validation flow) for practice discussion
+- Sample learner logbook pages; blank instructor record form; Private/Commercial Glider PTS or ACS as the proficiency reference
+- AC 61-98E Appendix D/F checklists as optional job aids (training copies)
+
+**Setup and safety:**
+- Practice endorsements only on sample pages—never alter a real learner’s logbook during drills.
+- Verify AC revision letters (61-98E, 61-65K, 61-91K as of this lesson) against the live FAA library before teaching sample language.
+- Do not treat the flight review as a pass/fail checkride; if the learner is not ready, log dual, withhold the endorsement, and plan more training (AC 61-98E / AC 61-65K).
+- Confirm you are rated and current enough in the glider before conducting the review flight (AC 61-98E / §61.195).
+
+### 5. Instructor Actions
+
+1. **Plan:** Review the learner’s certificate, ratings, logbook recency, and usual flying; agree on traditional §61.56 review vs WINGS phase path (AC 61-98E Ch. 4).
+2. **Demonstrate:** Sketch a glider review: Part 91 ground topics; either ≥1 hour flight or three instructional flights to pattern altitude; pick maneuvers that prove safe privileges.
+3. **Practice:** Write sample A.69 and A.70 endorsements; walk the FAASafety validation steps for a flight activity and for phase completion.
+4. **Self-evaluate:** Separate unsatisfactory review (no failure endorsement—more training) from a completed WINGS phase that satisfies §61.56(e).
+5. **Reinforce:** State what §61.189 requires you to sign and keep, and what AC 61-98E only recommends retaining.
+
+### 6. Instructor Practice Actions
+
+- Review the affirmation, objective, and completion standards before the discussion block.
+- Read §61.56(a)–(e) and §61.56(b) on eCFR; write in your own words when the three-flight glider option may replace the one flight hour.
+- Draft a sample plan of action for a private pilot glider learner who flies locally and has been inactive for 18 months.
+- Practice the A.69 and A.70 endorsement blanks from AC 61-65K without inventing extra required phrases.
+- Teach back how a CFI validates a WINGS flight activity and why a completed phase can replace a separate flight review under §61.56(e).
+- Answer the understanding check and note FLF vs sourced items in the Notes Log.
+
+### 7. Completion Standards
+
+- States the §61.56(a) minimum of 1 hour ground and 1 hour flight, the required Part 91 review, and instructor discretion over maneuvers needed for safe privileges.
+- Correctly explains the §61.56(b) glider substitute of three instructional flights to traffic-pattern altitude in lieu of the one flight hour.
+- Describes when a WINGS phase satisfies §61.56(e), including Basic/Advanced/Master levels and that current credit details live on FAASafety.gov (AC 61-91K).
+- Writes AC 61-65K A.69 and A.70 sample endorsements with the required blanks filled for a scenario.
+- Explains unsatisfactory review handling: no “failure” endorsement; log dual and continue training (AC 61-65K / AC 61-98E).
+- States §61.189(a)–(c) duties (sign training given; retain required endorsement records at least 3 years) and flags that a flight-review plan copy is recommended by AC 61-98E but not required by §61.189.
+- Distinguishes **FLF practice** (local WINGS activity choice, optional extra recordkeeping) from regulation and AC text.
+
+### 8. Common Errors
+
+| Cue you notice | Likely cause | Correction you coach |
+| --- | --- | --- |
+| Treats 1+1 hours as a hard ceiling | Minimum mistaken for maximum | Teach proficiency-based review; add time until safe privileges are shown (AC 61-98E) |
+| Skips Part 91 ground because “we’re only flying” | Incomplete §61.56(a) | Always include current part 91 review with the flight work |
+| Uses three short hops that never reach pattern altitude | Misreads §61.56(b) | Each of the three instructional flights must include a flight to traffic-pattern altitude |
+| Writes a “failed flight review” endorsement | Checkride mindset | Log dual only; withhold A.69; plan more training |
+| Endorses A.69 after a WINGS phase without checking the phase record | Confuses paths | For §61.56(e), confirm the FAASafety phase; use A.70 (or AC 61-91 optional wording) as appropriate |
+| Never validates WINGS flight credits online | Paper-only habit | Use CFI portal or credit-request validation on FAASafety.gov |
+| Claims §61.189 requires a filed copy of every flight-review plan | Over-reading the rule | Sign training in the learner’s logbook; keep required (b) records 3 years; plan copy is AC-recommended |
+| Gives a review in a glider category/class you are not endorsed to teach | Ignoring AC 61-98E / §61.195 | Match instructor ratings to the aircraft; get current before the flight |
+
+### 9. Teaching Aid and Understanding Check
+
+**Aid:** eCFR §61.56 / §61.189 bookmarks; AC 61-98E Ch. 4 + Appendices D/F; AC 61-65K A.69/A.70; AC 61-91K; FAASafety.gov My WINGS / CFI validation screenshots (training copies).
+
+**Check:** “As an instructor, a private pilot glider learner wants a flight review. When may you use three instructional flights instead of one flight hour, what must still be covered on the ground, how do you endorse a satisfactory review versus a completed Basic WINGS phase, and what does §61.189 actually require you to keep?”
+
+### 10. References
+
+- 14 CFR §61.56 Flight review — https://www.ecfr.gov/current/title-14/section-61.56
+- 14 CFR §61.189 Flight instructor records — https://www.ecfr.gov/current/title-14/section-61.189
+- 14 CFR §61.195 Flight instructor limitations and qualifications — https://www.ecfr.gov/current/title-14/section-61.195
+- AC 61-98E Currency Requirements and Guidance for the Flight Review and Instrument Proficiency Check (10/30/24) — https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_61-98E.pdf
+- AC 61-65K Certification: Pilots and Flight and Ground Instructors (endorsement samples A.69 / A.70) — https://www.faa.gov/documentlibrary/media/advisory_circular/ac_61-65K.pdf
+- AC 61-91K WINGS—Pilot Proficiency Program (10/30/24) — https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_61-91K.pdf
+- FAASafety.gov WINGS (current phase/credit requirements and CFI validation) — https://www.faasafety.gov/WINGS/pub/default.aspx
+- FAASafety.gov WINGS FAQ (requesting/validating credit) — https://www.faasafety.gov/onlinehelp/faq.aspx
+- Private Pilot — Glider PTS / current testing standards as proficiency reference for maneuvers you select — https://www.faa.gov/training_testing/testing/acs
+
+### 11. Notes Log
+
+Record what you practiced, what went well, and what to reinforce next time. Entries are saved per instructor and per lesson with the lesson progress notes below.
+
+---
+*Ground lesson: Area XIII, Flight Review & WINGS*
+*Lesson id: xiii-flight-review-and-wings*
+*Display code: FR*
 *Instructor only: yes*
 

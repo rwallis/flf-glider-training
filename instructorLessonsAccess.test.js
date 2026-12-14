@@ -106,7 +106,7 @@ test('API hides instructor-only lessons and quizzes from students', async () => 
   try {
     const plans = await jsonRequest(instructorSrv.base, '/api/lesson-plans');
     assert.equal(plans.status, 200);
-    assert.equal(plans.data.count, 63);
+    assert.equal(plans.data.count, 64);
     assert.ok((plans.data.areas || []).some((a) => a.area === 'XIII'));
 
     const lesson = await jsonRequest(
@@ -117,18 +117,30 @@ test('API hides instructor-only lessons and quizzes from students', async () => 
     assert.equal(lesson.data.lesson.display_code, 'LE');
     assert.ok(lesson.data.lesson.instructor_only);
 
-    for (const id of ['xiii-the-learning-process', 'xiii-cfi-g-currency']) {
+    for (const id of [
+      'xiii-the-learning-process',
+      'xiii-cfi-g-currency',
+      'xiii-flight-review-and-wings'
+    ]) {
       const row = await jsonRequest(instructorSrv.base, `/api/lesson-plans/${id}`);
       assert.equal(row.status, 200, id);
       assert.ok(row.data.lesson.instructor_only);
     }
 
+    const fr = await jsonRequest(
+      instructorSrv.base,
+      '/api/lesson-plans/xiii-flight-review-and-wings'
+    );
+    assert.equal(fr.status, 200);
+    assert.equal(fr.data.lesson.display_code, 'FR');
+
     const quizzes = await jsonRequest(instructorSrv.base, '/api/lesson-quizzes');
     assert.equal(quizzes.status, 200);
-    assert.equal(quizzes.data.lesson_count, 63);
+    assert.equal(quizzes.data.lesson_count, 64);
     assert.ok((quizzes.data.lessons || []).some((l) => l.id === 'xiii-teaching-methods'));
     assert.ok((quizzes.data.lessons || []).some((l) => l.id === 'xiii-the-learning-process'));
     assert.ok((quizzes.data.lessons || []).some((l) => l.id === 'xiii-cfi-g-currency'));
+    assert.ok((quizzes.data.lessons || []).some((l) => l.id === 'xiii-flight-review-and-wings'));
   } finally {
     await instructorSrv.close();
   }

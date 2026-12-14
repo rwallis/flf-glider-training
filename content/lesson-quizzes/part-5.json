@@ -1,5 +1,5 @@
 {
-  "note": "Lesson quiz questions, part 5: Area XIII instructor-only FOI lessons (the learning process, teaching methods, critique and evaluation, instructor characteristics, planning instructional activity, distractions during flight training, logbook entries with certificate endorsements, and CFI-G currency). Phrased for the instructor or instructor candidate as the learner.",
+  "note": "Lesson quiz questions, part 5: Area XIII instructor-only FOI lessons (the learning process, teaching methods, critique and evaluation, instructor characteristics, planning instructional activity, distractions during flight training, logbook entries with certificate endorsements, CFI-G currency, and flight review with WINGS). Phrased for the instructor or instructor candidate as the learner.",
   "lessons": {
     "xiii-teaching-methods": [
       {
@@ -655,6 +655,108 @@
         ],
         "answer": "Required instructor records of endorsements/training (retain at least 3 years) support accountability and document paths that rely on training history",
         "why": "Section 61.189 requires instructor records and retention. Those records also support endorsement discipline and some recent-experience narratives that depend on training history."
+      }
+    ],
+    "xiii-flight-review-and-wings": [
+      {
+        "q": "As an instructor, what is the default minimum content of a flight review under 14 CFR §61.56(a)?",
+        "choices": [
+          "A minimum of 1 hour of ground training and 1 hour of flight training, including a review of part 91 and maneuvers needed for safe privileges",
+          "A practical test scored to ACS tolerances with a pass or fail stamp",
+          "Only an online quiz with no flight"
+        ],
+        "answer": "A minimum of 1 hour of ground training and 1 hour of flight training, including a review of part 91 and maneuvers needed for safe privileges",
+        "why": "Section 61.56(a) sets those hour floors and requires a part 91 review plus maneuvers and procedures you select so the learner can show safe exercise of privileges. AC 61-98E treats it as training with proficiency evaluated, not a practical test."
+      },
+      {
+        "q": "As an instructor, when may a glider pilot use the §61.56(b) substitute for the one hour of flight training?",
+        "choices": [
+          "With a minimum of three instructional flights in a glider, each including a flight to traffic-pattern altitude",
+          "With any three launches of any length, even if none reach pattern altitude",
+          "Only when the learner also holds an airplane rating"
+        ],
+        "answer": "With a minimum of three instructional flights in a glider, each including a flight to traffic-pattern altitude",
+        "why": "Section 61.56(b) allows those three instructional flights in lieu of the one hour of flight training in (a). Each flight must include a climb to traffic-pattern altitude. The ground-hour requirement still applies unless another exception in §61.56 applies."
+      },
+      {
+        "q": "As an instructor, how can a completed FAA WINGS phase affect the flight-review requirement?",
+        "choices": [
+          "Under §61.56(e), satisfactorily completing one or more phases within the required 24-calendar-month window means the learner need not accomplish a separate §61.56(a) flight review",
+          "WINGS never relates to §61.56",
+          "WINGS replaces medical certificate requirements only"
+        ],
+        "answer": "Under §61.56(e), satisfactorily completing one or more phases within the required 24-calendar-month window means the learner need not accomplish a separate §61.56(a) flight review",
+        "why": "Section 61.56(e) and AC 61-91K state that a satisfactorily completed phase of the FAA-sponsored pilot proficiency program satisfies the flight-review requirement for that period. Each new phase renews that relief."
+      },
+      {
+        "q": "As an instructor, which statement matches the WINGS program structure on FAASafety.gov / AC 61-91K?",
+        "choices": [
+          "Levels include Basic, Advanced, and Master; phases are earned with the knowledge and flight credits shown on the learner’s My WINGS checklist, generally completed within 12 months",
+          "There is only one lifetime WINGS certificate with no phases",
+          "Only Master level exists, and it requires an ATP certificate first"
+        ],
+        "answer": "Levels include Basic, Advanced, and Master; phases are earned with the knowledge and flight credits shown on the learner’s My WINGS checklist, generally completed within 12 months",
+        "why": "AC 61-91K describes Basic, Advanced, and Master levels with phases inside each level. Current credit details live on FAASafety.gov; a Basic phase commonly uses three knowledge and three flight credits completed within 12 months."
+      },
+      {
+        "q": "As an instructor, how do you record WINGS flight-activity credit for a learner?",
+        "choices": [
+          "Validate that the learner met the activity standard, then confirm credit through FAASafety.gov (CFI portal or the learner’s credit-request email flow)",
+          "Only write the activity number on a napkin with no online record",
+          "Ask the learner to self-certify flight tasks without an instructor"
+        ],
+        "answer": "Validate that the learner met the activity standard, then confirm credit through FAASafety.gov (CFI portal or the learner’s credit-request email flow)",
+        "why": "Flight tasks require a qualified instructor and online validation on FAASafety.gov. Knowledge courses often credit automatically; flight credits need your verification."
+      },
+      {
+        "q": "As an instructor, which AC 61-65K sample endorses a satisfactory §61.56 flight review?",
+        "choices": [
+          "A.69 wording that the named learner has satisfactorily completed a flight review of 14 CFR §61.56(a) on the stated date",
+          "A solo endorsement under §61.87",
+          "A high-performance airplane endorsement under §61.31"
+        ],
+        "answer": "A.69 wording that the named learner has satisfactorily completed a flight review of 14 CFR §61.56(a) on the stated date",
+        "why": "AC 61-65K sample A.69 is the flight-review completion endorsement. Fill name, certificate grade and number, and date. No unsatisfactory-performance endorsement is required if the learner is not ready."
+      },
+      {
+        "q": "As an instructor, which AC 61-65K sample endorses completion of a WINGS phase for §61.56(e)?",
+        "choices": [
+          "A.70 wording that the named learner has satisfactorily completed the stated Basic, Advanced, or Master level and phase number of a WINGS program on the stated date",
+          "Only an unsigned sticky note in the glider",
+          "A.69 alone, even when no flight review was given and no WINGS phase exists"
+        ],
+        "answer": "A.70 wording that the named learner has satisfactorily completed the stated Basic, Advanced, or Master level and phase number of a WINGS program on the stated date",
+        "why": "AC 61-65K sample A.70 matches §61.56(e). Confirm the FAASafety phase record before signing. AC 61-91K also offers optional phase-completion wording."
+      },
+      {
+        "q": "As an instructor, if the learner does not show safe privileges on the flight review, what should you do?",
+        "choices": [
+          "Log the dual training given, withhold the satisfactory endorsement, and plan more training—do not enter a failed flight review",
+          "Stamp FAILED FLIGHT REVIEW in the logbook in red",
+          "Issue A.69 anyway so the 24 months restart"
+        ],
+        "answer": "Log the dual training given, withhold the satisfactory endorsement, and plan more training—do not enter a failed flight review",
+        "why": "AC 61-65K and AC 61-98E say no unsatisfactory flight-review endorsement is required. The review is not a practical test; continue training until the learner can exercise privileges safely."
+      },
+      {
+        "q": "As an instructor, what does §61.189 require you to do when you give flight or ground training during a review?",
+        "choices": [
+          "Sign the learner’s logbook for the training given, keep the instructor records the section requires (such as solo and test endorsements), and retain required records at least 3 years",
+          "Keep nothing if the airport is busy",
+          "File FAA Form 8710-1 for every dual pattern flight"
+        ],
+        "answer": "Sign the learner’s logbook for the training given, keep the instructor records the section requires (such as solo and test endorsements), and retain required records at least 3 years",
+        "why": "Section 61.189(a)–(c) requires signing training given, maintaining specified endorsement records, and retaining them at least three years. AC 61-98E notes that keeping a flight-review plan copy is recommended but not required by §61.189."
+      },
+      {
+        "q": "As an instructor, which item is FLF practice rather than a sourced FAA requirement?",
+        "choices": [
+          "Which specific FAASafety glider WINGS flight activities the club prefers to use for members",
+          "The §61.56(a) requirement to review part 91",
+          "The existence of Basic, Advanced, and Master WINGS levels in AC 61-91K"
+        ],
+        "answer": "Which specific FAASafety glider WINGS flight activities the club prefers to use for members",
+        "why": "Regulations and ACs set the flight-review and WINGS framework. Club choice of which published WINGS activities to emphasize, and optional extra record copies, are local practice—not text in §61.56."
       }
     ]
   }
