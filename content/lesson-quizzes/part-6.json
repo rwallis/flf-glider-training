@@ -480,7 +480,7 @@
           "Only from the towplane’s propwash after release"
         ],
         "answer": "Along the sloping flight path opposite the glider’s motion, with lift drawn perpendicular to that relative wind",
-        "why": "Relative wind is opposite the flight path through the air. In a steady glide the path slopes down, so when you draw the relative-wind arrow it tilts slightly up from the horizon. Lift acts perpendicular to the relative wind (and flight path), so it leans a little aft of vertical—not straight “up” unless the path is level. (GFH Ch. 3; PHAK Ch. 5)"
+        "why": "Relative wind is opposite the flight path. In a steady glide the path slopes down, so the relative-wind arrow you draw tilts slightly up from the horizon. Lift is perpendicular to the relative wind (and flight path), so it leans a little aft of vertical—not straight “up” unless the path is level. (GFH Ch. 3; PHAK Ch. 5)"
       },
       {
         "q": "What two lines make the angle of attack, and how is that different from pitch attitude?",
@@ -490,7 +490,7 @@
           "Yaw string and the wingtip; pitch is ignored in a glider"
         ],
         "answer": "Chord line and relative wind; pitch attitude is the nose relative to the horizon",
-        "why": "Angle of attack is the angle between the wing’s chord line and the relative wind. Pitch attitude compares the nose to the horizon. In a glide those ideas can look different on the same board sketch, which is why a stall is an AoA event, not a “nose-high only” event. (GFH Ch. 3; PHAK Ch. 5)"
+        "why": "AoA is chord line versus relative wind. Pitch is nose versus horizon. Glide-path angle is path versus horizon. A nose-high look is not the same as high AoA, so a stall is an AoA event, not a “nose-high only” event. (GFH Ch. 3; PHAK Ch. 5)"
       },
       {
         "q": "A stall occurs when which condition is met?",
