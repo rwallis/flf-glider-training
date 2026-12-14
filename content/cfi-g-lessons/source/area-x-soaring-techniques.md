@@ -17,13 +17,13 @@
 ---
 ## Soaring — Thermal Soaring
 
-> **Affirmation:** I clear the thermal before I own it—see, enter, center, and keep a landable field within reach for this height.
+> **Affirmation:** I clear the thermal before I own it—see the gliders, join their turn, center, and keep a landable field within reach for this height.
 
 **Learner objective:** Find, enter, center, and remain in a thermal with coordinated flight, orientation, traffic scan, and proper speeds—or demonstrate full instructional knowledge orally if conditions do not permit.
 
 ### 1. Affirmation
 
-I clear the thermal before I own it—see, enter, center, and keep a landable field within reach for this height.
+I clear the thermal before I own it—see the gliders, join their turn, center, and keep a landable field within reach for this height.
 
 ### 2. Objective
 
@@ -33,41 +33,47 @@ CFI-G X note: evaluator selects soaring task for geography/conditions; oral allo
 
 Teach: thermal production; recognition; entry; structure/turn direction (rising wing); coordination; orientation to ground/wind/traffic; speeds in/between thermals; re-entry.
 
-**Speeds:** min sink in thermal; speed-to-fly between. **2-33** spiraling speeds from GFM; bank raises stall/min sink.
+**Speeds:** min sink in thermal; speed-to-fly between. **2-33** spiraling speeds from GFM; bank raises stall/min sink. The 2-33 flight manual does **not** publish thermalling traffic rules—use GFH / see-and-avoid.
 
 **Landing options:** A landable field does **not** have to sit directly under the circle. Keep one within glide for this altitude and wind—when low, it must be within easy reach with good margin; with ample height, the out can be farther and the constraint is looser. Set a floor and leave while the field is still reachable.
+
+**Joining other gliders (GFH Ch. 10):** Collision avoidance beats climb rate. Before you enter, **see** who is already circling. The **first glider sets the turn direction**—join and turn the **same way**. Enter so you do **not** cut ahead of or into another glider’s path; bleed speed **before** the thermal, not by pulling up in the middle of traffic. Stay at a safe distance and altitude separation, keep them in sight (across the circle when at similar height), and do **not** fly directly above or below. Make a short radio call when equipped and useful. If you lose sight and cannot confirm position—or cannot integrate safely—**leave**, then rejoin when you can see again (GFH: after about 10–20 seconds). **See-and-avoid** still applies under 14 CFR §91.113. **FLF practice:** use the local soaring/CTAF frequency and brief club call habits; keep radio short so others can still call.
 
 ### 3. Schedule
 
 - Discussion 10 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Soaring — Thermal Soaring.
 - Ground: thermal structure sketch 3 minutes
+- Join traffic: see gliders, same-direction entry 4 minutes — First glider sets the turn; join clear of their path; radio; leave if you lose them.
 - Entry: tighten toward core when lift peaks 3 minutes
 - Lookout cadence 3 minutes
 - Flight Lesson 45 minutes — Practice in flight when conditions allow; otherwise cover the same elements orally during this block.
 - Postflight discussion 7 minutes — Compare the flight with the completion standards, review errors seen, and set the next practice.
 
-**Total:** 71 minutes (flight lesson 45 minutes).
+**Total:** 75 minutes (flight lesson 45 minutes).
 
 ### 4. Equipment, Setup and Safety
 
 **Equipment:**
 - Training glider with its flight manual (GFM), checklist, and airspeed/limit placards
-- Teaching aid: Thermal cross-section sketch; toy gliders for multi-ship rules.
+- Teaching aid: Thermal cross-section sketch; toy gliders for multi-ship join rules (same-direction circle).
 
 **Setup and safety:**
-- Collision avoidance primary; circle with traffic direction already established.
-- Intervene if the learner climbs past glide to a landable field for this height and wind, or into a traffic conflict. Low means the field must stay within easy reach; high allows more room.
+- Collision avoidance primary; when others are present, circle only in the direction already established.
+- Intervene if the learner joins opposite the traffic, cuts into a path, climbs past glide to a landable field for this height and wind, or loses sight of traffic without leaving. Low means the field must stay within easy reach; high allows more room.
 
 ### 5. Instructor Actions
 
-1. Ground: thermal structure sketch; rising-wing rule; landable outs depend on altitude (tight when low, looser with height).
-2. Entry: tighten toward core when lift peaks.
-3. Lookout cadence; leave-early decision for overdevelopment (link weather lesson).
+1. Ground: thermal structure sketch; rising-wing rule (empty thermal); landable outs depend on altitude (tight when low, looser with height).
+2. **Join traffic:** See other gliders first; first glider sets turn direction; enter same way, clear of their path, with distance and altitude separation; keep them in sight; radio call when useful; leave/yield if you cannot integrate (GFH Ch. 10). Flag radio phrasing as **FLF practice** for local frequency.
+3. Entry: tighten toward core when lift peaks (only after traffic is sorted).
+4. Lookout cadence; leave-early decision for overdevelopment (link weather lesson).
 
 ### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
+- During the lesson parts:
+  - Teach back how you join a thermal that already has gliders: same turn, clear entry, keep them in sight, radio if useful, leave if you lose them.
 - Follow each instructor demonstration, then practice the maneuver while naming the cues you use.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
@@ -75,27 +81,32 @@ Teach: thermal production; recognition; entry; structure/turn direction (rising 
 
 ### 7. Completion Standards
 
-**Completion:** Instructional competence on elements/common errors; flight demo when conditions allow. (CFI-G X.A.)
+**Completion:** Instructional competence on elements/common errors—including joining established thermal traffic the same direction without cutting a path; flight demo when conditions allow. (CFI-G X.A.)
 
 ### 8. Common Errors
 
 | Cue you notice | Likely cause | Correction you coach |
 | --- | --- | --- |
 | Fixed 30° circle never recentered | No structure analysis | Shift circle toward surges; change bank for core size |
-| No traffic scan | Vario fixation | Scan between vario glances; call traffic |
+| Enters opposite the established turn / cuts ahead into a path | Didn’t look / chased climb | Stop; see traffic first; join their direction clear of their path |
+| Pulls up in the middle of a crowded thermal | Excess speed left for the core | Bleed speed before the thermal; enter at normal thermalling speed |
+| No traffic scan / loses sight and stays | Vario fixation | Scan between vario glances; leave if you cannot see them; radio call if useful |
 | Climbs out of glide range for this height | Soar greed | Set a floor; leave while a field is still within reach—closer when low |
 | Wrong speed between thermals | Always min sink | Apply speed-to-fly in sink |
 
 ### 9. Teaching Aid and Understanding Check
 
-**Aid:** Thermal cross-section sketch; toy gliders for multi-ship rules.
+**Aid:** Thermal cross-section sketch; toy gliders for multi-ship join (same-direction circle, across-circle when level).
 
-**Check:** “You hit lift with the left wing rising—teach your first 360 and how you’ll re-enter if you fall out downwind.”
+**Check:** “Two gliders are already circling left in a thermal—teach how you join, what you say on the radio, and when you leave.”
 
 ### 10. References
 
-- GFH Ch. 9 Thermals; Ch. 10 Thermal Soaring (~10-1 to 10-12) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_9.pdf
-- FLF weather session / commercial study guide VI.A
+- GFH Ch. 10 Thermal Soaring — collision avoidance / joining thermals (first glider sets turn; same direction; no hazardous pull-up; radio; leave if lost sight) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_10.pdf
+- GFH Ch. 9 Thermals — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_9.pdf
+- 14 CFR §91.113 Right-of-way / see-and-avoid — https://www.ecfr.gov/current/title-14/section-91.113
+- SSA tow-pilot note: first glider sets turn; joiners match that direction — https://www.ssa.org/tow-positions-turns-and-release/
+- FLF weather session / commercial study guide VI.A; local radio frequency habits (**FLF practice**)
 - PTS: FAA-S-8081-8C X.A; Private VI.A — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 
 ### 11. Notes Log

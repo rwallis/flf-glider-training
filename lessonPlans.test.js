@@ -244,15 +244,26 @@ test('aerotow slack line lesson teaches outside rudder recovery', async () => {
 test('thermal soaring affirmation keeps landable outs altitude-dependent', async () => {
   const lesson = await getLessonPlan('x-a-soaring-thermal-soaring', { force: true });
   assert.match(lesson.affirmation, /within reach for this height/i);
+  assert.match(lesson.affirmation, /see the gliders|join their turn/i);
   assert.doesNotMatch(lesson.affirmation, /always leave a landable field under the circle/i);
   const text = [
     lesson.objective,
     lesson.instructor_actions,
+    lesson.student_actions,
     lesson.setup_and_safety,
     lesson.equipment_setup_safety,
-    ...(lesson.common_errors || []).map((e) => `${e.cue} ${e.correction}`)
+    lesson.understanding_check,
+    ...(lesson.common_errors || []).map((e) => `${e.cue} ${e.correction}`),
+    ...(lesson.references || [])
   ].join('\n');
   assert.match(text, /within (easy )?reach|for this (height|altitude)/i);
+  assert.match(text, /same (way|direction)|first glider sets/i);
+  assert.match(text, /clear of their path|cut(s|ting)? (ahead|into)/i);
+  assert.match(text, /leave.*(lose|sight|integrate)|lose sight/i);
+  assert.match(text, /radio/i);
+  assert.match(text, /91\.113|see-and-avoid/i);
+  assert.match(text, /gfh_chapter_10\.pdf/i);
+  assert.match(text, /FLF practice/i);
   assert.doesNotMatch(text, /always leave a landable field under the circle/i);
 });
 

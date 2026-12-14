@@ -117,9 +117,14 @@ test('thermal soaring quiz treats landable outs as altitude-dependent', async ()
   const cards = content.cards.filter(
     (card) => card.topic_id === lessonQuizTopicId('x-a-soaring-thermal-soaring')
   );
-  assert.ok(cards.length >= 5 && cards.length <= 10);
+  assert.ok(cards.length >= 8 && cards.length <= 10);
   const text = cards.map((card) => `${card.question} ${card.answer} ${card.details.summary}`).join('\n');
   assert.match(text, /within reach for this height|closer and with more margin when low/i);
+  assert.match(text, /same direction as the glider already circling/i);
+  assert.match(text, /clear of their path|safe distance and altitude separation/i);
+  assert.match(text, /bleed.*before|before reaching the thermal/i);
+  assert.match(text, /radio/i);
+  assert.match(text, /leave the thermal/i);
   assert.doesNotMatch(text, /always leave a landable field under the circle/i);
   assert.equal(/\b(is correct|is wrong|incorrect)\b/i.test(text), false);
 });

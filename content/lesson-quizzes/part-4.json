@@ -544,7 +544,27 @@
           "In the same direction as the glider already circling"
         ],
         "answer": "In the same direction as the glider already circling",
-        "why": "Gliders circling in the same direction can see each other and keep separation. A glider turning the opposite way meets the others head-on."
+        "why": "The first glider in the thermal sets the turn direction. Joiners turn the same way so everyone can see each other and keep separation. Opposite turns meet head-on."
+      },
+      {
+        "q": "How does a glider enter a thermal that already has other gliders circling?",
+        "choices": [
+          "Cut ahead into the established circle to reach the strongest lift first",
+          "See the gliders first, join clear of their path at a safe distance and altitude separation, and keep them in sight",
+          "Pull up hard in the middle of the circle to bleed speed and claim the core"
+        ],
+        "answer": "See the gliders first, join clear of their path at a safe distance and altitude separation, and keep them in sight",
+        "why": "Collision avoidance comes before climb rate. Enter so you do not cut ahead of or into another glider’s path. Stay separated in distance and altitude, keep the other gliders in sight (across the circle when at similar height), and do not fly directly above or below them."
+      },
+      {
+        "q": "Where should excess speed be bled off before joining a crowded thermal?",
+        "choices": [
+          "By pulling up in the middle of the circle among the other gliders",
+          "Before reaching the thermal, then enter at a normal thermalling speed",
+          "Only after the other gliders leave"
+        ],
+        "answer": "Before reaching the thermal, then enter at a normal thermalling speed",
+        "why": "Pulling up in the middle of a crowded thermal is a hazard to the gliders already circling. Bleed speed before the thermal, then join at thermalling speed without cutting a path."
       },
       {
         "q": "The climb varies around the circle. How is the thermal centered?",
@@ -577,14 +597,24 @@
         "why": "A landable field does not have to sit under the circle. Reach depends on altitude and wind: when low, the field must be within easy reach with good margin; with ample height, the out can be farther. A floor altitude and leaving while the field is still reachable keeps the option open."
       },
       {
-        "q": "Why is the traffic scan continued while circling?",
+        "q": "When joining a thermal with other gliders, when is a radio call useful?",
         "choices": [
-          "Because other gliders may join the same thermal, and attention to the variometer can hide them",
-          "Because the variometer needs checking against the horizon",
-          "Because circling gliders always have the right-of-way"
+          "Only after the climb is centered and no one else is talking",
+          "When equipped and the call can help others know you are joining—kept short so the frequency stays clear",
+          "Never; see-and-avoid alone is enough and radios are not used in thermals"
         ],
-        "answer": "Because other gliders may join the same thermal, and attention to the variometer can hide them",
-        "why": "Thermals attract other gliders. Scanning between glances at the variometer, and calling out traffic, keeps other aircraft in sight."
+        "answer": "When equipped and the call can help others know you are joining—kept short so the frequency stays clear",
+        "why": "A short entry call can help other pilots see you. Too much talking clogs the frequency. Local soaring/CTAF habits are club practice; keep calls brief so others can still speak."
+      },
+      {
+        "q": "What should a pilot do after losing sight of another glider in the same thermal and still unable to confirm where it is?",
+        "choices": [
+          "Stay in the climb and wait for the other glider to call",
+          "Leave the thermal, then rejoin when the other traffic can be seen again",
+          "Climb above the other glider so it is no longer a factor"
+        ],
+        "answer": "Leave the thermal, then rejoin when the other traffic can be seen again",
+        "why": "If you lose sight and cannot confirm the other glider’s position, leave. Come back around after a short wait and rejoin only when you can see the traffic and integrate safely. Do not fly directly above or below another glider."
       }
     ],
     "x-b-soaring-ridge-and-slope-soaring": [
