@@ -11,10 +11,12 @@ import {
   DEFAULT_METAR_STATION_ID,
   MAX_OBS_AGE_MS,
   clearFieldWeatherCache,
+  formatMagneticWindHeader,
   formatMetarZulu,
   getFieldWeather,
   hpaToInHg,
   knotsToMph,
+  magneticWindTens,
   mapMetarObservation,
   metersToFeet,
   metarObsTimeMs
@@ -26,6 +28,34 @@ test('default METAR station is KGRK (Robert Gray AAF)', () => {
 
 test('default FLF field elevation is 1148 ft for density altitude', () => {
   assert.equal(DEFAULT_FIELD_ELEVATION_FT, 1148);
+});
+
+test('magneticWindTens uses nearest-10 then /10; 0 maps to 36 (FAA)', () => {
+  assert.equal(magneticWindTens(160), '16');
+  assert.equal(magneticWindTens(90), '09');
+  assert.equal(magneticWindTens(360), '36');
+  assert.equal(magneticWindTens(0), '36');
+  assert.equal(magneticWindTens(5), '01');
+  assert.equal(magneticWindTens(4), '36');
+  assert.equal(magneticWindTens(177), '18');
+});
+
+test('formatMagneticWindHeader builds ATIS-style magnetic reading', () => {
+  assert.equal(
+    formatMagneticWindHeader({ directionMagDeg: 160, speedKt: 8, gustKt: 14 }),
+    '16 @ 8 G 14'
+  );
+  assert.equal(
+    formatMagneticWindHeader({ directionMagDeg: 160, speedKt: 8, gustKt: null }),
+    '16 @ 8 G --'
+  );
+  assert.equal(formatMagneticWindHeader({ speedKt: 0, directionMagDeg: 160 }), 'calm');
+  assert.equal(formatMagneticWindHeader({ speedKt: null }), 'calm');
+  assert.equal(
+    formatMagneticWindHeader({ variable: true, speedKt: 8, gustKt: 12 }),
+    'VRB @ 8 G 12'
+  );
+  assert.equal(formatMagneticWindHeader({ variable: true, speedKt: null }), 'VRB G --');
 });
 
 test('density altitude rises when temperature rises at fixed altimeter', () => {
@@ -134,11 +164,16 @@ test('mapMetarObservation computes wind, DA, and station label with Zulu time', 
   assert.equal(mapped.elevation_source, 'field_config');
   assert.equal(mapped.elevation_ft, 1148);
   assert.equal(mapped.metar_station_elevation_ft, 1020);
-  assert.equal(mapped.wind.cardinal, 'S');
+  // True 180° − 3°E declination → mag 177° → tens "18"
+  assert.equal(mapped.wind.direction_true_deg, 180);
+  assert.equal(mapped.wind.direction_magnetic_deg, 177);
+  assert.equal(mapped.wind.direction_tens, '18');
   assert.equal(mapped.wind.speed_kt, 8);
   assert.equal(mapped.wind.gust_kt, 14);
   assert.equal(mapped.wind.gust_reported, true);
   assert.equal(mapped.wind.gust_label, 'G 14');
+  assert.equal(mapped.wind.header_label, '18 @ 8 G 14');
+  assert.match(mapped.wind.header_title, /magnetic/i);
   assert.ok(Number.isFinite(mapped.density_altitude_ft));
   assert.match(mapped.disclaimer, /not an official weather briefing/i);
   assert.equal(mapped.source, 'aviationweather_metar');
@@ -146,6 +181,18 @@ test('mapMetarObservation computes wind, DA, and station label with Zulu time', 
   assert.equal(mapped.runway.used_gust, true);
   assert.equal(mapped.runway.speed_used_kt, 14);
   assert.match(mapped.runway.note, /informational only/i);
+});
+
+test('mapMetarObservation wind header uses magnetic tens matching runway numbering', () => {
+  const mapped = mapMetarObservation(sampleMetar({ wdir: 163, wspd: 8, wgst: 14 }), {
+    nowMs: Date.parse('2026-06-15T16:00:00Z'),
+    declinationDegEast: 3
+  });
+  // True 163 → mag 160 → "16 @ 8 G 14"
+  assert.equal(mapped.wind.direction_magnetic_deg, 160);
+  assert.equal(mapped.wind.direction_tens, '16');
+  assert.equal(mapped.wind.header_label, '16 @ 8 G 14');
+  assert.equal(mapped.runway.recommendation, '16');
 });
 
 test('mapMetarObservation DA uses FIELD_ELEVATION_FT not METAR station elev', () => {
@@ -173,6 +220,7 @@ test('mapMetarObservation always labels gusts even when none reported', () => {
   assert.equal(mapped.wind.gust_reported, false);
   assert.equal(mapped.wind.gust_kt, null);
   assert.equal(mapped.wind.gust_label, 'G --');
+  assert.equal(mapped.wind.header_label, '18 @ 8 G --');
   assert.equal(mapped.runway.used_gust, false);
 });
 
@@ -194,32 +242,40 @@ test('mapMetarObservation tolerates missing wind and altimeter', () => {
   assert.equal(mapped.station_id, 'KGRK');
   assert.equal(mapped.wind.speed_kt, null);
   assert.equal(mapped.wind.gust_label, 'G --');
+  assert.equal(mapped.wind.header_label, 'calm');
   assert.equal(mapped.altimeter_inhg, null);
   assert.equal(mapped.density_altitude_ft, null);
   assert.equal(mapped.runway.recommendation, 'either');
   assert.equal(mapped.runway.label, 'either (calm)');
 });
 
-test('mapMetarObservation handles VRB wind without cardinal', () => {
+test('mapMetarObservation handles VRB wind with magnetic header label', () => {
   const mapped = mapMetarObservation(sampleMetar({ wdir: 'VRB', wgst: null }), {
     nowMs: Date.parse('2026-06-15T16:00:00Z')
   });
   assert.equal(mapped.ok, true);
   assert.equal(mapped.wind.variable, true);
   assert.equal(mapped.wind.direction_deg, null);
-  assert.equal(mapped.wind.cardinal, null);
+  assert.equal(mapped.wind.direction_tens, null);
   assert.equal(mapped.wind.gust_label, 'G --');
+  assert.equal(mapped.wind.header_label, 'VRB @ 8 G --');
   assert.equal(mapped.runway.recommendation, 'either');
   assert.equal(mapped.runway.label, 'either (calm)');
   assert.equal(mapped.runway.reason, 'variable_wind');
 });
 
-test('mapMetarObservation calm wind suggests either runway', () => {
-  const mapped = mapMetarObservation(sampleMetar({ wdir: 340, wspd: 2, wgst: null }), {
+test('mapMetarObservation calm wind suggests either runway and shows calm label at 0 kt', () => {
+  const light = mapMetarObservation(sampleMetar({ wdir: 340, wspd: 2, wgst: null }), {
     nowMs: Date.parse('2026-06-15T16:00:00Z')
   });
-  assert.equal(mapped.runway.recommendation, 'either');
-  assert.equal(mapped.runway.label, 'either (calm)');
+  assert.equal(light.runway.recommendation, 'either');
+  assert.equal(light.runway.label, 'either (calm)');
+  assert.equal(light.wind.header_label, '34 @ 2 G --');
+
+  const calm = mapMetarObservation(sampleMetar({ wdir: 340, wspd: 0, wgst: null }), {
+    nowMs: Date.parse('2026-06-15T16:00:00Z')
+  });
+  assert.equal(calm.wind.header_label, 'calm');
 });
 
 test('getFieldWeather caches successful upstream responses', async () => {

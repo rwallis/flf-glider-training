@@ -3380,20 +3380,19 @@
       return hr + 'h ago';
     }
 
-    function formatWindSpeedItem(wind) {
+    /** Magnetic tens @ kt with gust, e.g. "16 @ 8 G 14"; calm / VRB. */
+    function formatWindHeaderItem(wind) {
       if (!wind) return 'Wind —';
-      const dir = wind.variable
-        ? 'VRB'
-        : wind.cardinal || (wind.direction_deg != null ? Math.round(wind.direction_deg) + '°' : '');
-      const spd = wind.speed_mph != null ? String(wind.speed_mph) : '—';
-      return ((dir ? dir + ' ' : '') + spd + ' mph').trim();
-    }
-
-    /** Always-visible gust label: "G 22" or "G --" when METAR reports none. */
-    function formatGustItem(wind) {
-      if (wind && wind.gust_label) return wind.gust_label;
-      if (wind && wind.gust_reported && wind.gust_kt != null) return 'G ' + Math.round(wind.gust_kt);
-      return 'G --';
+      if (wind.header_label) return wind.header_label;
+      if (wind.variable) {
+        const spd = wind.speed_kt != null ? ' @ ' + wind.speed_kt : '';
+        const g = wind.gust_label || 'G --';
+        return ('VRB' + spd + ' ' + g).trim();
+      }
+      if (wind.speed_kt == null || wind.speed_kt === 0) return 'calm';
+      const tens = wind.direction_tens || '—';
+      const g = wind.gust_label || 'G --';
+      return tens + ' @ ' + wind.speed_kt + ' ' + g;
     }
 
     function formatRunwayItems(runway) {
@@ -3441,9 +3440,15 @@
         fieldElevFt != null
           ? 'Density altitude for FLF field elevation ' + fieldElevFt.toLocaleString('en-US') + ' ft'
           : 'Density altitude for FLF field elevation';
+      const windTitle =
+        (payload.wind && payload.wind.header_title) ||
+        'Wind direction magnetic (tens of degrees, same numbering as rwy 16/34); speed and gust in knots';
       const parts = [
-        { text: formatWindSpeedItem(payload.wind), className: 'header-weather-item wx-wind' },
-        { text: formatGustItem(payload.wind), className: 'header-weather-item wx-gust' },
+        {
+          text: formatWindHeaderItem(payload.wind),
+          className: 'header-weather-item wx-wind',
+          title: windTitle
+        },
         {
           text:
             payload.density_altitude_ft != null

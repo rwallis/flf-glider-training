@@ -8,7 +8,8 @@ import {
   DEFAULT_DECLINATION_DEG_EAST,
   DEFAULT_HIGH_CROSSWIND_KT,
   DEFAULT_RUNWAY_MAG_HEADINGS,
-  recommendRunway
+  recommendRunway,
+  trueToMagneticFrom
 } from './runwayRecommend.js';
 
 /** Default METAR station for the FLF header (override with METAR_STATION_ID). */
@@ -28,11 +29,54 @@ export function clearFieldWeatherCache() {
   cache = null;
 }
 
-function windCardinal(deg) {
-  if (!Number.isFinite(deg)) return null;
-  const dirs = ['N', 'NNE', 'NE', 'ENE', 'E', 'ESE', 'SE', 'SSE', 'S', 'SSW', 'SW', 'WSW', 'W', 'WNW', 'NW', 'NNW'];
-  const i = Math.round((((deg % 360) + 360) % 360) / 22.5) % 16;
-  return dirs[i];
+/**
+ * Magnetic wind FROM as two-digit tens-of-degrees (ATIS / runway-number style).
+ * Rounding: nearest 10°, then ÷10; 0 → 36 (FAA: north is 36, not 00).
+ * Examples: 160→16, 090→09, 360→36, 005→01, 004→36.
+ * @param {number} magFromDeg
+ * @returns {string|null} e.g. "16"
+ */
+export function magneticWindTens(magFromDeg) {
+  if (!Number.isFinite(Number(magFromDeg))) return null;
+  const deg = ((Number(magFromDeg) % 360) + 360) % 360;
+  let n = Math.round(deg / 10);
+  if (n === 0 || n === 36) n = 36;
+  return String(n).padStart(2, '0');
+}
+
+/**
+ * Header wind string: magnetic tens @ knots with gust, e.g. "16 @ 8 G 14".
+ * Calm → "calm"; variable → "VRB @ …".
+ * @param {{
+ *   variable?: boolean,
+ *   directionMagDeg?: number|null,
+ *   speedKt?: number|null,
+ *   gustKt?: number|null
+ * }} wind
+ */
+export function formatMagneticWindHeader(wind = {}) {
+  const gustLabel =
+    wind.gustKt != null && Number.isFinite(Number(wind.gustKt))
+      ? `G ${Math.round(Number(wind.gustKt))}`
+      : 'G --';
+
+  if (wind.variable) {
+    if (wind.speedKt == null || !Number.isFinite(Number(wind.speedKt))) {
+      return `VRB ${gustLabel}`.trim();
+    }
+    return `VRB @ ${Math.round(Number(wind.speedKt))} ${gustLabel}`;
+  }
+
+  const spd = wind.speedKt != null && Number.isFinite(Number(wind.speedKt)) ? Math.round(Number(wind.speedKt)) : null;
+  if (spd == null || spd === 0) {
+    return 'calm';
+  }
+
+  const tens = magneticWindTens(wind.directionMagDeg);
+  if (!tens) {
+    return `${spd} ${gustLabel}`.trim();
+  }
+  return `${tens} @ ${spd} ${gustLabel}`;
 }
 
 /** hPa → inHg */
@@ -155,12 +199,26 @@ export function mapMetarObservation(obs, opts = {}) {
         })
       : null;
 
+  const declinationDegEast = opts.declinationDegEast ?? DEFAULT_DECLINATION_DEG_EAST;
+  const windVariable = obs.wdir === 'VRB';
+  const directionMagDeg =
+    windDirDeg != null ? trueToMagneticFrom(windDirDeg, declinationDegEast) : null;
+  const directionTens = directionMagDeg != null ? magneticWindTens(directionMagDeg) : null;
+  const speedKtRounded = windKt != null ? Math.round(windKt) : null;
+  const gustKtRounded = gustReported ? Math.round(gustKt) : null;
+  const headerLabel = formatMagneticWindHeader({
+    variable: windVariable,
+    directionMagDeg,
+    speedKt: speedKtRounded,
+    gustKt: gustKtRounded
+  });
+
   const runway = recommendRunway({
     windTrueFromDeg: windDirDeg,
-    windVariable: obs.wdir === 'VRB',
+    windVariable,
     speedKt: windKt,
     gustKt,
-    declinationDegEast: opts.declinationDegEast ?? DEFAULT_DECLINATION_DEG_EAST,
+    declinationDegEast,
     calmWindKt: opts.calmWindKt ?? DEFAULT_CALM_WIND_KT,
     highCrosswindKt: opts.highCrosswindKt ?? DEFAULT_HIGH_CROSSWIND_KT,
     runwayMagHeadings: opts.runwayMagHeadings || DEFAULT_RUNWAY_MAG_HEADINGS
@@ -173,16 +231,26 @@ export function mapMetarObservation(obs, opts = {}) {
     dewpoint_c: dewpointC,
     altimeter_inhg: altimeterInHg != null ? Math.round(altimeterInHg * 100) / 100 : null,
     wind: {
+      /** METAR true wind FROM (degrees). */
       direction_deg: windDirDeg,
-      cardinal: windCardinal(windDirDeg),
-      variable: obs.wdir === 'VRB',
+      direction_true_deg: windDirDeg,
+      /** Magnetic wind FROM after MAGNETIC_DECLINATION_DEG_E (matches rwy 16/34). */
+      direction_magnetic_deg:
+        directionMagDeg != null ? Math.round(directionMagDeg * 10) / 10 : null,
+      direction_tens: directionTens,
+      declination_deg_east: declinationDegEast,
+      variable: windVariable,
       speed_mph: windKt != null ? Math.round(knotsToMph(windKt)) : null,
-      speed_kt: windKt != null ? Math.round(windKt) : null,
+      speed_kt: speedKtRounded,
       gust_reported: gustReported,
       gust_mph: gustReported ? Math.round(knotsToMph(gustKt)) : null,
-      gust_kt: gustReported ? Math.round(gustKt) : null,
-      /** Always-present gust label for the UI: "G 22" or "G --". */
-      gust_label: gustReported ? `G ${Math.round(gustKt)}` : 'G --'
+      gust_kt: gustKtRounded,
+      /** Always-present gust label: "G 22" or "G --". */
+      gust_label: gustReported ? `G ${gustKtRounded}` : 'G --',
+      /** Combined header reading, e.g. "16 @ 8 G 14" (magnetic, knots). */
+      header_label: headerLabel,
+      header_title:
+        'Wind direction magnetic (tens of degrees, same numbering as rwy 16/34); speed and gust in knots'
     },
     density_altitude_ft: daFt,
     runway,
