@@ -96,12 +96,12 @@ export function loadGliderTrainingConfig() {
     auth: loadAuthConfig(),
     /**
      * Nearby METAR for the header (aviationweather.gov, keyless).
-     * Default KBMQ = Burnet Muni, closest complete METAR to Briggs, TX (~16 mi).
+     * Default KGRK = Robert Gray AAF (Killeen–Ft Hood).
      * Declination east-positive (~3°E at Briggs) converts METAR true wind → magnetic
      * for runway 16/34 (160°/340° mag) suggestion.
      */
     fieldMetar: {
-      stationId: (readEnv('METAR_STATION_ID', 'FIELD_METAR_STATION_ID') || 'KBMQ')
+      stationId: (readEnv('METAR_STATION_ID', 'FIELD_METAR_STATION_ID') || 'KGRK')
         .trim()
         .toUpperCase(),
       cacheTtlMs: Number(process.env.METAR_CACHE_TTL_MS ?? 90_000),

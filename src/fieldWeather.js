@@ -1,6 +1,6 @@
 /**
  * Nearby METAR observations for the app header (aviationweather.gov, keyless).
- * Default station: KBMQ (Burnet Muni) — closest complete METAR to Briggs, TX (~16 mi).
+ * Default station: KGRK (Robert Gray AAF / Killeen–Ft Hood).
  */
 import { densityAltitudeFt } from './densityAltitude.js';
 import {
@@ -11,8 +11,8 @@ import {
   recommendRunway
 } from './runwayRecommend.js';
 
-/** Closest reporting METAR to Briggs, TX with winds/temp/dewpoint/altimeter. */
-export const DEFAULT_METAR_STATION_ID = 'KBMQ';
+/** Default METAR station for the FLF header (override with METAR_STATION_ID). */
+export const DEFAULT_METAR_STATION_ID = 'KGRK';
 export const DEFAULT_CACHE_TTL_MS = 90_000;
 /** Observations older than this are treated as stale / unavailable. */
 export const MAX_OBS_AGE_MS = 90 * 60 * 1000;

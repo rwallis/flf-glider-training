@@ -19,8 +19,8 @@ import {
   metarObsTimeMs
 } from './src/fieldWeather.js';
 
-test('default METAR station is KBMQ (Burnet, nearest to Briggs)', () => {
-  assert.equal(DEFAULT_METAR_STATION_ID, 'KBMQ');
+test('default METAR station is KGRK (Robert Gray AAF)', () => {
+  assert.equal(DEFAULT_METAR_STATION_ID, 'KGRK');
 });
 
 test('density altitude rises when temperature rises at fixed altimeter', () => {
@@ -97,7 +97,7 @@ test('unit helpers convert METAR fields', () => {
 
 function sampleMetar(overrides = {}) {
   return {
-    icaoId: 'KBMQ',
+    icaoId: 'KGRK',
     obsTime: Math.floor(Date.parse('2026-06-15T15:53:00Z') / 1000),
     reportTime: '2026-06-15T16:00:00.000Z',
     temp: 30,
@@ -106,9 +106,9 @@ function sampleMetar(overrides = {}) {
     wspd: 8,
     wgst: 14,
     altim: 1015.9,
-    elev: 387,
-    name: 'Burnet Muni, TX, US',
-    rawOb: 'METAR KBMQ 151553Z AUTO 18008G14KT 10SM CLR 30/18 A3000',
+    elev: 311,
+    name: 'Killeen-Ft Hood Rgnl, TX, US',
+    rawOb: 'METAR KGRK 151553Z AUTO 18008G14KT 10SM CLR 30/18 A3000',
     ...overrides
   };
 }
@@ -120,14 +120,14 @@ test('metarObsTimeMs and formatMetarZulu use observation time', () => {
   assert.equal(formatMetarZulu(ms), '15:53Z');
 });
 
-test('mapMetarObservation computes wind, DA, and KBMQ label with Zulu time', () => {
+test('mapMetarObservation computes wind, DA, and station label with Zulu time', () => {
   const nowMs = Date.parse('2026-06-15T16:00:00Z');
   const mapped = mapMetarObservation(sampleMetar(), { nowMs });
   assert.equal(mapped.ok, true);
-  assert.equal(mapped.station_id, 'KBMQ');
-  assert.equal(mapped.label, 'KBMQ 15:53Z');
+  assert.equal(mapped.station_id, 'KGRK');
+  assert.equal(mapped.label, 'KGRK 15:53Z');
   assert.equal(mapped.elevation_source, 'metar_station_elev');
-  assert.equal(mapped.elevation_ft, 1270);
+  assert.equal(mapped.elevation_ft, 1020);
   assert.equal(mapped.wind.cardinal, 'S');
   assert.equal(mapped.wind.speed_kt, 8);
   assert.equal(mapped.wind.gust_kt, 14);
@@ -159,7 +159,22 @@ test('mapMetarObservation marks stale observations unavailable', () => {
   assert.equal(mapped.ok, false);
   assert.equal(mapped.reason, 'stale');
   assert.equal(mapped.density_altitude_ft, undefined);
-  assert.equal(mapped.label, 'KBMQ 15:53Z');
+  assert.equal(mapped.label, 'KGRK 15:53Z');
+});
+
+test('mapMetarObservation tolerates missing wind and altimeter', () => {
+  const mapped = mapMetarObservation(
+    sampleMetar({ wdir: null, wspd: null, wgst: null, altim: null }),
+    { nowMs: Date.parse('2026-06-15T16:00:00Z') }
+  );
+  assert.equal(mapped.ok, true);
+  assert.equal(mapped.station_id, 'KGRK');
+  assert.equal(mapped.wind.speed_kt, null);
+  assert.equal(mapped.wind.gust_label, 'G --');
+  assert.equal(mapped.altimeter_inhg, null);
+  assert.equal(mapped.density_altitude_ft, null);
+  assert.equal(mapped.runway.recommendation, 'either');
+  assert.equal(mapped.runway.label, 'either (calm)');
 });
 
 test('mapMetarObservation handles VRB wind without cardinal', () => {
@@ -198,13 +213,13 @@ test('getFieldWeather caches successful upstream responses', async () => {
   };
   const now = Date.parse('2026-06-15T16:00:00Z');
   const a = await getFieldWeather({
-    stationId: 'KBMQ',
+    stationId: 'KGRK',
     fetchImpl,
     nowMs: now,
     cacheTtlMs: 90_000
   });
   const b = await getFieldWeather({
-    stationId: 'KBMQ',
+    stationId: 'KGRK',
     fetchImpl,
     nowMs: now + 10_000,
     cacheTtlMs: 90_000
@@ -219,7 +234,7 @@ test('getFieldWeather surfaces upstream HTTP failures', async () => {
   clearFieldWeatherCache();
   const fetchImpl = async () => ({ ok: false, status: 503 });
   const payload = await getFieldWeather({
-    stationId: 'KBMQ',
+    stationId: 'KGRK',
     fetchImpl,
     nowMs: Date.now()
   });
@@ -237,10 +252,32 @@ test('getFieldWeather returns no_observation when list is empty', async () => {
     }
   });
   const payload = await getFieldWeather({
-    stationId: 'KBMQ',
+    stationId: 'KGRK',
     fetchImpl,
     nowMs: Date.now()
   });
   assert.equal(payload.ok, false);
   assert.equal(payload.reason, 'no_observation');
+});
+
+test('getFieldWeather uses DEFAULT_METAR_STATION_ID when stationId omitted', async () => {
+  clearFieldWeatherCache();
+  let requestedIds = null;
+  const fetchImpl = async (url) => {
+    requestedIds = new URL(url).searchParams.get('ids');
+    return {
+      ok: true,
+      async json() {
+        return [sampleMetar()];
+      }
+    };
+  };
+  const payload = await getFieldWeather({
+    fetchImpl,
+    nowMs: Date.parse('2026-06-15T16:00:00Z'),
+    cacheTtlMs: 90_000
+  });
+  assert.equal(requestedIds, 'KGRK');
+  assert.equal(payload.ok, true);
+  assert.equal(payload.station_id, 'KGRK');
 });
