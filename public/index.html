@@ -118,6 +118,36 @@
       white-space: nowrap;
     }
     .deploy-pill.ok { border-color: #86efac; color: #dcfce7; }
+    .header-weather {
+      margin-top: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 6px 10px;
+      font-size: 0.78rem;
+      line-height: 1.3;
+      opacity: 0.96;
+    }
+    .header-weather[hidden] { display: none !important; }
+    .header-weather-main {
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+    }
+    .header-weather-note {
+      font-size: 0.68rem;
+      opacity: 0.85;
+      font-weight: 500;
+    }
+    .header-weather a {
+      color: #fff;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    @media (max-width: 520px) {
+      .header-weather-main { white-space: normal; }
+      .header-meta { max-width: 58%; }
+    }
     .deploy-pill.active { border-color: #fde68a; color: #fef3c7; }
     .deploy-pill.ready { border-color: #67e8f9; color: #ecfeff; }
     .deploy-pill.error { border-color: #fca5a5; color: #fee2e2; }
@@ -2728,6 +2758,10 @@
         <span id="header-deploy" class="deploy-pill muted">Deploy …</span>
       </div>
     </div>
+    <div class="header-weather" id="header-weather" hidden>
+      <span class="header-weather-main" id="header-weather-main"></span>
+      <span class="header-weather-note" id="header-weather-note"></span>
+    </div>
   </header>
   <main id="app"></main>
   <nav class="nav" id="nav">
@@ -3319,11 +3353,88 @@
       }
     }
 
+    function formatAgeShort(ageMs) {
+      if (ageMs == null || !Number.isFinite(ageMs)) return '';
+      const sec = Math.round(ageMs / 1000);
+      if (sec < 60) return sec + 's ago';
+      const min = Math.round(sec / 60);
+      if (min < 60) return min + 'm ago';
+      const hr = Math.round(min / 60);
+      return hr + 'h ago';
+    }
+
+    function formatWindHeader(wind) {
+      if (!wind) return '';
+      const dir = wind.cardinal || (wind.direction_deg != null ? Math.round(wind.direction_deg) + '°' : '');
+      const spd = wind.speed_mph != null ? String(wind.speed_mph) : '—';
+      let text = (dir ? dir + ' ' : '') + spd + ' mph';
+      if (wind.gust_mph != null && wind.gust_mph > (wind.speed_mph || 0)) {
+        text += ' G' + wind.gust_mph;
+      }
+      return text.trim();
+    }
+
+    function renderHeaderWeather(payload) {
+      const wrap = document.getElementById('header-weather');
+      const main = document.getElementById('header-weather-main');
+      const note = document.getElementById('header-weather-note');
+      if (!wrap || !main || !note) return;
+
+      if (!payload || payload.ok === false) {
+        if (payload && (payload.reason === 'wu_api_key_missing' || payload.reason === 'stale')) {
+          wrap.hidden = false;
+          main.textContent = 'Field weather unavailable';
+          note.textContent = 'FLF PWS · informational only';
+          return;
+        }
+        wrap.hidden = true;
+        main.textContent = '';
+        note.textContent = '';
+        return;
+      }
+
+      const wind = formatWindHeader(payload.wind);
+      const da =
+        payload.density_altitude_ft != null
+          ? 'DA ' + Number(payload.density_altitude_ft).toLocaleString('en-US') + ' ft'
+          : 'DA —';
+      const age = formatAgeShort(payload.age_ms);
+      main.textContent = [wind, da].filter(Boolean).join(' · ');
+      const link = payload.source_url
+        ? ' <a href="' + payload.source_url + '" target="_blank" rel="noopener noreferrer">KTXBRIGG3</a>'
+        : '';
+      note.innerHTML =
+        'FLF field PWS' +
+        link +
+        (age ? ' · ' + age : '') +
+        ' · not official';
+      wrap.hidden = false;
+    }
+
+    let fieldWeatherTimer = null;
+    async function pollFieldWeather() {
+      try {
+        const weather = await api('/api/field-weather');
+        renderHeaderWeather(weather);
+      } catch {
+        renderHeaderWeather({ ok: false, reason: 'client_error' });
+      }
+    }
+
+    function scheduleFieldWeatherPoll() {
+      if (fieldWeatherTimer) clearTimeout(fieldWeatherTimer);
+      fieldWeatherTimer = window.setTimeout(async () => {
+        await pollFieldWeather();
+        scheduleFieldWeatherPoll();
+      }, 90_000);
+    }
+
     async function loadHeaderMeta() {
       try {
-        const [meta, deploy] = await Promise.all([
+        const [meta, deploy, weather] = await Promise.all([
           api('/api/v1/app/meta'),
-          api('/api/deploy-status')
+          api('/api/deploy-status'),
+          api('/api/field-weather').catch(() => ({ ok: false, reason: 'client_error' }))
         ]);
         const versionEl = document.getElementById('header-version');
         if (versionEl) versionEl.textContent = formatHeaderVersion(meta);
@@ -3334,6 +3445,7 @@
           seeding: Boolean(deploy.seeding || meta.seeding)
         });
         deployPollDelayMs = deploy.seeding || meta.seeding ? 4000 : 15000;
+        renderHeaderWeather(weather);
       } catch {
         const versionEl = document.getElementById('header-version');
         if (versionEl) versionEl.textContent = 'app';
@@ -3341,7 +3453,10 @@
       }
     }
 
-    loadHeaderMeta().finally(scheduleDeployPoll);
+    loadHeaderMeta().finally(() => {
+      scheduleDeployPoll();
+      scheduleFieldWeatherPoll();
+    });
 
     function trackLabel(id) {
       return ({

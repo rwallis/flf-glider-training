@@ -29,6 +29,7 @@ import {
   resolveStudyCorrect,
   xpForCorrectness
 } from './store.js';
+import { getFieldWeather } from './fieldWeather.js';
 
 function requireUserKey(req, res, config) {
   const uk = resolveUserKey(req, config);
@@ -93,6 +94,27 @@ export function cardQuestionNumber(card) {
 }
 
 export function registerGliderApi(app, { store, config }) {
+  app.get('/api/field-weather', async (_req, res) => {
+    try {
+      const payload = await getFieldWeather({
+        apiKey: config.weatherUnderground?.apiKey,
+        stationId: config.weatherUnderground?.stationId,
+        cacheTtlMs: config.weatherUnderground?.cacheTtlMs
+      });
+      // Short browser cache; server already memoizes ~90s.
+      res.setHeader('Cache-Control', 'private, max-age=30');
+      res.json(payload);
+    } catch (err) {
+      res.status(500).json({
+        ok: false,
+        reason: 'server_error',
+        label: 'FLF field PWS',
+        disclaimer: 'Informational only — not an official weather source.',
+        message: err?.message || 'Field weather failed'
+      });
+    }
+  });
+
   async function listCoursesWithCounts(req) {
     const tracks = await store.listTracks();
     const hideInstructor = denyInstructorOnlyLesson(req);

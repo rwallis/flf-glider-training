@@ -93,6 +93,15 @@ export function loadGliderTrainingConfig() {
       .split(',')
       .map((e) => e.trim().toLowerCase())
       .filter(Boolean),
-    auth: loadAuthConfig()
+    auth: loadAuthConfig(),
+    /**
+     * Weather Underground PWS (api.weather.com) for the FLF field station header.
+     * Key is server-only — never send to the browser.
+     */
+    weatherUnderground: {
+      apiKey: readEnv('WU_API_KEY', 'WEATHER_UNDERGROUND_API_KEY'),
+      stationId: readEnv('WU_PWS_STATION_ID') || 'KTXBRIGG3',
+      cacheTtlMs: Number(process.env.WU_CACHE_TTL_MS ?? 90_000)
+    }
   };
 }
