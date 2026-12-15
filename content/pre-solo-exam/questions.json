@@ -727,17 +727,17 @@
     },
     {
       "n": 49,
-      "topic": "CRM / flight deck",
-      "stem": "Before launch, cockpit setup for the 2-33 should include:",
+      "topic": "Traffic pattern \u2014 before-landing checklist",
+      "stem": "Per the Glider Flying Handbook, you should complete the landing checklist before the downwind leg. Which mnemonic does GFH present for that checklist?",
       "choices": {
-        "A": "Belts/harness, canopy latched, ballast as W&B requires, loose items stowed, checklist complete",
-        "B": "Only the altimeter setting",
-        "C": "Leaving the canopy unlatched for airflow",
-        "D": "Skipping ballast because solo is always within limits"
+        "A": "FUSTALL \u2014 Flaps, Undercarriage, Speed, Trim, Air brakes, Landing area, Land",
+        "B": "ABBCCCDDE \u2014 Altimeter, Ballast, Belts, Controls, Canopy, Cable, Dive brakes, Direction, Emergency plan",
+        "C": "GUMPS \u2014 Gas, Undercarriage, Mixture, Prop, Switches (airplane-style)",
+        "D": "CB SWIFT CBE \u2014 Controls/Ballast, then Straps/Wind/Instruments/Flaps/Trim, then Canopy/Brakes/Emergency"
       },
       "answer": "A",
-      "teaching": "Flight-deck management is belts, canopy, seating/ballast, parachute if used, and stowage so nothing fouls the controls.",
-      "source": "`vii-cockpit-resource-management`",
+      "teaching": "Complete the landing checklist before entering downwind so the glider is configured before the pattern workload peaks. GFH\u2019s popular mnemonic is FUSTALL: Flaps (if applicable), Undercarriage down and locked (if applicable), Speed (GFM/POH approach speed), Trim set, Air brakes checked for operation, Landing area scanned for wind/traffic/people, then Land. ABBCCCDDE and CB SWIFT CBE are GFH generic prelaunch checklists (Ch. 6), not the before-landing list. Cite: GFH (FAA-H-8083-13B) Ch. 7 Launch and Recovery Procedures \u2014 https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf",
+      "source": "`vii-traffic-pattern` \u00b7 GFH (FAA-H-8083-13B) Ch. 7 \u2014 https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf",
       "flf_practice": false
     },
     {
