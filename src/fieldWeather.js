@@ -45,8 +45,9 @@ export function magneticWindTens(magFromDeg) {
 }
 
 /**
- * Header wind string: magnetic tens @ knots with gust, e.g. "16 @ 8 G 14".
- * Calm → "calm"; variable → "VRB @ …".
+ * Header wind string: magnetic tens @ knots with gust, e.g. "16 @ 8 G 14 kt".
+ * METAR wspd/wgst are knots; values are shown in kt with no mph conversion.
+ * Calm → "calm"; variable → "VRB @ … kt".
  * @param {{
  *   variable?: boolean,
  *   directionMagDeg?: number|null,
@@ -62,9 +63,9 @@ export function formatMagneticWindHeader(wind = {}) {
 
   if (wind.variable) {
     if (wind.speedKt == null || !Number.isFinite(Number(wind.speedKt))) {
-      return `VRB ${gustLabel}`.trim();
+      return `VRB ${gustLabel} kt`.trim();
     }
-    return `VRB @ ${Math.round(Number(wind.speedKt))} ${gustLabel}`;
+    return `VRB @ ${Math.round(Number(wind.speedKt))} ${gustLabel} kt`;
   }
 
   const spd = wind.speedKt != null && Number.isFinite(Number(wind.speedKt)) ? Math.round(Number(wind.speedKt)) : null;
@@ -74,9 +75,9 @@ export function formatMagneticWindHeader(wind = {}) {
 
   const tens = magneticWindTens(wind.directionMagDeg);
   if (!tens) {
-    return `${spd} ${gustLabel}`.trim();
+    return `${spd} ${gustLabel} kt`.trim();
   }
-  return `${tens} @ ${spd} ${gustLabel}`;
+  return `${tens} @ ${spd} ${gustLabel} kt`;
 }
 
 /** hPa → inHg */
@@ -247,10 +248,10 @@ export function mapMetarObservation(obs, opts = {}) {
       gust_kt: gustKtRounded,
       /** Always-present gust label: "G 22" or "G --". */
       gust_label: gustReported ? `G ${gustKtRounded}` : 'G --',
-      /** Combined header reading, e.g. "16 @ 8 G 14" (magnetic, knots). */
+      /** Combined header reading, e.g. "16 @ 8 G 14 kt" (magnetic, knots). */
       header_label: headerLabel,
       header_title:
-        'Wind direction magnetic (tens of degrees, same numbering as rwy 16/34); speed and gust in knots'
+        'Wind direction magnetic (tens of degrees, same numbering as rwy 16/34); speed and gust in knots (METAR kt, no mph conversion)'
     },
     density_altitude_ft: daFt,
     runway,

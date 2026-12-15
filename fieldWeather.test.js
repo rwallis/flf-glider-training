@@ -40,22 +40,22 @@ test('magneticWindTens uses nearest-10 then /10; 0 maps to 36 (FAA)', () => {
   assert.equal(magneticWindTens(177), '18');
 });
 
-test('formatMagneticWindHeader builds ATIS-style magnetic reading', () => {
+test('formatMagneticWindHeader builds ATIS-style magnetic reading in knots', () => {
   assert.equal(
     formatMagneticWindHeader({ directionMagDeg: 160, speedKt: 8, gustKt: 14 }),
-    '16 @ 8 G 14'
+    '16 @ 8 G 14 kt'
   );
   assert.equal(
     formatMagneticWindHeader({ directionMagDeg: 160, speedKt: 8, gustKt: null }),
-    '16 @ 8 G --'
+    '16 @ 8 G -- kt'
   );
   assert.equal(formatMagneticWindHeader({ speedKt: 0, directionMagDeg: 160 }), 'calm');
   assert.equal(formatMagneticWindHeader({ speedKt: null }), 'calm');
   assert.equal(
     formatMagneticWindHeader({ variable: true, speedKt: 8, gustKt: 12 }),
-    'VRB @ 8 G 12'
+    'VRB @ 8 G 12 kt'
   );
-  assert.equal(formatMagneticWindHeader({ variable: true, speedKt: null }), 'VRB G --');
+  assert.equal(formatMagneticWindHeader({ variable: true, speedKt: null }), 'VRB G -- kt');
 });
 
 test('density altitude rises when temperature rises at fixed altimeter', () => {
@@ -172,8 +172,9 @@ test('mapMetarObservation computes wind, DA, and station label with Zulu time', 
   assert.equal(mapped.wind.gust_kt, 14);
   assert.equal(mapped.wind.gust_reported, true);
   assert.equal(mapped.wind.gust_label, 'G 14');
-  assert.equal(mapped.wind.header_label, '18 @ 8 G 14');
+  assert.equal(mapped.wind.header_label, '18 @ 8 G 14 kt');
   assert.match(mapped.wind.header_title, /magnetic/i);
+  assert.match(mapped.wind.header_title, /knots/i);
   assert.ok(Number.isFinite(mapped.density_altitude_ft));
   assert.match(mapped.disclaimer, /not an official weather briefing/i);
   assert.equal(mapped.source, 'aviationweather_metar');
@@ -191,7 +192,7 @@ test('mapMetarObservation wind header uses magnetic tens matching runway numberi
   // True 163 → mag 160 → "16 @ 8 G 14"
   assert.equal(mapped.wind.direction_magnetic_deg, 160);
   assert.equal(mapped.wind.direction_tens, '16');
-  assert.equal(mapped.wind.header_label, '16 @ 8 G 14');
+  assert.equal(mapped.wind.header_label, '16 @ 8 G 14 kt');
   assert.equal(mapped.runway.recommendation, '16');
 });
 
@@ -220,7 +221,7 @@ test('mapMetarObservation always labels gusts even when none reported', () => {
   assert.equal(mapped.wind.gust_reported, false);
   assert.equal(mapped.wind.gust_kt, null);
   assert.equal(mapped.wind.gust_label, 'G --');
-  assert.equal(mapped.wind.header_label, '18 @ 8 G --');
+  assert.equal(mapped.wind.header_label, '18 @ 8 G -- kt');
   assert.equal(mapped.runway.used_gust, false);
 });
 
@@ -258,7 +259,7 @@ test('mapMetarObservation handles VRB wind with magnetic header label', () => {
   assert.equal(mapped.wind.direction_deg, null);
   assert.equal(mapped.wind.direction_tens, null);
   assert.equal(mapped.wind.gust_label, 'G --');
-  assert.equal(mapped.wind.header_label, 'VRB @ 8 G --');
+  assert.equal(mapped.wind.header_label, 'VRB @ 8 G -- kt');
   assert.equal(mapped.runway.recommendation, 'either');
   assert.equal(mapped.runway.label, 'either (calm)');
   assert.equal(mapped.runway.reason, 'variable_wind');
@@ -270,7 +271,7 @@ test('mapMetarObservation calm wind suggests either runway and shows calm label 
   });
   assert.equal(light.runway.recommendation, 'either');
   assert.equal(light.runway.label, 'either (calm)');
-  assert.equal(light.wind.header_label, '34 @ 2 G --');
+  assert.equal(light.wind.header_label, '34 @ 2 G -- kt');
 
   const calm = mapMetarObservation(sampleMetar({ wdir: 340, wspd: 0, wgst: null }), {
     nowMs: Date.parse('2026-06-15T16:00:00Z')

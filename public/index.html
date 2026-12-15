@@ -3380,19 +3380,19 @@
       return hr + 'h ago';
     }
 
-    /** Magnetic tens @ kt with gust, e.g. "16 @ 8 G 14"; calm / VRB. */
+    /** Magnetic tens @ kt with gust, e.g. "16 @ 8 G 14 kt"; calm / VRB. */
     function formatWindHeaderItem(wind) {
       if (!wind) return 'Wind —';
       if (wind.header_label) return wind.header_label;
       if (wind.variable) {
         const spd = wind.speed_kt != null ? ' @ ' + wind.speed_kt : '';
         const g = wind.gust_label || 'G --';
-        return ('VRB' + spd + ' ' + g).trim();
+        return ('VRB' + spd + ' ' + g + ' kt').trim();
       }
       if (wind.speed_kt == null || wind.speed_kt === 0) return 'calm';
       const tens = wind.direction_tens || '—';
       const g = wind.gust_label || 'G --';
-      return tens + ' @ ' + wind.speed_kt + ' ' + g;
+      return tens + ' @ ' + wind.speed_kt + ' ' + g + ' kt';
     }
 
     function formatRunwayItems(runway) {
@@ -3442,7 +3442,7 @@
           : 'Density altitude for FLF field elevation';
       const windTitle =
         (payload.wind && payload.wind.header_title) ||
-        'Wind direction magnetic (tens of degrees, same numbering as rwy 16/34); speed and gust in knots';
+        'Wind direction magnetic (tens of degrees, same numbering as rwy 16/34); speed and gust in knots (METAR kt, no mph conversion)';
       const parts = [
         {
           text: formatWindHeaderItem(payload.wind),
