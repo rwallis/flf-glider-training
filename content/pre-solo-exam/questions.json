@@ -3,7 +3,7 @@
   "title": "Pre-solo knowledge exam",
   "pass_percent": 70,
   "question_count": 50,
-  "description": "One-shot multiple-choice exam for \u00a761.87(b) pre-solo aeronautical knowledge. Pass at 70%.",
+  "description": "Multiple-choice pre-solo exam for \u00a761.87(b) aeronautical knowledge. One attempt until an admin resets. Pass at 70%.",
   "questions": [
     {
       "n": 1,

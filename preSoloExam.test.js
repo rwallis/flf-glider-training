@@ -10,9 +10,17 @@ import {
   loadPreSoloExamBank,
   questionsForTake
 } from './src/preSoloExam.js';
+import {
+  preSoloMustShowPrimaryControl,
+  preSoloPrimaryAction,
+  preSoloPrimaryControlMarkers
+} from './src/preSoloExamUi.js';
 import { registerGliderApi } from './src/routes.js';
 import { createMemoryStore } from './src/store.js';
 import { getLessonPlan, loadLessonPlanIndex } from './src/lessonPlans.js';
+import { readFileSync } from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 function listen(app) {
   return new Promise((resolve) => {
@@ -95,6 +103,43 @@ function answersWithWrongCount(bank, wrongCount) {
   return answers;
 }
 
+test('pre-solo lesson page always exposes Start exam or Review results control', () => {
+  assert.equal(preSoloPrimaryAction({ hasAttempt: false }), 'start');
+  assert.equal(preSoloPrimaryAction({ hasAttempt: true }), 'review');
+  assert.equal(preSoloMustShowPrimaryControl({ metaLoaded: true }), true);
+  assert.deepEqual(preSoloPrimaryControlMarkers('start'), {
+    buttonAttr: 'data-pre-solo-start',
+    label: 'Start exam'
+  });
+  assert.deepEqual(preSoloPrimaryControlMarkers('review'), {
+    buttonAttr: 'data-pre-solo-review',
+    label: 'Review results'
+  });
+
+  const html = readFileSync(
+    path.join(path.dirname(fileURLToPath(import.meta.url)), 'public/index.html'),
+    'utf8'
+  );
+  assert.match(html, /function renderPreSoloExamPanel/);
+  assert.match(html, /data-pre-solo-start>Start exam/);
+  assert.match(html, /data-pre-solo-review>Review results/);
+  assert.match(html, /id="preSoloLearnerPicker"/);
+  assert.match(html, /primary-exam/);
+  assert.doesNotMatch(html, /Select yourself in the learner picker/);
+  // Learner-facing pre-solo UI must not say "one-shot" (admin Easy-reset copy elsewhere may still use that phrase).
+  const panelStart = html.indexOf('function renderPreSoloExamPanel');
+  const takeStart = html.indexOf('function renderPreSoloExamTake');
+  const reviewStart = html.indexOf('function renderPreSoloExamReview');
+  assert.ok(panelStart > 0 && takeStart > panelStart && reviewStart > takeStart);
+  const preSoloUiChunk = html.slice(panelStart, reviewStart + 2500);
+  assert.match(preSoloUiChunk, /Start exam/);
+  assert.doesNotMatch(preSoloUiChunk, /one-shot/i);
+  assert.doesNotMatch(html.match(/Submit the pre-solo exam now\?[^']*/)?.[0] || '', /one-shot/i);
+  assert.match(html, /pre-solo-sticky-submit/);
+  assert.match(html, /data-pre-solo-progress/);
+  assert.match(html, /pre-solo-score-hero/);
+});
+
 test('pre-solo bank has 50 questions, pass 70%, and Ron corrections', async () => {
   const bank = await loadPreSoloExamBank({ force: true });
   assert.equal(bank.question_count, 50);
@@ -136,10 +181,12 @@ test('pre-solo lesson lives in FLF practice fold', async () => {
   assert.equal(lesson.display_code, 'PS');
   assert.equal(lesson.pre_solo_exam, true);
   assert.match(lesson.objective, /70%/);
-  assert.match(lesson.objective, /one-shot|one attempt|One attempt/i);
+  assert.match(lesson.objective, /one attempt|One attempt|one-attempt/i);
+  assert.doesNotMatch(JSON.stringify(lesson), /one-shot/i);
+  assert.match(lesson.affirmation || '', /pre-solo exam/i);
 });
 
-test('API: one-shot submit, score display, lock, admin reset', async () => {
+test('API: one-attempt submit, score display, lock, admin reset', async () => {
   const store = createMemoryStore({
     tracks: [],
     topics: [],
@@ -248,6 +295,48 @@ test('API: one-shot submit, score display, lock, admin reset', async () => {
     assert.match(failSubmit.data.attempt.score_label, /30\/50/);
   } finally {
     await studentSrv2.close();
+  }
+});
+
+test('API: instructor can start and submit exam for a selected learner', async () => {
+  const store = createMemoryStore({
+    tracks: [],
+    topics: [],
+    cards: [],
+    profiles: {
+      'g:student1': { name: 'Sam', email: 'sam@example.com', is_admin: false },
+      'g:inst1': { name: 'Ron', email: 'ron@example.com', is_admin: true }
+    }
+  });
+  const bank = await loadPreSoloExamBank({ force: true });
+  const instructorApp = buildTestApp({
+    store,
+    asAdmin: true,
+    userKey: 'g:inst1',
+    name: 'Ron'
+  });
+  const srv = await listen(instructorApp);
+  try {
+    const questions = await jsonRequest(
+      srv.base,
+      '/api/pre-solo-exam/questions?user_key=g:student1'
+    );
+    assert.equal(questions.status, 200);
+    assert.equal(questions.data.questions.length, 50);
+
+    const submit = await jsonRequest(
+      srv.base,
+      '/api/pre-solo-exam/submit?user_key=g:student1',
+      { method: 'POST', body: { answers: allCorrectAnswers(bank), user_key: 'g:student1' } }
+    );
+    assert.equal(submit.status, 201);
+    assert.equal(submit.data.attempt.score_label, '50/50 (100%)');
+
+    const status = await jsonRequest(srv.base, '/api/pre-solo-exam?user_key=g:student1');
+    assert.equal(status.data.can_take, false);
+    assert.equal(status.data.acting_for_other, true);
+  } finally {
+    await srv.close();
   }
 });
 

@@ -235,7 +235,7 @@ export function registerGliderApi(app, { store, config }) {
     }
   });
 
-  // --- Pre-solo one-shot exam (§61.87(b)) ---
+  // --- Pre-solo exam (§61.87(b)); one attempt until admin reset ---
 
   app.get('/api/pre-solo-exam', async (req, res) => {
     try {
@@ -253,6 +253,8 @@ export function registerGliderApi(app, { store, config }) {
         can_take: !attempt,
         can_reset: target.isInstructor,
         viewing_user_key: target.targetUserKey,
+        actor_user_key: target.userKey,
+        acting_for_other: target.isInstructor && target.targetUserKey !== target.userKey,
         attempt: summary,
         score_label: summary?.score_label || null
       });
@@ -274,9 +276,9 @@ export function registerGliderApi(app, { store, config }) {
         });
         return;
       }
-      // Only the learner (or admin acting as self) may pull live questions to take.
-      if (target.targetUserKey !== target.userKey) {
-        res.status(403).json({ error: 'Only the learner may start their own pre-solo exam' });
+      // Learner takes their own exam; instructors may start for the selected learner.
+      if (target.targetUserKey !== target.userKey && !target.isInstructor) {
+        res.status(403).json({ error: 'Only the learner (or an instructor acting for them) may start the pre-solo exam' });
         return;
       }
       const bank = await loadPreSoloExamBank();
@@ -285,6 +287,7 @@ export function registerGliderApi(app, { store, config }) {
         title: bank.title,
         pass_percent: bank.pass_percent,
         question_count: bank.question_count,
+        viewing_user_key: target.targetUserKey,
         questions: questionsForTake(bank)
       });
     } catch (error) {
@@ -298,8 +301,8 @@ export function registerGliderApi(app, { store, config }) {
       if (refuseCrossSiteWrite(req, res)) return;
       const target = resolveLessonProgressTarget(req, res, config);
       if (!target) return;
-      if (target.targetUserKey !== target.userKey) {
-        res.status(403).json({ error: 'Only the learner may submit their own pre-solo exam' });
+      if (target.targetUserKey !== target.userKey && !target.isInstructor) {
+        res.status(403).json({ error: 'Only the learner (or an instructor acting for them) may submit the pre-solo exam' });
         return;
       }
       const bank = await loadPreSoloExamBank();
