@@ -621,6 +621,19 @@ test('new ground lessons sit in Area VII in teaching order and keep existing ids
   assert.match(html, /flight lesson not applicable/);
 });
 
+test('lesson index categories are foldable with persisted open state', async () => {
+  const html = await readFile(new URL('./public/index.html', import.meta.url), 'utf8');
+  assert.match(html, /data-lesson-area-toggle/);
+  assert.match(html, /aria-expanded/);
+  assert.match(html, /data-lesson-areas-expand-all/);
+  assert.match(html, /data-lesson-areas-collapse-all/);
+  assert.match(html, /flf\.lessonAreaOpen/);
+  assert.match(html, /flf\.lastLessonId/);
+  assert.match(html, /lesson-area-chevron/);
+  assert.match(html, /isLessonAreaOpen/);
+  assert.match(html, /filterActive && hasMatches/);
+});
+
 test('six added lessons sit in teaching order with stable display codes', async () => {
   const payload = await listLessonPlanSummaries({ force: true });
   const vii = payload.areas.find((a) => a.area === 'VII');

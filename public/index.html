@@ -967,17 +967,86 @@
       background: #fff;
     }
     .lesson-area {
-      margin: 16px 0 10px;
+      margin: 12px 0 8px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: #fff;
+      overflow: hidden;
     }
-    .lesson-area h3 {
-      margin: 0 0 8px;
-      font-size: 0.95rem;
+    .lesson-area-toggle {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      width: 100%;
+      margin: 0;
+      padding: 12px 12px;
+      text-align: left;
+      background: #f7fafc;
+      border: 0;
+      border-bottom: 1px solid transparent;
       color: var(--sky-deep);
+      font-size: 0.95rem;
       font-weight: 800;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .lesson-area[data-open="true"] .lesson-area-toggle {
+      border-bottom-color: var(--line);
+    }
+    .lesson-area-toggle:hover { background: #eef5f9; }
+    .lesson-area-toggle:focus-visible {
+      outline: 2px solid var(--sky);
+      outline-offset: -2px;
+    }
+    .lesson-area-chevron {
+      flex: 0 0 auto;
+      display: inline-block;
+      width: 1em;
+      transition: transform 0.15s ease;
+      transform: rotate(-90deg);
+      font-weight: 700;
+    }
+    .lesson-area[data-open="true"] .lesson-area-chevron {
+      transform: rotate(0deg);
+    }
+    .lesson-area-heading-text {
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+    .lesson-area-count-badge {
+      flex: 0 0 auto;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #5a6b76;
+      background: #e8eef3;
+      border-radius: 999px;
+      padding: 2px 8px;
+    }
+    .lesson-area-panel {
+      display: none;
+      padding: 10px 10px 12px;
+    }
+    .lesson-area[data-open="true"] .lesson-area-panel {
+      display: block;
+    }
+    .lesson-area-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin: 0 0 10px;
+    }
+    .lesson-area-toolbar .secondary {
+      font-size: 0.85rem;
+      padding: 6px 10px;
     }
     .lesson-list {
       display: grid;
       gap: 8px;
+    }
+    @media (max-width: 520px) {
+      .lesson-area-toggle { padding: 12px 10px; font-size: 0.9rem; }
+      .lesson-area-panel { padding: 8px 8px 10px; }
     }
     .lesson-row {
       display: flex;
@@ -2876,7 +2945,8 @@
         shareDraft: false,
         statusSaving: false,
         noteSaving: false,
-        presentationIds: null
+        presentationIds: null,
+        areaOpen: null
       },
       presentation: {
         open: false,
@@ -3924,6 +3994,7 @@
     async function openLessonDetail(id) {
       if (!id) return;
       state.lessons.selectedId = id;
+      setLastLessonId(id);
       state.lessons.detail = null;
       state.lessons.detailBundle = null;
       state.lessons.noteDraft = '';
@@ -4041,6 +4112,83 @@
           .toLowerCase();
         return hay.includes(q);
       });
+    }
+
+    const LESSON_AREA_OPEN_KEY = 'flf.lessonAreaOpen';
+    const LAST_LESSON_ID_KEY = 'flf.lastLessonId';
+
+    function readLessonAreaOpenMap() {
+      try {
+        const raw = localStorage.getItem(LESSON_AREA_OPEN_KEY);
+        if (!raw) return {};
+        const parsed = JSON.parse(raw);
+        return parsed && typeof parsed === 'object' ? parsed : {};
+      } catch {
+        return {};
+      }
+    }
+
+    function writeLessonAreaOpenMap(map) {
+      try {
+        localStorage.setItem(LESSON_AREA_OPEN_KEY, JSON.stringify(map || {}));
+      } catch {
+        /* ignore quota / private mode */
+      }
+      state.lessons.areaOpen = map || {};
+    }
+
+    function ensureLessonAreaOpenMap() {
+      if (state.lessons.areaOpen && typeof state.lessons.areaOpen === 'object') {
+        return state.lessons.areaOpen;
+      }
+      state.lessons.areaOpen = readLessonAreaOpenMap();
+      return state.lessons.areaOpen;
+    }
+
+    function getLastLessonId() {
+      try {
+        return localStorage.getItem(LAST_LESSON_ID_KEY) || '';
+      } catch {
+        return '';
+      }
+    }
+
+    function setLastLessonId(id) {
+      if (!id) return;
+      try {
+        localStorage.setItem(LAST_LESSON_ID_KEY, String(id));
+      } catch {
+        /* ignore */
+      }
+    }
+
+    function defaultExpandedLessonArea(index) {
+      const focusId = state.lessons.selectedId || getLastLessonId();
+      if (!focusId) return null;
+      const lesson = (index?.lessons || []).find((l) => l.id === focusId);
+      return lesson?.area != null ? String(lesson.area) : null;
+    }
+
+    function isLessonAreaOpen(areaCode, { filterActive, hasMatches, defaultArea }) {
+      if (filterActive && hasMatches) return true;
+      const map = ensureLessonAreaOpenMap();
+      const key = String(areaCode);
+      if (Object.prototype.hasOwnProperty.call(map, key)) return Boolean(map[key]);
+      return defaultArea != null && key === String(defaultArea);
+    }
+
+    function setLessonAreaOpen(areaCode, open) {
+      const map = { ...ensureLessonAreaOpenMap() };
+      map[String(areaCode)] = Boolean(open);
+      writeLessonAreaOpenMap(map);
+    }
+
+    function setAllLessonAreasOpen(index, open) {
+      const map = { ...ensureLessonAreaOpenMap() };
+      for (const area of index?.areas || []) {
+        map[String(area.area)] = Boolean(open);
+      }
+      writeLessonAreaOpenMap(map);
     }
 
     function renderLessonNotesBlock(lessonId) {
@@ -4296,6 +4444,10 @@
           </div>`
         : '';
 
+      const filterActive = Boolean(String(filter || '').trim());
+      const defaultArea = defaultExpandedLessonArea(index);
+      ensureLessonAreaOpenMap();
+
       const groups = areas
         .map((area) => {
           const rows = (area.lesson_ids || [])
@@ -4303,12 +4455,29 @@
             .filter((l) => l && matchedIds.has(l.id));
           if (!rows.length) return '';
           const count = areaCountByCode.get(String(area.area));
-          const countLabel = instructor && count
-            ? ` <span class="hint" style="font-weight:600">(${count.done}/${count.total})</span>`
+          const progressHint = instructor && count
+            ? ` · ${count.done}/${count.total} done`
             : '';
+          const open = isLessonAreaOpen(area.area, {
+            filterActive,
+            hasMatches: rows.length > 0,
+            defaultArea
+          });
+          const panelId = `lesson-area-panel-${escapeHtml(String(area.area))}`;
           return `
-            <section class="lesson-area">
-              <h3>Area ${escapeHtml(area.area)} · ${escapeHtml(area.area_title || '')}${countLabel}</h3>
+            <section class="lesson-area" data-lesson-area="${escapeHtml(String(area.area))}" data-open="${open ? 'true' : 'false'}">
+              <button
+                type="button"
+                class="lesson-area-toggle"
+                data-lesson-area-toggle="${escapeHtml(String(area.area))}"
+                aria-expanded="${open ? 'true' : 'false'}"
+                aria-controls="${panelId}"
+              >
+                <span class="lesson-area-chevron" aria-hidden="true">▾</span>
+                <span class="lesson-area-heading-text">Area ${escapeHtml(area.area)} · ${escapeHtml(area.area_title || '')}${escapeHtml(progressHint)}</span>
+                <span class="lesson-area-count-badge">${rows.length} lesson${rows.length === 1 ? '' : 's'}</span>
+              </button>
+              <div class="lesson-area-panel" id="${panelId}" ${open ? '' : 'hidden'}>
               <div class="lesson-list">
                 ${rows
                   .map((l) => {
@@ -4334,6 +4503,7 @@
                   })
                   .join('')}
               </div>
+              </div>
             </section>`;
         })
         .join('');
@@ -4349,6 +4519,10 @@
           <ul>${caveats}</ul>
         </details>` : ''}
         <input type="search" class="lesson-search" id="lessonFilter" placeholder="Search by title, area, or task (e.g. slack, VII.D)" value="${escapeHtml(filter)}" />
+        <div class="lesson-area-toolbar">
+          <button type="button" class="secondary" data-lesson-areas-expand-all>Expand all</button>
+          <button type="button" class="secondary" data-lesson-areas-collapse-all>Collapse all</button>
+        </div>
         ${groups || '<div class="empty">No lessons match that search.</div>'}
       `;
     }
@@ -7874,6 +8048,32 @@
             const len = again.value.length;
             try { again.setSelectionRange(len, len); } catch (_) { /* ignore */ }
           }
+        });
+      }
+      app.querySelectorAll('[data-lesson-area-toggle]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const area = btn.dataset.lessonAreaToggle;
+          if (!area) return;
+          const section = btn.closest('.lesson-area');
+          const currentlyOpen = section?.getAttribute('data-open') === 'true';
+          setLessonAreaOpen(area, !currentlyOpen);
+          render();
+          const again = app.querySelector('[data-lesson-area-toggle="' + String(area).replace(/"/g, '') + '"]');
+          if (again) again.focus();
+        });
+      });
+      const expandAllAreas = app.querySelector('[data-lesson-areas-expand-all]');
+      if (expandAllAreas) {
+        expandAllAreas.addEventListener('click', () => {
+          if (state.lessons.index) setAllLessonAreasOpen(state.lessons.index, true);
+          render();
+        });
+      }
+      const collapseAllAreas = app.querySelector('[data-lesson-areas-collapse-all]');
+      if (collapseAllAreas) {
+        collapseAllAreas.addEventListener('click', () => {
+          if (state.lessons.index) setAllLessonAreasOpen(state.lessons.index, false);
+          render();
         });
       }
       app.querySelectorAll('[data-lesson-quiz]').forEach((btn) => {
