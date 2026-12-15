@@ -97,12 +97,17 @@ export function loadGliderTrainingConfig() {
     /**
      * Nearby METAR for the header (aviationweather.gov, keyless).
      * Default KBMQ = Burnet Muni, closest complete METAR to Briggs, TX (~16 mi).
+     * Declination east-positive (~3°E at Briggs) converts METAR true wind → magnetic
+     * for runway 16/34 (160°/340° mag) suggestion.
      */
     fieldMetar: {
       stationId: (readEnv('METAR_STATION_ID', 'FIELD_METAR_STATION_ID') || 'KBMQ')
         .trim()
         .toUpperCase(),
-      cacheTtlMs: Number(process.env.METAR_CACHE_TTL_MS ?? 90_000)
+      cacheTtlMs: Number(process.env.METAR_CACHE_TTL_MS ?? 90_000),
+      declinationDegEast: Number(process.env.MAGNETIC_DECLINATION_DEG_E ?? 3),
+      calmWindKt: Number(process.env.RUNWAY_CALM_WIND_KT ?? 3),
+      highCrosswindKt: Number(process.env.RUNWAY_HIGH_CROSSWIND_KT ?? 10)
     }
   };
 }

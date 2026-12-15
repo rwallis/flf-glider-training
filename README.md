@@ -54,7 +54,10 @@ Local without OAuth: leave `AUTH_ENABLED` unset/false — app uses `GLIDER_DEFAU
 | `GOOGLE_CLIENT_SECRET` | same |
 | `SESSION_SECRET` | long random string |
 | `APP_BASE_URL` | `https://flf-glider-training-production.up.railway.app` (no trailing slash) |
-| `METAR_STATION_ID` | optional; default `KBMQ` (Burnet) for header winds & density altitude via aviationweather.gov |
+| `METAR_STATION_ID` | optional; default `KBMQ` (Burnet) for header winds, density altitude, gusts & runway hint via aviationweather.gov |
+| `MAGNETIC_DECLINATION_DEG_E` | optional; default `3` (°E at Briggs) — converts METAR true wind → magnetic for Rwy 16/34 |
+| `RUNWAY_CALM_WIND_KT` | optional; default `3` — below this (or VRB) header shows `either (calm)` |
+| `RUNWAY_HIGH_CROSSWIND_KT` | optional; default `10` — flags high crosswind on the suggested runway (informational) |
 
 In Google Cloud → Credentials → OAuth client, add authorized redirect URI:
 

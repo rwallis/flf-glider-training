@@ -3,6 +3,13 @@
  * Default station: KBMQ (Burnet Muni) — closest complete METAR to Briggs, TX (~16 mi).
  */
 import { densityAltitudeFt } from './densityAltitude.js';
+import {
+  DEFAULT_CALM_WIND_KT,
+  DEFAULT_DECLINATION_DEG_EAST,
+  DEFAULT_HIGH_CROSSWIND_KT,
+  DEFAULT_RUNWAY_MAG_HEADINGS,
+  recommendRunway
+} from './runwayRecommend.js';
 
 /** Closest reporting METAR to Briggs, TX with winds/temp/dewpoint/altimeter. */
 export const DEFAULT_METAR_STATION_ID = 'KBMQ';
@@ -69,8 +76,17 @@ export function formatMetarZulu(obsTimeMs) {
 
 /**
  * Map one aviationweather.gov METAR object into the header payload.
+ * @param {object} obs
+ * @param {{
+ *   nowMs?: number,
+ *   declinationDegEast?: number,
+ *   calmWindKt?: number,
+ *   highCrosswindKt?: number,
+ *   runwayMagHeadings?: number[]
+ * }} [opts]
  */
-export function mapMetarObservation(obs, { nowMs = Date.now() } = {}) {
+export function mapMetarObservation(obs, opts = {}) {
+  const nowMs = opts.nowMs != null ? opts.nowMs : Date.now();
   if (!obs || typeof obs !== 'object') {
     return { ok: false, reason: 'no_observation' };
   }
@@ -93,6 +109,7 @@ export function mapMetarObservation(obs, { nowMs = Date.now() } = {}) {
   }
   const windKt = obs.wspd != null && Number.isFinite(Number(obs.wspd)) ? Number(obs.wspd) : null;
   const gustKt = obs.wgst != null && Number.isFinite(Number(obs.wgst)) ? Number(obs.wgst) : null;
+  const gustReported = gustKt != null;
 
   const zulu = formatMetarZulu(observedAtMs);
   const stationLabel = stationId && zulu ? `${stationId} ${zulu}` : stationId || 'METAR';
@@ -127,6 +144,17 @@ export function mapMetarObservation(obs, { nowMs = Date.now() } = {}) {
         })
       : null;
 
+  const runway = recommendRunway({
+    windTrueFromDeg: windDirDeg,
+    windVariable: obs.wdir === 'VRB',
+    speedKt: windKt,
+    gustKt,
+    declinationDegEast: opts.declinationDegEast ?? DEFAULT_DECLINATION_DEG_EAST,
+    calmWindKt: opts.calmWindKt ?? DEFAULT_CALM_WIND_KT,
+    highCrosswindKt: opts.highCrosswindKt ?? DEFAULT_HIGH_CROSSWIND_KT,
+    runwayMagHeadings: opts.runwayMagHeadings || DEFAULT_RUNWAY_MAG_HEADINGS
+  });
+
   return {
     ok: true,
     ...base,
@@ -139,10 +167,14 @@ export function mapMetarObservation(obs, { nowMs = Date.now() } = {}) {
       variable: obs.wdir === 'VRB',
       speed_mph: windKt != null ? Math.round(knotsToMph(windKt)) : null,
       speed_kt: windKt != null ? Math.round(windKt) : null,
-      gust_mph: gustKt != null ? Math.round(knotsToMph(gustKt)) : null,
-      gust_kt: gustKt != null ? Math.round(gustKt) : null
+      gust_reported: gustReported,
+      gust_mph: gustReported ? Math.round(knotsToMph(gustKt)) : null,
+      gust_kt: gustReported ? Math.round(gustKt) : null,
+      /** Always-present gust label for the UI: "G 22" or "G --". */
+      gust_label: gustReported ? `G ${Math.round(gustKt)}` : 'G --'
     },
     density_altitude_ft: daFt,
+    runway,
     raw_metar: obs.rawOb || null
   };
 }
@@ -152,7 +184,11 @@ export function mapMetarObservation(obs, { nowMs = Date.now() } = {}) {
  *   stationId?: string,
  *   cacheTtlMs?: number,
  *   fetchImpl?: typeof fetch,
- *   nowMs?: number
+ *   nowMs?: number,
+ *   declinationDegEast?: number,
+ *   calmWindKt?: number,
+ *   highCrosswindKt?: number,
+ *   runwayMagHeadings?: number[]
  * }} opts
  */
 export async function getFieldWeather(opts = {}) {
@@ -163,6 +199,12 @@ export async function getFieldWeather(opts = {}) {
   const cacheTtlMs = Number(opts.cacheTtlMs) > 0 ? Number(opts.cacheTtlMs) : DEFAULT_CACHE_TTL_MS;
   const fetchImpl = opts.fetchImpl || fetch;
   const nowMs = opts.nowMs != null ? opts.nowMs : Date.now();
+  const runwayOpts = {
+    declinationDegEast: opts.declinationDegEast,
+    calmWindKt: opts.calmWindKt,
+    highCrosswindKt: opts.highCrosswindKt,
+    runwayMagHeadings: opts.runwayMagHeadings
+  };
 
   if (cache && cache.expiresAt > nowMs && cache.stationId === stationId) {
     return { ...cache.payload, cached: true };
@@ -227,7 +269,7 @@ export async function getFieldWeather(opts = {}) {
   }
   if (!obs && list.length === 1) obs = list[0];
 
-  const mapped = mapMetarObservation(obs, { nowMs });
+  const mapped = mapMetarObservation(obs, { nowMs, ...runwayOpts });
   cache = {
     expiresAt: nowMs + cacheTtlMs,
     stationId,

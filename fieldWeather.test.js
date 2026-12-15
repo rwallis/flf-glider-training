@@ -131,9 +131,26 @@ test('mapMetarObservation computes wind, DA, and KBMQ label with Zulu time', () 
   assert.equal(mapped.wind.cardinal, 'S');
   assert.equal(mapped.wind.speed_kt, 8);
   assert.equal(mapped.wind.gust_kt, 14);
+  assert.equal(mapped.wind.gust_reported, true);
+  assert.equal(mapped.wind.gust_label, 'G 14');
   assert.ok(Number.isFinite(mapped.density_altitude_ft));
   assert.match(mapped.disclaimer, /not an official weather briefing/i);
   assert.equal(mapped.source, 'aviationweather_metar');
+  assert.equal(mapped.runway.recommendation, '16');
+  assert.equal(mapped.runway.used_gust, true);
+  assert.equal(mapped.runway.speed_used_kt, 14);
+  assert.match(mapped.runway.note, /informational only/i);
+});
+
+test('mapMetarObservation always labels gusts even when none reported', () => {
+  const mapped = mapMetarObservation(sampleMetar({ wgst: null }), {
+    nowMs: Date.parse('2026-06-15T16:00:00Z')
+  });
+  assert.equal(mapped.ok, true);
+  assert.equal(mapped.wind.gust_reported, false);
+  assert.equal(mapped.wind.gust_kt, null);
+  assert.equal(mapped.wind.gust_label, 'G --');
+  assert.equal(mapped.runway.used_gust, false);
 });
 
 test('mapMetarObservation marks stale observations unavailable', () => {
@@ -153,6 +170,18 @@ test('mapMetarObservation handles VRB wind without cardinal', () => {
   assert.equal(mapped.wind.variable, true);
   assert.equal(mapped.wind.direction_deg, null);
   assert.equal(mapped.wind.cardinal, null);
+  assert.equal(mapped.wind.gust_label, 'G --');
+  assert.equal(mapped.runway.recommendation, 'either');
+  assert.equal(mapped.runway.label, 'either (calm)');
+  assert.equal(mapped.runway.reason, 'variable_wind');
+});
+
+test('mapMetarObservation calm wind suggests either runway', () => {
+  const mapped = mapMetarObservation(sampleMetar({ wdir: 340, wspd: 2, wgst: null }), {
+    nowMs: Date.parse('2026-06-15T16:00:00Z')
+  });
+  assert.equal(mapped.runway.recommendation, 'either');
+  assert.equal(mapped.runway.label, 'either (calm)');
 });
 
 test('getFieldWeather caches successful upstream responses', async () => {

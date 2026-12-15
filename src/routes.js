@@ -98,7 +98,10 @@ export function registerGliderApi(app, { store, config }) {
     try {
       const payload = await getFieldWeather({
         stationId: config.fieldMetar?.stationId,
-        cacheTtlMs: config.fieldMetar?.cacheTtlMs
+        cacheTtlMs: config.fieldMetar?.cacheTtlMs,
+        declinationDegEast: config.fieldMetar?.declinationDegEast,
+        calmWindKt: config.fieldMetar?.calmWindKt,
+        highCrosswindKt: config.fieldMetar?.highCrosswindKt
       });
       // Short browser cache; server already memoizes ~90s.
       res.setHeader('Cache-Control', 'private, max-age=30');

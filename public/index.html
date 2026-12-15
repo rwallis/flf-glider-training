@@ -132,7 +132,20 @@
     .header-weather-main {
       font-weight: 700;
       letter-spacing: 0.01em;
+      white-space: normal;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 8px;
+      align-items: baseline;
+    }
+    .header-weather-item {
       white-space: nowrap;
+    }
+    .header-weather-item.wx-gust {
+      font-variant-numeric: tabular-nums;
+    }
+    .header-weather-item.wx-xw-high {
+      color: #fde68a;
     }
     .header-weather-note {
       font-size: 0.68rem;
@@ -145,7 +158,11 @@
       text-underline-offset: 2px;
     }
     @media (max-width: 520px) {
-      .header-weather-main { white-space: normal; }
+      .header-weather {
+        font-size: 0.72rem;
+        gap: 4px 8px;
+      }
+      .header-weather-main { gap: 2px 6px; }
       .header-meta { max-width: 58%; }
     }
     .deploy-pill.active { border-color: #fde68a; color: #fef3c7; }
@@ -3363,17 +3380,37 @@
       return hr + 'h ago';
     }
 
-    function formatWindHeader(wind) {
-      if (!wind) return '';
+    function formatWindSpeedItem(wind) {
+      if (!wind) return 'Wind —';
       const dir = wind.variable
         ? 'VRB'
         : wind.cardinal || (wind.direction_deg != null ? Math.round(wind.direction_deg) + '°' : '');
       const spd = wind.speed_mph != null ? String(wind.speed_mph) : '—';
-      let text = (dir ? dir + ' ' : '') + spd + ' mph';
-      if (wind.gust_mph != null && wind.gust_mph > (wind.speed_mph || 0)) {
-        text += ' G' + wind.gust_mph;
+      return ((dir ? dir + ' ' : '') + spd + ' mph').trim();
+    }
+
+    /** Always-visible gust label: "G 22" or "G --" when METAR reports none. */
+    function formatGustItem(wind) {
+      if (wind && wind.gust_label) return wind.gust_label;
+      if (wind && wind.gust_reported && wind.gust_kt != null) return 'G ' + Math.round(wind.gust_kt);
+      return 'G --';
+    }
+
+    function formatRunwayItems(runway) {
+      if (!runway) return [];
+      const items = [];
+      const rwyLabel = runway.label || (runway.recommendation === 'either' ? 'either (calm)' : null);
+      if (rwyLabel) {
+        items.push({ text: rwyLabel, className: 'header-weather-item wx-rwy' });
       }
-      return text.trim();
+      if (runway.crosswind_abs_kt != null && Number.isFinite(runway.crosswind_abs_kt)) {
+        const xw = 'XW ' + Math.round(runway.crosswind_abs_kt) + ' kt';
+        items.push({
+          text: runway.crosswind_high ? xw + ' high' : xw,
+          className: 'header-weather-item wx-xw' + (runway.crosswind_high ? ' wx-xw-high' : '')
+        });
+      }
+      return items;
     }
 
     function renderHeaderWeather(payload) {
@@ -3396,17 +3433,28 @@
         return;
       }
 
-      const wind = formatWindHeader(payload.wind);
-      const da =
-        payload.density_altitude_ft != null
-          ? 'DA ' + Number(payload.density_altitude_ft).toLocaleString('en-US') + ' ft'
-          : 'DA —';
-      main.textContent = [wind, da].filter(Boolean).join(' · ');
+      const parts = [
+        { text: formatWindSpeedItem(payload.wind), className: 'header-weather-item wx-wind' },
+        { text: formatGustItem(payload.wind), className: 'header-weather-item wx-gust' },
+        {
+          text:
+            payload.density_altitude_ft != null
+              ? 'DA ' + Number(payload.density_altitude_ft).toLocaleString('en-US') + ' ft'
+              : 'DA —',
+          className: 'header-weather-item wx-da'
+        }
+      ].concat(formatRunwayItems(payload.runway));
+
+      main.innerHTML = parts
+        .map(function (p) {
+          return '<span class="' + p.className + '">' + p.text + '</span>';
+        })
+        .join('');
       const stationText = payload.label || payload.station_id || 'METAR';
       const link = payload.source_url
         ? '<a href="' + payload.source_url + '" target="_blank" rel="noopener noreferrer">' + stationText + '</a>'
         : stationText;
-      note.innerHTML = link + ' · not official';
+      note.innerHTML = link + ' · informational only';
       wrap.hidden = false;
     }
 
