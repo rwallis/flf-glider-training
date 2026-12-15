@@ -76,7 +76,7 @@ test('API hides instructor-only lessons and quizzes from students', async () => 
   try {
     const plans = await jsonRequest(studentSrv.base, '/api/lesson-plans');
     assert.equal(plans.status, 200);
-    assert.equal(plans.data.count, 55);
+    assert.equal(plans.data.count, 56);
     assert.equal((plans.data.areas || []).some((a) => a.area === 'XIII'), false);
     assert.equal((plans.data.lessons || []).some((l) => String(l.id).startsWith('xiii-')), false);
 
@@ -106,7 +106,7 @@ test('API hides instructor-only lessons and quizzes from students', async () => 
   try {
     const plans = await jsonRequest(instructorSrv.base, '/api/lesson-plans');
     assert.equal(plans.status, 200);
-    assert.equal(plans.data.count, 64);
+    assert.equal(plans.data.count, 65);
     assert.ok((plans.data.areas || []).some((a) => a.area === 'XIII'));
 
     const lesson = await jsonRequest(

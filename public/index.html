@@ -1616,6 +1616,59 @@
       align-items: center;
       margin: 0 0 10px;
     }
+    .pre-solo-panel {
+      margin: 12px 0 16px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      border: 1px solid #d8e2f0;
+      background: linear-gradient(180deg, #f7fafc 0%, #eef4fa 100%);
+    }
+    .pre-solo-panel h3 { margin: 0 0 8px; font-size: 1rem; }
+    .pre-solo-score {
+      font-size: 1.25rem;
+      font-weight: 800;
+      margin: 6px 0;
+    }
+    .pre-solo-score.pass { color: #1b7a3e; }
+    .pre-solo-score.fail { color: #a33b2b; }
+    .pre-solo-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .pre-solo-q {
+      margin: 0 0 16px;
+      padding: 12px 14px;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      background: #fff;
+    }
+    .pre-solo-q legend {
+      font-weight: 700;
+      padding: 0 4px;
+    }
+    .pre-solo-choice {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+      margin: 6px 0;
+      cursor: pointer;
+    }
+    .pre-solo-choice input { margin-top: 3px; }
+    .pre-solo-review-item {
+      margin: 0 0 14px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid #e2e8f0;
+      background: #fff;
+    }
+    .pre-solo-review-item.is-correct { border-color: #b7e0c4; background: #f3fbf5; }
+    .pre-solo-review-item.is-wrong { border-color: #f0c4bc; background: #fff7f5; }
+    .pre-solo-teaching {
+      margin-top: 8px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      background: #f6f1ff;
+      border: 1px solid #e4d7ff;
+      font-size: 0.92rem;
+      line-height: 1.4;
+    }
     @media (max-width: 640px) {
       .lessons-menu { display: flex; width: 100%; }
       .lessons-menu-panel {
@@ -2946,7 +2999,17 @@
         statusSaving: false,
         noteSaving: false,
         presentationIds: null,
-        areaOpen: null
+        areaOpen: null,
+        preSolo: {
+          loading: false,
+          error: null,
+          meta: null,
+          questions: null,
+          answers: {},
+          review: null,
+          mode: '', // '' | 'take' | 'review'
+          submitting: false
+        }
       },
       presentation: {
         open: false,
@@ -3991,6 +4054,226 @@
       render();
     }
 
+    function resetPreSoloUiState() {
+      state.lessons.preSolo = {
+        loading: false,
+        error: null,
+        meta: null,
+        questions: null,
+        answers: {},
+        review: null,
+        mode: '',
+        submitting: false
+      };
+    }
+
+    function preSoloQuery() {
+      const key = state.lessons.selectedStudentKey;
+      if (isAdminUser() && key) return `?user_key=${encodeURIComponent(key)}`;
+      return '';
+    }
+
+    async function loadPreSoloExamMeta() {
+      const data = await api('/api/pre-solo-exam' + preSoloQuery());
+      state.lessons.preSolo.meta = data;
+      state.lessons.preSolo.error = null;
+      return data;
+    }
+
+    async function startPreSoloExamTake() {
+      state.lessons.preSolo.loading = true;
+      state.lessons.preSolo.error = null;
+      render();
+      try {
+        const data = await api('/api/pre-solo-exam/questions' + preSoloQuery());
+        state.lessons.preSolo.questions = data.questions || [];
+        state.lessons.preSolo.answers = {};
+        state.lessons.preSolo.mode = 'take';
+        state.lessons.preSolo.review = null;
+      } catch (err) {
+        state.lessons.preSolo.error = err.message || 'Could not start exam';
+        toast(state.lessons.preSolo.error);
+      } finally {
+        state.lessons.preSolo.loading = false;
+        render();
+      }
+    }
+
+    async function submitPreSoloExam() {
+      const questions = state.lessons.preSolo.questions || [];
+      const answers = state.lessons.preSolo.answers || {};
+      const missing = questions.filter((q) => !answers[q.n]).map((q) => q.n);
+      if (missing.length) {
+        toast(`Answer all questions before submit (${missing.length} left)`);
+        return;
+      }
+      if (!confirm('Submit the pre-solo exam now? You get one attempt unless an admin resets it.')) {
+        return;
+      }
+      state.lessons.preSolo.submitting = true;
+      render();
+      try {
+        const data = await api('/api/pre-solo-exam/submit', {
+          method: 'POST',
+          body: JSON.stringify({ answers })
+        });
+        state.lessons.preSolo.meta = {
+          ...(state.lessons.preSolo.meta || {}),
+          attempt: data.attempt,
+          can_take: false,
+          score_label: data.attempt?.score_label || null
+        };
+        state.lessons.preSolo.review = data.review;
+        state.lessons.preSolo.mode = 'review';
+        state.lessons.preSolo.questions = null;
+        toast(`Score ${data.attempt?.score_label || ''} — ${data.attempt?.passed ? 'Pass' : 'Not yet'}`);
+      } catch (err) {
+        toast(err.message || 'Submit failed');
+      } finally {
+        state.lessons.preSolo.submitting = false;
+        render();
+      }
+    }
+
+    async function openPreSoloExamReview() {
+      state.lessons.preSolo.loading = true;
+      state.lessons.preSolo.error = null;
+      render();
+      try {
+        const data = await api('/api/pre-solo-exam/review' + preSoloQuery());
+        state.lessons.preSolo.review = data.review;
+        state.lessons.preSolo.mode = 'review';
+      } catch (err) {
+        state.lessons.preSolo.error = err.message || 'Could not load review';
+        toast(state.lessons.preSolo.error);
+      } finally {
+        state.lessons.preSolo.loading = false;
+        render();
+      }
+    }
+
+    async function resetPreSoloExamAttempt() {
+      if (!isAdminUser()) return;
+      if (!confirm('Clear this learner’s pre-solo attempt so they can retake?')) return;
+      try {
+        await api('/api/pre-solo-exam/reset' + preSoloQuery(), {
+          method: 'POST',
+          body: JSON.stringify({})
+        });
+        resetPreSoloUiState();
+        await loadPreSoloExamMeta();
+        toast('Pre-solo attempt cleared');
+      } catch (err) {
+        toast(err.message || 'Reset failed');
+      }
+      render();
+    }
+
+    function renderPreSoloExamPanel(lesson) {
+      if (lesson?.id !== 'flf-pre-solo-exam') return '';
+      const ps = state.lessons.preSolo || {};
+      const meta = ps.meta;
+      const attempt = meta?.attempt;
+      const instructor = isAdminUser();
+      if (ps.loading && !meta) {
+        return `<div class="pre-solo-panel"><p class="hint">Loading exam status…</p></div>`;
+      }
+      if (!meta) {
+        return `<div class="pre-solo-panel"><p class="hint">${escapeHtml(ps.error || 'Exam status unavailable.')}</p></div>`;
+      }
+      if (attempt) {
+        const passClass = attempt.passed ? 'pass' : 'fail';
+        const passLabel = attempt.passed ? 'Pass' : 'Not yet (below 70%)';
+        return `
+          <div class="pre-solo-panel" id="pre-solo-exam-panel">
+            <h3>Pre-solo exam result</h3>
+            <p class="pre-solo-score ${passClass}">${escapeHtml(attempt.score_label || `${attempt.correct}/${attempt.total}`)} · ${escapeHtml(passLabel)}</p>
+            <p class="hint" style="margin:0">Submitted ${escapeHtml(attempt.submitted_at ? new Date(attempt.submitted_at).toLocaleString() : '')}. One attempt is stored until an admin resets it.</p>
+            <div class="pre-solo-actions">
+              <button type="button" data-pre-solo-review>Review answers</button>
+              ${instructor ? '<button type="button" class="secondary" data-pre-solo-reset>Admin reset</button>' : ''}
+            </div>
+          </div>`;
+      }
+      const viewingOther = instructor && meta.viewing_user_key && meta.viewing_user_key !== (state.user?.user_key || state.user?.userKey);
+      return `
+        <div class="pre-solo-panel" id="pre-solo-exam-panel">
+          <h3>Pre-solo exam</h3>
+          <p class="hint" style="margin:0 0 6px">50 questions · pass at ${escapeHtml(String(meta.pass_percent || 70))}% · <strong>one attempt</strong>. After submit you see your score and can review every question.</p>
+          <div class="pre-solo-actions">
+            ${viewingOther
+              ? '<span class="hint">Select yourself in the learner picker (or have the learner sign in) to start their attempt.</span>'
+              : '<button type="button" data-pre-solo-start>Start exam</button>'}
+          </div>
+        </div>`;
+    }
+
+    function renderPreSoloExamTake() {
+      const ps = state.lessons.preSolo || {};
+      const questions = ps.questions || [];
+      return `
+        <div class="lesson-toolbar">
+          <button type="button" class="secondary" data-pre-solo-cancel-take>← Back to lesson</button>
+        </div>
+        <h2 style="margin:0 0 8px;font-size:1.15rem">Pre-solo knowledge exam</h2>
+        <p class="hint">Answer all ${questions.length} questions, then submit once. Pass mark is 70%.</p>
+        <form id="preSoloExamForm">
+          ${questions
+            .map((q) => {
+              const selected = ps.answers?.[q.n] || '';
+              const choices = ['A', 'B', 'C', 'D']
+                .map(
+                  (letter) => `
+                <label class="pre-solo-choice">
+                  <input type="radio" name="pre-solo-${q.n}" value="${letter}" data-pre-solo-answer="${q.n}" ${selected === letter ? 'checked' : ''} />
+                  <span><strong>${letter}.</strong> ${escapeHtml(q.choices?.[letter] || '')}</span>
+                </label>`
+                )
+                .join('');
+              return `
+              <fieldset class="pre-solo-q">
+                <legend>Q${q.n}. ${escapeHtml(q.stem || '')}</legend>
+                <p class="hint" style="margin:0 0 6px">${escapeHtml(q.topic || '')}${q.flf_practice ? ' · FLF practice / local' : ''}</p>
+                ${choices}
+              </fieldset>`;
+            })
+            .join('')}
+          <div class="pre-solo-actions">
+            <button type="button" data-pre-solo-submit ${ps.submitting ? 'disabled' : ''}>${ps.submitting ? 'Submitting…' : 'Submit exam'}</button>
+            <button type="button" class="secondary" data-pre-solo-cancel-take>Cancel</button>
+          </div>
+        </form>`;
+    }
+
+    function renderPreSoloExamReview() {
+      const review = state.lessons.preSolo?.review;
+      if (!review) return '<div class="empty">No review loaded.</div>';
+      const items = (review.review || [])
+        .map((row) => {
+          const cls = row.is_correct ? 'is-correct' : 'is-wrong';
+          const selected = row.selected
+            ? `${row.selected}. ${row.choices?.[row.selected] || ''}`
+            : 'No answer';
+          const mark = row.is_correct ? 'Matched the standard' : 'Needs review';
+          return `
+            <article class="pre-solo-review-item ${cls}">
+              <p style="margin:0 0 4px;font-weight:700">Q${row.n}. ${escapeHtml(row.stem || '')}</p>
+              <p class="hint" style="margin:0 0 4px">${escapeHtml(row.topic || '')} · ${escapeHtml(mark)}</p>
+              <p style="margin:0"><strong>Your answer:</strong> ${escapeHtml(selected)}</p>
+              <div class="pre-solo-teaching">${escapeHtml(row.teaching || '')}</div>
+            </article>`;
+        })
+        .join('');
+      return `
+        <div class="lesson-toolbar">
+          <button type="button" class="secondary" data-pre-solo-cancel-take>← Back to lesson</button>
+        </div>
+        <h2 style="margin:0 0 6px;font-size:1.15rem">Pre-solo exam review</h2>
+        <p class="pre-solo-score ${review.passed ? 'pass' : 'fail'}">${escapeHtml(review.score_label || '')} · ${review.passed ? 'Pass' : 'Not yet (below 70%)'}</p>
+        <p class="hint">Teaching notes explain the idea for each question. Review misses with your instructor before solo.</p>
+        ${items}`;
+    }
+
     async function openLessonDetail(id) {
       if (!id) return;
       state.lessons.selectedId = id;
@@ -3999,6 +4282,7 @@
       state.lessons.detailBundle = null;
       state.lessons.noteDraft = '';
       state.lessons.shareDraft = false;
+      resetPreSoloUiState();
       state.lessons.loading = true;
       state.lessons.error = null;
       render();
@@ -4010,6 +4294,13 @@
         const data = await api('/api/lesson-plans/' + encodeURIComponent(id));
         state.lessons.detail = data.lesson;
         await loadLessonProgressDetail(id);
+        if (id === 'flf-pre-solo-exam') {
+          try {
+            await loadPreSoloExamMeta();
+          } catch (err) {
+            state.lessons.preSolo.error = err.message || 'Could not load exam status';
+          }
+        }
       } catch (err) {
         state.lessons.detail = null;
         state.lessons.error = err.message || 'Failed to load lesson';
@@ -4326,14 +4617,21 @@
       const doneMeta = status === 'done' && progress.done_label
         ? `<p class="lesson-done-meta ${progress.aged ? 'aged' : ''}">${escapeHtml(progress.done_label)}${progress.aged && instructor ? ' · reopen recommended' : ''}</p>`
         : '';
+      const isPreSolo = lesson.id === 'flf-pre-solo-exam';
+      const quizBtn = isPreSolo
+        ? ''
+        : `<button type="button" class="lesson-quiz-btn" data-lesson-quiz="${escapeHtml(lesson.id)}">Quiz</button>`;
+      const areaLine = lesson.area === 'FLF'
+        ? `${escapeHtml(lesson.area_title || 'FLF practice')}${lesson.display_code ? ` · ${escapeHtml(lesson.display_code)}` : ''}`
+        : `${lesson.display_code ? `Area ${escapeHtml(lesson.area)} · ${escapeHtml(lesson.display_code)}` : `Area ${escapeHtml(lesson.area)} Task ${escapeHtml(lesson.task)}`} · ${escapeHtml(lesson.area_title || '')}`;
       return `
         <div class="lesson-toolbar">
           <button type="button" class="secondary" data-lesson-back>← All lessons</button>
-          <button type="button" class="lesson-quiz-btn" data-lesson-quiz="${escapeHtml(lesson.id)}">Quiz</button>
+          ${quizBtn}
           ${lessonHasPresentation(lesson.id) ? `<button type="button" class="lesson-presentation-btn" data-lesson-presentation="${escapeHtml(lesson.id)}">Presentation</button>` : ''}
           <button type="button" class="secondary copy-link-btn" data-copy-link>Copy link</button>
         </div>
-        <p class="hint" style="margin:0 0 4px">${lesson.display_code ? `Area ${escapeHtml(lesson.area)} · ${escapeHtml(lesson.display_code)}` : `Area ${escapeHtml(lesson.area)} Task ${escapeHtml(lesson.task)}`} · ${escapeHtml(lesson.area_title || '')}</p>
+        <p class="hint" style="margin:0 0 4px">${areaLine}</p>
         <h2 style="margin:0 0 10px;font-size:1.15rem">${escapeHtml(lesson.title)}</h2>
         <div class="lesson-progress-badge ${lessonStatusClass(status)}">
           <span class="lesson-check" aria-hidden="true">${lessonCheckMarkup(status)}</span>
@@ -4341,6 +4639,7 @@
         </div>
         ${statusPills}
         ${doneMeta}
+        ${renderPreSoloExamPanel(lesson)}
         <section class="lesson-section lesson-section-affirm" id="lesson-affirmation">
           <h3>1. Affirmation</h3>
           <div class="lesson-affirm">
@@ -4416,6 +4715,8 @@
         `;
       }
       if (state.lessons.selectedId) {
+        if (state.lessons.preSolo?.mode === 'take') return renderPreSoloExamTake();
+        if (state.lessons.preSolo?.mode === 'review') return renderPreSoloExamReview();
         if (state.lessons.loading && !state.lessons.detail) {
           return `
             <div class="lesson-toolbar">
@@ -4514,7 +4815,9 @@
                       <span class="lesson-title">${escapeHtml(l.title)}</span>
                       ${statusExtra}
                     </button>
-                    <button type="button" class="lesson-quiz-btn lesson-row-quiz" data-lesson-quiz="${escapeHtml(l.id)}" aria-label="Quiz for ${escapeHtml(l.title)}">Quiz</button>
+                    ${l.id === 'flf-pre-solo-exam'
+                      ? ''
+                      : `<button type="button" class="lesson-quiz-btn lesson-row-quiz" data-lesson-quiz="${escapeHtml(l.id)}" aria-label="Quiz for ${escapeHtml(l.title)}">Quiz</button>`}
                     ${lessonHasPresentation(l.id) ? `<button type="button" class="lesson-presentation-btn lesson-row-quiz" data-lesson-presentation="${escapeHtml(l.id)}" aria-label="Presentation for ${escapeHtml(l.title)}">Presentation</button>` : ''}
                     </div>`;
                   })
@@ -8174,6 +8477,7 @@
           state.lessons.detailBundle = null;
           state.lessons.error = null;
           state.lessons.pendingSection = '';
+          resetPreSoloUiState();
           if (!state.lessons.index) {
             openLessonPlansView();
             return;
@@ -8181,6 +8485,50 @@
           render();
         });
       }
+      const preSoloStart = app.querySelector('[data-pre-solo-start]');
+      if (preSoloStart) {
+        preSoloStart.addEventListener('click', () => {
+          startPreSoloExamTake();
+        });
+      }
+      const preSoloReview = app.querySelector('[data-pre-solo-review]');
+      if (preSoloReview) {
+        preSoloReview.addEventListener('click', () => {
+          openPreSoloExamReview();
+        });
+      }
+      const preSoloReset = app.querySelector('[data-pre-solo-reset]');
+      if (preSoloReset) {
+        preSoloReset.addEventListener('click', () => {
+          resetPreSoloExamAttempt();
+        });
+      }
+      const preSoloCancel = app.querySelector('[data-pre-solo-cancel-take]');
+      if (preSoloCancel) {
+        preSoloCancel.addEventListener('click', async () => {
+          state.lessons.preSolo.mode = '';
+          state.lessons.preSolo.questions = null;
+          try {
+            await loadPreSoloExamMeta();
+          } catch (_) {
+            /* keep prior meta */
+          }
+          render();
+        });
+      }
+      const preSoloSubmit = app.querySelector('[data-pre-solo-submit]');
+      if (preSoloSubmit) {
+        preSoloSubmit.addEventListener('click', () => {
+          submitPreSoloExam();
+        });
+      }
+      app.querySelectorAll('[data-pre-solo-answer]').forEach((input) => {
+        input.addEventListener('change', () => {
+          const n = Number(input.dataset.preSoloAnswer);
+          if (!Number.isFinite(n)) return;
+          state.lessons.preSolo.answers[n] = String(input.value || '').toUpperCase();
+        });
+      });
       const lessonStudentPicker = app.querySelector('#lessonStudentPicker');
       if (lessonStudentPicker) {
         lessonStudentPicker.addEventListener('change', async () => {

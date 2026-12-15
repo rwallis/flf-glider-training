@@ -293,6 +293,23 @@ CREATE INDEX IF NOT EXISTS glider_weekly_quiz_feedback_week_idx
   ON glider_weekly_quiz_feedback (week_start, created_at DESC);
 `;
 
+const PRE_SOLO_EXAM_SQL = `
+CREATE TABLE IF NOT EXISTS glider_pre_solo_exam_attempts (
+  user_key TEXT PRIMARY KEY,
+  lesson_id TEXT NOT NULL DEFAULT 'flf-pre-solo-exam',
+  correct INT NOT NULL,
+  total INT NOT NULL,
+  percent DOUBLE PRECISION NOT NULL,
+  passed BOOLEAN NOT NULL,
+  pass_percent INT NOT NULL DEFAULT 70,
+  answers JSONB NOT NULL DEFAULT '{}'::jsonb,
+  review JSONB NOT NULL DEFAULT '[]'::jsonb,
+  submitted_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  reset_at TIMESTAMPTZ,
+  reset_by TEXT
+);
+`;
+
 /**
  * Grant admin to bootstrap emails. On first run, demote everyone else so only
  * the bootstrap account(s) are admins. Later runs only ensure bootstrap emails
@@ -363,6 +380,7 @@ export async function ensureGliderSchema(db) {
   await db.query(SCHEDULED_CLASSES_SQL);
   await db.query(WEEKLY_QUIZ_SQL);
   await db.query(LESSON_PROGRESS_SQL);
+  await db.query(PRE_SOLO_EXAM_SQL);
   return true;
 }
 

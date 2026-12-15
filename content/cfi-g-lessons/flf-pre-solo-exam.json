@@ -1,0 +1,88 @@
+{
+  "id": "flf-pre-solo-exam",
+  "area": "FLF",
+  "area_order": 14,
+  "area_title": "FLF practice",
+  "task": "PS",
+  "display_code": "PS",
+  "pts_task": "14 CFR §61.87(b) pre-solo aeronautical knowledge",
+  "title": "Pre-solo knowledge exam",
+  "instructor_affirmation": "I confirm the learner has completed this one-shot exam, I review every missed question with them, and only then do I endorse solo under §61.87.",
+  "student_objective": "Demonstrate pre-solo aeronautical knowledge for FLF aerotow operations in the Schweizer 2-33 by completing the one-shot 50-question exam at 70% or better, then reviewing every answer with the instructor.",
+  "affirmation": "I take this pre-solo exam once, I aim for at least 70%, and I review every question afterward so my instructor and I know what to reinforce before solo.",
+  "objective": "Complete the FLF pre-solo written exam required under **14 CFR §61.87(b)**.\n\n**How this exam works in the app**\n- **One attempt only.** When you submit, your answers are stored permanently.\n- **50 multiple-choice questions** covering regulations, airspace, weather, airport/signals, aerotow, pattern and landings, emergencies (including rope break), 2-33 performance, systems, CRM, and scanning—plus FLF local procedures.\n- **Pass mark: 70%** (at least 35 of 50 correct).\n- After submit you see your **score** (for example 42/50, 84%), pass or fail, and a **full review** of every question with your choice and a short teaching note (Question Details style—no “X is correct / Y is wrong” wording).\n- If you have already taken the exam, the lesson shows your **prior score** and opens **review**; you cannot retake until an **admin resets** your attempt.\n\n**Instructor duty (§61.87(b)(2)):** After the test, the authorized instructor must review all incorrect answers with the student before authorizing solo flight.",
+  "schedule": [
+    {
+      "item": "Discussion",
+      "minutes": 10,
+      "detail": "Explain one-shot rules, 70% pass mark, review requirement, and what topics are covered."
+    },
+    {
+      "item": "Quiet exam time",
+      "minutes": 60,
+      "detail": "Learner completes all 50 questions in one sitting and submits."
+    },
+    {
+      "item": "Score and review",
+      "minutes": 20,
+      "detail": "Review score, pass/fail, and every missed (and selected) question with teaching details."
+    },
+    {
+      "item": "Flight Lesson",
+      "minutes": 0,
+      "detail": "Not applicable — knowledge exam. Flight proficiency remains under §61.87(c)/(i)."
+    },
+    {
+      "item": "Postflight discussion",
+      "minutes": 5,
+      "detail": "Agree on any ground or dual items to reinforce before the solo endorsement."
+    }
+  ],
+  "schedule_total_minutes": 95,
+  "planned_flight_minutes": 0,
+  "equipment_setup_safety": "**Equipment:**\n- App pre-solo exam (this lesson)\n- Quiet space; optional scratch paper for glide math\n- Instructor available after submit for §61.87 review\n\n**Setup and safety:**\n- Do not start until the learner has covered the mapped course lessons (or equivalent dual/ground).\n- One attempt only—confirm the learner is ready before Start.\n- Admin reset is for remediation after instructor review, not casual retakes.",
+  "instructor_actions": "1. **Explain:** §61.87(b) knowledge areas and FLF local items.\n2. **Confirm readiness:** Learner understands one-shot / 70% / review.\n3. **Administer:** Learner takes the exam in the app.\n4. **Review:** Walk every incorrect answer using the review teaching details; note gaps.\n5. **Decide:** Reset only if remediating after further training; otherwise proceed toward endorsement when proficient.",
+  "student_actions": "- Read this lesson so you know the one-shot rule and 70% pass mark.\n- Start the exam only when ready; answer all 50 questions, then submit once.\n- After submit, note your score and open review.\n- Review every question with your instructor, especially misses.\n- Do not expect a second attempt unless an admin resets after remediation.",
+  "student_actions_title": "Learner Actions",
+  "completion_standards": "- Exam submitted (one attempt stored).\n- Score shown as correct/total and percent.\n- Pass requires ≥70%.\n- Incorrect answers reviewed with the instructor before solo endorsement.\n- If failed: further training, admin reset, then a new one-shot attempt.",
+  "common_errors": [
+    {
+      "cue": "Starts the exam “just to look” and submits accidentally",
+      "cause": "Did not read one-shot warning",
+      "correction": "Read the lesson first; only Start when ready to finish and submit"
+    },
+    {
+      "cue": "Skips review after a passing score",
+      "cause": "Thinks pass ends the duty",
+      "correction": "§61.87 still requires reviewing incorrect answers before solo"
+    },
+    {
+      "cue": "Asks for an immediate reset after a fail",
+      "cause": "Treats it like a practice quiz",
+      "correction": "Remediate the weak topics first; admin resets only after that plan"
+    },
+    {
+      "cue": "Misses FLF local items (radio, CFI-G on field, CR210)",
+      "cause": "Studied only generic FARs",
+      "correction": "Include FLF field procedures in pre-solo study"
+    },
+    {
+      "cue": "Confuses auto-tow max speed with aerotow limits",
+      "cause": "2-33 placard mix-up",
+      "correction": "Review performance lesson: 69 mph max auto/winch vs aerotow band/max"
+    }
+  ],
+  "teaching_aid": "In-app 50-question exam; §61.87(b) text; FLF local SOP card (radio, CFI-G presence/approval, CR210 30 ft).",
+  "understanding_check": "“What score do you need to pass, can you retake without an admin reset, and what must your instructor do with wrong answers before solo?”",
+  "references": [
+    "14 CFR §61.87 Solo requirements for student pilots — https://www.ecfr.gov/current/title-14/section-61.87",
+    "14 CFR parts 61 and 91 (applicable student/operating rules)",
+    "FLF field procedures — radio, solo supervision, runway 16 / CR210 clearance",
+    "Schweizer 2-33 GFM — speeds and limitations"
+  ],
+  "notes_log": "Record exam score, pass/fail, topics missed, remediation assigned, and whether an admin reset was used. Entries are saved per learner with the lesson progress notes below.",
+  "setup_and_safety": "- One-shot exam; confirm readiness before Start.\n- Instructor reviews misses before solo endorsement.",
+  "teaching_sequence": "1. **Explain:** One-shot, 70% pass, review duty.\n2. **Learner does:** Completes and submits the exam.\n3. **Review:** Score and every question with teaching details.\n4. **Teach back:** Learner restates weak items before endorsement.",
+  "objective_and_completion_standard": "Complete the one-shot 50-question pre-solo exam at ≥70% and review all answers with the instructor before solo endorsement.",
+  "pre_solo_exam": true
+}

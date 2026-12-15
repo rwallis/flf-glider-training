@@ -85,7 +85,13 @@ export async function loadLessonQuizContent({ includeInstructorOnly = true } = {
   const cards = [];
   const catalog = [];
 
-  visibleOrder.forEach((lessonId, lessonIndex) => {
+  // One-shot pre-solo exam uses /api/pre-solo-exam — not the 3-choice lesson quiz track.
+  const quizableOrder = visibleOrder.filter((lessonId) => {
+    const lesson = lessonsById.get(lessonId);
+    return !(lesson?.pre_solo_exam || lessonId === 'flf-pre-solo-exam');
+  });
+
+  quizableOrder.forEach((lessonId, lessonIndex) => {
     const questions = questionsByLesson.get(lessonId);
     if (!questions?.length) return;
     const lesson = lessonsById.get(lessonId) || {};

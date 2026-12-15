@@ -205,6 +205,7 @@
       "area_title": "FLF practice",
       "area_order": 14,
       "lesson_ids": [
+        "flf-pre-solo-exam",
         "vii-regulations-publications",
         "vii-visual-scanning-collision-avoidance",
         "vii-principles-of-flight",
@@ -849,9 +850,20 @@
       "instructor_only": true,
       "pts_task": "Area XIII instructor lesson",
       "title": "Teaching Methods"
+    },
+    {
+      "id": "flf-pre-solo-exam",
+      "area": "FLF",
+      "area_title": "FLF practice",
+      "area_order": 14,
+      "task": "PS",
+      "display_code": "PS",
+      "pts_task": "14 CFR \u00a761.87(b) pre-solo aeronautical knowledge",
+      "title": "Pre-solo knowledge exam",
+      "pre_solo_exam": true
     }
   ],
-  "count": 64,
+  "count": 65,
   "index_organization_pts": "FAA-S-8081-22",
   "index_organization_pts_title": "Private Pilot Practical Test Standards for Glider",
   "index_organization_pts_date": "August 2006 (Change 2)"

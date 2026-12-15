@@ -56,7 +56,7 @@ const EXPECTED_INDEX_FOLDS = [
   ['VIII', 'Navigation', 2],
   ['IX', 'Slow flight and stalls', 2],
   ['X', 'Emergency operations', 2],
-  ['FLF', 'FLF practice', 8],
+  ['FLF', 'FLF practice', 9],
   ['XIII', 'Instructor Lessons', 9]
 ];
 
@@ -70,8 +70,8 @@ function foldOf(payload, lessonId) {
 
 test('lesson plan index lists 64 lessons in Private PTS folds', async () => {
   const index = await loadLessonPlanIndex({ force: true });
-  assert.equal(index.count, 64);
-  assert.equal(index.lessons.length, 64);
+  assert.equal(index.count, 65);
+  assert.equal(index.lessons.length, 65);
   assert.equal(index.areas.length, EXPECTED_INDEX_FOLDS.length);
   assert.deepEqual(
     index.areas.map((a) => [a.area, a.area_title, a.lesson_ids.length]),
@@ -83,13 +83,14 @@ test('lesson plan index lists 64 lessons in Private PTS folds', async () => {
   assert.equal(index.area_iv_note, undefined);
   assert.doesNotMatch(JSON.stringify(index.verification_notes), /DPE|checkride|Area IV Task/i);
   const allFoldIds = catalogLessonOrder(index);
-  assert.equal(allFoldIds.length, 64);
-  assert.equal(new Set(allFoldIds).size, 64);
+  assert.equal(allFoldIds.length, 65);
+  assert.equal(new Set(allFoldIds).size, 65);
+  assert.equal(foldOf(index, 'flf-pre-solo-exam')?.area, 'FLF');
 });
 
 test('listLessonPlanSummaries groups by area and exposes task codes', async () => {
   const payload = await listLessonPlanSummaries({ force: true });
-  assert.equal(payload.count, 64);
+  assert.equal(payload.count, 65);
   const aero = payload.areas.find((a) => a.area === 'IV-AT');
   assert.ok(aero);
   assert.equal(aero.lesson_ids.length, 7);
@@ -113,7 +114,7 @@ test('section titles follow the requested order and naming', () => {
 
 test('every lesson is stored in the eleven-section structure', async () => {
   const lessons = await allLessons();
-  assert.equal(lessons.length, 64);
+  assert.equal(lessons.length, 65);
   for (const lesson of lessons) {
     assert.ok(isRestructuredLesson(lesson), `${lesson.id} not restructured`);
     assert.deepEqual(lesson.section_order, [
@@ -550,7 +551,7 @@ test('content directory has index plus one file per lesson', async () => {
   const files = await listLessonPlanFiles();
   assert.ok(files.includes('index.json'));
   const lessonFiles = files.filter((f) => f !== 'index.json' && f !== 'area-intros.json');
-  assert.equal(lessonFiles.length, 64);
+  assert.equal(lessonFiles.length, 65);
 });
 
 test('ground and launch lessons keep stable ids and map into Private PTS folds', async () => {
@@ -911,11 +912,11 @@ test('instructor-only Area XIII lessons are marked and filtered for students', a
   assert.ok(flightReview.references.some((r) => /ac_61-65K\.pdf/i.test(r)));
 
   const studentView = filterLessonCatalogForViewer(payload, { isInstructor: false });
-  assert.equal(studentView.count, 55);
+  assert.equal(studentView.count, 56);
   assert.equal(studentView.areas.some((a) => a.area === 'XIII'), false);
   assert.equal(studentView.lessons.some((l) => l.id.startsWith('xiii-')), false);
   const instructorView = filterLessonCatalogForViewer(payload, { isInstructor: true });
-  assert.equal(instructorView.count, 64);
+  assert.equal(instructorView.count, 65);
   assert.ok(instructorView.areas.some((a) => a.area === 'XIII'));
 });
 

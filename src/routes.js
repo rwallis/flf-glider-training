@@ -30,6 +30,24 @@ import {
   xpForCorrectness
 } from './store.js';
 import { getFieldWeather } from './fieldWeather.js';
+import {
+  PRE_SOLO_LESSON_ID,
+  attemptReviewPayload,
+  attemptSummary,
+  gradePreSoloExam,
+  loadPreSoloExamBank,
+  questionsForTake
+} from './preSoloExam.js';
+
+/** Refuse cross-site state-changing requests when Sec-Fetch-Site is present and not same-origin/none. */
+function refuseCrossSiteWrite(req, res) {
+  const site = String(req.get('sec-fetch-site') || '').toLowerCase();
+  if (site && site !== 'same-origin' && site !== 'none') {
+    res.status(403).json({ error: 'Cross-site requests are not allowed' });
+    return true;
+  }
+  return false;
+}
 
 function requireUserKey(req, res, config) {
   const uk = resolveUserKey(req, config);
@@ -214,6 +232,127 @@ export function registerGliderApi(app, { store, config }) {
       res.json({ lesson });
     } catch (error) {
       res.status(500).json({ error: error.message || String(error) });
+    }
+  });
+
+  // --- Pre-solo one-shot exam (§61.87(b)) ---
+
+  app.get('/api/pre-solo-exam', async (req, res) => {
+    try {
+      const target = resolveLessonProgressTarget(req, res, config);
+      if (!target) return;
+      const bank = await loadPreSoloExamBank();
+      const attempt = await store.getPreSoloExamAttempt(target.targetUserKey);
+      const summary = attemptSummary(attempt);
+      res.json({
+        lesson_id: PRE_SOLO_LESSON_ID,
+        title: bank.title,
+        description: bank.description,
+        question_count: bank.question_count,
+        pass_percent: bank.pass_percent,
+        can_take: !attempt,
+        can_reset: target.isInstructor,
+        viewing_user_key: target.targetUserKey,
+        attempt: summary,
+        score_label: summary?.score_label || null
+      });
+    } catch (error) {
+      const status = Number(error?.status) || 500;
+      res.status(status).json({ error: error.message || String(error) });
+    }
+  });
+
+  app.get('/api/pre-solo-exam/questions', async (req, res) => {
+    try {
+      const target = resolveLessonProgressTarget(req, res, config);
+      if (!target) return;
+      const attempt = await store.getPreSoloExamAttempt(target.targetUserKey);
+      if (attempt) {
+        res.status(409).json({
+          error: 'pre-solo exam already submitted',
+          attempt: attemptSummary(attempt)
+        });
+        return;
+      }
+      // Only the learner (or admin acting as self) may pull live questions to take.
+      if (target.targetUserKey !== target.userKey) {
+        res.status(403).json({ error: 'Only the learner may start their own pre-solo exam' });
+        return;
+      }
+      const bank = await loadPreSoloExamBank();
+      res.json({
+        lesson_id: PRE_SOLO_LESSON_ID,
+        title: bank.title,
+        pass_percent: bank.pass_percent,
+        question_count: bank.question_count,
+        questions: questionsForTake(bank)
+      });
+    } catch (error) {
+      const status = Number(error?.status) || 500;
+      res.status(status).json({ error: error.message || String(error) });
+    }
+  });
+
+  app.post('/api/pre-solo-exam/submit', async (req, res) => {
+    try {
+      if (refuseCrossSiteWrite(req, res)) return;
+      const target = resolveLessonProgressTarget(req, res, config);
+      if (!target) return;
+      if (target.targetUserKey !== target.userKey) {
+        res.status(403).json({ error: 'Only the learner may submit their own pre-solo exam' });
+        return;
+      }
+      const bank = await loadPreSoloExamBank();
+      const graded = gradePreSoloExam(bank, req.body?.answers || {});
+      const saved = await store.savePreSoloExamAttempt(target.targetUserKey, {
+        ...graded,
+        submitted_at: new Date().toISOString()
+      });
+      res.status(201).json({
+        attempt: attemptSummary(saved),
+        review: attemptReviewPayload(saved)
+      });
+    } catch (error) {
+      const status = Number(error?.status) || 500;
+      res.status(status).json({ error: error.message || String(error) });
+    }
+  });
+
+  app.get('/api/pre-solo-exam/review', async (req, res) => {
+    try {
+      const target = resolveLessonProgressTarget(req, res, config);
+      if (!target) return;
+      const attempt = await store.getPreSoloExamAttempt(target.targetUserKey);
+      if (!attempt) {
+        res.status(404).json({ error: 'no pre-solo exam attempt' });
+        return;
+      }
+      res.json({ review: attemptReviewPayload(attempt) });
+    } catch (error) {
+      const status = Number(error?.status) || 500;
+      res.status(status).json({ error: error.message || String(error) });
+    }
+  });
+
+  app.post('/api/pre-solo-exam/reset', async (req, res) => {
+    try {
+      if (refuseCrossSiteWrite(req, res)) return;
+      if (!requireAdmin(req, res, config)) return;
+      const target = resolveLessonProgressTarget(req, res, config);
+      if (!target) return;
+      const result = await store.resetPreSoloExamAttempt(target.targetUserKey, {
+        resetBy: target.userKey
+      });
+      res.json({
+        ok: true,
+        cleared: result.cleared,
+        user_key: result.user_key,
+        reset_by: result.reset_by,
+        previous: attemptSummary(result.previous)
+      });
+    } catch (error) {
+      const status = Number(error?.status) || 500;
+      res.status(status).json({ error: error.message || String(error) });
     }
   });
 

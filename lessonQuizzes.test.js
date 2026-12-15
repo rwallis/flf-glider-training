@@ -24,12 +24,17 @@ test('every lesson has a quiz of 5 to 10 three-choice questions', async () => {
   for (const area of index.areas || []) {
     for (const id of area.lesson_ids || []) order.push(id);
   }
-  assert.equal(order.length, 64);
+  assert.equal(order.length, 65);
+  const quizable = order.filter((id) => {
+    const lesson = (index.lessons || []).find((row) => row.id === id);
+    return !(lesson?.pre_solo_exam || id === 'flf-pre-solo-exam');
+  });
+  assert.equal(quizable.length, 64);
   const content = await loadLessonQuizContent();
   assert.equal(content.track.id, 'lessons');
   assert.equal(content.track.title, 'Lessons');
-  assert.equal(content.lessonCount, order.length);
-  assert.deepEqual(content.catalog.map((lesson) => lesson.id), order);
+  assert.equal(content.lessonCount, quizable.length);
+  assert.deepEqual(content.catalog.map((lesson) => lesson.id), quizable);
   const byTopic = new Map();
   for (const card of content.cards) {
     assert.equal(card.track_id, 'lessons');
@@ -40,7 +45,7 @@ test('every lesson has a quiz of 5 to 10 three-choice questions', async () => {
     assert.equal(/\b(is correct|is wrong|incorrect)\b/i.test(card.details.summary), false, card.id);
     byTopic.set(card.topic_id, (byTopic.get(card.topic_id) || 0) + 1);
   }
-  for (const id of order) {
+  for (const id of quizable) {
     const count = byTopic.get(lessonQuizTopicId(id)) || 0;
     assert.ok(count >= 5 && count <= 10, `${id} has ${count}`);
   }

@@ -5,6 +5,10 @@ import {
   createPgLessonProgressMethods
 } from './lessonProgressStore.js';
 import {
+  createMemoryPreSoloExamMethods,
+  createPgPreSoloExamMethods
+} from './preSoloExamStore.js';
+import {
   loadCardDetails,
   loadCardFigures,
   loadSeedFile,
@@ -682,6 +686,7 @@ export function createMemoryStore(seed) {
 
   return {
     ...createMemoryLessonProgressMethods(state),
+    ...createMemoryPreSoloExamMethods(state),
     async getStudySchedule() {
       return normalizeStudySchedule(state.settings.get(STUDY_SCHEDULE_KEY));
     },
@@ -1358,6 +1363,7 @@ export function createMemoryStore(seed) {
 export function createPgStore(db) {
   return {
     ...createPgLessonProgressMethods(db),
+    ...createPgPreSoloExamMethods(db),
     async getStudySchedule() {
       const { rows } = await db.query(
         'SELECT value FROM glider_settings WHERE key = $1',

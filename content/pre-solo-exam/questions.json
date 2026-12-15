@@ -1,0 +1,759 @@
+{
+  "id": "flf-pre-solo-exam",
+  "title": "Pre-solo knowledge exam",
+  "pass_percent": 70,
+  "question_count": 50,
+  "description": "One-shot multiple-choice exam for \u00a761.87(b) pre-solo aeronautical knowledge. Pass at 70%.",
+  "questions": [
+    {
+      "n": 1,
+      "topic": "Part 91 \u2014 PIC / airworthiness (\u00a791.7)",
+      "stem": "Who is primarily responsible for deciding that a glider is in condition for safe flight before a given flight?",
+      "choices": {
+        "A": "The mechanic who signed the last annual",
+        "B": "The pilot in command for that flight",
+        "C": "The club safety officer",
+        "D": "The tow pilot"
+      },
+      "answer": "B",
+      "teaching": "\u00a791.7 places the airworthiness decision on the PIC for each flight; maintenance records support that decision but do not replace the PIC\u2019s determination.",
+      "source": "`vii-certificates-documentation` (docs/airworthiness); related quiz in part-1",
+      "flf_practice": false
+    },
+    {
+      "n": 2,
+      "topic": "Part 91 \u2014 emergency authority (\u00a791.3)",
+      "stem": "In an in-flight emergency requiring immediate action, may the PIC deviate from Part 91 rules?",
+      "choices": {
+        "A": "No \u2014 Part 91 has no emergency exception",
+        "B": "Yes, but only after ATC issues a written waiver",
+        "C": "Yes, to the extent required to meet that emergency",
+        "D": "Only if the glider is on an IFR flight plan"
+      },
+      "answer": "C",
+      "teaching": "\u00a791.3(b) allows deviation as required for the emergency; the PIC remains responsible for the outcome and may need to report when required.",
+      "source": "`vii-regulations-publications`; bank cards on \u00a791.3",
+      "flf_practice": false
+    },
+    {
+      "n": 3,
+      "topic": "Part 91 \u2014 preflight action (\u00a791.103)",
+      "stem": "Before beginning a flight, the PIC must become familiar with all available information concerning that flight. For a local training flight, that most clearly includes:",
+      "choices": {
+        "A": "Only the METAR from yesterday afternoon",
+        "B": "Weather, runway lengths/condition as needed, and known traffic/airport notices affecting the flight",
+        "C": "Only the glider\u2019s empty weight",
+        "D": "Only the towplane\u2019s fuel remaining"
+      },
+      "answer": "B",
+      "teaching": "\u00a791.103 requires available information for the flight; for VFR local work that means weather and runway/airport factors that affect takeoff, pattern, and landing.",
+      "source": "`vii-obtaining-weather-information`, `vii-regulations-publications`",
+      "flf_practice": false
+    },
+    {
+      "n": 4,
+      "topic": "Part 91 \u2014 alcohol (\u00a791.17)",
+      "stem": "Under \u00a791.17, a person may not act as a crewmember of a civil aircraft within how many hours after consuming an alcoholic beverage?",
+      "choices": {
+        "A": "4 hours",
+        "B": "6 hours",
+        "C": "8 hours",
+        "D": "12 hours"
+      },
+      "answer": "C",
+      "teaching": "The \u201cbottle to throttle\u201d rule is eight hours, and a blood alcohol concentration at or above 0.04% also prohibits acting as a crewmember.",
+      "source": "`vii-aeromedical-factors` (refs \u00a791.17)",
+      "flf_practice": false
+    },
+    {
+      "n": 5,
+      "topic": "Make/model limitations \u2014 2-33 documents",
+      "stem": "Where should a 2-33 pilot look first for operating limitations, placards, and approved speeds for *this* ship?",
+      "choices": {
+        "A": "An online blog polar for \u201ctypical 2-33s\u201d",
+        "B": "The Glider Flying Handbook only",
+        "C": "This glider\u2019s GFM / Flight Limits placard and markings",
+        "D": "The Private Pilot Airplane ACS"
+      },
+      "answer": "C",
+      "teaching": "Make/model limits live in the aircraft\u2019s flight manual and placards; handbooks explain concepts but the ship\u2019s documents control numbers for that serial.",
+      "source": "`vii-performance-limitations`, `vii-certificates-documentation`",
+      "flf_practice": false
+    },
+    {
+      "n": 6,
+      "topic": "Part 91 \u2014 right-of-way (\u00a791.113)",
+      "stem": "Under \u00a791.113, which category has right-of-way over a glider when categories differ (neither in distress)?",
+      "choices": {
+        "A": "Airplane",
+        "B": "Helicopter",
+        "C": "Balloon",
+        "D": "Powered parachute"
+      },
+      "answer": "C",
+      "teaching": "Among categories, a balloon has right-of-way over a glider; a glider has right-of-way over an airplane. Aircraft in distress have right-of-way over all others.",
+      "source": "`vii-visual-scanning-collision-avoidance` (quiz part-6); **FLF practice** fold",
+      "flf_practice": false
+    },
+    {
+      "n": 7,
+      "topic": "Part 91 \u2014 right-of-way on final",
+      "stem": "Two aircraft are approaching an airport for landing. Which has the right-of-way?",
+      "choices": {
+        "A": "The faster airplane always",
+        "B": "The aircraft at the lower altitude, except it shall not take advantage of this rule to cut in front of or overtake another that is on final approach to land",
+        "C": "The aircraft that called UNICOM first",
+        "D": "The aircraft with the larger wingspan"
+      },
+      "answer": "B",
+      "teaching": "\u00a791.113(g) gives way to the lower aircraft on approach, with the caveat against cutting in front of or overtaking one already on final.",
+      "source": "`vii-visual-scanning-collision-avoidance`, `vii-traffic-pattern`",
+      "flf_practice": false
+    },
+    {
+      "n": 8,
+      "topic": "Part 61 \u2014 solo endorsement (\u00a761.87(n))",
+      "stem": "A student pilot solo endorsement for glider solo must identify:",
+      "choices": {
+        "A": "Only \u201cglider\u201d as a category, with no make/model",
+        "B": "The specific make and model to be flown (and the endorsement must be current within the 90-day window)",
+        "C": "Any glider the club owns, interchangeable",
+        "D": "Only the airport name, not the aircraft"
+      },
+      "answer": "B",
+      "teaching": "\u00a761.87(n) requires an authorized instructor endorsement for the specific make and model within the 90 days before the solo flight.",
+      "source": "`vii-regulations-publications`; instructor detail also in `xiii-logbook-entries-certificate-endorsements` (instructor-only)",
+      "flf_practice": false
+    },
+    {
+      "n": 9,
+      "topic": "Airspace \u2014 converging same altitude",
+      "stem": "Two aircraft of the same category are converging at approximately the same altitude (not head-on). Which has the right-of-way?",
+      "choices": {
+        "A": "The one on the left",
+        "B": "The one on the right",
+        "C": "The faster one",
+        "D": "The one that rocks its wings first"
+      },
+      "answer": "B",
+      "teaching": "When same-category aircraft converge, the one that has the other on its right gives way (\u00a791.113).",
+      "source": "`vii-visual-scanning-collision-avoidance`",
+      "flf_practice": false
+    },
+    {
+      "n": 10,
+      "topic": "Airspace \u2014 head-on",
+      "stem": "Two aircraft are approaching head-on or nearly so. What does \u00a791.113 require?",
+      "choices": {
+        "A": "Both climb",
+        "B": "Both descend",
+        "C": "Each alters course to the right",
+        "D": "The heavier aircraft holds heading"
+      },
+      "answer": "C",
+      "teaching": "Head-on meeting traffic each alters course to the right so paths diverge.",
+      "source": "`vii-visual-scanning-collision-avoidance`",
+      "flf_practice": false
+    },
+    {
+      "n": 11,
+      "topic": "Airspace \u2014 Class E VFR minima below 10,000",
+      "stem": "Basic VFR in Class E below 10,000 feet MSL typically requires:",
+      "choices": {
+        "A": "1 SM visibility and clear of clouds",
+        "B": "3 SM visibility; 500 ft below, 1,000 ft above, and 2,000 ft horizontal from clouds",
+        "C": "5 SM visibility; 1,000 ft above/below and 1 SM horizontal",
+        "D": "No cloud-clearance requirement in Class E"
+      },
+      "answer": "B",
+      "teaching": "The familiar \u201c3 and 152\u201d set applies in Class C/D/E below 10,000 MSL; minima tighten at/above 10,000.",
+      "source": "`vii-national-airspace-system` (quiz part-6); bank VFR minima cards",
+      "flf_practice": false
+    },
+    {
+      "n": 12,
+      "topic": "Airspace \u2014 Class G day low",
+      "stem": "Day VFR in Class G at or below 1,200 feet AGL (below 10,000 MSL) generally requires:",
+      "choices": {
+        "A": "3 SM and 1,000/500/2,000 cloud clearance",
+        "B": "5 SM and 1 SM horizontal from clouds",
+        "C": "1 SM visibility and clear of clouds",
+        "D": "IFR only"
+      },
+      "answer": "C",
+      "teaching": "Daytime low Class G uses 1 SM and clear of clouds; night and higher Class G bands use different rows of \u00a791.155.",
+      "source": "`vii-national-airspace-system`; bank Class G cards",
+      "flf_practice": false
+    },
+    {
+      "n": 13,
+      "topic": "Weather \u2014 briefing sources",
+      "stem": "Which phone number reaches Flight Service for an aviation weather briefing?",
+      "choices": {
+        "A": "1-800-WX-BRIEF (1-800-992-7433)",
+        "B": "911",
+        "C": "The tower local number only",
+        "D": "1-800-GO-GLIDE"
+      },
+      "answer": "A",
+      "teaching": "Flight Service provides standard, abbreviated, and outlook briefings by phone; aviationweather.gov and other tools supplement, not replace, a complete briefing habit.",
+      "source": "`vii-obtaining-weather-information` (quiz part-1)",
+      "flf_practice": false
+    },
+    {
+      "n": 14,
+      "topic": "Weather \u2014 METAR vs forecast",
+      "stem": "A METAR primarily provides:",
+      "choices": {
+        "A": "A terminal forecast for the next 24\u201330 hours",
+        "B": "A current surface weather observation at a reporting airport",
+        "C": "Upper-air winds only",
+        "D": "NOTAMs for the entire ARTCC"
+      },
+      "answer": "B",
+      "teaching": "METARs are observations; TAFs and other products carry the forecast. Pre-solo go/no-go needs both observation and forecast thinking.",
+      "source": "`vii-obtaining-weather-information`",
+      "flf_practice": false
+    },
+    {
+      "n": 15,
+      "topic": "Weather \u2014 go/no-go",
+      "stem": "Which statement best matches a sound go/no-go habit before a training flight?",
+      "choices": {
+        "A": "Launch if the windsock is moving, regardless of ceilings",
+        "B": "Compare observed and forecast weather, field wind limits, and personal/aircraft limits, then decide",
+        "C": "Only the tow pilot decides; the glider PIC never declines",
+        "D": "Ignore AIRMETs if the sun is out"
+      },
+      "answer": "B",
+      "teaching": "Go/no-go combines weather products, field and aircraft limits, and PIC judgment\u2014declining a launch is a normal safe outcome.",
+      "source": "`vii-obtaining-weather-information`, `vii-a-aerotow-before-takeoff-check`",
+      "flf_practice": false
+    },
+    {
+      "n": 16,
+      "topic": "Airport ops \u2014 stop the launch (signals)",
+      "stem": "Which pair correctly describes common \u201cstop the launch\u201d visual signals?",
+      "choices": {
+        "A": "Glider pilot: hands folded; wing runner: thumbs up",
+        "B": "Glider pilot: release immediately signal only after airborne; wing runner: never signals stop",
+        "C": "Crew \u201cstop\u201d is typically arms waved overhead / distinct stop; a throat-cut signal means release or cut the towline now (as briefed)",
+        "D": "Only radio may stop a launch; visual signals are advisory"
+      },
+      "answer": "C",
+      "teaching": "Prelaunch stop and cut signals are standardized in GFH/crew briefing; radio supplements but does not replace visual signals near the ground.",
+      "source": "`vii-visual-signals`",
+      "flf_practice": false
+    },
+    {
+      "n": 17,
+      "topic": "Airport ops \u2014 towplane wing rock",
+      "stem": "While on aerotow, the towplane rocks its wings. What should the glider do?",
+      "choices": {
+        "A": "Open dive brakes fully and stay on tow",
+        "B": "Release immediately",
+        "C": "Move to low tow and wait",
+        "D": "Climb as high as possible before releasing"
+      },
+      "answer": "B",
+      "teaching": "Wing rock from the towplane means release now\u2014treat it as an emergency signal, not a suggestion.",
+      "source": "`vii-visual-signals` (quiz part-1)",
+      "flf_practice": false
+    },
+    {
+      "n": 18,
+      "topic": "Airport ops \u2014 towplane rudder fan",
+      "stem": "While on aerotow, the towplane fans/fishtails the rudder. What should the glider check first?",
+      "choices": {
+        "A": "That the altimeter is set to 29.92",
+        "B": "That dive brakes/spoilers are closed and locked (something is wrong with the glider)",
+        "C": "That the towplane wants a left turn",
+        "D": "That the weak link has already broken"
+      },
+      "answer": "B",
+      "teaching": "Rudder fan is the towplane\u2019s \u201ccheck the glider\u201d signal\u2014commonly open spoilers or another drag/configuration problem.",
+      "source": "`vii-visual-signals` (quiz part-1)",
+      "flf_practice": false
+    },
+    {
+      "n": 19,
+      "topic": "Local airport procedures",
+      "stem": "At FLF, must every flight use radio communications?",
+      "choices": {
+        "A": "True \u2014 club SOP requires radio on all operations",
+        "B": "False \u2014 radio is never used at FLF",
+        "C": "True \u2014 but only for cross-country",
+        "D": "False \u2014 radios are prohibited on aerotow"
+      },
+      "answer": "A",
+      "teaching": "FLF requires radio communications on all operations; know the field rule before solo.",
+      "source": "FLF local SOP (Ron confirmed); Greg Aaron sample Q33",
+      "flf_practice": true
+    },
+    {
+      "n": 20,
+      "topic": "Local airport procedures \u2014 solo supervision",
+      "stem": "At FLF, a CFI-G is required to be on the field during student solo operations, and to approve each solo flight.",
+      "choices": {
+        "A": "Both statements false",
+        "B": "On-field required; per-flight approval not required",
+        "C": "Both statements true per current FLF practice",
+        "D": "Per-flight approval required; on-field presence never required"
+      },
+      "answer": "C",
+      "teaching": "At FLF a CFI-G must be on the field during student solo and must approve each solo flight\u2014stricter than the FARs alone.",
+      "source": "FLF local SOP (Ron confirmed); Greg Aaron sample Q34\u201335",
+      "flf_practice": true
+    },
+    {
+      "n": 21,
+      "topic": "Aerotow \u2014 weak link (\u00a791.309)",
+      "stem": "For towing a 1,040 lb 2-33, \u00a791.309 weak-link / towline strength must fall in which band (as taught from the regulation\u2019s percent-of-weight limits)?",
+      "choices": {
+        "A": "Any string that looks new",
+        "B": "About 832\u20132,080 lb breaking strength at that weight (80%\u2013200% of weight), with the club\u2019s approved ring/link",
+        "C": "Exactly equal to empty weight only",
+        "D": "At least 5,000 lb always"
+      },
+      "answer": "B",
+      "teaching": "\u00a791.309 sets the weak-link strength band from glider weight; FLF still verifies the actual club ring/color on the ship in use.",
+      "source": "`vii-a-aerotow-before-takeoff-check`",
+      "flf_practice": false
+    },
+    {
+      "n": 22,
+      "topic": "Aerotow \u2014 hook selection",
+      "stem": "Which hook is used for aerotow on the 2-33 training setup taught in the course?",
+      "choices": {
+        "A": "CG hook only, to improve pitch stability on tow",
+        "B": "Nose / aerotow hitch (CG-only aerotow can kite)",
+        "C": "Either hook interchangeably with no briefing",
+        "D": "Tail hook"
+      },
+      "answer": "B",
+      "teaching": "Aerotow uses the nose hitch; CG-hook aerotow risks kiting and is not the trained configuration.",
+      "source": "`vii-a-aerotow-before-takeoff-check` (quiz part-2)",
+      "flf_practice": false
+    },
+    {
+      "n": 23,
+      "topic": "Aerotow \u2014 before-takeoff briefing",
+      "stem": "Before an aerotow launch, the crew briefing should include:",
+      "choices": {
+        "A": "Only the planned release altitude",
+        "B": "Signals, tow speed, wind, and takeoff emergencies",
+        "C": "Only the METAR sky condition",
+        "D": "Only who pays for the tow"
+      },
+      "answer": "B",
+      "teaching": "Shared mental model before takeup covers signals, speeds, wind, and the low-altitude abort/rope-break plan.",
+      "source": "`vii-a-aerotow-before-takeoff-check`",
+      "flf_practice": false
+    },
+    {
+      "n": 24,
+      "topic": "Aerotow \u2014 release check",
+      "stem": "A release check was done on an earlier launch today. Before this launch:",
+      "choices": {
+        "A": "No further check is needed",
+        "B": "Another release check with the towline under tension is required",
+        "C": "Only the towplane checks the rope",
+        "D": "Only check if the wind has shifted"
+      },
+      "answer": "B",
+      "teaching": "Each launch needs a functional release check under tension\u2014prior launches do not carry forward.",
+      "source": "`vii-a-aerotow-before-takeoff-check` (quiz part-2)",
+      "flf_practice": false
+    },
+    {
+      "n": 25,
+      "topic": "Aerotow \u2014 tow positions",
+      "stem": "High-tow versus low-tow on aerotow means:",
+      "choices": {
+        "A": "High-tow is slightly above the wake; low-tow is slightly below the wake",
+        "B": "High-tow is always above 3,000 feet AGL",
+        "C": "Low-tow means the glider is on the ground",
+        "D": "They are identical positions with different names"
+      },
+      "answer": "A",
+      "teaching": "Vertical position is referenced to the towplane wake; transitions through the wake must be controlled.",
+      "source": "`vii-c-aerotow-maintaining-tow-positions`",
+      "flf_practice": false
+    },
+    {
+      "n": 26,
+      "topic": "Aerotow \u2014 slack line",
+      "stem": "Slack develops and the rope bows. What is the taught first correction?",
+      "choices": {
+        "A": "Yank the stick aft to climb and snap the rope tight",
+        "B": "Use outside rudder to yaw away from the bow so the rope takes up gradually, then small dive-brake use as needed",
+        "C": "Release immediately in every slack event",
+        "D": "Bank hard toward the bow"
+      },
+      "answer": "B",
+      "teaching": "Snatching a large bow risks the hook/weak link; yaw away from the slack and ease the rope back under control, releasing if it becomes hazardous.",
+      "source": "`vii-d-aerotow-slack-line` (quiz part-2)",
+      "flf_practice": false
+    },
+    {
+      "n": 27,
+      "topic": "Aerotow \u2014 boxing the wake",
+      "stem": "\u201cBoxing the wake\u201d on aerotow means:",
+      "choices": {
+        "A": "Flying a rectangular pattern around the towplane\u2019s wake while remaining on tow",
+        "B": "Landing in the towplane\u2019s propwash after release",
+        "C": "Circling the airport while on tow",
+        "D": "Stalling repeatedly behind the towplane"
+      },
+      "answer": "A",
+      "teaching": "The maneuver proves position control around the wake without losing the tow or creating hazardous slack.",
+      "source": "`vii-e-aerotow-boxing-the-wake`",
+      "flf_practice": false
+    },
+    {
+      "n": 28,
+      "topic": "Aerotow \u2014 tow release",
+      "stem": "When releasing from aerotow in normal conditions, the glider should:",
+      "choices": {
+        "A": "Release in a large bow of slack so the rope falls free",
+        "B": "Clear the area, release with normal tension, confirm the rope is gone, then make the briefed clearing turn",
+        "C": "Dive immediately through the wake before releasing",
+        "D": "Wait for the towplane to cut the rope"
+      },
+      "answer": "B",
+      "teaching": "Clear, release under normal tension, watch the rope leave, then the level/climbing clearing turn per local procedure.",
+      "source": "`vii-f-aerotow-tow-release`",
+      "flf_practice": false
+    },
+    {
+      "n": 29,
+      "topic": "Aerotow \u2014 takeoff",
+      "stem": "During an aerotow takeoff in the 2-33, dive brakes should be:",
+      "choices": {
+        "A": "Fully open for maximum climb",
+        "B": "Closed and locked",
+        "C": "Cycled open/closed every few seconds",
+        "D": "Irrelevant on takeoff"
+      },
+      "answer": "B",
+      "teaching": "Takeoff configuration is brakes locked closed, correct aerotow hook, and briefed wing-runner support.",
+      "source": "`vii-b-aerotow-normal-and-crosswind-takeoff`",
+      "flf_practice": false
+    },
+    {
+      "n": 30,
+      "topic": "Aerotow \u2014 normal tow speed band (2-33)",
+      "stem": "Which statement matches 2-33 aerotow speed teaching in the course?",
+      "choices": {
+        "A": "Normal aero-tow about 60\u201370 mph; max aero-tow 98 mph at 1,040 lb (verify GFM)",
+        "B": "Any speed below Vne is fine on tow",
+        "C": "Tow only at minimum-sink speed",
+        "D": "Max aerotow is 69 mph"
+      },
+      "answer": "A",
+      "teaching": "69 mph is the max **auto/winch** limit at 1,040 lb; aerotow uses a higher normal band and a 98 mph max aero-tow placard at that weight.",
+      "source": "`vii-a-aerotow-before-takeoff-check`, `vii-performance-limitations`",
+      "flf_practice": false
+    },
+    {
+      "n": 31,
+      "topic": "Pattern \u2014 entry height",
+      "stem": "A common initial-point / pattern-entry height for glider patterns is:",
+      "choices": {
+        "A": "200 feet AGL",
+        "B": "About 800\u20131,000 feet AGL, or as field procedure recommends",
+        "C": "3,000 feet AGL always",
+        "D": "Pattern altitude is not planned"
+      },
+      "answer": "B",
+      "teaching": "AC 90-66C / field procedure set the initial point; plan energy so the landing area remains reachable.",
+      "source": "`vii-traffic-pattern` (quiz part-3)",
+      "flf_practice": false
+    },
+    {
+      "n": 32,
+      "topic": "Pattern \u2014 mixed traffic",
+      "stem": "When airplanes and gliders share a runway, where is the glider pattern normally flown?",
+      "choices": {
+        "A": "Outside the airplane pattern",
+        "B": "Inside the airplane pattern",
+        "C": "Opposite-direction only",
+        "D": "Above 3,000 feet until final"
+      },
+      "answer": "B",
+      "teaching": "Gliders typically fly inside the powered pattern so paths remain predictable and conflict is reduced.",
+      "source": "`vii-traffic-pattern` (quiz part-3)",
+      "flf_practice": false
+    },
+    {
+      "n": 33,
+      "topic": "Local procedures \u2014 RWY 16 / CR210",
+      "stem": "On final to runway 16 at FLF, you must cross County Road 210 (CR210) by at least what height?",
+      "choices": {
+        "A": "10 feet AGL",
+        "B": "30 feet AGL",
+        "C": "200 feet AGL",
+        "D": "Pattern altitude with no road-specific minimum"
+      },
+      "answer": "B",
+      "teaching": "FLF field procedure requires at least 30 feet over CR210 on final to runway 16 so road traffic stays clear of the approach path.",
+      "source": "FLF local procedure (Ron); Greg Aaron sample Q31",
+      "flf_practice": true
+    },
+    {
+      "n": 34,
+      "topic": "Landings \u2014 2-33 approach speed",
+      "stem": "Normal approach speed taught for the 2-33 is:",
+      "choices": {
+        "A": "35 mph with dive brakes closed",
+        "B": "55 mph (~48 kt), plus about 1 mph IAS per 1 mph of wind (GFM wind factor)",
+        "C": "Always Vne minus 10",
+        "D": "Minimum-sink speed"
+      },
+      "answer": "B",
+      "teaching": "Pitch for approach speed; dive brakes for path. Add wind factor so energy remains for the roundout.",
+      "source": "`vii-r-landings-normal-and-crosswind-landing` (quiz part-3)",
+      "flf_practice": false
+    },
+    {
+      "n": 35,
+      "topic": "Landings \u2014 path vs speed",
+      "stem": "On final in a typical training glider (2-33), what primarily controls airspeed versus glide path?",
+      "choices": {
+        "A": "Dive brakes for airspeed; pitch for path",
+        "B": "Pitch primarily for airspeed; spoilers/dive brakes primarily for path",
+        "C": "Rudder for both",
+        "D": "Trim wheel only"
+      },
+      "answer": "B",
+      "teaching": "Separating pitch (speed) from drag devices (path) keeps the aim point honest and avoids chasing with the wrong control.",
+      "source": "`vii-trim-lift-drag-devices`, `vii-r-landings-normal-and-crosswind-landing`",
+      "flf_practice": false
+    },
+    {
+      "n": 36,
+      "topic": "Landings \u2014 slips",
+      "stem": "A slip to landing is used primarily to:",
+      "choices": {
+        "A": "Increase airspeed without changing pitch",
+        "B": "Steepen the descent path when drag devices alone are not enough (or as trained)",
+        "C": "Replace the traffic pattern entirely",
+        "D": "Enter a spin on purpose"
+      },
+      "answer": "B",
+      "teaching": "Forward/side/turning slips increase descent without necessarily adding dive-brake drag the same way; recover to coordinated flight before touchdown as trained.",
+      "source": "`vii-s-landings-slips-to-landing`",
+      "flf_practice": false
+    },
+    {
+      "n": 37,
+      "topic": "Emergencies \u2014 first priority",
+      "stem": "In any in-flight emergency, what is the first and most important action?",
+      "choices": {
+        "A": "Troubleshoot the radio",
+        "B": "Fly the glider \u2014 maintain control and a safe airspeed/attitude",
+        "C": "Open the canopy",
+        "D": "Call the clubhouse"
+      },
+      "answer": "B",
+      "teaching": "Aviate first: attitude and speed preserve options; then navigate and communicate as the situation allows.",
+      "source": "`vii-g-aerotow-abnormal-occurrences`; CRM mindset in `vii-cockpit-resource-management`",
+      "flf_practice": false
+    },
+    {
+      "n": 38,
+      "topic": "Emergencies \u2014 rope break low",
+      "stem": "The tow rope breaks at about 80 feet over the runway. What comes first?",
+      "choices": {
+        "A": "Immediate 180\u00b0 turn back to the departure end",
+        "B": "Lower the nose to approach attitude and speed, then land ahead under control",
+        "C": "Climb to pattern altitude on momentum",
+        "D": "Wait to see if the towplane can reconnect"
+      },
+      "answer": "B",
+      "teaching": "Below the planning height, energy and time favor landing ahead (or only slight turns); steep turn-backs risk stall or wingtip strike.",
+      "source": "`vii-g-aerotow-abnormal-occurrences` (quiz part-2); bank rope-break card",
+      "flf_practice": false
+    },
+    {
+      "n": 39,
+      "topic": "Emergencies \u2014 rope break higher",
+      "stem": "Why do FLF lessons treat about **200 feet** as a planning height for rope-break decisions?",
+      "choices": {
+        "A": "It is an FAA absolute legal minimum for all turns",
+        "B": "It is a GFH teaching planning number; actual action depends on runway remaining, field, wind, and proficiency\u2014and FLF practices the low break in the simulator",
+        "C": "Above 200 feet you must always release the towplane first",
+        "D": "Below 200 feet you must always thermal"
+      },
+      "answer": "B",
+      "teaching": "Judgment uses runway remaining and height/field; ~200 ft is a teaching aid, not magic. Low breaks are rehearsed in the simulator at FLF.",
+      "source": "`vii-g-aerotow-abnormal-occurrences`",
+      "flf_practice": false
+    },
+    {
+      "n": 40,
+      "topic": "Emergencies \u2014 rope break with height",
+      "stem": "A rope break at about 500 feet, with the field available, most nearly allows:",
+      "choices": {
+        "A": "Only a straight-ahead landing on the remaining runway",
+        "B": "An abbreviated pattern or briefed return when height and the field allow",
+        "C": "Continuing the tow without a rope",
+        "D": "An immediate spin training maneuver"
+      },
+      "answer": "B",
+      "teaching": "Extra height expands options to a planned abbreviated pattern\u2014still only if geometry and briefed procedure support it.",
+      "source": "`vii-g-aerotow-abnormal-occurrences` (quiz part-2)",
+      "flf_practice": false
+    },
+    {
+      "n": 41,
+      "topic": "Stall \u2014 cause",
+      "stem": "A wing stalls when:",
+      "choices": {
+        "A": "Airspeed drops below a fixed number regardless of attitude",
+        "B": "Critical angle of attack is exceeded",
+        "C": "The yaw string is centered",
+        "D": "Dive brakes are closed"
+      },
+      "answer": "B",
+      "teaching": "Stall is an AoA event; load factor, weight, and configuration change the airspeed where that AoA occurs.",
+      "source": "`vii-principles-of-flight`, `xii-b-stalls-recognition-and-recovery` \u00b7 **FLF practice** (PF) + PTS IX",
+      "flf_practice": false
+    },
+    {
+      "n": 42,
+      "topic": "Stall \u2014 recovery (2-33)",
+      "stem": "Best practice for stall recovery in training (as taught toward early recognition) is to:",
+      "choices": {
+        "A": "Hold aft stick until the nose drops on its own",
+        "B": "Reduce AoA (ease stick forward), coordinate, and return to normal flight\u2014completing recovery no lower than 1,500 feet AGL in practice",
+        "C": "Open dive brakes fully and wait",
+        "D": "Apply full aileron into the rising wing immediately"
+      },
+      "answer": "B",
+      "teaching": "Reduce AoA to unstall, then recover attitude/speed; practice floor is 1,500 feet AGL. Early recovery at buffet is preferred teaching even when private wording says \u201cat the stall.\u201d",
+      "source": "`xii-b-stalls-recognition-and-recovery`",
+      "flf_practice": false
+    },
+    {
+      "n": 43,
+      "topic": "Performance \u2014 Va / Vne (2-33)",
+      "stem": "For the 2-33 at typical training weight (verify GFM), which pair is correct?",
+      "choices": {
+        "A": "Va 98 mph; Vne 65 mph",
+        "B": "Va 65 mph; Vne 98 mph (at 1,040 lb)",
+        "C": "Va 45 mph; Vne 55 mph",
+        "D": "Va and Vne are the same speed"
+      },
+      "answer": "B",
+      "teaching": "Above Va, avoid full/abrupt control inputs; Vne is the red-line never-exceed speed.",
+      "source": "`vii-performance-limitations`, `xi-b-performance-maneuvers-recovery-from-a-spiral-dive`",
+      "flf_practice": false
+    },
+    {
+      "n": 44,
+      "topic": "Performance \u2014 min sink vs best L/D",
+      "stem": "Best L/D (max glide) speed is used primarily to _____; minimum-sink speed is used primarily to _____.",
+      "choices": {
+        "A": "Stay up in weak lift; penetrate through sink",
+        "B": "Maximize distance for altitude lost (still air); minimize sink rate in lift",
+        "C": "Limit full control deflections; never exceed red line",
+        "D": "Tow only; land only"
+      },
+      "answer": "B",
+      "teaching": "Min sink keeps you up in lift; best glide stretches distance between lift or toward a landing area in still air (~45 solo / ~50 dual mph for published 23:1 on the 2-33\u2014verify GFM).",
+      "source": "`ix-a-performance-airspeeds-minimum-sink`, `ix-b-performance-airspeeds-speed-to-fly`, `vii-performance-limitations`",
+      "flf_practice": false
+    },
+    {
+      "n": 45,
+      "topic": "Flight characteristics \u2014 adverse yaw",
+      "stem": "Adverse yaw is:",
+      "choices": {
+        "A": "Nose yaw toward the rising wing because the downgoing aileron makes more drag",
+        "B": "Nose yaw toward the falling wing from rudder alone",
+        "C": "A spin in the opposite direction of the turn",
+        "D": "Weathercocking on the ground only"
+      },
+      "answer": "A",
+      "teaching": "Coordinate with rudder in the same direction as aileron so the yaw string stays centered when rolling into a turn.",
+      "source": "`vii-elevator-ailerons-rudder` \u00b7 **FLF practice**",
+      "flf_practice": true
+    },
+    {
+      "n": 46,
+      "topic": "Flight characteristics \u2014 spin vs spiral",
+      "stem": "Which statement best separates a spin from a steep spiral?",
+      "choices": {
+        "A": "Both are identical; names are interchangeable",
+        "B": "A spin is an aggravated stall with autorotation; a spiral is a steep high-speed descending turn that is not stalled",
+        "C": "A spiral is always slower than a spin",
+        "D": "Spins only occur with dive brakes open"
+      },
+      "answer": "B",
+      "teaching": "Spin recovery reduces AoA and stops rotation (PARE-style as in GFM); spiral recovery levels the wings first, then eases out of the dive without an abrupt pull.",
+      "source": "`xii-c-spins-entry-recognition-and-recovery`, `xi-b-performance-maneuvers-recovery-from-a-spiral-dive` \u00b7 **FLF practice**",
+      "flf_practice": true
+    },
+    {
+      "n": 47,
+      "topic": "Performance \u2014 glide math (2-33)",
+      "stem": "In no wind, with about 2,000 feet of altitude to use before pattern entry and a published L/D near 23:1, approximate still-air glide distance is closest to:",
+      "choices": {
+        "A": "About 2,000 feet horizontally",
+        "B": "About 46,000 feet horizontally (~7\u20139 NM / on the order of 8+ miles)\u2014order-of-magnitude only; verify polar/GFM",
+        "C": "About 200 feet horizontally",
+        "D": "Unlimited distance"
+      },
+      "answer": "B",
+      "teaching": "Distance \u2248 altitude \u00d7 L/D in still air; real reach shrinks with wind, sink, and configuration\u2014use it for planning, not precision navigation.",
+      "source": "`vii-performance-limitations`, `ix-b-performance-airspeeds-speed-to-fly`; Greg sample Q23",
+      "flf_practice": false
+    },
+    {
+      "n": 48,
+      "topic": "Systems \u2014 spoilers / airbrakes (2-33)",
+      "stem": "On the Schweizer 2-33, spoilers/dive brakes are used primarily to:",
+      "choices": {
+        "A": "Increase lift for takeoff like flaps",
+        "B": "Control glide path / descent rate (the 2-33 has spoilers, not flaps)",
+        "C": "Steer on the ground instead of the rudder",
+        "D": "Replace the tow release"
+      },
+      "answer": "B",
+      "teaching": "Path control on approach and energy management in the pattern use spoilers; they also help hold the wheel brake when parked open on the ground.",
+      "source": "`vii-trim-lift-drag-devices`, `vii-operations-of-glider-systems`",
+      "flf_practice": false
+    },
+    {
+      "n": 49,
+      "topic": "CRM / flight deck",
+      "stem": "Before launch, cockpit setup for the 2-33 should include:",
+      "choices": {
+        "A": "Belts/harness, canopy latched, ballast as W&B requires, loose items stowed, checklist complete",
+        "B": "Only the altimeter setting",
+        "C": "Leaving the canopy unlatched for airflow",
+        "D": "Skipping ballast because solo is always within limits"
+      },
+      "answer": "A",
+      "teaching": "Flight-deck management is belts, canopy, seating/ballast, parachute if used, and stowage so nothing fouls the controls.",
+      "source": "`vii-cockpit-resource-management`",
+      "flf_practice": false
+    },
+    {
+      "n": 50,
+      "topic": "Collision avoidance / scanning",
+      "stem": "See-and-avoid for midair risk means:",
+      "choices": {
+        "A": "Relying only on the towplane to watch traffic",
+        "B": "Keeping a deliberate outside visual scan (and clearing turns as appropriate) so conflicting traffic is detected in time",
+        "C": "Looking inside at the ASI only",
+        "D": "Scanning only after release"
+      },
+      "answer": "B",
+      "teaching": "Most training midair risk is daytime VFR near the airport; an organized outside scan is continuous, including on tow and in the pattern.",
+      "source": "`vii-visual-scanning-collision-avoidance` \u00b7 **FLF practice** fold",
+      "flf_practice": true
+    }
+  ]
+}
