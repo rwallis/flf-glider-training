@@ -42,23 +42,57 @@ async function allLessons() {
   return out;
 }
 
-test('lesson plan index lists 64 Area VII–XIII lessons', async () => {
+const EXPECTED_INDEX_FOLDS = [
+  ['I', 'Preflight preparation', 6],
+  ['II', 'Preflight procedures', 4],
+  ['III', 'Airport and gliderport operations', 3],
+  ['IV-AT', 'Launches — Aerotow', 7],
+  ['IV-GT', 'Launches — Ground tow', 3],
+  ['IV-SL', 'Launches — Self-launch', 7],
+  ['IV-LD', 'Landings', 3],
+  ['V', 'Performance airspeeds', 2],
+  ['VI', 'Soaring techniques', 3],
+  ['VII', 'Performance maneuvers', 3],
+  ['VIII', 'Navigation', 2],
+  ['IX', 'Slow flight and stalls', 2],
+  ['X', 'Emergency operations', 2],
+  ['FLF', 'FLF practice', 8],
+  ['XIII', 'Instructor Lessons', 9]
+];
+
+function catalogLessonOrder(payload) {
+  return (payload.areas || []).flatMap((a) => a.lesson_ids || []);
+}
+
+function foldOf(payload, lessonId) {
+  return (payload.areas || []).find((a) => (a.lesson_ids || []).includes(lessonId));
+}
+
+test('lesson plan index lists 64 lessons in Private PTS folds', async () => {
   const index = await loadLessonPlanIndex({ force: true });
   assert.equal(index.count, 64);
   assert.equal(index.lessons.length, 64);
-  assert.equal(index.areas.length, 7);
+  assert.equal(index.areas.length, EXPECTED_INDEX_FOLDS.length);
+  assert.deepEqual(
+    index.areas.map((a) => [a.area, a.area_title, a.lesson_ids.length]),
+    EXPECTED_INDEX_FOLDS
+  );
+  assert.equal(index.index_organization_pts, 'FAA-S-8081-22');
   assert.ok(index.verification_notes.length >= 8);
-  assert.match(index.description || '', /teaching/i);
+  assert.match(index.description || '', /Private Pilot Practical Test Standards/i);
   assert.equal(index.area_iv_note, undefined);
   assert.doesNotMatch(JSON.stringify(index.verification_notes), /DPE|checkride|Area IV Task/i);
+  const allFoldIds = catalogLessonOrder(index);
+  assert.equal(allFoldIds.length, 64);
+  assert.equal(new Set(allFoldIds).size, 64);
 });
 
 test('listLessonPlanSummaries groups by area and exposes task codes', async () => {
   const payload = await listLessonPlanSummaries({ force: true });
   assert.equal(payload.count, 64);
-  const vii = payload.areas.find((a) => a.area === 'VII');
-  assert.ok(vii);
-  assert.equal(vii.lesson_ids.length, 43);
+  const aero = payload.areas.find((a) => a.area === 'IV-AT');
+  assert.ok(aero);
+  assert.equal(aero.lesson_ids.length, 7);
   const xiii = payload.areas.find((a) => a.area === 'XIII');
   assert.ok(xiii);
   assert.equal(xiii.lesson_ids.length, 9);
@@ -519,34 +553,28 @@ test('content directory has index plus one file per lesson', async () => {
   assert.equal(lessonFiles.length, 64);
 });
 
-test('new ground lessons sit in Area VII in teaching order and keep existing ids', async () => {
+test('ground and launch lessons keep stable ids and map into Private PTS folds', async () => {
   const payload = await listLessonPlanSummaries({ force: true });
-  const vii = payload.areas.find((a) => a.area === 'VII');
-  assert.deepEqual(vii.lesson_ids.slice(0, 23), [
-    'vii-assembly',
-    'vii-ground-handling',
+  assert.deepEqual(payload.areas.find((a) => a.area === 'I').lesson_ids, [
     'vii-certificates-documentation',
-    'vii-regulations-publications',
-    'vii-national-airspace-system',
     'vii-obtaining-weather-information',
-    'vii-navigation-flight-planning',
-    'vii-cockpit-resource-management',
-    'vii-aeromedical-factors',
-    'vii-visual-scanning-collision-avoidance',
     'vii-operations-of-glider-systems',
-    'vii-emergency-equipment-survival-gear',
-    'vii-visual-signals',
-    'vii-radio-atc-light-signals',
-    'vii-airport-signs-lighting-markings',
-    'vii-a-aerotow-before-takeoff-check',
-    'vii-principles-of-flight',
-    'vii-elevator-ailerons-rudder',
-    'vii-trim-lift-drag-devices',
-    'vii-introduction-to-flight-controls',
     'vii-performance-limitations',
     'vii-glider-weight-balance',
+    'vii-aeromedical-factors'
+  ]);
+  assert.deepEqual(payload.areas.find((a) => a.area === 'II').lesson_ids, [
+    'vii-assembly',
+    'vii-ground-handling',
+    'vii-cockpit-resource-management',
+    'vii-visual-signals'
+  ]);
+  assert.deepEqual(payload.areas.find((a) => a.area === 'IV-AT').lesson_ids.slice(0, 2), [
+    'vii-a-aerotow-before-takeoff-check',
     'vii-b-aerotow-normal-and-crosswind-takeoff'
   ]);
+  assert.equal(foldOf(payload, 'vii-regulations-publications')?.area, 'FLF');
+  assert.equal(foldOf(payload, 'vii-principles-of-flight')?.area, 'FLF');
   const ids = payload.lessons.map((l) => l.id);
   assert.equal(new Set(ids).size, ids.length);
   for (const id of [
@@ -631,31 +659,42 @@ test('lesson index categories are foldable with persisted open state', async () 
   assert.match(html, /flf\.lastLessonId/);
   assert.match(html, /lesson-area-chevron/);
   assert.match(html, /isLessonAreaOpen/);
+  assert.match(html, /formatLessonAreaHeading/);
   assert.match(html, /filterActive && hasMatches/);
+  assert.match(html, /lesson_ids \|\| \[\]\)\.includes\(focusId\)/);
 });
 
-test('six added lessons sit in teaching order with stable display codes', async () => {
+test('six added lessons map to Private PTS folds with stable display codes', async () => {
   const payload = await listLessonPlanSummaries({ force: true });
-  const vii = payload.areas.find((a) => a.area === 'VII');
-  const at = (id) => vii.lesson_ids.indexOf(id);
-  assert.equal(at('vii-certificates-documentation'), at('vii-ground-handling') + 1);
-  assert.equal(at('vii-regulations-publications'), at('vii-certificates-documentation') + 1);
-  assert.equal(at('vii-national-airspace-system'), at('vii-regulations-publications') + 1);
-  assert.equal(at('vii-obtaining-weather-information'), at('vii-national-airspace-system') + 1);
-  assert.equal(at('vii-navigation-flight-planning'), at('vii-obtaining-weather-information') + 1);
-  assert.equal(at('vii-cockpit-resource-management'), at('vii-navigation-flight-planning') + 1);
-  assert.equal(at('vii-aeromedical-factors'), at('vii-cockpit-resource-management') + 1);
-  assert.equal(at('vii-visual-scanning-collision-avoidance'), at('vii-aeromedical-factors') + 1);
-  assert.equal(at('vii-operations-of-glider-systems'), at('vii-visual-scanning-collision-avoidance') + 1);
-  assert.equal(at('vii-emergency-equipment-survival-gear'), at('vii-operations-of-glider-systems') + 1);
-  assert.equal(at('vii-visual-signals'), at('vii-emergency-equipment-survival-gear') + 1);
-  assert.equal(at('vii-radio-atc-light-signals'), at('vii-visual-signals') + 1);
-  assert.equal(at('vii-airport-signs-lighting-markings'), at('vii-radio-atc-light-signals') + 1);
-  assert.equal(at('vii-a-aerotow-before-takeoff-check'), at('vii-airport-signs-lighting-markings') + 1);
-  assert.equal(at('vii-traffic-pattern') + 1, at('vii-r-landings-normal-and-crosswind-landing'));
-  assert.equal(at('vii-q-self-launch-abnormal-occurrences') + 1, at('vii-traffic-pattern'));
-  assert.equal(at('vii-t-landings-downwind-landing') + 1, at('vii-simulated-off-airport-landing'));
-  assert.equal(vii.lesson_ids.at(-1), 'vii-simulated-off-airport-landing');
+  assert.equal(foldOf(payload, 'vii-certificates-documentation')?.area, 'I');
+  assert.equal(foldOf(payload, 'vii-ground-handling')?.area, 'II');
+  assert.equal(foldOf(payload, 'vii-regulations-publications')?.area, 'FLF');
+  assert.equal(foldOf(payload, 'vii-national-airspace-system')?.area, 'VIII');
+  assert.equal(foldOf(payload, 'vii-obtaining-weather-information')?.area, 'I');
+  assert.equal(foldOf(payload, 'vii-navigation-flight-planning')?.area, 'VIII');
+  assert.equal(foldOf(payload, 'vii-cockpit-resource-management')?.area, 'II');
+  assert.equal(foldOf(payload, 'vii-aeromedical-factors')?.area, 'I');
+  assert.equal(foldOf(payload, 'vii-visual-scanning-collision-avoidance')?.area, 'FLF');
+  assert.equal(foldOf(payload, 'vii-operations-of-glider-systems')?.area, 'I');
+  assert.equal(foldOf(payload, 'vii-emergency-equipment-survival-gear')?.area, 'X');
+  assert.equal(foldOf(payload, 'vii-visual-signals')?.area, 'II');
+  assert.equal(foldOf(payload, 'vii-radio-atc-light-signals')?.area, 'III');
+  assert.equal(foldOf(payload, 'vii-airport-signs-lighting-markings')?.area, 'III');
+  assert.equal(foldOf(payload, 'vii-a-aerotow-before-takeoff-check')?.area, 'IV-AT');
+  assert.equal(foldOf(payload, 'vii-traffic-pattern')?.area, 'III');
+  assert.equal(foldOf(payload, 'vii-r-landings-normal-and-crosswind-landing')?.area, 'IV-LD');
+  assert.equal(foldOf(payload, 'vii-q-self-launch-abnormal-occurrences')?.area, 'IV-SL');
+  assert.equal(foldOf(payload, 'vii-t-landings-downwind-landing')?.area, 'IV-LD');
+  assert.equal(foldOf(payload, 'vii-simulated-off-airport-landing')?.area, 'X');
+  assert.deepEqual(payload.areas.find((a) => a.area === 'III').lesson_ids, [
+    'vii-radio-atc-light-signals',
+    'vii-traffic-pattern',
+    'vii-airport-signs-lighting-markings'
+  ]);
+  assert.deepEqual(payload.areas.find((a) => a.area === 'X').lesson_ids, [
+    'vii-simulated-off-airport-landing',
+    'vii-emergency-equipment-survival-gear'
+  ]);
 
   const expected = {
     'vii-cockpit-resource-management': 'CR',
@@ -725,16 +764,17 @@ test('six added lessons sit in teaching order with stable display codes', async 
   assert.match(gear.objective, /water/i);
 });
 
-test('four knowledge lessons sit in order with display codes and quiz-ready content', async () => {
+test('four knowledge lessons sit in PTS folds with display codes and quiz-ready content', async () => {
   const payload = await listLessonPlanSummaries({ force: true });
-  const vii = payload.areas.find((a) => a.area === 'VII');
-  const at = (id) => vii.lesson_ids.indexOf(id);
-  assert.equal(at('vii-certificates-documentation'), at('vii-ground-handling') + 1);
-  assert.equal(at('vii-obtaining-weather-information'), at('vii-national-airspace-system') + 1);
-  assert.equal(at('vii-operations-of-glider-systems'), at('vii-visual-scanning-collision-avoidance') + 1);
-  assert.equal(at('vii-performance-limitations'), at('vii-introduction-to-flight-controls') + 1);
-  assert.equal(at('vii-glider-weight-balance'), at('vii-performance-limitations') + 1);
-  assert.equal(at('vii-b-aerotow-normal-and-crosswind-takeoff'), at('vii-glider-weight-balance') + 1);
+  const prep = payload.areas.find((a) => a.area === 'I').lesson_ids;
+  assert.equal(prep.indexOf('vii-obtaining-weather-information'), prep.indexOf('vii-certificates-documentation') + 1);
+  assert.equal(prep.indexOf('vii-operations-of-glider-systems'), prep.indexOf('vii-obtaining-weather-information') + 1);
+  assert.equal(prep.indexOf('vii-glider-weight-balance'), prep.indexOf('vii-performance-limitations') + 1);
+  assert.equal(foldOf(payload, 'vii-ground-handling')?.area, 'II');
+  assert.equal(foldOf(payload, 'vii-national-airspace-system')?.area, 'VIII');
+  assert.equal(foldOf(payload, 'vii-visual-scanning-collision-avoidance')?.area, 'FLF');
+  assert.equal(foldOf(payload, 'vii-introduction-to-flight-controls')?.area, 'FLF');
+  assert.equal(foldOf(payload, 'vii-b-aerotow-normal-and-crosswind-takeoff')?.area, 'IV-AT');
   const expected = {
     'vii-certificates-documentation': 'CD',
     'vii-obtaining-weather-information': 'WX',
@@ -776,12 +816,12 @@ test('four knowledge lessons sit in order with display codes and quiz-ready cont
   assert.equal(perf.planned_flight_minutes, 25);
 });
 
-test('airport signs lighting markings lesson sits after radio and covers AIM sign colors', async () => {
+test('airport signs lighting markings lesson sits in airport ops fold and covers AIM sign colors', async () => {
   const payload = await listLessonPlanSummaries({ force: true });
-  const vii = payload.areas.find((a) => a.area === 'VII');
-  const at = (id) => vii.lesson_ids.indexOf(id);
-  assert.equal(at('vii-airport-signs-lighting-markings'), at('vii-radio-atc-light-signals') + 1);
-  assert.equal(at('vii-a-aerotow-before-takeoff-check'), at('vii-airport-signs-lighting-markings') + 1);
+  const airport = payload.areas.find((a) => a.area === 'III').lesson_ids;
+  assert.equal(airport.indexOf('vii-airport-signs-lighting-markings'), airport.indexOf('vii-traffic-pattern') + 1);
+  assert.equal(foldOf(payload, 'vii-radio-atc-light-signals')?.area, 'III');
+  assert.equal(foldOf(payload, 'vii-a-aerotow-before-takeoff-check')?.area, 'IV-AT');
   const lesson = await getLessonPlan('vii-airport-signs-lighting-markings', { force: true });
   assert.equal(lesson.display_code, 'SM');
   assert.equal(lesson.area, 'VII');

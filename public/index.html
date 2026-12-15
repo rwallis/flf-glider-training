@@ -4165,8 +4165,29 @@
     function defaultExpandedLessonArea(index) {
       const focusId = state.lessons.selectedId || getLastLessonId();
       if (!focusId) return null;
-      const lesson = (index?.lessons || []).find((l) => l.id === focusId);
-      return lesson?.area != null ? String(lesson.area) : null;
+      const fold = (index?.areas || []).find((a) => (a.lesson_ids || []).includes(focusId));
+      return fold?.area != null ? String(fold.area) : null;
+    }
+
+    /** Learner-facing fold title; index groups follow Private Glider PTS Areas/Tasks. */
+    function formatLessonAreaHeading(area) {
+      const code = String(area?.area || '');
+      const title = area?.area_title || '';
+      if (code === 'FLF') return title || 'FLF practice';
+      if (code.startsWith('IV-')) return `IV · ${title}`;
+      if (code === 'XIII') return `XIII · ${title}`;
+      return `${code} · ${title}`;
+    }
+
+    function foldDoneHint(lessonIds) {
+      if (!isAdminUser()) return '';
+      let done = 0;
+      let total = 0;
+      for (const id of lessonIds || []) {
+        total += 1;
+        if (lessonProgressRow(id)?.status === 'done') done += 1;
+      }
+      return total ? ` · ${done}/${total} done` : '';
     }
 
     function isLessonAreaOpen(areaCode, { filterActive, hasMatches, defaultArea }) {
@@ -4422,7 +4443,6 @@
         .join('');
 
       const instructor = isAdminUser();
-      const areaCountByCode = new Map((state.lessons.areas || []).map((a) => [String(a.area), a]));
       const studentPicker = instructor
         ? `<div class="lesson-student-bar">
             <label for="lessonStudentPicker">Learner</label>
@@ -4454,10 +4474,7 @@
             .map((id) => byId.get(id))
             .filter((l) => l && matchedIds.has(l.id));
           if (!rows.length) return '';
-          const count = areaCountByCode.get(String(area.area));
-          const progressHint = instructor && count
-            ? ` · ${count.done}/${count.total} done`
-            : '';
+          const progressHint = foldDoneHint(rows.map((l) => l.id));
           const open = isLessonAreaOpen(area.area, {
             filterActive,
             hasMatches: rows.length > 0,
@@ -4474,7 +4491,7 @@
                 aria-controls="${panelId}"
               >
                 <span class="lesson-area-chevron" aria-hidden="true">▾</span>
-                <span class="lesson-area-heading-text">Area ${escapeHtml(area.area)} · ${escapeHtml(area.area_title || '')}${escapeHtml(progressHint)}</span>
+                <span class="lesson-area-heading-text">${escapeHtml(formatLessonAreaHeading(area))}${escapeHtml(progressHint)}</span>
                 <span class="lesson-area-count-badge">${rows.length} lesson${rows.length === 1 ? '' : 's'}</span>
               </button>
               <div class="lesson-area-panel" id="${panelId}" ${open ? '' : 'hidden'}>
