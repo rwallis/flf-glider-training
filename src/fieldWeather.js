@@ -13,6 +13,8 @@ import {
 
 /** Default METAR station for the FLF header (override with METAR_STATION_ID). */
 export const DEFAULT_METAR_STATION_ID = 'KGRK';
+/** FLF / Briggs field elevation (ft MSL) used for header density altitude. */
+export const DEFAULT_FIELD_ELEVATION_FT = 1148;
 export const DEFAULT_CACHE_TTL_MS = 90_000;
 /** Observations older than this are treated as stale / unavailable. */
 export const MAX_OBS_AGE_MS = 90 * 60 * 1000;
@@ -76,9 +78,12 @@ export function formatMetarZulu(obsTimeMs) {
 
 /**
  * Map one aviationweather.gov METAR object into the header payload.
+ * Density altitude uses FLF field elevation (FIELD_ELEVATION_FT), not the METAR
+ * station elev. Nearby-station altimeter with field elev is a reasonable approximation.
  * @param {object} obs
  * @param {{
  *   nowMs?: number,
+ *   fieldElevationFt?: number,
  *   declinationDegEast?: number,
  *   calmWindKt?: number,
  *   highCrosswindKt?: number,
@@ -100,8 +105,12 @@ export function mapMetarObservation(obs, opts = {}) {
   const dewpointC = obs.dewp != null && Number.isFinite(Number(obs.dewp)) ? Number(obs.dewp) : null;
   const altimHpa = obs.altim != null && Number.isFinite(Number(obs.altim)) ? Number(obs.altim) : null;
   const altimeterInHg = altimHpa != null ? hpaToInHg(altimHpa) : null;
-  const elevationM = obs.elev != null && Number.isFinite(Number(obs.elev)) ? Number(obs.elev) : null;
-  const elevationFt = elevationM != null ? Math.round(metersToFeet(elevationM)) : null;
+  const stationElevM = obs.elev != null && Number.isFinite(Number(obs.elev)) ? Number(obs.elev) : null;
+  const stationElevFt = stationElevM != null ? Math.round(metersToFeet(stationElevM)) : null;
+  const configuredFieldElev = Number(opts.fieldElevationFt);
+  const fieldElevationFt = Number.isFinite(configuredFieldElev)
+    ? Math.round(configuredFieldElev)
+    : DEFAULT_FIELD_ELEVATION_FT;
 
   let windDirDeg = null;
   if (obs.wdir != null && obs.wdir !== 'VRB' && Number.isFinite(Number(obs.wdir))) {
@@ -120,8 +129,10 @@ export function mapMetarObservation(obs, opts = {}) {
     observed_at: observedAtMs ? new Date(observedAtMs).toISOString() : null,
     observed_zulu: zulu,
     age_ms: ageMs,
-    elevation_ft: elevationFt,
-    elevation_source: elevationFt != null ? 'metar_station_elev' : null,
+    /** FLF/Briggs field elevation used for DA (FIELD_ELEVATION_FT). */
+    elevation_ft: fieldElevationFt,
+    elevation_source: 'field_config',
+    metar_station_elevation_ft: stationElevFt,
     label: stationLabel,
     source: 'aviationweather_metar',
     disclaimer: 'Informational only — not an official weather briefing.',
@@ -135,9 +146,9 @@ export function mapMetarObservation(obs, opts = {}) {
   }
 
   const daFt =
-    tempC != null && altimeterInHg != null && elevationFt != null
+    tempC != null && altimeterInHg != null && fieldElevationFt != null
       ? densityAltitudeFt({
-          elevationFt,
+          elevationFt: fieldElevationFt,
           tempC,
           dewpointC,
           altimeterInHg
@@ -185,6 +196,7 @@ export function mapMetarObservation(obs, opts = {}) {
  *   cacheTtlMs?: number,
  *   fetchImpl?: typeof fetch,
  *   nowMs?: number,
+ *   fieldElevationFt?: number,
  *   declinationDegEast?: number,
  *   calmWindKt?: number,
  *   highCrosswindKt?: number,
@@ -200,6 +212,7 @@ export async function getFieldWeather(opts = {}) {
   const fetchImpl = opts.fetchImpl || fetch;
   const nowMs = opts.nowMs != null ? opts.nowMs : Date.now();
   const runwayOpts = {
+    fieldElevationFt: opts.fieldElevationFt,
     declinationDegEast: opts.declinationDegEast,
     calmWindKt: opts.calmWindKt,
     highCrosswindKt: opts.highCrosswindKt,

@@ -3433,6 +3433,14 @@
         return;
       }
 
+      const fieldElevFt =
+        payload.elevation_ft != null && Number.isFinite(Number(payload.elevation_ft))
+          ? Math.round(Number(payload.elevation_ft))
+          : null;
+      const daTitle =
+        fieldElevFt != null
+          ? 'Density altitude for FLF field elevation ' + fieldElevFt.toLocaleString('en-US') + ' ft'
+          : 'Density altitude for FLF field elevation';
       const parts = [
         { text: formatWindSpeedItem(payload.wind), className: 'header-weather-item wx-wind' },
         { text: formatGustItem(payload.wind), className: 'header-weather-item wx-gust' },
@@ -3441,20 +3449,27 @@
             payload.density_altitude_ft != null
               ? 'DA ' + Number(payload.density_altitude_ft).toLocaleString('en-US') + ' ft'
               : 'DA —',
-          className: 'header-weather-item wx-da'
+          className: 'header-weather-item wx-da',
+          title: daTitle
         }
       ].concat(formatRunwayItems(payload.runway));
 
       main.innerHTML = parts
         .map(function (p) {
-          return '<span class="' + p.className + '">' + p.text + '</span>';
+          const titleAttr = p.title ? ' title="' + String(p.title).replace(/"/g, '&quot;') + '"' : '';
+          return '<span class="' + p.className + '"' + titleAttr + '>' + p.text + '</span>';
         })
         .join('');
       const stationText = payload.label || payload.station_id || 'METAR';
       const link = payload.source_url
         ? '<a href="' + payload.source_url + '" target="_blank" rel="noopener noreferrer">' + stationText + '</a>'
         : stationText;
-      note.innerHTML = link + ' · informational only';
+      const daNote =
+        fieldElevFt != null
+          ? ' · DA @ field ' + fieldElevFt.toLocaleString('en-US') + ' ft'
+          : '';
+      note.innerHTML = link + daNote + ' · informational only';
+      wrap.title = daTitle + '. METAR from nearby station; informational only.';
       wrap.hidden = false;
     }
 

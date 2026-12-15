@@ -105,6 +105,8 @@ export function loadGliderTrainingConfig() {
         .trim()
         .toUpperCase(),
       cacheTtlMs: Number(process.env.METAR_CACHE_TTL_MS ?? 90_000),
+      /** FLF / Briggs field elevation (ft MSL) for header density altitude. */
+      fieldElevationFt: Number(process.env.FIELD_ELEVATION_FT ?? 1148),
       declinationDegEast: Number(process.env.MAGNETIC_DECLINATION_DEG_E ?? 3),
       calmWindKt: Number(process.env.RUNWAY_CALM_WIND_KT ?? 3),
       highCrosswindKt: Number(process.env.RUNWAY_HIGH_CROSSWIND_KT ?? 10)

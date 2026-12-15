@@ -54,7 +54,8 @@ Local without OAuth: leave `AUTH_ENABLED` unset/false — app uses `GLIDER_DEFAU
 | `GOOGLE_CLIENT_SECRET` | same |
 | `SESSION_SECRET` | long random string |
 | `APP_BASE_URL` | `https://flf-glider-training-production.up.railway.app` (no trailing slash) |
-| `METAR_STATION_ID` | optional; default `KGRK` (Robert Gray AAF) for header winds, density altitude, gusts & runway hint via aviationweather.gov |
+| `METAR_STATION_ID` | optional; default `KGRK` (Robert Gray AAF) for header winds, temp/dewpoint/altimeter, gusts & runway hint via aviationweather.gov |
+| `FIELD_ELEVATION_FT` | optional; default `1148` — FLF/Briggs field elevation (ft MSL) used for header density altitude |
 | `MAGNETIC_DECLINATION_DEG_E` | optional; default `3` (°E at Briggs) — converts METAR true wind → magnetic for Rwy 16/34 |
 | `RUNWAY_CALM_WIND_KT` | optional; default `3` — below this (or VRB) header shows `either (calm)` |
 | `RUNWAY_HIGH_CROSSWIND_KT` | optional; default `10` — flags high crosswind on the suggested runway (informational) |

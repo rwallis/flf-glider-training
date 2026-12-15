@@ -7,6 +7,7 @@ import {
   vaporPressureHpa
 } from './src/densityAltitude.js';
 import {
+  DEFAULT_FIELD_ELEVATION_FT,
   DEFAULT_METAR_STATION_ID,
   MAX_OBS_AGE_MS,
   clearFieldWeatherCache,
@@ -21,6 +22,10 @@ import {
 
 test('default METAR station is KGRK (Robert Gray AAF)', () => {
   assert.equal(DEFAULT_METAR_STATION_ID, 'KGRK');
+});
+
+test('default FLF field elevation is 1148 ft for density altitude', () => {
+  assert.equal(DEFAULT_FIELD_ELEVATION_FT, 1148);
 });
 
 test('density altitude rises when temperature rises at fixed altimeter', () => {
@@ -126,8 +131,9 @@ test('mapMetarObservation computes wind, DA, and station label with Zulu time', 
   assert.equal(mapped.ok, true);
   assert.equal(mapped.station_id, 'KGRK');
   assert.equal(mapped.label, 'KGRK 15:53Z');
-  assert.equal(mapped.elevation_source, 'metar_station_elev');
-  assert.equal(mapped.elevation_ft, 1020);
+  assert.equal(mapped.elevation_source, 'field_config');
+  assert.equal(mapped.elevation_ft, 1148);
+  assert.equal(mapped.metar_station_elevation_ft, 1020);
   assert.equal(mapped.wind.cardinal, 'S');
   assert.equal(mapped.wind.speed_kt, 8);
   assert.equal(mapped.wind.gust_kt, 14);
@@ -140,6 +146,23 @@ test('mapMetarObservation computes wind, DA, and station label with Zulu time', 
   assert.equal(mapped.runway.used_gust, true);
   assert.equal(mapped.runway.speed_used_kt, 14);
   assert.match(mapped.runway.note, /informational only/i);
+});
+
+test('mapMetarObservation DA uses FIELD_ELEVATION_FT not METAR station elev', () => {
+  const nowMs = Date.parse('2026-06-15T16:00:00Z');
+  const atField = mapMetarObservation(sampleMetar(), {
+    nowMs,
+    fieldElevationFt: 1148
+  });
+  const atStation = mapMetarObservation(sampleMetar(), {
+    nowMs,
+    fieldElevationFt: 1020
+  });
+  assert.equal(atField.elevation_source, 'field_config');
+  assert.equal(atField.elevation_ft, 1148);
+  assert.equal(atField.metar_station_elevation_ft, 1020);
+  assert.equal(atStation.elevation_ft, 1020);
+  assert.ok(atField.density_altitude_ft > atStation.density_altitude_ft);
 });
 
 test('mapMetarObservation always labels gusts even when none reported', () => {

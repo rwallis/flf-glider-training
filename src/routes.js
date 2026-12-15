@@ -99,6 +99,7 @@ export function registerGliderApi(app, { store, config }) {
       const payload = await getFieldWeather({
         stationId: config.fieldMetar?.stationId,
         cacheTtlMs: config.fieldMetar?.cacheTtlMs,
+        fieldElevationFt: config.fieldMetar?.fieldElevationFt,
         declinationDegEast: config.fieldMetar?.declinationDegEast,
         calmWindKt: config.fieldMetar?.calmWindKt,
         highCrosswindKt: config.fieldMetar?.highCrosswindKt
