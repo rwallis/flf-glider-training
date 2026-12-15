@@ -97,9 +97,8 @@ export function registerGliderApi(app, { store, config }) {
   app.get('/api/field-weather', async (_req, res) => {
     try {
       const payload = await getFieldWeather({
-        apiKey: config.weatherUnderground?.apiKey,
-        stationId: config.weatherUnderground?.stationId,
-        cacheTtlMs: config.weatherUnderground?.cacheTtlMs
+        stationId: config.fieldMetar?.stationId,
+        cacheTtlMs: config.fieldMetar?.cacheTtlMs
       });
       // Short browser cache; server already memoizes ~90s.
       res.setHeader('Cache-Control', 'private, max-age=30');
@@ -108,8 +107,8 @@ export function registerGliderApi(app, { store, config }) {
       res.status(500).json({
         ok: false,
         reason: 'server_error',
-        label: 'FLF field PWS',
-        disclaimer: 'Informational only — not an official weather source.',
+        label: config.fieldMetar?.stationId || 'METAR',
+        disclaimer: 'Informational only — not an official weather briefing.',
         message: err?.message || 'Field weather failed'
       });
     }

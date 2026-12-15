@@ -1,34 +1,37 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
-  KTXBRIGG3_PWS_ELEVATION_FT,
   densityAltitudeFt,
   fahrenheitToCelsius,
   pressureAltitudeFromAltimeter,
   vaporPressureHpa
 } from './src/densityAltitude.js';
 import {
-  DEFAULT_PWS_STATION_ID,
+  DEFAULT_METAR_STATION_ID,
   MAX_OBS_AGE_MS,
   clearFieldWeatherCache,
+  formatMetarZulu,
   getFieldWeather,
-  mapWuObservation
+  hpaToInHg,
+  knotsToMph,
+  mapMetarObservation,
+  metersToFeet,
+  metarObsTimeMs
 } from './src/fieldWeather.js';
 
-test('KTXBRIGG3 fallback elevation is the WU dashboard 1148 ft', () => {
-  assert.equal(KTXBRIGG3_PWS_ELEVATION_FT, 1148);
-  assert.equal(DEFAULT_PWS_STATION_ID, 'KTXBRIGG3');
+test('default METAR station is KBMQ (Burnet, nearest to Briggs)', () => {
+  assert.equal(DEFAULT_METAR_STATION_ID, 'KBMQ');
 });
 
 test('density altitude rises when temperature rises at fixed altimeter', () => {
   const cool = densityAltitudeFt({
-    elevationFt: 1148,
+    elevationFt: 1270,
     altimeterInHg: 30.0,
     tempC: 10,
     dewpointC: 0
   });
   const hot = densityAltitudeFt({
-    elevationFt: 1148,
+    elevationFt: 1270,
     altimeterInHg: 30.0,
     tempC: 35,
     dewpointC: 15
@@ -39,13 +42,13 @@ test('density altitude rises when temperature rises at fixed altimeter', () => {
 
 test('density altitude rises when altimeter falls (higher pressure altitude)', () => {
   const highPress = densityAltitudeFt({
-    elevationFt: 1148,
+    elevationFt: 1270,
     altimeterInHg: 30.2,
     tempC: 25,
     dewpointC: 10
   });
   const lowPress = densityAltitudeFt({
-    elevationFt: 1148,
+    elevationFt: 1270,
     altimeterInHg: 29.6,
     tempC: 25,
     dewpointC: 10
@@ -54,21 +57,21 @@ test('density altitude rises when altimeter falls (higher pressure altitude)', (
 });
 
 test('pressure altitude formula matches 1000 ft per inHg rule of thumb', () => {
-  const pa = pressureAltitudeFromAltimeter(1148, 29.92);
-  assert.equal(Math.round(pa), 1148);
-  const low = pressureAltitudeFromAltimeter(1148, 28.92);
-  assert.equal(Math.round(low), 2148);
+  const pa = pressureAltitudeFromAltimeter(1270, 29.92);
+  assert.equal(Math.round(pa), 1270);
+  const low = pressureAltitudeFromAltimeter(1270, 28.92);
+  assert.equal(Math.round(low), 2270);
 });
 
 test('humidity increases density altitude vs dry at same temp', () => {
   const dry = densityAltitudeFt({
-    elevationFt: 1148,
+    elevationFt: 1270,
     altimeterInHg: 29.92,
     tempC: 30,
     dewpointC: -10
   });
   const humid = densityAltitudeFt({
-    elevationFt: 1148,
+    elevationFt: 1270,
     altimeterInHg: 29.92,
     tempC: 30,
     dewpointC: 25
@@ -78,71 +81,78 @@ test('humidity increases density altitude vs dry at same temp', () => {
 });
 
 test('densityAltitudeFt returns null without pressure or temp', () => {
-  assert.equal(densityAltitudeFt({ elevationFt: 1148, tempC: 20 }), null);
+  assert.equal(densityAltitudeFt({ elevationFt: 1270, tempC: 20 }), null);
   assert.equal(
-    densityAltitudeFt({ elevationFt: 1148, altimeterInHg: 30, tempC: Number.NaN }),
+    densityAltitudeFt({ elevationFt: 1270, altimeterInHg: 30, tempC: Number.NaN }),
     null
   );
 });
 
-test('fahrenheitToCelsius converts known points', () => {
+test('unit helpers convert METAR fields', () => {
+  assert.ok(Math.abs(hpaToInHg(1013.25) - 29.921) < 0.01);
+  assert.equal(Math.round(metersToFeet(387)), 1270);
+  assert.ok(Math.abs(knotsToMph(10) - 11.5) < 0.05);
   assert.equal(fahrenheitToCelsius(32), 0);
-  assert.ok(Math.abs(fahrenheitToCelsius(86) - 30) < 1e-9);
 });
 
-function sampleWuObs(overrides = {}) {
+function sampleMetar(overrides = {}) {
   return {
-    stationID: 'KTXBRIGG3',
-    obsTimeUtc: '2026-06-15T18:00:00Z',
-    elevation: 1148,
-    winddir: 180,
-    imperial: {
-      temp: 86,
-      dewpt: 68,
-      windSpeed: 8,
-      windGust: 14,
-      pressure: 29.92
-    },
+    icaoId: 'KBMQ',
+    obsTime: Math.floor(Date.parse('2026-06-15T15:53:00Z') / 1000),
+    reportTime: '2026-06-15T16:00:00.000Z',
+    temp: 30,
+    dewp: 18,
+    wdir: 180,
+    wspd: 8,
+    wgst: 14,
+    altim: 1015.9,
+    elev: 387,
+    name: 'Burnet Muni, TX, US',
+    rawOb: 'METAR KBMQ 151553Z AUTO 18008G14KT 10SM CLR 30/18 A3000',
     ...overrides
   };
 }
 
-test('mapWuObservation computes wind cardinal, DA, and elevation source', () => {
-  const nowMs = Date.parse('2026-06-15T18:02:00Z');
-  const mapped = mapWuObservation(sampleWuObs(), { nowMs });
+test('metarObsTimeMs and formatMetarZulu use observation time', () => {
+  const obs = sampleMetar();
+  const ms = metarObsTimeMs(obs);
+  assert.equal(ms, Date.parse('2026-06-15T15:53:00Z'));
+  assert.equal(formatMetarZulu(ms), '15:53Z');
+});
+
+test('mapMetarObservation computes wind, DA, and KBMQ label with Zulu time', () => {
+  const nowMs = Date.parse('2026-06-15T16:00:00Z');
+  const mapped = mapMetarObservation(sampleMetar(), { nowMs });
   assert.equal(mapped.ok, true);
-  assert.equal(mapped.elevation_source, 'pws_reported');
-  assert.equal(mapped.elevation_ft, 1148);
+  assert.equal(mapped.station_id, 'KBMQ');
+  assert.equal(mapped.label, 'KBMQ 15:53Z');
+  assert.equal(mapped.elevation_source, 'metar_station_elev');
+  assert.equal(mapped.elevation_ft, 1270);
   assert.equal(mapped.wind.cardinal, 'S');
-  assert.equal(mapped.wind.speed_mph, 8);
-  assert.equal(mapped.wind.gust_mph, 14);
+  assert.equal(mapped.wind.speed_kt, 8);
+  assert.equal(mapped.wind.gust_kt, 14);
   assert.ok(Number.isFinite(mapped.density_altitude_ft));
-  assert.match(mapped.disclaimer, /not an official weather source/i);
-  assert.match(mapped.label, /FLF field PWS/);
+  assert.match(mapped.disclaimer, /not an official weather briefing/i);
+  assert.equal(mapped.source, 'aviationweather_metar');
 });
 
-test('mapWuObservation falls back to dashboard elevation when PWS omits it', () => {
-  const obs = sampleWuObs();
-  delete obs.elevation;
-  const mapped = mapWuObservation(obs, { nowMs: Date.parse('2026-06-15T18:02:00Z') });
-  assert.equal(mapped.ok, true);
-  assert.equal(mapped.elevation_ft, 1148);
-  assert.equal(mapped.elevation_source, 'pws_dashboard_fallback_1148ft');
-});
-
-test('mapWuObservation marks stale observations unavailable', () => {
-  const nowMs = Date.parse('2026-06-15T18:00:00Z') + MAX_OBS_AGE_MS + 60_000;
-  const mapped = mapWuObservation(sampleWuObs(), { nowMs });
+test('mapMetarObservation marks stale observations unavailable', () => {
+  const nowMs = Date.parse('2026-06-15T15:53:00Z') + MAX_OBS_AGE_MS + 60_000;
+  const mapped = mapMetarObservation(sampleMetar(), { nowMs });
   assert.equal(mapped.ok, false);
   assert.equal(mapped.reason, 'stale');
   assert.equal(mapped.density_altitude_ft, undefined);
+  assert.equal(mapped.label, 'KBMQ 15:53Z');
 });
 
-test('getFieldWeather returns wu_api_key_missing without a key', async () => {
-  clearFieldWeatherCache();
-  const payload = await getFieldWeather({ apiKey: '' });
-  assert.equal(payload.ok, false);
-  assert.equal(payload.reason, 'wu_api_key_missing');
+test('mapMetarObservation handles VRB wind without cardinal', () => {
+  const mapped = mapMetarObservation(sampleMetar({ wdir: 'VRB', wgst: null }), {
+    nowMs: Date.parse('2026-06-15T16:00:00Z')
+  });
+  assert.equal(mapped.ok, true);
+  assert.equal(mapped.wind.variable, true);
+  assert.equal(mapped.wind.direction_deg, null);
+  assert.equal(mapped.wind.cardinal, null);
 });
 
 test('getFieldWeather caches successful upstream responses', async () => {
@@ -153,19 +163,19 @@ test('getFieldWeather caches successful upstream responses', async () => {
     return {
       ok: true,
       async json() {
-        return { observations: [sampleWuObs()] };
+        return [sampleMetar()];
       }
     };
   };
-  const now = Date.parse('2026-06-15T18:02:00Z');
+  const now = Date.parse('2026-06-15T16:00:00Z');
   const a = await getFieldWeather({
-    apiKey: 'test-key',
+    stationId: 'KBMQ',
     fetchImpl,
     nowMs: now,
     cacheTtlMs: 90_000
   });
   const b = await getFieldWeather({
-    apiKey: 'test-key',
+    stationId: 'KBMQ',
     fetchImpl,
     nowMs: now + 10_000,
     cacheTtlMs: 90_000
@@ -178,13 +188,30 @@ test('getFieldWeather caches successful upstream responses', async () => {
 
 test('getFieldWeather surfaces upstream HTTP failures', async () => {
   clearFieldWeatherCache();
-  const fetchImpl = async () => ({ ok: false, status: 401 });
+  const fetchImpl = async () => ({ ok: false, status: 503 });
   const payload = await getFieldWeather({
-    apiKey: 'bad',
+    stationId: 'KBMQ',
     fetchImpl,
     nowMs: Date.now()
   });
   assert.equal(payload.ok, false);
   assert.equal(payload.reason, 'upstream_http');
-  assert.equal(payload.status, 401);
+  assert.equal(payload.status, 503);
+});
+
+test('getFieldWeather returns no_observation when list is empty', async () => {
+  clearFieldWeatherCache();
+  const fetchImpl = async () => ({
+    ok: true,
+    async json() {
+      return [];
+    }
+  });
+  const payload = await getFieldWeather({
+    stationId: 'KBMQ',
+    fetchImpl,
+    nowMs: Date.now()
+  });
+  assert.equal(payload.ok, false);
+  assert.equal(payload.reason, 'no_observation');
 });

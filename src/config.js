@@ -95,13 +95,14 @@ export function loadGliderTrainingConfig() {
       .filter(Boolean),
     auth: loadAuthConfig(),
     /**
-     * Weather Underground PWS (api.weather.com) for the FLF field station header.
-     * Key is server-only — never send to the browser.
+     * Nearby METAR for the header (aviationweather.gov, keyless).
+     * Default KBMQ = Burnet Muni, closest complete METAR to Briggs, TX (~16 mi).
      */
-    weatherUnderground: {
-      apiKey: readEnv('WU_API_KEY', 'WEATHER_UNDERGROUND_API_KEY'),
-      stationId: readEnv('WU_PWS_STATION_ID') || 'KTXBRIGG3',
-      cacheTtlMs: Number(process.env.WU_CACHE_TTL_MS ?? 90_000)
+    fieldMetar: {
+      stationId: (readEnv('METAR_STATION_ID', 'FIELD_METAR_STATION_ID') || 'KBMQ')
+        .trim()
+        .toUpperCase(),
+      cacheTtlMs: Number(process.env.METAR_CACHE_TTL_MS ?? 90_000)
     }
   };
 }

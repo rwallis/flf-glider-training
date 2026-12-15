@@ -3365,7 +3365,9 @@
 
     function formatWindHeader(wind) {
       if (!wind) return '';
-      const dir = wind.cardinal || (wind.direction_deg != null ? Math.round(wind.direction_deg) + '°' : '');
+      const dir = wind.variable
+        ? 'VRB'
+        : wind.cardinal || (wind.direction_deg != null ? Math.round(wind.direction_deg) + '°' : '');
       const spd = wind.speed_mph != null ? String(wind.speed_mph) : '—';
       let text = (dir ? dir + ' ' : '') + spd + ' mph';
       if (wind.gust_mph != null && wind.gust_mph > (wind.speed_mph || 0)) {
@@ -3381,10 +3383,11 @@
       if (!wrap || !main || !note) return;
 
       if (!payload || payload.ok === false) {
-        if (payload && (payload.reason === 'wu_api_key_missing' || payload.reason === 'stale')) {
+        if (payload && (payload.reason === 'stale' || payload.reason === 'no_observation' || payload.reason === 'fetch_failed' || payload.reason === 'upstream_http')) {
           wrap.hidden = false;
-          main.textContent = 'Field weather unavailable';
-          note.textContent = 'FLF PWS · informational only';
+          main.textContent = 'METAR unavailable';
+          const sid = payload.station_id || payload.label || 'METAR';
+          note.textContent = sid + ' · informational only';
           return;
         }
         wrap.hidden = true;
@@ -3398,16 +3401,12 @@
         payload.density_altitude_ft != null
           ? 'DA ' + Number(payload.density_altitude_ft).toLocaleString('en-US') + ' ft'
           : 'DA —';
-      const age = formatAgeShort(payload.age_ms);
       main.textContent = [wind, da].filter(Boolean).join(' · ');
+      const stationText = payload.label || payload.station_id || 'METAR';
       const link = payload.source_url
-        ? ' <a href="' + payload.source_url + '" target="_blank" rel="noopener noreferrer">KTXBRIGG3</a>'
-        : '';
-      note.innerHTML =
-        'FLF field PWS' +
-        link +
-        (age ? ' · ' + age : '') +
-        ' · not official';
+        ? '<a href="' + payload.source_url + '" target="_blank" rel="noopener noreferrer">' + stationText + '</a>'
+        : stationText;
+      note.innerHTML = link + ' · not official';
       wrap.hidden = false;
     }
 

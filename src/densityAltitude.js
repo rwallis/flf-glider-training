@@ -1,11 +1,8 @@
 /**
- * Density altitude helpers for the FLF field PWS header.
+ * Density altitude helpers for the field METAR header.
  * Uses pressure altitude + ISA temperature deviation, with a virtual-temperature
  * humidity correction when dewpoint is available (NWS-style Magnus vapor pressure).
  */
-
-/** PWS dashboard elevation for KTXBRIGG3 (Weather Underground page: Elev 1148 ft). */
-export const KTXBRIGG3_PWS_ELEVATION_FT = 1148;
 
 const STD_SL_PRESSURE_INHG = 29.92126;
 
@@ -55,8 +52,8 @@ export function pressureAltitudeFromStationPressure(stationPressureInHg) {
 /**
  * Density altitude in feet.
  *
- * Prefer altimeter setting + elevation for pressure altitude (typical PWS “pressure”
- * near 28–31 inHg). When dewpoint is present, correct with virtual temperature.
+ * Prefer altimeter setting + elevation for pressure altitude (METAR Axxxx / altim hPa
+ * converted to inHg). When dewpoint is present, correct with virtual temperature.
  *
  * @param {{
  *   elevationFt: number,

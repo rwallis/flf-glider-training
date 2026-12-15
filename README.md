@@ -54,7 +54,7 @@ Local without OAuth: leave `AUTH_ENABLED` unset/false — app uses `GLIDER_DEFAU
 | `GOOGLE_CLIENT_SECRET` | same |
 | `SESSION_SECRET` | long random string |
 | `APP_BASE_URL` | `https://flf-glider-training-production.up.railway.app` (no trailing slash) |
-| `WU_API_KEY` | Weather Underground / Weather Company API key for PWS `KTXBRIGG3` header winds & density altitude (server-only) |
+| `METAR_STATION_ID` | optional; default `KBMQ` (Burnet) for header winds & density altitude via aviationweather.gov |
 
 In Google Cloud → Credentials → OAuth client, add authorized redirect URI:
 

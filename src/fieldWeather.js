@@ -1,21 +1,18 @@
 /**
- * FLF field PWS (Weather Underground) observations for the app header.
- * Fetches server-side only; API key never leaves the server.
+ * Nearby METAR observations for the app header (aviationweather.gov, keyless).
+ * Default station: KBMQ (Burnet Muni) — closest complete METAR to Briggs, TX (~16 mi).
  */
-import {
-  KTXBRIGG3_PWS_ELEVATION_FT,
-  densityAltitudeFt,
-  fahrenheitToCelsius
-} from './densityAltitude.js';
+import { densityAltitudeFt } from './densityAltitude.js';
 
-export const DEFAULT_PWS_STATION_ID = 'KTXBRIGG3';
+/** Closest reporting METAR to Briggs, TX with winds/temp/dewpoint/altimeter. */
+export const DEFAULT_METAR_STATION_ID = 'KBMQ';
 export const DEFAULT_CACHE_TTL_MS = 90_000;
-/** Observations older than this are treated as stale / unavailable for DA+wind display. */
-export const MAX_OBS_AGE_MS = 30 * 60 * 1000;
+/** Observations older than this are treated as stale / unavailable. */
+export const MAX_OBS_AGE_MS = 90 * 60 * 1000;
 
-const WU_CURRENT_URL = 'https://api.weather.com/v2/pws/observations/current';
+const METAR_URL = 'https://aviationweather.gov/api/data/metar';
 
-/** @type {{ expiresAt: number, payload: object } | null} */
+/** @type {{ expiresAt: number, payload: object, stationId: string } | null} */
 let cache = null;
 
 export function clearFieldWeatherCache() {
@@ -29,160 +26,160 @@ function windCardinal(deg) {
   return dirs[i];
 }
 
-function parseObsTimeMs(obs) {
-  const utc = obs?.obsTimeUtc || obs?.obsTimeUTC;
-  if (utc) {
-    const t = Date.parse(utc);
-    if (Number.isFinite(t)) return t;
+/** hPa → inHg */
+export function hpaToInHg(hpa) {
+  return Number(hpa) / 33.8638866667;
+}
+
+/** meters → feet */
+export function metersToFeet(m) {
+  return Number(m) * 3.280839895;
+}
+
+/** knots → mph */
+export function knotsToMph(kt) {
+  return Number(kt) * 1.15077945;
+}
+
+/**
+ * Parse aviationweather.gov METAR JSON obs time to epoch ms.
+ * `obsTime` is unix seconds; `reportTime` is ISO.
+ */
+export function metarObsTimeMs(obs) {
+  if (obs?.obsTime != null && Number.isFinite(Number(obs.obsTime))) {
+    const n = Number(obs.obsTime);
+    // Seconds vs ms heuristic
+    return n > 1e12 ? n : n * 1000;
   }
-  const local = obs?.obsTimeLocal;
-  if (local) {
-    const t = Date.parse(local);
+  if (obs?.reportTime) {
+    const t = Date.parse(obs.reportTime);
     if (Number.isFinite(t)) return t;
   }
   return null;
 }
 
+/** Format observation time as Zulu clock for the header, e.g. 15:53Z */
+export function formatMetarZulu(obsTimeMs) {
+  if (obsTimeMs == null || !Number.isFinite(obsTimeMs)) return null;
+  const d = new Date(obsTimeMs);
+  const hh = String(d.getUTCHours()).padStart(2, '0');
+  const mm = String(d.getUTCMinutes()).padStart(2, '0');
+  return `${hh}:${mm}Z`;
+}
+
 /**
- * Map a WU PWS current-observation object into the header payload.
- * Elevation: prefer PWS-reported elevation; fall back to KTXBRIGG3 dashboard value (1148 ft).
+ * Map one aviationweather.gov METAR object into the header payload.
  */
-export function mapWuObservation(obs, { nowMs = Date.now(), fallbackElevationFt = KTXBRIGG3_PWS_ELEVATION_FT } = {}) {
+export function mapMetarObservation(obs, { nowMs = Date.now() } = {}) {
   if (!obs || typeof obs !== 'object') {
     return { ok: false, reason: 'no_observation' };
   }
 
-  const imperial = obs.imperial || {};
-  const metric = obs.metric || {};
-
-  const elevationReported =
-    obs.elevation != null && Number.isFinite(Number(obs.elevation)) ? Number(obs.elevation) : null;
-  const elevationFt = elevationReported != null ? elevationReported : fallbackElevationFt;
-  const elevationSource =
-    elevationReported != null ? 'pws_reported' : 'pws_dashboard_fallback_1148ft';
-
-  let tempC =
-    metric.temp != null && Number.isFinite(Number(metric.temp))
-      ? Number(metric.temp)
-      : imperial.temp != null
-        ? fahrenheitToCelsius(imperial.temp)
-        : null;
-  let dewpointC =
-    metric.dewpt != null && Number.isFinite(Number(metric.dewpt))
-      ? Number(metric.dewpt)
-      : imperial.dewpt != null
-        ? fahrenheitToCelsius(imperial.dewpt)
-        : null;
-
-  // WU English units: pressure is typically altimeter / sea-level inHg (~28–31).
-  const pressureInHg =
-    imperial.pressure != null && Number.isFinite(Number(imperial.pressure))
-      ? Number(imperial.pressure)
-      : metric.pressure != null
-        ? Number(metric.pressure) / 33.8639
-        : null;
-
-  const windDirDeg =
-    obs.winddir != null && Number.isFinite(Number(obs.winddir)) ? Number(obs.winddir) : null;
-  const windMph =
-    imperial.windSpeed != null && Number.isFinite(Number(imperial.windSpeed))
-      ? Number(imperial.windSpeed)
-      : metric.windSpeed != null
-        ? Number(metric.windSpeed) * 0.621371
-        : null;
-  const gustMph =
-    imperial.windGust != null && Number.isFinite(Number(imperial.windGust))
-      ? Number(imperial.windGust)
-      : metric.windGust != null
-        ? Number(metric.windGust) * 0.621371
-        : null;
-
-  const observedAtMs = parseObsTimeMs(obs);
+  const stationId = String(obs.icaoId || obs.icao || '').toUpperCase() || null;
+  const observedAtMs = metarObsTimeMs(obs);
   const ageMs = observedAtMs != null ? Math.max(0, nowMs - observedAtMs) : null;
   const stale = ageMs == null || ageMs > MAX_OBS_AGE_MS;
 
+  const tempC = obs.temp != null && Number.isFinite(Number(obs.temp)) ? Number(obs.temp) : null;
+  const dewpointC = obs.dewp != null && Number.isFinite(Number(obs.dewp)) ? Number(obs.dewp) : null;
+  const altimHpa = obs.altim != null && Number.isFinite(Number(obs.altim)) ? Number(obs.altim) : null;
+  const altimeterInHg = altimHpa != null ? hpaToInHg(altimHpa) : null;
+  const elevationM = obs.elev != null && Number.isFinite(Number(obs.elev)) ? Number(obs.elev) : null;
+  const elevationFt = elevationM != null ? Math.round(metersToFeet(elevationM)) : null;
+
+  let windDirDeg = null;
+  if (obs.wdir != null && obs.wdir !== 'VRB' && Number.isFinite(Number(obs.wdir))) {
+    windDirDeg = Number(obs.wdir);
+  }
+  const windKt = obs.wspd != null && Number.isFinite(Number(obs.wspd)) ? Number(obs.wspd) : null;
+  const gustKt = obs.wgst != null && Number.isFinite(Number(obs.wgst)) ? Number(obs.wgst) : null;
+
+  const zulu = formatMetarZulu(observedAtMs);
+  const stationLabel = stationId && zulu ? `${stationId} ${zulu}` : stationId || 'METAR';
+
+  const base = {
+    station_id: stationId,
+    station_name: obs.name || null,
+    observed_at: observedAtMs ? new Date(observedAtMs).toISOString() : null,
+    observed_zulu: zulu,
+    age_ms: ageMs,
+    elevation_ft: elevationFt,
+    elevation_source: elevationFt != null ? 'metar_station_elev' : null,
+    label: stationLabel,
+    source: 'aviationweather_metar',
+    disclaimer: 'Informational only — not an official weather briefing.',
+    source_url: stationId
+      ? `https://aviationweather.gov/data/metar/?ids=${encodeURIComponent(stationId)}`
+      : 'https://aviationweather.gov/data/api/'
+  };
+
+  if (stale) {
+    return { ok: false, reason: 'stale', ...base };
+  }
+
   const daFt =
-    !stale && tempC != null && pressureInHg != null
+    tempC != null && altimeterInHg != null && elevationFt != null
       ? densityAltitudeFt({
           elevationFt,
           tempC,
           dewpointC,
-          altimeterInHg: pressureInHg
+          altimeterInHg
         })
       : null;
 
-  if (stale) {
-    return {
-      ok: false,
-      reason: 'stale',
-      station_id: obs.stationID || null,
-      observed_at: observedAtMs ? new Date(observedAtMs).toISOString() : null,
-      age_ms: ageMs,
-      elevation_ft: elevationFt,
-      elevation_source: elevationSource,
-      label: 'FLF field PWS',
-      disclaimer: 'Informational only — not an official weather source.'
-    };
-  }
-
   return {
     ok: true,
-    station_id: obs.stationID || DEFAULT_PWS_STATION_ID,
-    observed_at: observedAtMs ? new Date(observedAtMs).toISOString() : null,
-    age_ms: ageMs,
-    elevation_ft: elevationFt,
-    elevation_source: elevationSource,
-    temp_f: imperial.temp != null ? Number(imperial.temp) : null,
-    dewpoint_f: imperial.dewpt != null ? Number(imperial.dewpt) : null,
-    altimeter_inhg: pressureInHg,
+    ...base,
+    temp_c: tempC,
+    dewpoint_c: dewpointC,
+    altimeter_inhg: altimeterInHg != null ? Math.round(altimeterInHg * 100) / 100 : null,
     wind: {
       direction_deg: windDirDeg,
       cardinal: windCardinal(windDirDeg),
-      speed_mph: windMph != null ? Math.round(windMph) : null,
-      gust_mph: gustMph != null ? Math.round(gustMph) : null
+      variable: obs.wdir === 'VRB',
+      speed_mph: windKt != null ? Math.round(knotsToMph(windKt)) : null,
+      speed_kt: windKt != null ? Math.round(windKt) : null,
+      gust_mph: gustKt != null ? Math.round(knotsToMph(gustKt)) : null,
+      gust_kt: gustKt != null ? Math.round(gustKt) : null
     },
     density_altitude_ft: daFt,
-    label: 'FLF field PWS',
-    disclaimer: 'Informational only — not an official weather source.',
-    source_url: `https://www.wunderground.com/dashboard/pws/${obs.stationID || DEFAULT_PWS_STATION_ID}`
+    raw_metar: obs.rawOb || null
   };
 }
 
 /**
- * @param {{ apiKey?: string, stationId?: string, cacheTtlMs?: number, fetchImpl?: typeof fetch, nowMs?: number }} opts
+ * @param {{
+ *   stationId?: string,
+ *   cacheTtlMs?: number,
+ *   fetchImpl?: typeof fetch,
+ *   nowMs?: number
+ * }} opts
  */
 export async function getFieldWeather(opts = {}) {
-  const apiKey = String(opts.apiKey || '').trim();
-  const stationId = String(opts.stationId || DEFAULT_PWS_STATION_ID).trim() || DEFAULT_PWS_STATION_ID;
+  const stationId =
+    String(opts.stationId || DEFAULT_METAR_STATION_ID)
+      .trim()
+      .toUpperCase() || DEFAULT_METAR_STATION_ID;
   const cacheTtlMs = Number(opts.cacheTtlMs) > 0 ? Number(opts.cacheTtlMs) : DEFAULT_CACHE_TTL_MS;
   const fetchImpl = opts.fetchImpl || fetch;
   const nowMs = opts.nowMs != null ? opts.nowMs : Date.now();
 
-  if (!apiKey) {
-    return {
-      ok: false,
-      reason: 'wu_api_key_missing',
-      station_id: stationId,
-      label: 'FLF field PWS',
-      disclaimer: 'Informational only — not an official weather source.',
-      message: 'Set WU_API_KEY to enable live field weather.'
-    };
-  }
-
-  if (cache && cache.expiresAt > nowMs && cache.payload?.station_id === stationId) {
+  if (cache && cache.expiresAt > nowMs && cache.stationId === stationId) {
     return { ...cache.payload, cached: true };
   }
 
-  const url = new URL(WU_CURRENT_URL);
-  url.searchParams.set('stationId', stationId);
+  const url = new URL(METAR_URL);
+  url.searchParams.set('ids', stationId);
   url.searchParams.set('format', 'json');
-  url.searchParams.set('units', 'e');
-  url.searchParams.set('apiKey', apiKey);
+  url.searchParams.set('hours', '2');
 
   let response;
   try {
     response = await fetchImpl(url.toString(), {
-      headers: { Accept: 'application/json' },
+      headers: {
+        Accept: 'application/json',
+        'User-Agent': 'FLF-GliderStudy/1.0 (glider training; field METAR header)'
+      },
       signal: AbortSignal.timeout(12_000)
     });
   } catch (err) {
@@ -190,9 +187,9 @@ export async function getFieldWeather(opts = {}) {
       ok: false,
       reason: 'fetch_failed',
       station_id: stationId,
-      label: 'FLF field PWS',
-      disclaimer: 'Informational only — not an official weather source.',
-      message: err?.message || 'Weather fetch failed'
+      label: stationId,
+      disclaimer: 'Informational only — not an official weather briefing.',
+      message: err?.message || 'METAR fetch failed'
     };
   }
 
@@ -202,9 +199,9 @@ export async function getFieldWeather(opts = {}) {
       reason: 'upstream_http',
       status: response.status,
       station_id: stationId,
-      label: 'FLF field PWS',
-      disclaimer: 'Informational only — not an official weather source.',
-      message: `Weather Underground returned HTTP ${response.status}`
+      label: stationId,
+      disclaimer: 'Informational only — not an official weather briefing.',
+      message: `aviationweather.gov returned HTTP ${response.status}`
     };
   }
 
@@ -216,13 +213,25 @@ export async function getFieldWeather(opts = {}) {
       ok: false,
       reason: 'bad_json',
       station_id: stationId,
-      label: 'FLF field PWS',
-      disclaimer: 'Informational only — not an official weather source.'
+      label: stationId,
+      disclaimer: 'Informational only — not an official weather briefing.'
     };
   }
 
-  const obs = Array.isArray(body?.observations) ? body.observations[0] : null;
-  const mapped = mapWuObservation(obs, { nowMs });
-  cache = { expiresAt: nowMs + cacheTtlMs, payload: { ...mapped, cached: false } };
+  const list = Array.isArray(body) ? body : [];
+  // Newest observation for this station
+  let obs = null;
+  for (const row of list) {
+    if (String(row?.icaoId || '').toUpperCase() !== stationId) continue;
+    if (!obs || Number(row.obsTime || 0) > Number(obs.obsTime || 0)) obs = row;
+  }
+  if (!obs && list.length === 1) obs = list[0];
+
+  const mapped = mapMetarObservation(obs, { nowMs });
+  cache = {
+    expiresAt: nowMs + cacheTtlMs,
+    stationId,
+    payload: { ...mapped, cached: false }
+  };
   return cache.payload;
 }
