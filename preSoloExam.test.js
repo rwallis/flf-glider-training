@@ -138,6 +138,9 @@ test('pre-solo lesson page always exposes Start exam or Review results control',
   assert.match(html, /pre-solo-sticky-submit/);
   assert.match(html, /data-pre-solo-progress/);
   assert.match(html, /pre-solo-score-hero/);
+  // Choice rows: radio width:auto so global input{width:100%} does not squeeze text.
+  assert.match(html, /\.pre-solo-choice input\[type="radio"\]\s*\{[^}]*width:\s*auto/s);
+  assert.match(html, /\.pre-solo-choice span\s*\{[^}]*flex:\s*1 1 auto/s);
 });
 
 test('pre-solo bank has 50 questions, pass 70%, and Ron corrections', async () => {

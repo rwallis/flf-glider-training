@@ -1710,21 +1710,41 @@
     }
     .pre-solo-choice {
       display: flex;
+      flex-direction: row;
       gap: 10px;
       align-items: flex-start;
+      width: 100%;
+      box-sizing: border-box;
       margin: 0 0 8px;
       padding: 10px 12px;
       border-radius: 10px;
       border: 1px solid #e2e8f0;
       background: #fafbfd;
       cursor: pointer;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--ink);
     }
     .pre-solo-choice:has(input:checked) {
       border-color: #7aa2c7;
       background: #eef5fb;
     }
-    .pre-solo-choice input { margin-top: 3px; flex: 0 0 auto; }
-    .pre-solo-choice span { line-height: 1.35; }
+    /* Override global `input { width: 100% }` so radios stay compact beside the text. */
+    .pre-solo-choice input[type="radio"] {
+      width: auto;
+      flex: 0 0 auto;
+      margin: 3px 0 0;
+      padding: 0;
+      align-self: flex-start;
+    }
+    .pre-solo-choice span {
+      flex: 1 1 auto;
+      min-width: 0;
+      line-height: 1.4;
+      text-align: left;
+      white-space: normal;
+      overflow-wrap: anywhere;
+    }
     .pre-solo-sticky-submit {
       position: sticky;
       bottom: 0;
@@ -1760,7 +1780,14 @@
       line-height: 1.45;
     }
     @media (max-width: 640px) {
-      .pre-solo-choice { padding: 12px; }
+      .pre-solo-choice {
+        padding: 12px;
+        gap: 12px;
+      }
+      .pre-solo-choice input[type="radio"] {
+        width: auto;
+        margin-top: 4px;
+      }
       .pre-solo-q-stem { font-size: 1.02rem; }
       .pre-solo-progress-bar { gap: 4px; }
     }
