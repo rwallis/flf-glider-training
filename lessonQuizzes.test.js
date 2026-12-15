@@ -140,9 +140,12 @@ test('ground tow normal takeoff quiz covers pitch ladder, break actions, and dri
   assert.match(text, /Soaring Flight Manual/i);
   assert.match(text, /200/);
   assert.match(text, /75–100|75-100/);
-  assert.match(text, /auto-tow|auto tow|driver/i);
+  assert.match(text, /auto-tow|auto tow|driver|car-tow|automobile tow/i);
   assert.match(text, /land ahead when low|land ahead/i);
   assert.match(text, /crab/i);
+  assert.match(text, /44 mph/);
+  assert.match(text, /69 mph/);
+  assert.match(text, /safety factor|wind gradient|placarded max|auto\/winch/i);
   assert.equal(/\b(is correct|is wrong|incorrect)\b/i.test(text), false);
 });
 

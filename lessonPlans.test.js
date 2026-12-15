@@ -308,8 +308,16 @@ test('ground tow normal takeoff teaches pitch ladder, GFH profile, and auto-tow 
   assert.match(text, /Do not use an aerotow-style 50\/150\/400|not an aerotow-style 50\/150\/400/i);
   assert.match(text, /gfh_chapter_7\.pdf/i);
   assert.match(text, /gfh_chapter_8\.pdf/i);
+  assert.match(text, /Fig\.?\s*7-21|Figure 7-21/i);
+  assert.match(text, /automobile tow speed|car-tow speed|car tow speed/i);
+  assert.match(text, /69 mph/);
+  assert.match(text, /44 mph/);
+  assert.match(text, /safety factor/i);
+  assert.match(text, /not the glider|separate from glider ASI|≠ glider ASI|not the glider’s indicated/i);
+  assert.match(text, /2-33 GFM|Flight Limits|Winch or Auto Tows/i);
   assert.ok((lesson.schedule || []).some((row) => /auto-tow driver/i.test(row.item || '')));
   assert.ok((lesson.schedule || []).some((row) => /cable-break response per GFH/i.test(row.item || '')));
+  assert.ok((lesson.schedule || []).some((row) => /automobile tow-speed|tow-speed calculation/i.test(row.item || '')));
   const before = await getLessonPlan('vii-h-ground-tow-before-takeoff-check', { force: true });
   assert.match(
     [before.objective, before.instructor_actions, before.completion_standards].join('\n'),

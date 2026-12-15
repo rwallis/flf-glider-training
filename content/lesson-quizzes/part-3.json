@@ -53,14 +53,14 @@
         "why": "The Glider Flying Handbook says to release, lower the nose at once, and keep a safe airspeed. When low, land ahead. Turning without enough height or speed is unsafe; there is no fixed 50/150/400 foot table for ground tow in the handbook."
       },
       {
-        "q": "Who agrees the auto-tow vehicle speeds and maximum before launch?",
+        "q": "Using the GFH automobile tow-speed calculation (mph) with the 2-33’s placarded max auto/winch speed of 69 mph: surface wind 10, climb airspeed increase 5, wind gradient 5, and a 5 mph safety factor. What car-tow speed do you brief?",
         "choices": [
-          "Only the wing runner, after the launch starts",
-          "The glider pilot and the auto-tow driver, before the first launch of the session",
-          "Only the tower or CTAF controller"
+          "44 mph",
+          "50 mph",
+          "69 mph"
         ],
-        "answer": "The glider pilot and the auto-tow driver, before the first launch of the session",
-        "why": "The handbook says the pilot and vehicle driver determine and agree the vehicle tow speeds—and a maximum as a safety factor—before the first launch, using wind, climb speed increase, and wind gradient."
+        "answer": "44 mph",
+        "why": "2-33 GFM Flight Limits / Winch or Auto Tows: maximum auto or winch tow is 69 mph (2-33 and 2-33A at 1,040 lb). GFH Ch. 7 (Fig. 7-21 area): subtract surface wind, 5 mph climb airspeed increase, estimated wind-gradient increase, and a 5 mph safety factor (69−10−5−5−5 = 44). That result is the automobile (car) tow speed—the driver’s groundspeed target—not the glider’s indicated airspeed target. The handbook’s sample used 75→50; brief this ship’s placard."
       },
       {
         "q": "What belongs in the pre-launch briefing with the auto-tow driver?",

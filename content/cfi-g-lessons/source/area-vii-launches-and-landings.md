@@ -3540,8 +3540,9 @@ The learner will:
 
 ### 3. Schedule
 
-- Discussion 12 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Ground Tow — Normal and Crosswind Takeoff.
-- Brief with the auto-tow driver 5 minutes — Who briefs whom; signals and radio (and radio failure); speeds and limits; acceleration; abort and cable-break criteria and signals; release and post-release cable/vehicle actions; crosswind plan; stop / clear the runway.
+- Discussion 8 minutes — Brief the objective, equipment, setup and safety, common errors and understanding check for Ground Tow — Normal and Crosswind Takeoff.
+- Board: GFH automobile tow-speed calculation 4 minutes — Work the Fig. 7-21 steps in mph using the 2-33 GFM placard: 69 − surface wind − 5 climb − wind gradient − 5 safety. Emphasize car-tow speed vs glider ASI. Example: 69−10−5−5−5 = 44 mph (GFH sample was 75→50).
+- Brief with the auto-tow driver 5 minutes — Who briefs whom; signals and radio (and radio failure); agreed car-tow speed and limits; acceleration; abort and cable-break criteria and signals; release and post-release cable/vehicle actions; crosswind plan; stop / clear the runway.
 - Explain reverse pitch-speed and the climb profile 4 minutes — GFH stick-forward start, smooth nose raise, optimum climb by ~200 ft, placard limit; SFM 15°/30°/45° guide (not GFH); 2-33 full-aft only after ~75–100 ft.
 - Practice: cable-break response per GFH 3 minutes — Learner narrates: break → release → nose down to approach speed → land ahead when low; higher only when height and field allow a briefed abbreviated pattern.
 - Flight Lesson 35 minutes — Practice the maneuver with the instructor demonstrating, coaching, and intervening as needed.
@@ -3567,7 +3568,19 @@ The learner will:
 1. **Auto-tow driver briefing (pilot and driver together; wing runner / launch crew listen).** Cover, in plain terms:
    - **Who briefs whom:** pilot and auto-tow driver agree the plan before the first launch of the session (GFH: pilot and vehicle driver determine and agree vehicle tow speeds and a maximum vehicle speed as a safety factor). Wing runner relays flags/paddles.
    - **Signals and radio:** ground prelaunch flags/paddles (take up slack, hold, begin takeoff, stop, release/cut now); in flight, yaw repeatedly = less speed, rock wings = more speed. Radio or other voice between stations augments visual signals when available (GFH). **FLF practice if radio fails:** continue with visual flags/paddles and the briefed stop signal; if any signal is unclear, stop the launch / release.
-   - **Launch speed and limits:** placarded max ground-launch speed for this glider (2-33: 69 mph at 1,040 lb; normal 55–60 mph); agree the driver’s groundspeed target after wind, climb increase, wind gradient, and a safety factor (GFH auto-tow speed calculation).
+   - **Launch speed and limits (board the GFH auto-tow calculation in mph):** placarded max ground-launch speed for this glider (2-33: 69 mph at 1,040 lb; normal 55–60 mph). Agree the driver’s **car-tow speed** (vehicle groundspeed)—this is not the glider ASI target.
+
+     **Board / worked example — GFH automobile (car) tow speed (mph):** This number is the **car-tow speed** the driver targets (vehicle groundspeed), not the glider’s indicated airspeed target—those are briefed separately.
+
+     Write on the board (GFH Ch. 7, Fig. 7-21 area):
+     1. Start with the glider’s **maximum placarded ground-launch tow speed**.
+     2. Subtract **surface winds**.
+     3. Subtract an additional **5 mph** for the airspeed increase during the climb.
+     4. Subtract the **estimated wind-gradient increase** during the climb.
+     5. Subtract a **5 mph safety factor**.
+     6. The result is the calculated **automobile tow speed** to brief with the driver.
+
+     **2-33 worked example (mph):** placarded max auto/winch **69 mph** (2-33 GFM Flight Limits / Winch or Auto Tows, 2-33 and 2-33A at 1,040 lb—same limit for auto and winch) − surface wind 10 − climb airspeed increase 5 − wind gradient 5 − safety factor 5 → **44 mph** car-tow speed. (GFH Fig. 7-21 sample used 75 → 50 mph; brief **this ship’s** placard.)
    - **Acceleration profile:** smooth, progressive pull—not a sudden jerk that kites the glider or snatches the cable (**FLF practice** wording for “smooth acceleration”; GFH stresses stick forward at the start and a brief launch).
    - **Abort / cable-break criteria and signals:** stop / release-now signals before takeup; if the launch starts before ready → release immediately; if break or power loss → release, nose down immediately, land ahead when low (GFH Ch. 8); tow vehicle clears the runway on a very early break so the glider can land ahead (GFH Fig. 8-10).
    - **Release and post-release:** near the top, lower the nose to unload, pull release two or three times, watch the cable fall. If the towline has a drag parachute, avoid flying into it when lowering the nose (GFH). **FLF practice for auto tow:** confirm whether this cable uses a parachute; driver recovers/stops clear of the landing path after release per club SOP.
@@ -3612,16 +3625,16 @@ The learner will:
 
 ### 9. Teaching Aid and Understanding Check
 
-**Aid:** ASI placard / speed card; climb-profile sketch with GFH ~200 ft optimum and SFM 15°/30°/45° ladder labeled “Soaring Flight Manual—not GFH”; auto-tow driver briefing card (speeds, signals/radio, abort, release, crosswind, clear runway).
+**Aid:** ASI placard / speed card; board for GFH automobile tow-speed calculation (Fig. 7-21 area, mph: start from this ship’s placard—2-33 GFM 69 mph auto/winch—then − surface wind − 5 climb − wind gradient − 5 safety); climb-profile sketch with GFH ~200 ft optimum and SFM 15°/30°/45° ladder labeled “Soaring Flight Manual—not GFH”; auto-tow driver briefing card (speeds, signals/radio, abort, release, crosswind, clear runway).
 
-**Check:** “Brief the auto-tow driver for today’s launch—then tell me your pitch plan by height and what you do if the cable breaks at 80 feet.”
+**Check:** “Board the GFH car-tow speed for the 2-33’s 69 mph auto/winch placard with 10 mph surface wind, 5 mph climb increase, 5 mph wind gradient, and a 5 mph safety factor—then brief the auto-tow driver for today’s launch, tell me your pitch plan by height, and what you do if the cable breaks at 80 feet.”
 
 ### 10. References
 
-- GFH Ch. 7 Ground Launch (signals, auto-tow speeds, crosswind crab, takeoff/climb ~200 ft optimum) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
+- GFH Ch. 7 Ground Launch; automobile tow speed calculation (Fig. 7-21 area) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_7.pdf
 - GFH Ch. 8 Ground launch towline break (release, nose down, land ahead) — https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/glider_handbook/gfh_chapter_8.pdf
 - Soaring Flight Manual ~p. 13-9 pitch guide (15°/50 ft, 30°/100 ft, 45°/200 ft; not in GFH)
-- 2-33 GFM: max auto/winch 69 mph; full-aft only after ~75–100 ft — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
+- 2-33 GFM: max auto/winch 69 mph (Flight Limits / Winch or Auto Tows; 2-33 and 2-33A at 1,040 lb); full-aft only after ~75–100 ft — /aircraft/sgs-233-flight-erection-maintenance-manual.pdf
 - PTS: FAA-S-8081-8C VII.I — https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
 - Private Pilot Glider PTS (FAA-S-8081-22A) IV.I — https://www.faa.gov/training_testing/testing/acs/private_glider_pts_22.pdf
 
