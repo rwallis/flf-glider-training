@@ -1128,7 +1128,7 @@
       const figure = card.figure && card.figure.url ? card.figure : null;
 
       let choicesHtml = '';
-      if (choices) {
+      if (choices && choices.length >= 2) {
         choicesHtml = `<div class="choices">${choices.map((c) => {
           let cls = 'choice';
           if (showAnswer) {
@@ -1140,10 +1140,8 @@
           return `<button type="button" class="${cls}" data-choice="${escapeHtml(c)}" ${showAnswer ? 'disabled' : ''}>${escapeHtml(c)}</button>`;
         }).join('')}</div>`;
       } else {
-        choicesHtml = showAnswer
-          ? `<div class="feedback ${isCorrect ? 'ok' : 'bad'}">Answer: ${escapeHtml(correctAnswer || '')}</div>`
-          : `<p class="meta-line">Open response — type your answer, then check.</p>
-             <input id="openAnswer" style="width:100%;padding:12px;border:2px solid var(--line);border-radius:12px;font:inherit" value="${escapeHtml(selected || '')}" ${showAnswer ? 'disabled' : ''} />`;
+        // Daily quiz is MC-only; skip free-text UI if a bad card slips through.
+        choicesHtml = `<p class="meta-line">This question is unavailable (multiple choice required).</p>`;
       }
 
       let resultPill = '';

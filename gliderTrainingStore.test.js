@@ -25,6 +25,7 @@ import {
   buildWeeklyQuizDayPicker,
   rankWeeklyQuizPodium,
   pickWeeklyQuizCardIds,
+  isMultipleChoiceCard,
   normalizeWeeklyQuizSize,
   WEEKLY_QUIZ_TRACKS,
   DEFAULT_STUDY_SCHEDULE
@@ -948,17 +949,33 @@ test('getWeeklyQuizForUser includes previous_winners from prior week XP', async 
   );
 });
 
+test('isMultipleChoiceCard requires at least two non-empty choices', () => {
+  assert.equal(isMultipleChoiceCard({ choices: ['A', 'B'] }), true);
+  assert.equal(isMultipleChoiceCard({ choices: ['A', 'B', 'C', 'D'] }), true);
+  assert.equal(isMultipleChoiceCard({ choices: null }), false);
+  assert.equal(isMultipleChoiceCard({ choices: [] }), false);
+  assert.equal(isMultipleChoiceCard({ choices: ['Only'] }), false);
+  assert.equal(isMultipleChoiceCard({ choices: ['A', '  '] }), false);
+  assert.equal(isMultipleChoiceCard(null), false);
+});
+
 test('pickWeeklyQuizCardIds spreads across topics and uses weekly quiz tracks only', () => {
+  const mc = (id, track_id, topic_id) => ({
+    id,
+    track_id,
+    topic_id,
+    choices: ['A', 'B']
+  });
   const cards = [
-    { id: 'p1', track_id: 'private', topic_id: 'priv_a' },
-    { id: 'c1', track_id: 'commercial', topic_id: 'comm_a' },
-    { id: 'c2', track_id: 'commercial', topic_id: 'comm_a' },
-    { id: 'c3', track_id: 'commercial', topic_id: 'comm_b' },
-    { id: 'f1', track_id: 'cfi_g', topic_id: 'cfi_a' },
-    { id: 'f2', track_id: 'cfi_g', topic_id: 'cfi_b' },
-    { id: 'foi1', track_id: 'foi', topic_id: 'foi_a' },
-    { id: 'a1', track_id: 'aircraft_233', topic_id: 'a233_a' },
-    { id: 'common1', track_id: 'common', topic_id: 'common_a' }
+    mc('p1', 'private', 'priv_a'),
+    mc('c1', 'commercial', 'comm_a'),
+    mc('c2', 'commercial', 'comm_a'),
+    mc('c3', 'commercial', 'comm_b'),
+    mc('f1', 'cfi_g', 'cfi_a'),
+    mc('f2', 'cfi_g', 'cfi_b'),
+    mc('foi1', 'foi', 'foi_a'),
+    mc('a1', 'aircraft_233', 'a233_a'),
+    mc('common1', 'common', 'common_a')
   ];
   let i = 0;
   const seq = [0.1, 0.9, 0.2, 0.8, 0.3, 0.7, 0.4, 0.6, 0.15, 0.85, 0.25, 0.55];
@@ -971,6 +988,52 @@ test('pickWeeklyQuizCardIds spreads across topics and uses weekly quiz tracks on
   const topics = new Set(picked.map((id) => byId.get(id).topic_id));
   assert.ok(topics.size >= 3);
   assert.deepEqual(WEEKLY_QUIZ_TRACKS, ['commercial', 'cfi_g', 'foi', 'aircraft_233']);
+});
+
+test('pickWeeklyQuizCardIds excludes open-ended cards and shortens when MC bank is thin', () => {
+  const cards = [
+    { id: 'open1', track_id: 'commercial', topic_id: 'comm_a', question: 'Explain X', answer: 'Y', choices: null },
+    { id: 'open2', track_id: 'cfi_g', topic_id: 'cfi_a', question: 'Describe Z', answer: 'W', choices: [] },
+    { id: 'one', track_id: 'foi', topic_id: 'foi_a', question: 'Pick one', answer: 'A', choices: ['A'] },
+    { id: 'mc1', track_id: 'commercial', topic_id: 'comm_a', question: 'Q1', answer: 'A', choices: ['A', 'B'] },
+    { id: 'mc2', track_id: 'aircraft_233', topic_id: 'a233_a', question: 'Q2', answer: 'B', choices: ['A', 'B', 'C'] }
+  ];
+  const picked = pickWeeklyQuizCardIds(cards, { count: 20, random: () => 0.2 });
+  assert.deepEqual(picked.sort(), ['mc1', 'mc2']);
+  assert.equal(pickWeeklyQuizCardIds(cards.filter((c) => !c.id.startsWith('mc')), { count: 5 }).length, 0);
+});
+
+test('ensureWeeklyQuiz regenerates decks that already include open-ended cards', async () => {
+  const today = activityDateKey();
+  const store = createMemoryStore({
+    tracks: [
+      { id: 'commercial', title: 'Commercial', sort_order: 1, status: 'ready' },
+      { id: 'cfi_g', title: 'CFI-G', sort_order: 2, status: 'ready' },
+      { id: 'foi', title: 'FOI', sort_order: 3, status: 'ready' },
+      { id: 'aircraft_233', title: 'Schweizer 2-33', sort_order: 4, status: 'ready' }
+    ],
+    topics: [
+      { id: 'comm_a', track_id: 'commercial', title: 'Weather' },
+      { id: 'cfi_a', track_id: 'cfi_g', title: 'FOI basics' },
+      { id: 'foi_a', track_id: 'foi', title: 'Learning' },
+      { id: 'a233_a', track_id: 'aircraft_233', title: 'Systems' }
+    ],
+    cards: [
+      { id: 'open1', track_id: 'commercial', topic_id: 'comm_a', question: 'Open?', answer: 'Yes', choices: null },
+      { id: 'mc1', track_id: 'commercial', topic_id: 'comm_a', question: 'Q1', answer: 'A', choices: ['A', 'B'] },
+      { id: 'mc2', track_id: 'cfi_g', topic_id: 'cfi_a', question: 'Q2', answer: 'A', choices: ['A', 'B'] },
+      { id: 'mc3', track_id: 'foi', topic_id: 'foi_a', question: 'Q3', answer: 'A', choices: ['A', 'B'] },
+      { id: 'mc4', track_id: 'aircraft_233', topic_id: 'a233_a', question: 'Q4', answer: 'A', choices: ['A', 'B'] }
+    ],
+    weeklyQuizSize: 4,
+    // Previously seeded mixed deck (open-ended + MC).
+    weeklyQuizzes: [{ quiz_date: today, card_ids: ['open1', 'mc1'] }]
+  });
+  const quiz = await store.getWeeklyQuizForUser('u1');
+  assert.ok(quiz.cards.every((c) => Array.isArray(c.choices) && c.choices.length >= 2));
+  assert.ok(!quiz.cards.some((c) => c.id === 'open1'));
+  assert.equal(quiz.question_count, 4);
+  assert.ok(quiz.cards.every((c) => ['mc1', 'mc2', 'mc3', 'mc4'].includes(c.id)));
 });
 
 test('memory daily quiz locks cards for the day and tracks quiz-only week XP', async () => {
@@ -1010,9 +1073,16 @@ test('memory daily quiz locks cards for the day and tracks quiz-only week XP', a
       { id: 'foi2', track_id: 'foi', topic_id: 'foi_a', question: 'QFOI2', answer: 'A', choices: ['A', 'B'] },
       { id: 'a2', track_id: 'aircraft_233', topic_id: 'a233_a', question: 'Q233b', answer: 'A', choices: ['A', 'B'] },
       { id: 'p1', track_id: 'private', topic_id: 'priv_a', question: 'QP', answer: 'A', choices: ['A', 'B'] }
+    ],
+    weeklyQuizSize: 4,
+    // Fixed deck so figure/details assertions are not subject to Math.random.
+    weeklyQuizzes: [
+      {
+        quiz_date: activityDateKey(),
+        card_ids: ['c1', 'c2', 'foi1', 'a1']
+      }
     ]
   });
-  await store.setWeeklyQuizSize(4);
   const quiz1 = await store.getWeeklyQuizForUser('u1');
   assert.equal(quiz1.question_count, 4);
   assert.equal(quiz1.quiz_date, activityDateKey());

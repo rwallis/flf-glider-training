@@ -209,15 +209,33 @@ function shuffleInPlace(arr, random = Math.random) {
 }
 
 /**
+ * Daily quiz cards must be multiple choice: at least two non-empty choice strings.
+ * Open-ended / free-text cards (null, empty, or single choice) are excluded.
+ */
+export function isMultipleChoiceCard(card) {
+  if (!card) return false;
+  const choices = Array.isArray(card.choices)
+    ? card.choices.map((c) => String(c ?? '').trim()).filter(Boolean)
+    : [];
+  return choices.length >= 2;
+}
+
+/**
  * Pick quiz card ids spread across topics in WEEKLY_QUIZ_TRACKS.
  * Round-robin through shuffled topics so one category cannot dominate.
+ * Only multiple-choice cards are eligible; if fewer MC cards exist than
+ * `count`, returns every available MC id (short deck) rather than padding
+ * with open-ended items.
  */
 export function pickWeeklyQuizCardIds(
   cards,
   { count = WEEKLY_QUIZ_SIZE, tracks = WEEKLY_QUIZ_TRACKS, random = Math.random } = {}
 ) {
   const trackSet = new Set(tracks);
-  const pool = (cards || []).filter((c) => c?.id && trackSet.has(c.track_id) && !c.hidden);
+  const pool = (cards || []).filter(
+    (c) => c?.id && trackSet.has(c.track_id) && !c.hidden && isMultipleChoiceCard(c)
+  );
+  if (!pool.length) return [];
   const byTopic = new Map();
   for (const card of pool) {
     const tid = card.topic_id || '_none';
@@ -229,7 +247,7 @@ export function pickWeeklyQuizCardIds(
     byTopic.set(tid, shuffleInPlace(list.slice(), random));
   }
   const topicIds = shuffleInPlace([...byTopic.keys()], random);
-  const target = Math.max(1, Math.min(Number(count) || WEEKLY_QUIZ_SIZE, pool.length || 1));
+  const target = Math.max(1, Math.min(Number(count) || WEEKLY_QUIZ_SIZE, pool.length));
   const picked = [];
   const used = new Set();
   let guard = 0;
@@ -738,7 +756,19 @@ export function createMemoryStore(seed) {
     profiles,
     flags: [],
     weeklyQuizFeedback: [],
-    weeklyQuizzes: new Map(), // quiz_date -> { quiz_date, card_ids, created_at }
+    weeklyQuizzes: new Map( // quiz_date -> { quiz_date, card_ids, created_at }
+      (seed?.weeklyQuizzes || []).map((q) => {
+        const quizDate = String(q.quiz_date || '');
+        return [
+          quizDate,
+          {
+            quiz_date: quizDate,
+            card_ids: [...(q.card_ids || [])].map(String),
+            created_at: q.created_at || new Date().toISOString()
+          }
+        ];
+      })
+    ),
     weeklyQuizAnswers: new Map(), // `${quizDate}::${user}::${card}` -> row
     weeklyQuizActivity,
     settings: new Map([
@@ -1156,11 +1186,19 @@ export function createMemoryStore(seed) {
       const day = resolvePlayableQuizDate(quizDate);
       const existing = state.weeklyQuizzes.get(day);
       if (existing) {
-        return {
-          quiz_date: existing.quiz_date,
-          card_ids: existing.card_ids.slice(),
-          created_at: existing.created_at
-        };
+        const cardsById = new Map(state.cards.map((c) => [String(c.id), c]));
+        const hasOpenEnded = (existing.card_ids || []).some(
+          (id) => !isMultipleChoiceCard(cardsById.get(String(id)))
+        );
+        if (!hasOpenEnded) {
+          return {
+            quiz_date: existing.quiz_date,
+            card_ids: existing.card_ids.slice(),
+            created_at: existing.created_at
+          };
+        }
+        // Drop non-MC decks so learners only see multiple-choice questions.
+        state.weeklyQuizzes.delete(day);
       }
       const week = weekStartMonday(new Date(`${day}T17:00:00Z`));
       const used = await this.cardIdsUsedInWeek(week, day);
@@ -2177,17 +2215,30 @@ export function createPgStore(db) {
       );
       if (existing.rows[0]) {
         const row = existing.rows[0];
-        const ids = Array.isArray(row.card_ids) ? row.card_ids : [];
-        return {
-          quiz_date: row.quiz_date,
-          card_ids: ids.map(String),
-          created_at: row.created_at
-        };
+        const ids = Array.isArray(row.card_ids) ? row.card_ids.map(String) : [];
+        let hasOpenEnded = false;
+        if (ids.length) {
+          const { rows: choiceRows } = await db.query(
+            `SELECT id, choices FROM glider_cards WHERE id = ANY($1::text[])`,
+            [ids]
+          );
+          const byId = new Map(choiceRows.map((c) => [String(c.id), c]));
+          hasOpenEnded = ids.some((id) => !isMultipleChoiceCard(byId.get(id)));
+        }
+        if (!hasOpenEnded) {
+          return {
+            quiz_date: row.quiz_date,
+            card_ids: ids,
+            created_at: row.created_at
+          };
+        }
+        // Non-MC deck already seeded — delete and rebuild MC-only below.
+        await db.query(`DELETE FROM glider_weekly_quizzes WHERE quiz_date = $1::date`, [day]);
       }
       const week = weekStartMonday(new Date(`${day}T17:00:00Z`));
       const used = await this.cardIdsUsedInWeek(week, day);
       const { rows: cardRows } = await db.query(
-        `SELECT id, track_id, topic_id, COALESCE(hidden, FALSE) AS hidden
+        `SELECT id, track_id, topic_id, choices, COALESCE(hidden, FALSE) AS hidden
          FROM glider_cards
          WHERE track_id = ANY($1::text[])
            AND COALESCE(hidden, FALSE) = FALSE`,
