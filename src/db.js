@@ -244,7 +244,13 @@ CREATE INDEX IF NOT EXISTS glider_lesson_notes_progress_idx
   ON glider_lesson_notes (progress_id, created_at DESC);
 `;
 
-const WEEKLY_QUIZ_SQL = `
+/**
+ * Table DDL only. Indexes that reference quiz_date must run AFTER
+ * WEEKLY_QUIZ_DAILY_MIGRATE_SQL: on existing DBs these tables still have
+ * week_start, and Postgres resolves CREATE INDEX columns before IF NOT EXISTS,
+ * so indexing quiz_date here would crash boot before the rename can run.
+ */
+const WEEKLY_QUIZ_TABLES_SQL = `
 CREATE TABLE IF NOT EXISTS glider_weekly_quizzes (
   quiz_date DATE PRIMARY KEY,
   card_ids JSONB NOT NULL,
@@ -261,9 +267,6 @@ CREATE TABLE IF NOT EXISTS glider_weekly_quiz_answers (
   answered_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
   PRIMARY KEY (quiz_date, user_key, card_id)
 );
-
-CREATE INDEX IF NOT EXISTS glider_weekly_quiz_answers_user_idx
-  ON glider_weekly_quiz_answers (quiz_date, user_key);
 
 CREATE TABLE IF NOT EXISTS glider_weekly_quiz_activity (
   user_key TEXT NOT NULL,
@@ -288,9 +291,6 @@ CREATE TABLE IF NOT EXISTS glider_weekly_quiz_feedback (
 
 CREATE INDEX IF NOT EXISTS glider_weekly_quiz_feedback_status_idx
   ON glider_weekly_quiz_feedback (status, created_at DESC);
-
-CREATE INDEX IF NOT EXISTS glider_weekly_quiz_feedback_week_idx
-  ON glider_weekly_quiz_feedback (quiz_date, created_at DESC);
 `;
 
 /** Evolve week-keyed quiz tables to one quiz per America/Chicago calendar day. */
@@ -326,6 +326,15 @@ BEGIN
   END IF;
 END
 $migrate$;
+`;
+
+/** Indexes on quiz_date — must run only after tables use quiz_date (fresh or migrated). */
+const WEEKLY_QUIZ_INDEXES_SQL = `
+CREATE INDEX IF NOT EXISTS glider_weekly_quiz_answers_user_idx
+  ON glider_weekly_quiz_answers (quiz_date, user_key);
+
+CREATE INDEX IF NOT EXISTS glider_weekly_quiz_feedback_week_idx
+  ON glider_weekly_quiz_feedback (quiz_date, created_at DESC);
 `;
 
 const PRE_SOLO_EXAM_SQL = `
@@ -413,8 +422,9 @@ export async function ensureGliderSchema(db) {
   await db.query(USER_ADMIN_SQL);
   await db.query(CARD_FLAGS_SQL);
   await db.query(SCHEDULED_CLASSES_SQL);
-  await db.query(WEEKLY_QUIZ_SQL);
+  await db.query(WEEKLY_QUIZ_TABLES_SQL);
   await db.query(WEEKLY_QUIZ_DAILY_MIGRATE_SQL);
+  await db.query(WEEKLY_QUIZ_INDEXES_SQL);
   await db.query(LESSON_PROGRESS_SQL);
   await db.query(PRE_SOLO_EXAM_SQL);
   return true;
