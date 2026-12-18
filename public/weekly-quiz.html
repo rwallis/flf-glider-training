@@ -1213,7 +1213,6 @@
           <div class="stat"><b>${quiz.your_xp || 0}</b><span>Day quiz XP</span></div>
           <div class="stat"><b>${quiz.league?.you?.week_total || 0}</b><span>Week XP</span></div>
         </div>
-        ${renderPreviousWinners(quiz.previous_winners)}
         <div class="section-title">This week’s quiz league</div>
         ${renderLeague(quiz.league)}
         ${dayComplete ? `
@@ -1240,6 +1239,7 @@
             `).join('')}
           </div>
         ` : ''}
+        ${renderPreviousWinners(quiz.previous_winners)}
       `;
       bind();
     }
