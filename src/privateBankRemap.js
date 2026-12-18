@@ -54,14 +54,14 @@ export async function loadPrivateBankRetirements() {
  */
 async function scrubWeeklyQuizCardIds(db, retireIds) {
   const retireSet = new Set(retireIds);
-  const { rows: quizzes } = await db.query(`SELECT week_start, card_ids FROM glider_weekly_quizzes`);
+  const { rows: quizzes } = await db.query(`SELECT quiz_date, card_ids FROM glider_weekly_quizzes`);
   let quizzesScrubbed = 0;
   for (const quiz of quizzes) {
     const ids = Array.isArray(quiz.card_ids) ? quiz.card_ids.map(String) : [];
     const next = ids.filter((id) => !retireSet.has(id));
     if (next.length !== ids.length) {
-      await db.query(`UPDATE glider_weekly_quizzes SET card_ids = $2::jsonb WHERE week_start = $1`, [
-        quiz.week_start,
+      await db.query(`UPDATE glider_weekly_quizzes SET card_ids = $2::jsonb WHERE quiz_date = $1`, [
+        quiz.quiz_date,
         JSON.stringify(next)
       ]);
       quizzesScrubbed += 1;
@@ -234,7 +234,7 @@ export async function migratePrivateBankCardIds(db, { force = false, remaps = nu
     );
 
     // Rewrite weekly quiz card_ids JSON arrays (source → temp).
-    const { rows: quizzes } = await db.query(`SELECT week_start, card_ids FROM glider_weekly_quizzes`);
+    const { rows: quizzes } = await db.query(`SELECT quiz_date, card_ids FROM glider_weekly_quizzes`);
     for (const quiz of quizzes) {
       const ids = Array.isArray(quiz.card_ids) ? quiz.card_ids.map(String) : [];
       let changed = false;
@@ -246,8 +246,8 @@ export async function migratePrivateBankCardIds(db, { force = false, remaps = nu
         return id;
       });
       if (changed) {
-        await db.query(`UPDATE glider_weekly_quizzes SET card_ids = $2::jsonb WHERE week_start = $1`, [
-          quiz.week_start,
+        await db.query(`UPDATE glider_weekly_quizzes SET card_ids = $2::jsonb WHERE quiz_date = $1`, [
+          quiz.quiz_date,
           JSON.stringify(next)
         ]);
       }
@@ -311,26 +311,26 @@ export async function migratePrivateBankCardIds(db, { force = false, remaps = nu
 
       // Weekly answers: merge by PK — if dest exists, keep dest and drop temp.
       const { rows: ans } = await db.query(
-        `SELECT week_start, user_key FROM glider_weekly_quiz_answers WHERE card_id = $1`,
+        `SELECT quiz_date, user_key FROM glider_weekly_quiz_answers WHERE card_id = $1`,
         [tid]
       );
       for (const row of ans) {
         const dest = await db.query(
           `SELECT 1 FROM glider_weekly_quiz_answers
-           WHERE week_start = $1 AND user_key = $2 AND card_id = $3`,
-          [row.week_start, row.user_key, toId]
+           WHERE quiz_date = $1 AND user_key = $2 AND card_id = $3`,
+          [row.quiz_date, row.user_key, toId]
         );
         if (dest.rowCount) {
           await db.query(
             `DELETE FROM glider_weekly_quiz_answers
-             WHERE week_start = $1 AND user_key = $2 AND card_id = $3`,
-            [row.week_start, row.user_key, tid]
+             WHERE quiz_date = $1 AND user_key = $2 AND card_id = $3`,
+            [row.quiz_date, row.user_key, tid]
           );
         } else {
           await db.query(
             `UPDATE glider_weekly_quiz_answers SET card_id = $1
-             WHERE week_start = $2 AND user_key = $3 AND card_id = $4`,
-            [toId, row.week_start, row.user_key, tid]
+             WHERE quiz_date = $2 AND user_key = $3 AND card_id = $4`,
+            [toId, row.quiz_date, row.user_key, tid]
           );
         }
       }
@@ -342,7 +342,7 @@ export async function migratePrivateBankCardIds(db, { force = false, remaps = nu
     }
 
     // Finish weekly quiz JSON: temp → destination.
-    const { rows: quizzes2 } = await db.query(`SELECT week_start, card_ids FROM glider_weekly_quizzes`);
+    const { rows: quizzes2 } = await db.query(`SELECT quiz_date, card_ids FROM glider_weekly_quizzes`);
     const tmpToDest = new Map(pairs.map((p) => [tmpId(p.fromId), p.toId]));
     for (const quiz of quizzes2) {
       const ids = Array.isArray(quiz.card_ids) ? quiz.card_ids.map(String) : [];
@@ -355,8 +355,8 @@ export async function migratePrivateBankCardIds(db, { force = false, remaps = nu
         return id;
       });
       if (changed) {
-        await db.query(`UPDATE glider_weekly_quizzes SET card_ids = $2::jsonb WHERE week_start = $1`, [
-          quiz.week_start,
+        await db.query(`UPDATE glider_weekly_quizzes SET card_ids = $2::jsonb WHERE quiz_date = $1`, [
+          quiz.quiz_date,
           JSON.stringify(next)
         ]);
       }

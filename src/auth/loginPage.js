@@ -39,13 +39,13 @@ function weeklyQuizInstructionsHtml() {
       <h2>Club weekly quiz</h2>
       <ol>
         <li><strong>Sign in with Google</strong> — use the same Google account you use for FLF Glider Study so your XP is tied to you.</li>
-        <li>After sign-in you go straight to this week’s <strong>Weekly Quiz</strong> (Commercial &amp; CFI-G questions only).</li>
-        <li>The club gets <strong>one shared set of questions each week</strong> (Mon–Sun, America/Chicago). Everyone answers the same deck.</li>
+        <li>After sign-in you go straight to the club <strong>Weekly Quiz</strong> (Commercial, CFI-G, FOI &amp; 2-33).</li>
+        <li>There is a <strong>new shared quiz each day</strong> (America/Chicago). You can’t open tomorrow’s quiz early, but you can catch up on earlier days this week.</li>
         <li>Pick an answer, then <strong>Submit</strong>. Correct = <strong>2 XP</strong>, wrong = <strong>1 XP</strong>. You can’t re-answer a question once submitted.</li>
         <li>If a question references a figure, tap the <strong>Figure</strong> pill to open it.</li>
-        <li>The chart and leaderboard on the quiz page show <strong>quiz XP only</strong> — not your regular Study league points.</li>
+        <li>The chart and leaderboard show <strong>this week’s quiz XP total</strong> (daily scores added up). A new week starts a fresh chart; last week’s winners stay on the page.</li>
       </ol>
-      <p class="note" style="margin-top:12px">This page is separate from the main study app. After you finish, bookmark the quiz link to come back next week.</p>`;
+      <p class="note" style="margin-top:12px">This page is separate from the main study app. Bookmark the quiz link to come back each day.</p>`;
 }
 
 export function renderLoginPage({ error = '', returnUrl = '/' } = {}) {
@@ -55,7 +55,7 @@ export function renderLoginPage({ error = '', returnUrl = '/' } = {}) {
   const title = quizLogin ? 'Sign in · FLF Weekly Quiz' : 'Sign in · FLF Glider Study';
   const brandTitle = quizLogin ? 'FLF Weekly Quiz' : 'FLF Glider Study';
   const brandBlurb = quizLogin
-    ? 'Fault Line Flyers club quiz — Commercial & CFI-G questions for the week, scored by XP.'
+    ? 'Fault Line Flyers club quiz — a new daily quiz each day this week, scored by XP.'
     : 'Fault Line Flyers training cards for Common, Commercial, and the Schweizer 2-33 — on your phone.';
   const instructions = quizLogin ? weeklyQuizInstructionsHtml() : studyInstructionsHtml();
   const footer = quizLogin ? 'Fault Line Flyers · weekly quiz' : 'Fault Line Flyers · glider training';

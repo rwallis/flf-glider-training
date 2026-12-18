@@ -246,24 +246,24 @@ CREATE INDEX IF NOT EXISTS glider_lesson_notes_progress_idx
 
 const WEEKLY_QUIZ_SQL = `
 CREATE TABLE IF NOT EXISTS glider_weekly_quizzes (
-  week_start DATE PRIMARY KEY,
+  quiz_date DATE PRIMARY KEY,
   card_ids JSONB NOT NULL,
   created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
 
 CREATE TABLE IF NOT EXISTS glider_weekly_quiz_answers (
-  week_start DATE NOT NULL REFERENCES glider_weekly_quizzes(week_start) ON DELETE CASCADE,
+  quiz_date DATE NOT NULL REFERENCES glider_weekly_quizzes(quiz_date) ON DELETE CASCADE,
   user_key TEXT NOT NULL,
   card_id TEXT NOT NULL REFERENCES glider_cards(id) ON DELETE CASCADE,
   correct BOOLEAN NOT NULL,
   xp INT NOT NULL,
   choice TEXT NOT NULL DEFAULT '',
   answered_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
-  PRIMARY KEY (week_start, user_key, card_id)
+  PRIMARY KEY (quiz_date, user_key, card_id)
 );
 
 CREATE INDEX IF NOT EXISTS glider_weekly_quiz_answers_user_idx
-  ON glider_weekly_quiz_answers (week_start, user_key);
+  ON glider_weekly_quiz_answers (quiz_date, user_key);
 
 CREATE TABLE IF NOT EXISTS glider_weekly_quiz_activity (
   user_key TEXT NOT NULL,
@@ -278,7 +278,7 @@ CREATE INDEX IF NOT EXISTS glider_weekly_quiz_activity_week_idx
 
 CREATE TABLE IF NOT EXISTS glider_weekly_quiz_feedback (
   id BIGSERIAL PRIMARY KEY,
-  week_start DATE NOT NULL,
+  quiz_date DATE NOT NULL,
   card_id TEXT NOT NULL REFERENCES glider_cards(id) ON DELETE CASCADE,
   user_key TEXT NOT NULL,
   note TEXT NOT NULL DEFAULT '',
@@ -290,7 +290,42 @@ CREATE INDEX IF NOT EXISTS glider_weekly_quiz_feedback_status_idx
   ON glider_weekly_quiz_feedback (status, created_at DESC);
 
 CREATE INDEX IF NOT EXISTS glider_weekly_quiz_feedback_week_idx
-  ON glider_weekly_quiz_feedback (week_start, created_at DESC);
+  ON glider_weekly_quiz_feedback (quiz_date, created_at DESC);
+`;
+
+/** Evolve week-keyed quiz tables to one quiz per America/Chicago calendar day. */
+const WEEKLY_QUIZ_DAILY_MIGRATE_SQL = `
+DO $migrate$
+BEGIN
+  IF EXISTS (
+    SELECT 1 FROM information_schema.columns
+    WHERE table_schema = 'public'
+      AND table_name = 'glider_weekly_quizzes'
+      AND column_name = 'week_start'
+  ) AND NOT EXISTS (
+    SELECT 1 FROM information_schema.columns
+    WHERE table_schema = 'public'
+      AND table_name = 'glider_weekly_quizzes'
+      AND column_name = 'quiz_date'
+  ) THEN
+    -- Drop old Mon–Sun single decks; keep activity rows for previous-week winners.
+    DELETE FROM glider_weekly_quiz_answers;
+    DELETE FROM glider_weekly_quiz_feedback;
+    DELETE FROM glider_weekly_quizzes;
+
+    ALTER TABLE glider_weekly_quiz_answers
+      DROP CONSTRAINT IF EXISTS glider_weekly_quiz_answers_week_start_fkey;
+
+    ALTER TABLE glider_weekly_quizzes RENAME COLUMN week_start TO quiz_date;
+    ALTER TABLE glider_weekly_quiz_answers RENAME COLUMN week_start TO quiz_date;
+    ALTER TABLE glider_weekly_quiz_feedback RENAME COLUMN week_start TO quiz_date;
+
+    ALTER TABLE glider_weekly_quiz_answers
+      ADD CONSTRAINT glider_weekly_quiz_answers_quiz_date_fkey
+      FOREIGN KEY (quiz_date) REFERENCES glider_weekly_quizzes(quiz_date) ON DELETE CASCADE;
+  END IF;
+END
+$migrate$;
 `;
 
 const PRE_SOLO_EXAM_SQL = `
@@ -379,6 +414,7 @@ export async function ensureGliderSchema(db) {
   await db.query(CARD_FLAGS_SQL);
   await db.query(SCHEDULED_CLASSES_SQL);
   await db.query(WEEKLY_QUIZ_SQL);
+  await db.query(WEEKLY_QUIZ_DAILY_MIGRATE_SQL);
   await db.query(LESSON_PROGRESS_SQL);
   await db.query(PRE_SOLO_EXAM_SQL);
   return true;

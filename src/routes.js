@@ -768,8 +768,9 @@ export function registerGliderApi(app, { store, config }) {
     const uk = requireUserKey(req, res, config);
     if (!uk) return;
     try {
-      const week = String(req.query.week || '').trim() || undefined;
-      const quiz = await store.getWeeklyQuizForUser(uk, week);
+      const day =
+        String(req.query.day || req.query.date || req.query.quiz_date || '').trim() || undefined;
+      const quiz = await store.getWeeklyQuizForUser(uk, day);
       res.json(quiz);
     } catch (error) {
       res.status(400).json({ error: error.message || String(error) });
@@ -785,8 +786,9 @@ export function registerGliderApi(app, { store, config }) {
   app.get('/api/admin/weekly-quiz', async (req, res) => {
     if (!requireAdmin(req, res, config)) return;
     try {
-      const week = String(req.query.week || '').trim() || undefined;
-      const quiz = await store.listWeeklyQuizAdmin(week);
+      const day =
+        String(req.query.day || req.query.date || req.query.quiz_date || '').trim() || undefined;
+      const quiz = await store.listWeeklyQuizAdmin(day);
       res.json(quiz);
     } catch (error) {
       res.status(400).json({ error: error.message || String(error) });
@@ -822,12 +824,14 @@ export function registerGliderApi(app, { store, config }) {
       const result = await store.submitWeeklyQuizAnswer(uk, {
         cardId: req.body?.card_id || req.body?.cardId,
         choice: req.body?.choice,
-        correct: req.body?.correct
+        correct: req.body?.correct,
+        quizDate:
+          String(req.body?.day || req.body?.date || req.body?.quiz_date || '').trim() || undefined
       });
       res.json({ ok: true, ...result });
     } catch (error) {
       const msg = error.message || String(error);
-      const status = msg === 'already answered' ? 409 : msg.includes('not in this week') ? 400 : 400;
+      const status = msg === 'already answered' ? 409 : 400;
       res.status(status).json({ error: msg });
     }
   });
@@ -839,13 +843,15 @@ export function registerGliderApi(app, { store, config }) {
       const feedback = await store.submitWeeklyQuizFeedback(uk, {
         cardId: req.body?.card_id || req.body?.cardId,
         note: req.body?.note,
-        weekStart: String(req.body?.week || req.body?.week_start || '').trim() || undefined
+        quizDate:
+          String(
+            req.body?.day || req.body?.date || req.body?.quiz_date || req.body?.week || req.body?.week_start || ''
+          ).trim() || undefined
       });
       res.json({ ok: true, feedback });
     } catch (error) {
       const msg = error.message || String(error);
-      const status = msg.includes('before sending') ? 400 : msg.includes('not in this week') ? 400 : 400;
-      res.status(status).json({ error: msg });
+      res.status(400).json({ error: msg });
     }
   });
 

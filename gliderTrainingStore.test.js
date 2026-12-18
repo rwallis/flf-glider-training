@@ -20,6 +20,9 @@ import {
   weekStartMonday,
   weekDateKeys,
   previousWeekStartMonday,
+  resolvePlayableQuizDate,
+  normalizeQuizDate,
+  buildWeeklyQuizDayPicker,
   rankWeeklyQuizPodium,
   pickWeeklyQuizCardIds,
   normalizeWeeklyQuizSize,
@@ -693,7 +696,7 @@ test('normalizeWeeklyQuizSize clamps to 1–100', () => {
   assert.equal(normalizeWeeklyQuizSize('nope'), 20);
 });
 
-test('memory store resetWeeklyQuizScores clears scores and regenerates questions', async () => {
+test('memory store resetWeeklyQuizScores clears scores and regenerates today’s quiz', async () => {
   const store = createMemoryStore({
     tracks: [
       { id: 'commercial', title: 'Commercial', sort_order: 1, status: 'ready' },
@@ -715,9 +718,18 @@ test('memory store resetWeeklyQuizScores clears scores and regenerates questions
   await store.setWeeklyQuizSize(4);
   const quiz = await store.getWeeklyQuizForUser('u1');
   assert.equal(quiz.question_count, 4);
+  assert.equal(quiz.quiz_date, activityDateKey());
   const beforeIds = quiz.cards.map((c) => c.id).join(',');
-  await store.submitWeeklyQuizAnswer('u1', { cardId: quiz.cards[0].id, choice: 'A' });
-  await store.submitWeeklyQuizAnswer('u2', { cardId: quiz.cards[0].id, choice: 'B' });
+  await store.submitWeeklyQuizAnswer('u1', {
+    cardId: quiz.cards[0].id,
+    choice: 'A',
+    quizDate: quiz.quiz_date
+  });
+  await store.submitWeeklyQuizAnswer('u2', {
+    cardId: quiz.cards[0].id,
+    choice: 'B',
+    quizDate: quiz.quiz_date
+  });
   assert.equal((await store.getWeeklyQuizForUser('u1')).answered_count, 1);
   assert.ok((await store.weeklyQuizLeagueSummary('u1')).you.week_total > 0);
   await store.setWeeklyQuizSize(2);
@@ -726,6 +738,7 @@ test('memory store resetWeeklyQuizScores clears scores and regenerates questions
   assert.equal(reset.members_cleared, 2);
   assert.equal(reset.question_count, 2);
   assert.equal(reset.regenerated, true);
+  assert.equal(reset.quiz_date, activityDateKey());
   const after = await store.getWeeklyQuizForUser('u1');
   assert.equal(after.answered_count, 0);
   assert.equal((await store.weeklyQuizLeagueSummary('u1')).you.week_total, 0);
@@ -733,7 +746,7 @@ test('memory store resetWeeklyQuizScores clears scores and regenerates questions
   assert.notEqual(after.cards.map((c) => c.id).join(','), beforeIds);
 });
 
-test('memory store weekly quiz size setting drives newly generated quizzes', async () => {
+test('memory store weekly quiz size setting drives newly generated daily quizzes', async () => {
   const store = createMemoryStore({
     tracks: [
       { id: 'commercial', title: 'Commercial', sort_order: 1, status: 'ready' },
@@ -756,6 +769,7 @@ test('memory store weekly quiz size setting drives newly generated quizzes', asy
   assert.equal(await store.setWeeklyQuizSize(5), 5);
   const quiz = await store.getWeeklyQuizForUser('u1');
   assert.equal(quiz.question_count, 5);
+  assert.equal(quiz.quiz_date, activityDateKey());
 });
 
 test('weekStartMonday and weekDateKeys cover Mon–Sun in Chicago', () => {
@@ -773,6 +787,24 @@ test('weekStartMonday and weekDateKeys cover Mon–Sun in Chicago', () => {
     '2026-11-29'
   ]);
   assert.equal(previousWeekStartMonday(week), '2026-11-16');
+});
+
+test('resolvePlayableQuizDate locks future days and allows prior days this week', () => {
+  const wed = new Date('2026-11-25T18:00:00Z'); // Wed Nov 25 CT
+  assert.equal(normalizeQuizDate('2026-11-25'), '2026-11-25');
+  assert.equal(resolvePlayableQuizDate(undefined, wed), '2026-11-25');
+  assert.equal(resolvePlayableQuizDate('2026-11-24', wed), '2026-11-24');
+  assert.throws(() => resolvePlayableQuizDate('2026-11-26', wed), /not available until that day/);
+  assert.throws(() => resolvePlayableQuizDate('2026-11-16', wed), /outside the current week/);
+  const picker = buildWeeklyQuizDayPicker({
+    weekStart: '2026-11-23',
+    selectedDate: '2026-11-25',
+    today: '2026-11-25'
+  });
+  assert.equal(picker.length, 7);
+  assert.equal(picker.find((d) => d.date === '2026-11-25')?.selected, true);
+  assert.equal(picker.find((d) => d.date === '2026-11-26')?.locked, true);
+  assert.equal(picker.find((d) => d.date === '2026-11-24')?.available, true);
 });
 
 test('rankWeeklyQuizPodium assigns gold silver bronze medals', () => {
@@ -839,7 +871,7 @@ test('weekly quiz feedback requires an answered question and lists for admin', a
   assert.equal((await store.listWeeklyQuizFeedback({ status: 'open' })).length, 0);
 });
 
-test('listWeeklyQuizAdmin returns this week’s cards with details for editing', async () => {
+test('listWeeklyQuizAdmin returns today’s cards with details for editing', async () => {
   const store = createMemoryStore({
     tracks: [
       { id: 'commercial', title: 'Commercial', sort_order: 1, status: 'ready' },
@@ -865,6 +897,7 @@ test('listWeeklyQuizAdmin returns this week’s cards with details for editing',
   await store.setWeeklyQuizSize(2);
   const adminQuiz = await store.listWeeklyQuizAdmin();
   assert.equal(adminQuiz.question_count, 2);
+  assert.equal(adminQuiz.quiz_date, activityDateKey());
   assert.equal(adminQuiz.cards.length, 2);
   assert.equal(adminQuiz.cards[0].quiz_index, 1);
   const withDetails = adminQuiz.cards.find((c) => c.id === 'c1');
@@ -940,7 +973,7 @@ test('pickWeeklyQuizCardIds spreads across topics and uses weekly quiz tracks on
   assert.deepEqual(WEEKLY_QUIZ_TRACKS, ['commercial', 'cfi_g', 'foi', 'aircraft_233']);
 });
 
-test('memory weekly quiz locks cards for the week and tracks quiz-only XP', async () => {
+test('memory daily quiz locks cards for the day and tracks quiz-only week XP', async () => {
   const store = createMemoryStore({
     tracks: [
       { id: 'commercial', title: 'Commercial', sort_order: 1, status: 'ready' },
@@ -972,11 +1005,20 @@ test('memory weekly quiz locks cards for the week and tracks quiz-only XP', asyn
       { id: 'c3', track_id: 'cfi_g', topic_id: 'cfi_a', question: 'Q3', answer: 'A', choices: ['A', 'B'] },
       { id: 'foi1', track_id: 'foi', topic_id: 'foi_a', question: 'QFOI', answer: 'A', choices: ['A', 'B'] },
       { id: 'a1', track_id: 'aircraft_233', topic_id: 'a233_a', question: 'Q233', answer: 'A', choices: ['A', 'B'] },
+      { id: 'c4', track_id: 'commercial', topic_id: 'comm_a', question: 'Q4', answer: 'A', choices: ['A', 'B'] },
+      { id: 'c5', track_id: 'cfi_g', topic_id: 'cfi_a', question: 'Q5', answer: 'A', choices: ['A', 'B'] },
+      { id: 'foi2', track_id: 'foi', topic_id: 'foi_a', question: 'QFOI2', answer: 'A', choices: ['A', 'B'] },
+      { id: 'a2', track_id: 'aircraft_233', topic_id: 'a233_a', question: 'Q233b', answer: 'A', choices: ['A', 'B'] },
       { id: 'p1', track_id: 'private', topic_id: 'priv_a', question: 'QP', answer: 'A', choices: ['A', 'B'] }
     ]
   });
+  await store.setWeeklyQuizSize(4);
   const quiz1 = await store.getWeeklyQuizForUser('u1');
-  assert.equal(quiz1.question_count, 5);
+  assert.equal(quiz1.question_count, 4);
+  assert.equal(quiz1.quiz_date, activityDateKey());
+  assert.ok(Array.isArray(quiz1.days));
+  assert.equal(quiz1.days.length, 7);
+  assert.ok(quiz1.days.some((d) => d.selected && d.date === quiz1.quiz_date));
   assert.ok(
     quiz1.cards.every((c) =>
       ['commercial', 'cfi_g', 'foi', 'aircraft_233'].includes(c.track_id)
@@ -998,25 +1040,44 @@ test('memory weekly quiz locks cards for the week and tracks quiz-only XP', asyn
   const first = quiz1.cards[0];
   const result = await store.submitWeeklyQuizAnswer('u1', {
     cardId: first.id,
-    choice: first.choices[0]
+    choice: first.choices[0],
+    quizDate: quiz1.quiz_date
   });
   assert.equal(typeof result.correct, 'boolean');
   assert.ok(result.xp === 1 || result.xp === 2);
   assert.equal(result.answered_count, 1);
+  assert.equal(result.quiz_date, quiz1.quiz_date);
   const again = await store.getWeeklyQuizForUser('u1');
   assert.equal(again.your_xp, result.xp);
-  assert.ok(again.cards[0].answered);
+  assert.ok(again.cards.find((c) => c.id === first.id)?.answered);
   assert.equal(again.league.you.week_total, result.xp);
   const answeredFirst = again.cards.find((c) => c.id === first.id);
   if (first.id === 'c1') {
     assert.equal(answeredFirst?.details?.summary, 'Teach sectional scale.');
   }
   await assert.rejects(
-    () => store.submitWeeklyQuizAnswer('u1', { cardId: first.id, choice: 'A' }),
+    () =>
+      store.submitWeeklyQuizAnswer('u1', {
+        cardId: first.id,
+        choice: 'A',
+        quizDate: quiz1.quiz_date
+      }),
     /already answered/
   );
   // Study XP path must not feed weekly quiz league.
   await store.recordAnswer('u1', 50);
   const league = await store.weeklyQuizLeagueSummary('u1');
   assert.equal(league.you.week_total, result.xp);
+
+  // Prior days in the current week remain playable with a distinct deck.
+  const today = activityDateKey();
+  const week = weekStartMonday();
+  const prior = weekDateKeys(week).find((d) => d < today);
+  if (prior) {
+    const priorQuiz = await store.getWeeklyQuizForUser('u1', prior);
+    assert.equal(priorQuiz.quiz_date, prior);
+    assert.ok(priorQuiz.cards.length > 0);
+    const overlap = priorQuiz.cards.filter((c) => quiz1.cards.some((t) => t.id === c.id));
+    assert.equal(overlap.length, 0);
+  }
 });

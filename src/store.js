@@ -45,12 +45,12 @@ export const WEEKLY_QUIZ_TRACKS = Object.freeze([
   'aircraft_233'
 ]);
 
-/** Default number of questions locked in for a week. */
+/** Default number of questions locked in for each daily quiz. */
 export const WEEKLY_QUIZ_SIZE = 20;
 
 export const WEEKLY_QUIZ_SIZE_KEY = 'weekly_quiz_size';
 
-/** Clamp admin-configured weekly quiz length (1–100). */
+/** Clamp admin-configured daily quiz length (1–100). */
 export function normalizeWeeklyQuizSize(raw) {
   const n = Number(raw);
   if (!Number.isFinite(n)) return WEEKLY_QUIZ_SIZE;
@@ -93,6 +93,69 @@ export function previousWeekStartMonday(weekStart) {
   const [y, m, d] = start.split('-').map(Number);
   const prev = new Date(Date.UTC(y, m - 1, d - 7, 17, 0, 0));
   return activityDateKey(prev);
+}
+
+const QUIZ_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+
+/** Normalize a YYYY-MM-DD quiz day, or null if invalid. */
+export function normalizeQuizDate(raw) {
+  const day = String(raw || '').trim();
+  if (!QUIZ_DATE_RE.test(day)) return null;
+  const [y, m, d] = day.split('-').map(Number);
+  const anchor = new Date(Date.UTC(y, m - 1, d, 17, 0, 0));
+  if (
+    anchor.getUTCFullYear() !== y ||
+    anchor.getUTCMonth() !== m - 1 ||
+    anchor.getUTCDate() !== d
+  ) {
+    return null;
+  }
+  return day;
+}
+
+/**
+ * Resolve a requested quiz day for the current Mon–Sun America/Chicago week.
+ * Future days and days outside this week are rejected.
+ */
+export function resolvePlayableQuizDate(raw, when = new Date(), timeZone = ACTIVITY_TZ) {
+  const today = activityDateKey(when, timeZone);
+  const week = weekStartMonday(when, timeZone);
+  const dates = weekDateKeys(week);
+  const requested = raw == null || String(raw).trim() === '' ? today : normalizeQuizDate(raw);
+  if (!requested) {
+    throw new Error('invalid quiz date');
+  }
+  if (!dates.includes(requested)) {
+    throw new Error('quiz date is outside the current week');
+  }
+  if (requested > today) {
+    throw new Error('quiz not available until that day');
+  }
+  return requested;
+}
+
+/** Build Mon–Sun day picker rows for the weekly quiz UI. */
+export function buildWeeklyQuizDayPicker({
+  weekStart,
+  selectedDate,
+  today = activityDateKey(),
+  progressByDate = new Map()
+} = {}) {
+  const week = String(weekStart || weekStartMonday());
+  const selected = normalizeQuizDate(selectedDate) || today;
+  return weekDateKeys(week).map((date) => {
+    const progress = progressByDate.get(date) || {};
+    const available = date <= today;
+    return {
+      date,
+      available,
+      locked: !available,
+      is_today: date === today,
+      selected: date === selected,
+      question_count: Number(progress.question_count) || 0,
+      answered_count: Number(progress.answered_count) || 0
+    };
+  });
 }
 
 const PODIUM_MEDALS = Object.freeze([
@@ -675,8 +738,8 @@ export function createMemoryStore(seed) {
     profiles,
     flags: [],
     weeklyQuizFeedback: [],
-    weeklyQuizzes: new Map(), // week_start -> { week_start, card_ids, created_at }
-    weeklyQuizAnswers: new Map(), // `${week}::${user}::${card}` -> row
+    weeklyQuizzes: new Map(), // quiz_date -> { quiz_date, card_ids, created_at }
+    weeklyQuizAnswers: new Map(), // `${quizDate}::${user}::${card}` -> row
     weeklyQuizActivity,
     settings: new Map([
       [STUDY_SCHEDULE_KEY, normalizeStudySchedule(seed.studySchedule || DEFAULT_STUDY_SCHEDULE)],
@@ -1078,37 +1141,71 @@ export function createMemoryStore(seed) {
         picture: p.picture || null
       };
     },
-    async ensureWeeklyQuiz(weekStart = weekStartMonday()) {
-      const week = String(weekStart || weekStartMonday());
-      const existing = state.weeklyQuizzes.get(week);
+    async cardIdsUsedInWeek(weekStart, exceptQuizDate = null) {
+      const used = new Set();
+      const except = exceptQuizDate ? String(exceptQuizDate) : null;
+      for (const date of weekDateKeys(weekStart)) {
+        if (except && date === except) continue;
+        const quiz = state.weeklyQuizzes.get(date);
+        if (!quiz) continue;
+        for (const id of quiz.card_ids || []) used.add(String(id));
+      }
+      return used;
+    },
+    async ensureWeeklyQuiz(quizDate = activityDateKey()) {
+      const day = resolvePlayableQuizDate(quizDate);
+      const existing = state.weeklyQuizzes.get(day);
       if (existing) {
         return {
-          week_start: existing.week_start,
+          quiz_date: existing.quiz_date,
           card_ids: existing.card_ids.slice(),
           created_at: existing.created_at
         };
       }
+      const week = weekStartMonday(new Date(`${day}T17:00:00Z`));
+      const used = await this.cardIdsUsedInWeek(week, day);
+      const pool = state.cards.filter((c) => c?.id && !used.has(String(c.id)));
       const count = await this.getWeeklyQuizSize();
-      const cardIds = pickWeeklyQuizCardIds(state.cards, {
+      const cardIds = pickWeeklyQuizCardIds(pool.length ? pool : state.cards, {
         count,
         tracks: WEEKLY_QUIZ_TRACKS
       });
       const row = {
-        week_start: week,
+        quiz_date: day,
         card_ids: cardIds,
         created_at: new Date().toISOString()
       };
-      state.weeklyQuizzes.set(week, row);
-      return { week_start: row.week_start, card_ids: row.card_ids.slice(), created_at: row.created_at };
+      state.weeklyQuizzes.set(day, row);
+      return { quiz_date: row.quiz_date, card_ids: row.card_ids.slice(), created_at: row.created_at };
     },
-    async getWeeklyQuizForUser(userKey, weekStart = weekStartMonday()) {
-      const quiz = await this.ensureWeeklyQuiz(weekStart);
-      const week = quiz.week_start;
+    async weeklyQuizDayProgress(userKey, weekStart) {
+      const progressByDate = new Map();
+      for (const date of weekDateKeys(weekStart)) {
+        const quiz = state.weeklyQuizzes.get(date);
+        if (!quiz) {
+          progressByDate.set(date, { question_count: 0, answered_count: 0 });
+          continue;
+        }
+        let answered = 0;
+        for (const cardId of quiz.card_ids) {
+          if (state.weeklyQuizAnswers.has(`${date}::${userKey}::${cardId}`)) answered += 1;
+        }
+        progressByDate.set(date, {
+          question_count: quiz.card_ids.length,
+          answered_count: answered
+        });
+      }
+      return progressByDate;
+    },
+    async getWeeklyQuizForUser(userKey, quizDate) {
+      const day = resolvePlayableQuizDate(quizDate);
+      const week = weekStartMonday(new Date(`${day}T17:00:00Z`));
+      const quiz = await this.ensureWeeklyQuiz(day);
       const topicById = new Map(state.topics.map((t) => [t.id, t]));
       const trackById = new Map(state.tracks.map((t) => [t.id, t]));
       const answers = [];
       for (const cardId of quiz.card_ids) {
-        const row = state.weeklyQuizAnswers.get(`${week}::${userKey}::${cardId}`);
+        const row = state.weeklyQuizAnswers.get(`${day}::${userKey}::${cardId}`);
         if (row) answers.push(row);
       }
       const answerByCard = new Map(answers.map((a) => [a.card_id, a]));
@@ -1151,7 +1248,14 @@ export function createMemoryStore(seed) {
       const yourXp = answers.reduce((sum, a) => sum + (Number(a.xp) || 0), 0);
       const league = await this.weeklyQuizLeagueSummary(userKey, week);
       const previous_winners = await this.listWeeklyQuizWinners(previousWeekStartMonday(week), userKey);
+      const progressByDate = await this.weeklyQuizDayProgress(userKey, week);
+      const days = buildWeeklyQuizDayPicker({
+        weekStart: week,
+        selectedDate: day,
+        progressByDate
+      });
       return {
+        quiz_date: day,
         week_start: week,
         week_end: weekDateKeys(week)[6],
         question_count: quiz.card_ids.length,
@@ -1159,6 +1263,7 @@ export function createMemoryStore(seed) {
         your_xp: yourXp,
         tracks: WEEKLY_QUIZ_TRACKS.slice(),
         cards,
+        days,
         league,
         previous_winners
       };
@@ -1184,9 +1289,10 @@ export function createMemoryStore(seed) {
         podium
       };
     },
-    async listWeeklyQuizAdmin(weekStart = weekStartMonday()) {
-      const quiz = await this.ensureWeeklyQuiz(weekStart);
-      const week = quiz.week_start;
+    async listWeeklyQuizAdmin(quizDate) {
+      const day = resolvePlayableQuizDate(quizDate);
+      const week = weekStartMonday(new Date(`${day}T17:00:00Z`));
+      const quiz = await this.ensureWeeklyQuiz(day);
       const topicById = new Map(state.topics.map((t) => [t.id, t]));
       const trackById = new Map(state.tracks.map((t) => [t.id, t]));
       const cards = quiz.card_ids
@@ -1218,21 +1324,22 @@ export function createMemoryStore(seed) {
         });
       const dates = weekDateKeys(week);
       return {
+        quiz_date: day,
         week_start: week,
         week_end: dates[6],
         question_count: cards.length,
         cards
       };
     },
-    async submitWeeklyQuizFeedback(userKey, { cardId, note = '', weekStart } = {}) {
-      const quiz = await this.ensureWeeklyQuiz(weekStart);
-      const week = quiz.week_start;
+    async submitWeeklyQuizFeedback(userKey, { cardId, note = '', quizDate, weekStart } = {}) {
+      const day = resolvePlayableQuizDate(quizDate || weekStart);
+      const quiz = await this.ensureWeeklyQuiz(day);
       const id = String(cardId || '').trim();
       if (!id) throw new Error('cardId required');
       if (!quiz.card_ids.includes(id)) {
-        throw new Error('card is not in this week’s quiz');
+        throw new Error('card is not in this day’s quiz');
       }
-      const answered = state.weeklyQuizAnswers.get(`${week}::${userKey}::${id}`);
+      const answered = state.weeklyQuizAnswers.get(`${day}::${userKey}::${id}`);
       if (!answered) {
         throw new Error('answer this question before sending feedback');
       }
@@ -1240,7 +1347,8 @@ export function createMemoryStore(seed) {
       if (!card) throw new Error('card not found');
       const row = {
         id: state.weeklyQuizFeedback.length + 1,
-        week_start: week,
+        quiz_date: day,
+        week_start: weekStartMonday(new Date(`${day}T17:00:00Z`)),
         card_id: id,
         user_key: String(userKey || '').trim(),
         note: String(note || '').trim().slice(0, 2000),
@@ -1267,14 +1375,15 @@ export function createMemoryStore(seed) {
       row.status = 'resolved';
       return { ...row };
     },
-    async submitWeeklyQuizAnswer(userKey, { cardId, choice, correct } = {}) {
-      const quiz = await this.ensureWeeklyQuiz();
-      const week = quiz.week_start;
+    async submitWeeklyQuizAnswer(userKey, { cardId, choice, correct, quizDate } = {}) {
+      const day = resolvePlayableQuizDate(quizDate);
+      const week = weekStartMonday(new Date(`${day}T17:00:00Z`));
+      const quiz = await this.ensureWeeklyQuiz(day);
       const id = String(cardId || '').trim();
       if (!quiz.card_ids.includes(id)) {
-        throw new Error('card is not in this week’s quiz');
+        throw new Error('card is not in this day’s quiz');
       }
-      const existingKey = `${week}::${userKey}::${id}`;
+      const existingKey = `${day}::${userKey}::${id}`;
       if (state.weeklyQuizAnswers.has(existingKey)) {
         throw new Error('already answered');
       }
@@ -1287,7 +1396,7 @@ export function createMemoryStore(seed) {
       const xp = xpForCorrectness(isCorrect);
       const answeredAt = new Date().toISOString();
       const row = {
-        week_start: week,
+        quiz_date: day,
         user_key: userKey,
         card_id: id,
         correct: isCorrect,
@@ -1296,17 +1405,18 @@ export function createMemoryStore(seed) {
         answered_at: answeredAt
       };
       state.weeklyQuizAnswers.set(existingKey, row);
-      const date = activityDateKey();
-      const activityKey = `${userKey}::${week}::${date}`;
+      // Attribute XP to the quiz day so catch-up still fills that day's chart bar.
+      const activityKey = `${userKey}::${week}::${day}`;
       state.weeklyQuizActivity.set(
         activityKey,
         Number(state.weeklyQuizActivity.get(activityKey) || 0) + xp
       );
-      const payload = await this.getWeeklyQuizForUser(userKey, week);
+      const payload = await this.getWeeklyQuizForUser(userKey, day);
       return {
         correct: isCorrect,
         xp,
         answer: card.answer,
+        quiz_date: day,
         your_xp: payload.your_xp,
         answered_count: payload.answered_count,
         question_count: payload.question_count,
@@ -1330,11 +1440,12 @@ export function createMemoryStore(seed) {
     },
     async resetWeeklyQuizScores(weekStart = weekStartMonday()) {
       const week = String(weekStart || weekStartMonday());
+      const dates = new Set(weekDateKeys(week));
       let answersCleared = 0;
       const users = new Set();
       for (const key of [...state.weeklyQuizAnswers.keys()]) {
-        if (!key.startsWith(`${week}::`)) continue;
-        const [, uk] = key.split('::');
+        const [quizDate, uk] = key.split('::');
+        if (!dates.has(quizDate)) continue;
         users.add(uk);
         state.weeklyQuizAnswers.delete(key);
         answersCleared += 1;
@@ -1346,10 +1457,13 @@ export function createMemoryStore(seed) {
         state.weeklyQuizActivity.delete(key);
         activityRowsCleared += 1;
       }
-      state.weeklyQuizzes.delete(week);
-      const quiz = await this.ensureWeeklyQuiz(week);
+      for (const date of dates) state.weeklyQuizzes.delete(date);
+      const today = activityDateKey();
+      const regenerateDate = dates.has(today) ? today : week;
+      const quiz = await this.ensureWeeklyQuiz(regenerateDate);
       return {
         week_start: week,
+        quiz_date: quiz.quiz_date,
         answers_cleared: answersCleared,
         members_cleared: users.size,
         activity_rows_cleared: activityRowsCleared,
@@ -2040,22 +2154,38 @@ export function createPgStore(db) {
       );
       return rows;
     },
-    async ensureWeeklyQuiz(weekStart = weekStartMonday()) {
-      const week = String(weekStart || weekStartMonday());
+    async cardIdsUsedInWeek(weekStart, exceptQuizDate = null) {
+      const dates = weekDateKeys(weekStart).filter((d) => d !== exceptQuizDate);
+      if (!dates.length) return new Set();
+      const { rows } = await db.query(
+        `SELECT card_ids FROM glider_weekly_quizzes WHERE quiz_date = ANY($1::date[])`,
+        [dates]
+      );
+      const used = new Set();
+      for (const row of rows) {
+        const ids = Array.isArray(row.card_ids) ? row.card_ids : [];
+        for (const id of ids) used.add(String(id));
+      }
+      return used;
+    },
+    async ensureWeeklyQuiz(quizDate = activityDateKey()) {
+      const day = resolvePlayableQuizDate(quizDate);
       const existing = await db.query(
-        `SELECT week_start::text AS week_start, card_ids, created_at
-         FROM glider_weekly_quizzes WHERE week_start = $1::date`,
-        [week]
+        `SELECT quiz_date::text AS quiz_date, card_ids, created_at
+         FROM glider_weekly_quizzes WHERE quiz_date = $1::date`,
+        [day]
       );
       if (existing.rows[0]) {
         const row = existing.rows[0];
         const ids = Array.isArray(row.card_ids) ? row.card_ids : [];
         return {
-          week_start: row.week_start,
+          quiz_date: row.quiz_date,
           card_ids: ids.map(String),
           created_at: row.created_at
         };
       }
+      const week = weekStartMonday(new Date(`${day}T17:00:00Z`));
+      const used = await this.cardIdsUsedInWeek(week, day);
       const { rows: cardRows } = await db.query(
         `SELECT id, track_id, topic_id, COALESCE(hidden, FALSE) AS hidden
          FROM glider_cards
@@ -2063,24 +2193,27 @@ export function createPgStore(db) {
            AND COALESCE(hidden, FALSE) = FALSE`,
         [WEEKLY_QUIZ_TRACKS.slice()]
       );
+      const pool = used.size
+        ? cardRows.filter((c) => !used.has(String(c.id)))
+        : cardRows;
       const count = await this.getWeeklyQuizSize();
-      const cardIds = pickWeeklyQuizCardIds(cardRows, {
+      const cardIds = pickWeeklyQuizCardIds(pool.length ? pool : cardRows, {
         count,
         tracks: WEEKLY_QUIZ_TRACKS
       });
       try {
         const inserted = await db.query(
-          `INSERT INTO glider_weekly_quizzes (week_start, card_ids)
+          `INSERT INTO glider_weekly_quizzes (quiz_date, card_ids)
            VALUES ($1::date, $2::jsonb)
-           ON CONFLICT (week_start) DO NOTHING
-           RETURNING week_start::text AS week_start, card_ids, created_at`,
-          [week, JSON.stringify(cardIds)]
+           ON CONFLICT (quiz_date) DO NOTHING
+           RETURNING quiz_date::text AS quiz_date, card_ids, created_at`,
+          [day, JSON.stringify(cardIds)]
         );
         if (inserted.rows[0]) {
           const row = inserted.rows[0];
           const ids = Array.isArray(row.card_ids) ? row.card_ids : [];
           return {
-            week_start: row.week_start,
+            quiz_date: row.quiz_date,
             card_ids: ids.map(String),
             created_at: row.created_at
           };
@@ -2092,29 +2225,61 @@ export function createPgStore(db) {
         }
       }
       const again = await db.query(
-        `SELECT week_start::text AS week_start, card_ids, created_at
-         FROM glider_weekly_quizzes WHERE week_start = $1::date`,
-        [week]
+        `SELECT quiz_date::text AS quiz_date, card_ids, created_at
+         FROM glider_weekly_quizzes WHERE quiz_date = $1::date`,
+        [day]
       );
-      if (!again.rows[0]) throw new Error('could not create weekly quiz');
+      if (!again.rows[0]) throw new Error('could not create daily quiz');
       const row = again.rows[0];
       const ids = Array.isArray(row.card_ids) ? row.card_ids : [];
       return {
-        week_start: row.week_start,
+        quiz_date: row.quiz_date,
         card_ids: ids.map(String),
         created_at: row.created_at
       };
     },
-    async getWeeklyQuizForUser(userKey, weekStart = weekStartMonday()) {
-      const quiz = await this.ensureWeeklyQuiz(weekStart);
-      const week = quiz.week_start;
+    async weeklyQuizDayProgress(userKey, weekStart) {
+      const dates = weekDateKeys(weekStart);
+      const progressByDate = new Map(
+        dates.map((date) => [date, { question_count: 0, answered_count: 0 }])
+      );
+      const { rows } = await db.query(
+        `SELECT q.quiz_date::text AS quiz_date,
+                COALESCE(jsonb_array_length(q.card_ids), 0)::int AS question_count,
+                COUNT(a.card_id)::int AS answered_count
+         FROM glider_weekly_quizzes q
+         LEFT JOIN glider_weekly_quiz_answers a
+           ON a.quiz_date = q.quiz_date AND a.user_key = $2
+         WHERE q.quiz_date = ANY($1::date[])
+         GROUP BY q.quiz_date, q.card_ids`,
+        [dates, userKey]
+      );
+      for (const row of rows) {
+        progressByDate.set(row.quiz_date, {
+          question_count: Number(row.question_count) || 0,
+          answered_count: Number(row.answered_count) || 0
+        });
+      }
+      return progressByDate;
+    },
+    async getWeeklyQuizForUser(userKey, quizDate) {
+      const day = resolvePlayableQuizDate(quizDate);
+      const week = weekStartMonday(new Date(`${day}T17:00:00Z`));
+      const quiz = await this.ensureWeeklyQuiz(day);
+      const league = await this.weeklyQuizLeagueSummary(userKey, week);
+      const previous_winners = await this.listWeeklyQuizWinners(
+        previousWeekStartMonday(week),
+        userKey
+      );
+      const progressByDate = await this.weeklyQuizDayProgress(userKey, week);
+      const days = buildWeeklyQuizDayPicker({
+        weekStart: week,
+        selectedDate: day,
+        progressByDate
+      });
       if (!quiz.card_ids.length) {
-        const league = await this.weeklyQuizLeagueSummary(userKey, week);
-        const previous_winners = await this.listWeeklyQuizWinners(
-          previousWeekStartMonday(week),
-          userKey
-        );
         return {
+          quiz_date: day,
           week_start: week,
           week_end: weekDateKeys(week)[6],
           question_count: 0,
@@ -2122,6 +2287,7 @@ export function createPgStore(db) {
           your_xp: 0,
           tracks: WEEKLY_QUIZ_TRACKS.slice(),
           cards: [],
+          days,
           league,
           previous_winners
         };
@@ -2139,8 +2305,8 @@ export function createPgStore(db) {
       const { rows: answerRows } = await db.query(
         `SELECT card_id, correct, xp, choice, answered_at
          FROM glider_weekly_quiz_answers
-         WHERE week_start = $1::date AND user_key = $2`,
-        [week, userKey]
+         WHERE quiz_date = $1::date AND user_key = $2`,
+        [day, userKey]
       );
       const answerByCard = new Map(answerRows.map((a) => [a.card_id, a]));
       const cards = quiz.card_ids
@@ -2180,12 +2346,8 @@ export function createPgStore(db) {
           return base;
         });
       const yourXp = answerRows.reduce((sum, a) => sum + (Number(a.xp) || 0), 0);
-      const league = await this.weeklyQuizLeagueSummary(userKey, week);
-      const previous_winners = await this.listWeeklyQuizWinners(
-        previousWeekStartMonday(week),
-        userKey
-      );
       return {
+        quiz_date: day,
         week_start: week,
         week_end: weekDateKeys(week)[6],
         question_count: quiz.card_ids.length,
@@ -2193,6 +2355,7 @@ export function createPgStore(db) {
         your_xp: yourXp,
         tracks: WEEKLY_QUIZ_TRACKS.slice(),
         cards,
+        days,
         league,
         previous_winners
       };
@@ -2240,12 +2403,14 @@ export function createPgStore(db) {
         podium
       };
     },
-    async listWeeklyQuizAdmin(weekStart = weekStartMonday()) {
-      const quiz = await this.ensureWeeklyQuiz(weekStart);
-      const week = quiz.week_start;
+    async listWeeklyQuizAdmin(quizDate) {
+      const day = resolvePlayableQuizDate(quizDate);
+      const week = weekStartMonday(new Date(`${day}T17:00:00Z`));
+      const quiz = await this.ensureWeeklyQuiz(day);
       if (!quiz.card_ids.length) {
         const dates = weekDateKeys(week);
         return {
+          quiz_date: day,
           week_start: week,
           week_end: dates[6],
           question_count: 0,
@@ -2289,24 +2454,25 @@ export function createPgStore(db) {
         });
       const dates = weekDateKeys(week);
       return {
+        quiz_date: day,
         week_start: week,
         week_end: dates[6],
         question_count: cards.length,
         cards
       };
     },
-    async submitWeeklyQuizFeedback(userKey, { cardId, note = '', weekStart } = {}) {
-      const quiz = await this.ensureWeeklyQuiz(weekStart);
-      const week = quiz.week_start;
+    async submitWeeklyQuizFeedback(userKey, { cardId, note = '', quizDate, weekStart } = {}) {
+      const day = resolvePlayableQuizDate(quizDate || weekStart);
+      const quiz = await this.ensureWeeklyQuiz(day);
       const id = String(cardId || '').trim();
       if (!id) throw new Error('cardId required');
       if (!quiz.card_ids.includes(id)) {
-        throw new Error('card is not in this week’s quiz');
+        throw new Error('card is not in this day’s quiz');
       }
       const answered = await db.query(
         `SELECT 1 FROM glider_weekly_quiz_answers
-         WHERE week_start = $1::date AND user_key = $2 AND card_id = $3`,
-        [week, userKey, id]
+         WHERE quiz_date = $1::date AND user_key = $2 AND card_id = $3`,
+        [day, userKey, id]
       );
       if (!answered.rows[0]) {
         throw new Error('answer this question before sending feedback');
@@ -2315,14 +2481,15 @@ export function createPgStore(db) {
       if (!card) throw new Error('card not found');
       const { rows } = await db.query(
         `INSERT INTO glider_weekly_quiz_feedback
-           (week_start, card_id, user_key, note, status)
+           (quiz_date, card_id, user_key, note, status)
          VALUES ($1::date, $2, $3, $4, 'open')
-         RETURNING id, week_start::text AS week_start, card_id, user_key, note, status, created_at`,
-        [week, id, String(userKey || '').trim(), String(note || '').trim().slice(0, 2000)]
+         RETURNING id, quiz_date::text AS quiz_date, card_id, user_key, note, status, created_at`,
+        [day, id, String(userKey || '').trim(), String(note || '').trim().slice(0, 2000)]
       );
       const row = rows[0];
       return {
         ...row,
+        week_start: weekStartMonday(new Date(`${day}T17:00:00Z`)),
         question: card.question,
         track_id: card.track_id,
         topic_id: card.topic_id
@@ -2338,7 +2505,7 @@ export function createPgStore(db) {
       }
       params.push(lim);
       const { rows } = await db.query(
-        `SELECT f.id, f.week_start::text AS week_start, f.card_id, f.user_key, f.note, f.status, f.created_at,
+        `SELECT f.id, f.quiz_date::text AS quiz_date, f.card_id, f.user_key, f.note, f.status, f.created_at,
                 c.question, c.track_id, c.topic_id
          FROM glider_weekly_quiz_feedback f
          LEFT JOIN glider_cards c ON c.id = f.card_id
@@ -2347,7 +2514,10 @@ export function createPgStore(db) {
          LIMIT $${params.length}`,
         params
       );
-      return rows;
+      return rows.map((row) => ({
+        ...row,
+        week_start: weekStartMonday(new Date(`${row.quiz_date}T17:00:00Z`))
+      }));
     },
     async resolveWeeklyQuizFeedback(feedbackId) {
       const id = Number(feedbackId);
@@ -2356,24 +2526,26 @@ export function createPgStore(db) {
         `UPDATE glider_weekly_quiz_feedback
          SET status = 'resolved'
          WHERE id = $1
-         RETURNING id, week_start::text AS week_start, card_id, user_key, note, status, created_at`,
+         RETURNING id, quiz_date::text AS quiz_date, card_id, user_key, note, status, created_at`,
         [id]
       );
       if (!rows[0]) return null;
       const card = await this.getCard(rows[0].card_id);
       return {
         ...rows[0],
+        week_start: weekStartMonday(new Date(`${rows[0].quiz_date}T17:00:00Z`)),
         question: card?.question || null,
         track_id: card?.track_id || null,
         topic_id: card?.topic_id || null
       };
     },
-    async submitWeeklyQuizAnswer(userKey, { cardId, choice, correct } = {}) {
-      const quiz = await this.ensureWeeklyQuiz();
-      const week = quiz.week_start;
+    async submitWeeklyQuizAnswer(userKey, { cardId, choice, correct, quizDate } = {}) {
+      const day = resolvePlayableQuizDate(quizDate);
+      const week = weekStartMonday(new Date(`${day}T17:00:00Z`));
+      const quiz = await this.ensureWeeklyQuiz(day);
       const id = String(cardId || '').trim();
       if (!quiz.card_ids.includes(id)) {
-        throw new Error('card is not in this week’s quiz');
+        throw new Error('card is not in this day’s quiz');
       }
       const card = await this.getCard(id);
       if (!card) throw new Error('card not found');
@@ -2382,17 +2554,16 @@ export function createPgStore(db) {
           ? correct
           : resolveStudyCorrect({ card, choice, correct });
       const xp = xpForCorrectness(isCorrect);
-      const date = activityDateKey();
       const client = await db.connect();
       try {
         await client.query('BEGIN');
         const inserted = await client.query(
           `INSERT INTO glider_weekly_quiz_answers
-             (week_start, user_key, card_id, correct, xp, choice)
+             (quiz_date, user_key, card_id, correct, xp, choice)
            VALUES ($1::date, $2, $3, $4, $5, $6)
-           ON CONFLICT (week_start, user_key, card_id) DO NOTHING
+           ON CONFLICT (quiz_date, user_key, card_id) DO NOTHING
            RETURNING card_id`,
-          [week, userKey, id, isCorrect, xp, String(choice ?? '').trim()]
+          [day, userKey, id, isCorrect, xp, String(choice ?? '').trim()]
         );
         if (!inserted.rows[0]) {
           await client.query('ROLLBACK');
@@ -2403,7 +2574,7 @@ export function createPgStore(db) {
            VALUES ($1, $2::date, $3::date, $4)
            ON CONFLICT (user_key, week_start, activity_date) DO UPDATE SET
              xp = glider_weekly_quiz_activity.xp + EXCLUDED.xp`,
-          [userKey, week, date, xp]
+          [userKey, week, day, xp]
         );
         await client.query('COMMIT');
       } catch (err) {
@@ -2416,11 +2587,12 @@ export function createPgStore(db) {
       } finally {
         client.release();
       }
-      const payload = await this.getWeeklyQuizForUser(userKey, week);
+      const payload = await this.getWeeklyQuizForUser(userKey, day);
       return {
         correct: isCorrect,
         xp,
         answer: card.answer,
+        quiz_date: day,
         your_xp: payload.your_xp,
         answered_count: payload.answered_count,
         question_count: payload.question_count,
@@ -2429,16 +2601,17 @@ export function createPgStore(db) {
     },
     async resetWeeklyQuizScores(weekStart = weekStartMonday()) {
       const week = String(weekStart || weekStartMonday());
+      const dates = weekDateKeys(week);
       const answers = await db.query(
         `WITH deleted AS (
            DELETE FROM glider_weekly_quiz_answers
-           WHERE week_start = $1::date
+           WHERE quiz_date = ANY($1::date[])
            RETURNING user_key
          )
          SELECT COUNT(*)::int AS answers_cleared,
                 COUNT(DISTINCT user_key)::int AS members_cleared
          FROM deleted`,
-        [week]
+        [dates]
       );
       const activity = await db.query(
         `WITH deleted AS (
@@ -2449,13 +2622,16 @@ export function createPgStore(db) {
          SELECT COUNT(*)::int AS activity_rows_cleared FROM deleted`,
         [week]
       );
-      await db.query(
-        `DELETE FROM glider_weekly_quizzes WHERE week_start = $1::date`,
-        [week]
-      );
-      const quiz = await this.ensureWeeklyQuiz(week);
+      await db.query(`DELETE FROM glider_weekly_quiz_feedback WHERE quiz_date = ANY($1::date[])`, [
+        dates
+      ]);
+      await db.query(`DELETE FROM glider_weekly_quizzes WHERE quiz_date = ANY($1::date[])`, [dates]);
+      const today = activityDateKey();
+      const regenerateDate = dates.includes(today) ? today : week;
+      const quiz = await this.ensureWeeklyQuiz(regenerateDate);
       return {
         week_start: week,
+        quiz_date: quiz.quiz_date,
         answers_cleared: answers.rows[0]?.answers_cleared || 0,
         members_cleared: answers.rows[0]?.members_cleared || 0,
         activity_rows_cleared: activity.rows[0]?.activity_rows_cleared || 0,

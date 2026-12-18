@@ -7518,16 +7518,17 @@
       const quiz = state.admin.weeklyQuiz;
       const status = state.admin.weeklyQuizStatus || '';
       if (!quiz) {
-        return `<div class="empty">${escapeHtml(status || 'Loading this week’s quiz…')}</div>`;
+        return `<div class="empty">${escapeHtml(status || 'Loading today’s quiz…')}</div>`;
       }
       const cards = quiz.cards || [];
       if (!cards.length) {
-        return `<div class="empty">${escapeHtml(status || 'No questions locked for this week yet.')}</div>`;
+        return `<div class="empty">${escapeHtml(status || 'No questions locked for today yet.')}</div>`;
       }
       const range = formatAdminWeekRange(quiz);
+      const day = quiz.quiz_date || '';
       return `
         <p class="admin-search-status" style="margin-top:4px">
-          ${cards.length} question${cards.length === 1 ? '' : 's'}${range ? ` · week of ${escapeHtml(range)}` : ''}.
+          ${cards.length} question${cards.length === 1 ? '' : 's'}${day ? ` · ${escapeHtml(day)}` : ''}${range ? ` · week of ${escapeHtml(range)}` : ''}.
           Set the correct answer, check figures, and edit details inline — Save each question when done.
         </p>
         <div class="admin-weekly-quiz-list">
@@ -7780,25 +7781,26 @@
         <section class="admin-section">
           <h2>Weekly quiz</h2>
           <p class="hint">
-            How many Commercial, CFI-G, FOI, and Schweizer 2-33 questions to lock in when a new Mon–Sun quiz is generated.
-            Saving a new size does <strong>not</strong> rebuild the quiz already started this week — use Reset below to regenerate with the saved size.
+            How many Commercial, CFI-G, FOI, and Schweizer 2-33 questions to lock in for each <strong>daily</strong> quiz (America/Chicago).
+            Saving a new size does <strong>not</strong> rebuild today’s quiz — use Reset below to clear this week and regenerate today’s set.
           </p>
-          <label for="weeklyQuizSize">Questions per week</label>
+          <label for="weeklyQuizSize">Questions per day</label>
           <input id="weeklyQuizSize" type="number" min="1" max="100" step="1"
             value="${escapeHtml(String(a.weeklyQuizSize ?? 20))}" />
           <div class="btn-row">
-            <button type="button" id="saveWeeklyQuizSizeBtn">Save weekly quiz size</button>
+            <button type="button" id="saveWeeklyQuizSizeBtn">Save daily quiz size</button>
           </div>
           <p class="hint" style="margin-top:14px">
             Reset clears every member’s answers and quiz XP for the <strong>current week</strong>,
-            then generates a <strong>new question set</strong> using the saved questions-per-week size.
+            deletes this week’s daily decks, then generates a <strong>new question set for today</strong> using the saved questions-per-day size.
+            Previous-week winners (stored as week totals) are left alone.
           </p>
           <div class="btn-row">
             <button type="button" class="secondary" id="resetWeeklyQuizScoresBtn" style="color:#9B2C2C">Reset this week’s scores &amp; questions</button>
           </div>
-          <h3 style="margin:18px 0 6px;font-size:0.95rem;font-weight:800">This week’s questions</h3>
+          <h3 style="margin:18px 0 6px;font-size:0.95rem;font-weight:800">Today’s questions</h3>
           <p class="hint" style="margin-bottom:0">
-            Review each locked question here: set the correct answer, check the figure, and edit details — then Save that question.
+            Review each locked question for today’s daily quiz: set the correct answer, check the figure, and edit details — then Save that question.
           </p>
           ${state.admin.weeklyQuizStatus && !(state.admin.weeklyQuiz?.cards || []).length
             ? `<p class="admin-search-status">${escapeHtml(state.admin.weeklyQuizStatus)}</p>`
@@ -8013,7 +8015,7 @@
     }
 
     async function loadAdminWeeklyQuiz() {
-      state.admin.weeklyQuizStatus = 'Loading this week’s quiz…';
+      state.admin.weeklyQuizStatus = 'Loading today’s quiz…';
       try {
         const quiz = await api('/api/admin/weekly-quiz');
         state.admin.weeklyQuiz = quiz;
@@ -9878,7 +9880,7 @@
               body: JSON.stringify({ question_count: raw })
             });
             state.admin.weeklyQuizSize = result.question_count;
-            toast(`Weekly quiz set to ${result.question_count} questions`);
+            toast(`Daily quiz set to ${result.question_count} questions`);
             render();
           } catch (err) {
             toast(err.message || 'Save failed');
@@ -9889,7 +9891,7 @@
       if (resetWeeklyQuizScoresBtn) {
         resetWeeklyQuizScoresBtn.addEventListener('click', async () => {
           if (!window.confirm(
-            'Reset this week’s weekly quiz for ALL members?\n\nThis clears answers and quiz XP, then generates a new question set using the saved questions-per-week size.'
+            'Reset this week’s daily quizzes for ALL members?\n\nThis clears answers and quiz XP for the current week, then generates a new question set for today using the saved questions-per-day size.'
           )) return;
           try {
             const result = await api('/api/weekly-quiz/reset-scores', {
@@ -9898,7 +9900,7 @@
             });
             await loadAdminWeeklyQuiz();
             toast(
-              `Reset week ${result.week_start}: ${result.members_cleared || 0} members, ${result.answers_cleared || 0} answers, ${result.question_count || 0} new questions`
+              `Reset week ${result.week_start}: ${result.members_cleared || 0} members, ${result.answers_cleared || 0} answers, ${result.question_count || 0} new questions for ${result.quiz_date || 'today'}`
             );
             render();
           } catch (err) {

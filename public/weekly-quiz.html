@@ -536,6 +536,39 @@
       font-weight: 650;
       line-height: 1.4;
     }
+    .day-picker {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 6px;
+      margin: 0 0 14px;
+    }
+    .day-pill {
+      appearance: none;
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--ink);
+      border-radius: 12px;
+      padding: 8px 4px;
+      font: inherit;
+      font-size: 0.72rem;
+      font-weight: 800;
+      line-height: 1.2;
+      cursor: pointer;
+      text-align: center;
+    }
+    .day-pill .day-name { display: block; color: var(--muted); font-size: 0.66rem; }
+    .day-pill .day-prog { display: block; margin-top: 2px; color: var(--sky-deep); font-size: 0.66rem; }
+    .day-pill.selected {
+      border-color: var(--sky-deep);
+      background: #EAF5FC;
+      color: var(--sky-deep);
+    }
+    .day-pill.locked {
+      opacity: 0.45;
+      cursor: default;
+      background: #F0F3F5;
+    }
+    .day-pill.today:not(.selected) { border-color: #A9C7DD; }
     .q-toolbar {
       display: flex;
       flex-wrap: wrap;
@@ -694,7 +727,7 @@
     <div class="bar-top">
       <div>
         <h1>FLF Weekly Quiz</h1>
-        <p id="subtitle">Weekly club quiz · quiz XP</p>
+        <p id="subtitle">Daily club quizzes · week XP</p>
       </div>
       <div class="header-meta">
         <span class="header-user hidden" id="header-user">
@@ -705,13 +738,14 @@
       </div>
     </div>
   </header>
-  <main id="app"><div class="empty">Loading weekly quiz…</div></main>
+  <main id="app"><div class="empty">Loading today’s quiz…</div></main>
   <div class="toast" id="toast" role="status"></div>
   <script>
     const LEAGUE_LINE_COLORS = ['#58CC02', '#1CB0F6', '#FF9600', '#CE82FF', '#FF4B4B', '#2F7D32'];
     const state = {
       user: null,
       quiz: null,
+      selectedDay: null,
       index: 0,
       selectedChoice: null,
       lastResult: null,
@@ -722,7 +756,8 @@
       feedbackOpen: false,
       feedbackNote: '',
       feedbackSending: false,
-      reviewing: false
+      reviewing: false,
+      loadingDay: false
     };
 
     function escapeHtml(value) {
@@ -777,6 +812,21 @@
       }
     }
 
+    function formatQuizDay(isoDate) {
+      if (!isoDate) return '';
+      try {
+        const fmt = new Intl.DateTimeFormat('en-US', {
+          weekday: 'short',
+          month: 'short',
+          day: 'numeric',
+          timeZone: 'America/Chicago'
+        });
+        return fmt.format(new Date(String(isoDate) + 'T17:00:00Z'));
+      } catch {
+        return String(isoDate);
+      }
+    }
+
     function shortDayLabel(isoDate) {
       try {
         const [y, m, d] = String(isoDate).split('-').map(Number);
@@ -785,6 +835,63 @@
       } catch {
         return String(isoDate).slice(5);
       }
+    }
+
+    function dayNumLabel(isoDate) {
+      try {
+        return String(Number(String(isoDate).slice(8, 10)));
+      } catch {
+        return '';
+      }
+    }
+
+    async function loadQuizDay(day) {
+      const qs = day ? ('?day=' + encodeURIComponent(day)) : '';
+      const quiz = await api('/api/weekly-quiz' + qs);
+      state.quiz = quiz;
+      state.selectedDay = quiz.quiz_date || day || null;
+      state.index = firstUnansweredIndex(quiz.cards || []);
+      state.lastResult = null;
+      state.selectedChoice = null;
+      state.figureOpen = false;
+      state.figureRotation = 0;
+      state.detailsOpen = false;
+      state.feedbackOpen = false;
+      state.feedbackNote = '';
+      state.reviewing = false;
+      return quiz;
+    }
+
+    function renderDayPicker(quiz) {
+      const days = Array.isArray(quiz?.days) ? quiz.days : [];
+      if (!days.length) return '';
+      return `
+        <div class="day-picker" role="tablist" aria-label="Quiz days this week">
+          ${days.map((day) => {
+            const locked = Boolean(day.locked || !day.available);
+            const selected = Boolean(day.selected || day.date === quiz.quiz_date);
+            const cls = [
+              'day-pill',
+              selected ? 'selected' : '',
+              locked ? 'locked' : '',
+              day.is_today ? 'today' : ''
+            ].filter(Boolean).join(' ');
+            const total = Number(day.question_count) || 0;
+            const answered = Number(day.answered_count) || 0;
+            const prog = total > 0 ? `${answered}/${total}` : (locked ? 'Soon' : 'Open');
+            return `
+              <button type="button" class="${cls}" data-day="${escapeHtml(day.date)}"
+                ${locked ? 'disabled aria-disabled="true"' : ''}
+                aria-pressed="${selected ? 'true' : 'false'}"
+                title="${locked ? 'Opens on ' + escapeHtml(formatQuizDay(day.date)) : escapeHtml(formatQuizDay(day.date))}">
+                <span class="day-name">${escapeHtml(shortDayLabel(day.date))}</span>
+                <span>${escapeHtml(dayNumLabel(day.date))}</span>
+                <span class="day-prog">${escapeHtml(prog)}</span>
+              </button>
+            `;
+          }).join('')}
+        </div>
+      `;
     }
 
     function leagueChartSvg(summary) {
@@ -885,7 +992,7 @@
         <div class="league-card">
           <div class="league-xp">
             <div class="xp-pill">${you.today || 0} XP today</div>
-            <div class="week-pill">${you.week_total || 0} quiz XP this week<br><span style="font-weight:600;opacity:.85">weekly quiz only</span></div>
+            <div class="week-pill">${you.week_total || 0} quiz XP this week<br><span style="font-weight:600;opacity:.85">daily quizzes · week total</span></div>
           </div>
           ${leagueChartSvg(summary)}
           ${leagueLegendHtml(summary)}
@@ -950,7 +1057,7 @@
               <button type="button" class="close-details" id="closeFeedbackBtn" aria-label="Close">×</button>
             </header>
             <p class="details-empty" style="margin-bottom:10px">
-              Thanks for helping beta-test the weekly quiz. Note a typo, wrong answer, unclear wording, figure issue, or idea.
+              Thanks for helping beta-test the club quiz. Note a typo, wrong answer, unclear wording, figure issue, or idea.
             </p>
             <label for="feedbackNote" style="display:block;font-size:0.78rem;font-weight:800;color:var(--muted);margin-bottom:6px">Your note</label>
             <textarea id="feedbackNote" rows="5" placeholder="What’s off or what would help?" style="width:100%;border:2px solid var(--line);border-radius:12px;padding:12px;font:inherit;resize:vertical">${escapeHtml(state.feedbackNote || '')}</textarea>
@@ -1007,7 +1114,7 @@
 
     function renderQuestion(card) {
       if (!card) {
-        return `<div class="card"><div class="empty">No quiz questions available this week.</div></div>`;
+        return `<div class="card"><div class="empty">No quiz questions available for this day.</div></div>`;
       }
       const answered = card.answered;
       const result = state.lastResult && state.lastResult.cardId === card.id ? state.lastResult : null;
@@ -1084,42 +1191,46 @@
       const app = document.getElementById('app');
       const quiz = state.quiz;
       if (!quiz) {
-        app.innerHTML = '<div class="empty">Loading weekly quiz…</div>';
+        app.innerHTML = `<div class="empty">${state.loadingDay ? 'Loading quiz…' : 'Loading today’s quiz…'}</div>`;
         return;
       }
       const answered = quiz.answered_count || 0;
       const total = quiz.question_count || 0;
       const allAnswered = total > 0 && answered >= total;
       const showingFeedback = Boolean(state.lastResult);
-      const weekComplete = allAnswered && !state.reviewing;
-      const showQuestion = state.reviewing || showingFeedback || !weekComplete;
+      const dayComplete = allAnswered && !state.reviewing;
+      const showQuestion = state.reviewing || showingFeedback || !dayComplete;
       const card = currentCard();
+      const dayLabel = formatQuizDay(quiz.quiz_date);
       document.getElementById('subtitle').textContent =
-        `Week of ${formatWeekRange(quiz)}`;
+        `${dayLabel || 'Today'} · week of ${formatWeekRange(quiz)}`;
 
       app.innerHTML = `
-        <p class="beta-note">Prototype / beta: you’re helping us test the weekly quiz. After you answer a question, use <strong>Send feedback</strong> if something looks off.</p>
+        <p class="beta-note">Prototype / beta: a <strong>new quiz each day</strong> this week (America/Chicago). Catch up on earlier days anytime; tomorrow stays locked until that day. After you answer, use <strong>Send feedback</strong> if something looks off.</p>
+        ${renderDayPicker(quiz)}
         <div class="stats">
-          <div class="stat"><b>${answered}/${total}</b><span>Answered</span></div>
-          <div class="stat"><b>${quiz.your_xp || 0}</b><span>Your quiz XP</span></div>
-          <div class="stat"><b>${quiz.league?.you?.today || 0}</b><span>XP today</span></div>
+          <div class="stat"><b>${answered}/${total}</b><span>Day answered</span></div>
+          <div class="stat"><b>${quiz.your_xp || 0}</b><span>Day quiz XP</span></div>
+          <div class="stat"><b>${quiz.league?.you?.week_total || 0}</b><span>Week XP</span></div>
         </div>
         ${renderPreviousWinners(quiz.previous_winners)}
-        <div class="section-title">Weekly quiz league</div>
+        <div class="section-title">This week’s quiz league</div>
         ${renderLeague(quiz.league)}
-        ${weekComplete ? `
+        ${dayComplete ? `
           <div class="done-banner">
-            <h2>Week complete</h2>
-            <p>You earned ${quiz.your_xp || 0} XP across ${total} questions. Chart above is quiz-only.</p>
+            <h2>${escapeHtml(dayLabel || 'Day')} complete</h2>
+            <p>You earned ${quiz.your_xp || 0} XP on ${total} questions. Week total on the chart resets each Monday.</p>
           </div>
-        ` : `<div class="section-title">${state.reviewing ? 'Review question' : 'Question'} ${Math.min(state.index + 1, total)} of ${total}</div>`}
-        ${showQuestion ? renderQuestion(card) : ''}
+        ` : total === 0
+          ? `<div class="card"><div class="empty">No questions for this day yet.</div></div>`
+          : `<div class="section-title">${state.reviewing ? 'Review question' : 'Question'} ${Math.min(state.index + 1, total)} of ${total}</div>`}
+        ${showQuestion && total > 0 ? renderQuestion(card) : ''}
         ${state.reviewing ? `
           <div class="actions" style="max-width:720px;margin:0 auto 12px">
             <button type="button" class="secondary" id="backDone">Back to summary</button>
           </div>
         ` : ''}
-        ${weekComplete ? `
+        ${dayComplete ? `
           <div class="card">
             <p class="meta-line">Review</p>
             ${(quiz.cards || []).map((c, i) => `
@@ -1134,6 +1245,24 @@
     }
 
     function bind() {
+      document.querySelectorAll('[data-day]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          if (btn.disabled) return;
+          const day = btn.getAttribute('data-day');
+          if (!day || day === state.quiz?.quiz_date || state.loadingDay) return;
+          state.loadingDay = true;
+          render();
+          try {
+            await loadQuizDay(day);
+            state.loadingDay = false;
+            render();
+          } catch (err) {
+            state.loadingDay = false;
+            render();
+            toast(err.message || 'Could not open that day’s quiz');
+          }
+        });
+      });
       document.querySelectorAll('[data-choice]').forEach((btn) => {
         btn.addEventListener('click', () => {
           if (currentCard()?.answered || state.lastResult) return;
@@ -1273,7 +1402,7 @@
               body: JSON.stringify({
                 card_id: card.id,
                 note,
-                week_start: state.quiz?.week_start
+                quiz_date: state.quiz?.quiz_date
               })
             });
             state.feedbackSending = false;
@@ -1336,10 +1465,20 @@
       state.submitting = true;
       render();
       try {
+        const day = state.quiz?.quiz_date;
+        const stayIndex = state.index;
         const result = await api('/api/weekly-quiz/answer', {
           method: 'POST',
-          body: JSON.stringify({ card_id: card.id, choice })
+          body: JSON.stringify({
+            card_id: card.id,
+            choice,
+            quiz_date: day
+          })
         });
+        const quiz = await api('/api/weekly-quiz' + (day ? ('?day=' + encodeURIComponent(day)) : ''));
+        state.quiz = quiz;
+        state.selectedDay = quiz.quiz_date || day || null;
+        state.index = stayIndex;
         state.lastResult = {
           cardId: card.id,
           correct: result.correct,
@@ -1347,8 +1486,6 @@
           answer: result.answer,
           choice: String(choice).trim()
         };
-        const quiz = await api('/api/weekly-quiz');
-        state.quiz = quiz;
         state.submitting = false;
         render();
       } catch (err) {
@@ -1382,9 +1519,7 @@
         logoutEl.classList.add('hidden');
       }
       try {
-        const quiz = await api('/api/weekly-quiz');
-        state.quiz = quiz;
-        state.index = firstUnansweredIndex(quiz.cards || []);
+        await loadQuizDay();
         render();
       } catch (err) {
         document.getElementById('app').innerHTML =

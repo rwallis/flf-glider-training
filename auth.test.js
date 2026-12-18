@@ -54,7 +54,7 @@ test('login page shows weekly quiz instructions for quiz return', () => {
   const html = renderLoginPage({ returnUrl: '/weekly-quiz' });
   assert.match(html, /Sign in with Google/);
   assert.match(html, /Club weekly quiz/);
-  assert.match(html, /quiz XP only/i);
+  assert.match(html, /new shared quiz each day/i);
   assert.match(html, /Figure/);
   assert.match(html, /return=%2Fweekly-quiz/);
   assert.doesNotMatch(html, /New here\? Start with this/);
