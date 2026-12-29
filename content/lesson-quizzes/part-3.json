@@ -50,7 +50,7 @@
           "Pull the release, lower the nose immediately to the approach attitude and speed, and land ahead when low"
         ],
         "answer": "Pull the release, lower the nose immediately to the approach attitude and speed, and land ahead when low",
-        "why": "The Glider Flying Handbook says to release, lower the nose at once, and keep a safe airspeed. When low, land ahead. Turning without enough height or speed is unsafe; there is no fixed 50/150/400 foot table for ground tow in the handbook."
+        "why": "The Glider Flying Handbook says to release, lower the nose at once, and keep a safe airspeed. When low, land ahead. Turning without enough height or speed is unsafe."
       },
       {
         "q": "Using the GFH automobile tow-speed calculation (mph) with the 2-33’s placarded max auto/winch speed of 69 mph: surface wind 10, climb airspeed increase 5, wind gradient 5, and a 5 mph safety factor. What car-tow speed do you brief?",
@@ -117,12 +117,12 @@
       {
         "q": "The cable breaks at 100 feet during a ground launch. What is the first action?",
         "choices": [
-          "Turn back toward the launch point using a 50/150/400 foot aerotow table",
+          "Turn back toward the launch point at once",
           "Pull the release and hold the climb attitude",
           "Lower the nose to the approach attitude and speed immediately, then land ahead when low; use an abbreviated pattern only if height and the field allow"
         ],
         "answer": "Lower the nose to the approach attitude and speed immediately, then land ahead when low; use an abbreviated pattern only if height and the field allow",
-        "why": "The Glider Flying Handbook says to release, lower the nose at once, and keep a safe airspeed. At low height, land ahead. There is no aerotow-style 50/150/400 foot table for ground tow; turn only when height and the field make it safe."
+        "why": "The Glider Flying Handbook says to release, lower the nose at once, and keep a safe airspeed. At low height, land ahead. Turn only when height and the field make it safe."
       },
       {
         "q": "The release does not open at the top of the ground launch. What is expected to happen?",

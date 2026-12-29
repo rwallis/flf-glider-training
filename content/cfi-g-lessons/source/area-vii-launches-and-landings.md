@@ -3536,7 +3536,7 @@ The learner will:
 
 **2-33:** Do not climb at **full aft stick** until a safe recovery height (**about 75–100 ft** per GFM). By about **200 ft**, climb attitude is established with stall margin and below max ground-launch speed. Crosswind: **crab** toward the upwind side so the cable falls back toward the runway after release—**no published crab or bank degrees** in GFH.
 
-**Cable break / launch failure (GFH Ch. 8):** pull the release, **lower the nose immediately** to the approach attitude, and maintain a safe airspeed; **land ahead when low**. Plan the landing path by height, wind, and the field (abbreviated pattern only when height and the field allow). Do not use an aerotow-style 50/150/400 ft table for ground tow.
+**Cable break / launch failure (GFH Ch. 8):** pull the release, **lower the nose immediately** to the approach attitude, and maintain a safe airspeed; **land ahead when low**. Plan the landing path by height, wind, and the field (abbreviated pattern only when height and the field allow).
 
 ### 3. Schedule
 
@@ -3621,7 +3621,7 @@ The learner will:
 | Porpoising | Steep climb / back pressure with cable download (SFM) | Relax back pressure and shallow the climb; do not add aft stick |
 | Releases under high tension | Forgot to unload cable | Lower nose; release 2–3 times; watch cable fall |
 | No driver brief / assumed shared plan | Habit from aerotow-only ops | Stop; run the auto-tow briefing card before takeup |
-| Turns after a low cable break | Optimism / wrong height table | Nose down first; land ahead when low (GFH) |
+| Turns after a low cable break | Optimism / turning while still low | Nose down first; land ahead when low (GFH) |
 
 ### 9. Teaching Aid and Understanding Check
 
@@ -3663,7 +3663,7 @@ Cover CFI-G VII.J elements:
 
 - Agree course of action with crewmembers before launch (including the auto-tow driver or winch operator).
 - Overrunning towline → release; don’t settle onto slack cable.
-- Power failure/break → **release, nose to approach attitude/speed immediately**; **land ahead when low** (GFH Ch. 8). Abbreviated pattern only when height, wind, and the field allow—**not** an aerotow-style 50/150/400 ft table.
+- Power failure/break → **release, nose to approach attitude/speed immediately**; **land ahead when low** (GFH Ch. 8). Abbreviated pattern only when height, wind, and the field allow.
 - Cannot release → CG back-release expectation; GFM procedure if it fails.
 - **Porpoising:** Rapid pitch oscillation near the top of the climb from the horizontal stabilizer stalling/unstalling with cable download (Soaring Flight Manual / FAA written PLT line). **Correction:** relax/release back pressure and shallow the climb until oscillations stop—then resume a shallower climb. Do **not** add more aft stick, and do **not** teach that porpoising is caused by “not enough back pressure” or “insufficient up-elevator.” (GFH Ch. 8 frames related pitch oscillations as overcontrol/PIO.)
 - Emergency release/severance methods.
@@ -3690,14 +3690,14 @@ Cover CFI-G VII.J elements:
 
 ### 5. Instructor Actions
 
-Scenario drill with timed answers; whiteboard GFH actions (break → release → nose down → land ahead when low; higher options only when height and field allow). Do not teach a fixed 50/150/400 ft ground-tow table.
+Scenario drill with timed answers; whiteboard GFH actions (break → release → nose down → land ahead when low; higher options only when height and field allow).
 
 ### 6. Learner Actions
 
 - Review the affirmation, objective, and completion standards before the discussion.
 - Ask questions during the briefing and restate the key points in your own words.
 - Follow each instructor demonstration, then practice the maneuver while naming the cues you use.
-- State first actions for a low cable break without using an aerotow height table.
+- State first actions for a low cable break: release, nose down to approach speed, and land ahead when low.
 - In flight, fly the maneuver, apply the corrections the instructor coaches, and hand over the controls promptly when asked.
 - After landing, compare your performance with the completion standards and answer the understanding check.
 - Add questions or reflections to the Notes Log.
@@ -3711,7 +3711,7 @@ Scenario drill with timed answers; whiteboard GFH actions (break → release →
 | Cue you notice | Likely cause | Correction you coach |
 | --- | --- | --- |
 | Delays nose-down after break | Startle | Drill: break → pitch → speed → decide |
-| Turns without energy/height | Optimism bias / wrong height table | Land-ahead default when low or uncertain (GFH) |
+| Turns without energy/height | Optimism bias / turning without enough height | Land-ahead default when low or uncertain (GFH) |
 | No plan if back-release fails | Assumed automatic | Open GFM procedure and teach it |
 | Adds aft stick when the glider porpoises | Thinks “not enough elevator” | Relax back pressure and shallow the climb (SFM); do not pull |
 

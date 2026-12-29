@@ -340,7 +340,7 @@ test('ground tow normal takeoff teaches pitch ladder, GFH profile, and auto-tow 
   assert.match(text, /75–100|75-100/);
   assert.match(text, /auto-tow driver|auto tow driver/i);
   assert.match(text, /land ahead when low/i);
-  assert.match(text, /Do not use an aerotow-style 50\/150\/400|not an aerotow-style 50\/150\/400/i);
+  assert.doesNotMatch(text, /50\/150\/400/);
   assert.match(text, /gfh_chapter_7\.pdf/i);
   assert.match(text, /gfh_chapter_8\.pdf/i);
   assert.match(text, /Fig\.?\s*7-21|Figure 7-21/i);
