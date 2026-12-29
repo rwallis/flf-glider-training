@@ -513,14 +513,24 @@
         "why": "Alternating red and green is a general warning to exercise extreme caution, whether the aircraft is on the ground or in flight."
       },
       {
-        "q": "How does a pilot acknowledge a light signal in daylight?",
+        "q": "On the ground in daylight, how does a pilot acknowledge a light signal?",
         "choices": [
           "By keying the microphone twice",
           "By moving the ailerons or rudder",
           "By flashing the landing light"
         ],
         "answer": "By moving the ailerons or rudder",
-        "why": "Moving the ailerons or rudder shows the tower that the signal was seen. A glider that has already landed acknowledges by moving the controls; it does not taxi."
+        "why": "On the ground in daylight, moving the ailerons or rudder shows the tower that the signal was seen. A glider that has already landed acknowledges by moving the controls; it does not taxi."
+      },
+      {
+        "q": "In flight in daylight, how does a glider pilot acknowledge a light signal from the tower?",
+        "choices": [
+          "By moving the ailerons or rudder",
+          "By rocking the wings",
+          "By flashing the landing light"
+        ],
+        "answer": "By rocking the wings",
+        "why": "In flight during daylight, rocking the wings shows the tower that the light signal was seen (AIM 4-2-13). On the ground, the acknowledgment is moving the ailerons or rudder."
       },
       {
         "q": "What should a position call on the radio include?",

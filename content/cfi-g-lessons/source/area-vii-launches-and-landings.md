@@ -1725,7 +1725,7 @@ When the radio is unavailable, the light signals are the remaining way for the t
 - **Flashing white.** On the ground: return to starting point on the airport. In flight: not applicable.
 - **Alternating red and green.** On the ground and in flight: exercise extreme caution.
 
-- Acknowledge light signals in daylight by moving the ailerons or rudder. A glider already landed acknowledges by moving the controls; it does not taxi.
+- In flight, acknowledge a light signal in daylight by rocking the wings (AIM 4-2-13). On the ground, acknowledge by moving the ailerons or rudder. A glider already landed acknowledges by moving the controls; it does not taxi.
 - Light signals can only approve or disapprove an action; they cannot explain. If a signal is missed, the tower may repeat it.
 - If the radio fails after leaving the parking area, watch the tower for light signals or monitor the tower frequency.
 
@@ -1771,7 +1771,7 @@ When the radio is unavailable, the light signals are the remaining way for the t
 - Make pattern calls for downwind, base, and final, and a call when clear of the runway.
 - Make a practice distress call on the ground, including position and intentions.
 - State the meaning of each light signal for an aircraft on the ground and in flight.
-- Acknowledge a light signal by moving the ailerons or rudder.
+- Acknowledge a light signal in flight by rocking the wings, and on the ground by moving the ailerons or rudder.
 - Teach the signals back and answer the understanding check.
 - Add questions or reflections to the Notes Log.
 
@@ -1793,7 +1793,7 @@ When the radio is unavailable, the light signals are the remaining way for the t
 | Looks at the radio instead of outside | Attention drawn into the cockpit | Set the radio before the maneuver and keep the scan outside |
 | Treats steady red in flight as a clearance to land | Signal meanings mixed up | Give way to other aircraft and continue circling until cleared |
 | Lands after a flashing red signal | Assumes any red signal means land | Treat flashing red in flight as airport unsafe, do not land |
-| Does not acknowledge a light signal | Acknowledgment not taught | Move the ailerons or rudder in daylight to acknowledge |
+| Does not acknowledge a light signal | Acknowledgment not taught | In flight, rock the wings. On the ground, move the ailerons or rudder. |
 | Moves onto the runway without a tower clearance | Treats a non-towered habit as enough | Hold short and wait for the tower clearance or the proper light signal |
 
 ### 9. Teaching Aid and Understanding Check
@@ -1805,6 +1805,7 @@ When the radio is unavailable, the light signals are the remaining way for the t
 ### 10. References
 
 - AIM 4-2 Radio Communications Phraseology and Techniques — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html
+- AIM 4-2-13 Communications with Tower when Aircraft Transmitter or Receiver or Both are Inoperative — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html#4-2-13
 - AIM 4-3-13 Traffic Control Light Signals — https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html#4-3-13
 - 14 CFR §91.125 ATC light signals — https://www.ecfr.gov/current/title-14/section-91.125
 - 14 CFR §91.126 Operating on or in the vicinity of an airport in Class G airspace — https://www.ecfr.gov/current/title-14/section-91.126

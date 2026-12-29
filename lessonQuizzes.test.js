@@ -54,6 +54,19 @@ test('every lesson has a quiz of 5 to 10 three-choice questions', async () => {
   assert.equal(ids.size, content.cards.length);
 });
 
+test('radio light-signals quiz covers in-flight wing rock and ground control acknowledgment', async () => {
+  const content = await loadLessonQuizContent();
+  const cards = content.cards.filter(
+    (card) => card.topic_id === lessonQuizTopicId('vii-radio-atc-light-signals')
+  );
+  assert.ok(cards.length >= 5 && cards.length <= 10, `vii-radio-atc-light-signals has ${cards.length}`);
+  const text = cards.map((card) => `${card.question} ${card.answer} ${card.details.summary}`).join('\n');
+  assert.match(text, /rocking the wings/i);
+  assert.match(text, /AIM 4-2-13/);
+  assert.match(text, /moving the ailerons or rudder/i);
+  assert.equal(/\b(is correct|is wrong|incorrect)\b/i.test(text), false);
+});
+
 test('four knowledge lesson quizzes each have 5 to 10 questions', async () => {
   const content = await loadLessonQuizContent();
   const ids = [

@@ -736,6 +736,11 @@ test('six added lessons map to Private PTS folds with stable display codes', asy
   assert.doesNotMatch(radio.objective, /^\|/m);
   assert.match(radio.objective, /Alternating red and green/);
   assert.match(radio.objective, /91\.125/);
+  assert.match(radio.objective, /rocking the wings/);
+  assert.match(radio.objective, /AIM 4-2-13/);
+  assert.match(radio.objective, /moving the ailerons or rudder/);
+  assert.match(radio.student_actions, /rocking the wings/);
+  assert.match(radio.references.join('\n'), /AIM 4-2-13/);
   const visual = await getLessonPlan('vii-visual-signals', { force: true });
   assert.match(visual.objective, /Take up slack/);
   assert.match(visual.objective, /release immediately/i);
